@@ -1,0 +1,10 @@
+{
+	"xiti.title": "Xiti",
+	"xiti.admin.header": "Configuração do aplicativo Xiti",
+	"xiti.plateforme.parameters": "Variáveis da plataforma",
+	"xiti.structure.parameters": "Variáveis da estrutura",
+	"xiti.id.collectivite": "Login da cidade",
+	"xiti.id.plateforme": "Login da plataforma",
+	"xiti.id.projet": "Login do projeto",
+	"xiti.id.etab": "Login do estabelecimento"
+}
