@@ -48,6 +48,8 @@
 	"remove.confirm": "Voulez-vous vraiment supprimer le site web ?",
 	"page.form.title": "Titre de la nouvelle page",
 	"page.create.title": "Nouvelle page",
+	"community.edit": "Modifier",
+	"community.back.to": "Communautés",
 	"templates.title": "Modèles",
 	"templates.oneColumn.title": "Une colonne",
 	"templates.oneColumn.desc": "Le texte est affiché dans une colonne.",
