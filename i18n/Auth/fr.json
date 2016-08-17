@@ -77,7 +77,7 @@
 	"phone.how.to.reset": "Vous pouvez vous connecter à l’ENT en saisissant votre identifiant et votre nouveau code d'activation",
 	"phone.login": "Voici le rappel de votre identifiant de connexion à l’ENT",
 	"phone.regards": "Cordialement, ",
-	"phone.signature": "l'équipe Ent-Core",
+	"phone.signature": "l'équipe ENT",
 	"required": "Champ obligatoire",
 	"reset.error": "Erreur durant la réinitialisation du mot de passe.",
 	"show.password": "Afficher le mot de passe",
