@@ -1,15 +1,4 @@
 {
-	"timeline.actu.info.comment": "comentou a notícia",
-	"timeline.actu.info.published": "publicou a notícia",
-	"timeline.actu.info.shared": "compartilhou com você a notícia",
-	"timeline.actu.info.submitted": "enviou uma nova notícia para validação",
-	"timeline.actu.info.unpublished": "retirou a publicação da notícia",
-	"timeline.actu.info.unsubmitted": "anulou o pedido de validação da notícia",
-	"timeline.actu.thread.shared": "compartilhou com você o feed de notícias",
-	"user.personnel.deleted": "antigo funcionário",
-	"user.relative.deleted": "antigo pai/mãe",
-	"user.student.deleted": "antigo aluno",
-	"user.teacher.deleted": "antigo professor",
 	"actualites.create.date.expire": "Data de expiração",
 	"actualites.create.date.publish": "Data de publicação",
 	"actualites.create.thread": "Feed de notícias",
@@ -35,6 +24,7 @@
 	"actualites.edition.status.3": "(Publicado)",
 	"actualites.edition.status.4": "(Em breve)",
 	"actualites.edition.status.5": "(Expirada)",
+	"actualites.edition.status.empty": "",
 	"actualites.edition.thread.cancel": "Anular",
 	"actualites.edition.thread.create": "Criar novo feed",
 	"actualites.edition.thread.delete": "Suprimir",
@@ -90,7 +80,7 @@
 	"filters.drafts": "Rascunho",
 	"filters.published": "Publicadas",
 	"filters.submitted": "Submetido a aprovação",
-	"group.AdminLocal": "Todos os administradores locais",
+	"group.AdminLocal": "Todos os administradores locais de {0}.",
 	"group.Personnel": "Todos os funcionários do grupo {0}.",
 	"group.Relative": "Todos os pais do grupo {0}.",
 	"group.Student": "Todos os alunos do grupo {0}.",
@@ -129,5 +119,6 @@
 	"title.missing": "Informe o título",
 	"this.week": "Essa semana",
 	"before.this.week": "Antes",
-	"this.week.empty": "Não há novas notícias essa semana"
+	"this.week.empty": "Não há novas notícias essa semana",
+	"last-infos-widget": "Notícias"
 }

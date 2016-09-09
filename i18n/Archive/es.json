@@ -8,7 +8,6 @@
 	"e404": "Dirección no encontrada",
 	"e408": "Tiempo de espera superado, inténtelo de nuevo",
 	"e500": "La aplicación ha detectado un error. Si el problema persiste, póngase en contacto con el departamento de soporte.",
-	"e504": "La solicitud superó el límite de tiempo.",
 	"export": "Descargar mis datos",
 	"export.class.admin.donotanswer": "Este mensaje se genera automáticamente, por favor no conteste.",
 	"export.download": "aquí.",
@@ -20,5 +19,6 @@
 	"export.signature": "El equipo Ent-Core",
 	"exportId.not.found": "La exportación solicitada no existe.",
 	"get.export.path.error": "Error de búsqueda de exportación.",
-	"zip.export.error": "Error durante la creación del archivo"
+	"zip.export.error": "Error durante la creación del archivo",
+	"e504": "La solicitud superó el límite de tiempo."
 }

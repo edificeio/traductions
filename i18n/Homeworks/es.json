@@ -1,7 +1,7 @@
 {
 	"date": "Fecha",
 	"from": "De",
-	"group.AdminLocal": "Todos los administradores locales.",
+	"group.AdminLocal": "Todos los administradores locales de {0}.",
 	"group.Guest": "Todos los invitados del grupo {0}.",
 	"group.Personnel": "Todo el personal del grupo {0}.",
 	"group.Relative": "Todos los padres del grupo {0}.",
@@ -14,6 +14,14 @@
 	"group.class.Teacher": "Todos los profesores de la clase {0}.",
 	"group.contrib": "Todos los contribuidores de la comunidad {0}.",
 	"group.manager": "Todos los gestores de la comunidad {0}.",
+	"group.profil.class.directeur": "Every head teachers from class",
+	"group.profil.class.eleve": "Every students from class",
+	"group.profil.class.enseignant": "Every teachers from class",
+	"group.profil.class.persreleleve": "Every parents from class",
+	"group.profil.school.directeur": "Every principal from school",
+	"group.profil.school.eleve": "Every students from school",
+	"group.profil.school.enseignant": "Every teachers from school",
+	"group.profil.school.persreleleve": "Every parents from school",
 	"group.read": "Todos los lectores de la comunidad {0}.",
 	"group.school.Guest": "Todos los invitados de {0}.",
 	"group.school.Personnel": "Todo el personal de {0}.",
@@ -64,6 +72,5 @@
 	"share.varyingrights": "Advertencia: está a punto de modificar los derechos de uso compartido en esta carpeta: todos los documentos y las subcarpetas de esta carpeta se verán afectados.",
 	"template.title": "Cuadernos de deberes",
 	"title": "Título",
-	"unsetImage": "Eliminar imagen",
-	"timeline.homeworks.shared": "ha compartido con usted el cuaderno de ejercicios"
+	"unsetImage": "Eliminar imagen"
 }

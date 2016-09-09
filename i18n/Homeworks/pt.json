@@ -1,7 +1,7 @@
 {
 	"date": "Dia",
 	"from": "De",
-	"group.AdminLocal": "Todos os administradores locais",
+	"group.AdminLocal": "Todos os administradores locais de {0}.",
 	"group.Guest": "Todos os convidados do grupo",
 	"group.Personnel": "Todos os funcionários do grupo {0}.",
 	"group.Relative": "Todos os pais do grupo {0}.",
@@ -14,6 +14,14 @@
 	"group.class.Teacher": "Todos os professores da turma {0}.",
 	"group.contrib": "Todos os contribuidores da comunidade {0}.",
 	"group.manager": "Todos os administradores da comunidade {0}.",
+	"group.profil.class.directeur": "Every head teachers from class",
+	"group.profil.class.eleve": "Every students from class",
+	"group.profil.class.enseignant": "Every teachers from class",
+	"group.profil.class.persreleleve": "Every parents from class",
+	"group.profil.school.directeur": "Every principal from school",
+	"group.profil.school.eleve": "Every students from school",
+	"group.profil.school.enseignant": "Every teachers from school",
+	"group.profil.school.persreleleve": "Every parents from school",
 	"group.read": "Todos os leitores da comunidade {0}.",
 	"group.school.Guest": "Todos os convidados de {0}.",
 	"group.school.Personnel": "Todos os funcionários de {0}.",
@@ -64,6 +72,5 @@
 	"share.varyingrights": "Atenção: você vai modificar os direitos de compartilhamento desta pasta : todos os documentos e pastas desta pasta serão alterados",
 	"template.title": "Caderno de Deveres",
 	"title": "Título",
-	"unsetImage": "Suprimir a imagem",
-	"timeline.homeworks.shared": "compartilhou com você o caderno de exercícios"
+	"unsetImage": "Suprimir a imagem"
 }

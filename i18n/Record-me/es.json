@@ -1,0 +1,19 @@
+{
+	"record-me": "Dictáfono",
+	"record": "Grabar audio",
+	"recorder": "Dictáfono",
+	"recorder.encoding": "Creación del archivo",
+	"recorder.idle": "Esperando...",
+	"recorder.not.supported": "Su navegador no permite la grabación de audio",
+	"recorder.paused": "Pausa",
+	"recorder.playing": "Escuchar grabación",
+	"recorder.recording": "Grabación",
+	"recorder.saved": "Su grabación de audio está disponible en sus documentos",
+	"recorder.uploading": "Cargando...",
+	"recorder.widget": "Dictáfono",
+	"record.start": "Iniciar grabación",
+	"record.stop": "Detener grabación",
+	"record.play": "Reproducir sonido",
+	"record.remove": "Cancelar grabación",
+	"record.save": "Guardar la grabación en el espacio documental"
+}

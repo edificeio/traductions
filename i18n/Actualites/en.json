@@ -1,15 +1,4 @@
 {
-	"timeline.actu.info.comment": "commented on this news",
-	"timeline.actu.info.published": "published this news",
-	"timeline.actu.info.shared": "shared this news with you",
-	"timeline.actu.info.submitted": "submitted a new news item for validation:",
-	"timeline.actu.info.unpublished": "unpublished this news",
-	"timeline.actu.info.unsubmitted": "cancelled the validation request for this news",
-	"timeline.actu.thread.shared": "shared this newsfeed with you",
-	"user.personnel.deleted": "Former staff",
-	"user.relative.deleted": "Former parent",
-	"user.student.deleted": "Former pupil",
-	"user.teacher.deleted": "Former teacher",
 	"actualites.create.date.expire": "Expiry date",
 	"actualites.create.date.publish": "Publication date",
 	"actualites.create.thread": "Newsfeed",
@@ -35,6 +24,7 @@
 	"actualites.edition.status.3": "(Published)",
 	"actualites.edition.status.4": "(Coming up)",
 	"actualites.edition.status.5": "(Expired)",
+	"actualites.edition.status.empty": "",
 	"actualites.edition.thread.cancel": "Cancel",
 	"actualites.edition.thread.create": "Create new feed",
 	"actualites.edition.thread.delete": "Delete",
@@ -90,7 +80,7 @@
 	"filters.drafts": "Drafts",
 	"filters.published": "Published",
 	"filters.submitted": "Submitted",
-	"group.AdminLocal": "All local administrators",
+	"group.AdminLocal": "All local administrators of {0}.",
 	"group.Personnel": "All staff in group {0}.",
 	"group.Relative": "All parents in group {0}.",
 	"group.Student": "All pupils in group {0}.",
@@ -129,5 +119,6 @@
 	"title.missing": "Please enter a title.",
 	"this.week": "This week",
 	"before.this.week": "Before",
-	"this.week.empty": "There are no new news items this week"
+	"this.week.empty": "There are no new news items this week",
+	"last-infos-widget": ""
 }

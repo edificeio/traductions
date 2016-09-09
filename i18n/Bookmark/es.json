@@ -1,5 +1,5 @@
 {
-	"bookmark": "Favoritos",
+	"bookmark-widget": "Favoritos",
 	"bookmark.widget.bad.request.invalid.url": "La dirección introducida no es válida.",
 	"bookmark.widget.createform.cancel": "Cancelar",
 	"bookmark.widget.createform.name": "Nombre",

@@ -1,5 +1,5 @@
 {
-	"bookmark": "bookmarks",
+	"bookmark-widget": "",
 	"bookmark.widget.bad.request.invalid.url": "Address invalid.",
 	"bookmark.widget.createform.cancel": "Cancel",
 	"bookmark.widget.createform.name": "Name",

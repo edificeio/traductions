@@ -1,7 +1,7 @@
 {
 	"date": "Date",
 	"from": "From",
-	"group.AdminLocal": "All local administrators",
+	"group.AdminLocal": "All local administrators of {0}.",
 	"group.Guest": "All guests of group {0}.",
 	"group.Personnel": "All staff in group {0}.",
 	"group.Relative": "All parents in group {0}.",
@@ -14,6 +14,14 @@
 	"group.class.Teacher": "All teachers in class {0}.",
 	"group.contrib": "All contributors in the community {0}.",
 	"group.manager": "All administrators of the community {0}.",
+	"group.profil.class.directeur": "Every head teachers from class",
+	"group.profil.class.eleve": "Every students from class",
+	"group.profil.class.enseignant": "Every teachers from class",
+	"group.profil.class.persreleleve": "Every parents from class",
+	"group.profil.school.directeur": "Every principal from school",
+	"group.profil.school.eleve": "Every students from school",
+	"group.profil.school.enseignant": "Every teachers from school",
+	"group.profil.school.persreleleve": "Every parents from school",
 	"group.read": "All readers in the community {0}.",
 	"group.school.Guest": "All guests of {0}.",
 	"group.school.Personnel": "All staff in {0}.",
@@ -64,6 +72,5 @@
 	"share.varyingrights": "Please note, you are about to change sharing rights on this folder. All the documents and subfolders in it will be affected.",
 	"template.title": "Homework notebooks",
 	"title": "Title",
-	"unsetImage": "Delete image",
-	"timeline.homeworks.shared": "shared the homework notebook with you"
+	"unsetImage": "Delete image"
 }

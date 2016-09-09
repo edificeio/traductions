@@ -8,11 +8,10 @@
 	"e404": "A página solicitada não existe",
 	"e408": "Tempo limite de espera esgotado. Tente de novo.",
 	"e500": "O aplicativo encontrou um erro. Se o problema se repetir, entre em contato com o suporte.",
-	"e504": "Tempo limite do pedido esgotado. ",
 	"export": "Baixar meus dados",
-	"export.class.admin.donotanswer": "Esta mensagem foi gerada automaticamente, favor não responder. ",
+	"export.class.admin.donotanswer": "Esta mensagem foi gerada automaticamente, favor não responder.",
 	"export.download": "aqui.",
-	"export.download.uri": "Clique para baixar o arquivo ",
+	"export.download.uri": "Clique para baixar o arquivo",
 	"export.error": "A exportação não pode ser feita neste momento. Por favor, tente novamente mais tarde.",
 	"export.hi": "Oi,",
 	"export.info": "Você pediu para exportar os dados.",
@@ -20,5 +19,6 @@
 	"export.signature": "A equipe AVA-Core",
 	"exportId.not.found": "A exportação solicitada não existe.",
 	"get.export.path.error": "Erro de busca de exportação.",
-	"zip.export.error": "Erro ao criar o arquivo"
+	"zip.export.error": "Erro ao criar o arquivo",
+	"e504": "Tempo limite do pedido esgotado."
 }
