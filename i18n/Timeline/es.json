@@ -265,5 +265,7 @@
 	"workspace.comment-folder": "Añadir comentario(s) en la carpeta",
 	"workspace.share": "Compartir archivo",
 	"workspace.comment": "Añadir comentario(s) en el archivo",
-	"workspace.storage": "Espacio de almacenamiento casi lleno."	
+	"workspace.storage": "Espacio de almacenamiento casi lleno.",
+	"timeline.userbook.updated.mood": "ha actualizado su humor",
+	"timeline.userbook.updated.motto": "ha actualizado su lema"
 }
