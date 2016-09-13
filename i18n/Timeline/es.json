@@ -355,5 +355,8 @@
 	"rss.channel.refresh": "Actualizar",
 	"rss.channel.undefined": "Ninguna fuente configurada",
 	"rss.title": "RSS",
-	"language.fr": "Français"
+	"language.fr": "Francés",
+	"language.en": "Inglés",
+	"language.es": "Español",
+	"language.pt": "Portugués"
 }
