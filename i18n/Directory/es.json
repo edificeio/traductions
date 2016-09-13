@@ -521,5 +521,6 @@
 	"userbook.userbook_mood": "Cambio de humor",
 	"userbook.updated.mood": "ha actualizado su humor",
 	"userbook.userbook_motto": "Cambio de lema",
-	"userbook.updated.motto": "ha actualizado su lema"
+	"userbook.updated.motto": "ha actualizado su lema",
+	"auth.reset.header": "Restablecimiento de contraseña"
 }
