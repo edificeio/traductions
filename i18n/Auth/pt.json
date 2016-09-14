@@ -73,7 +73,7 @@
 	"required": "Campo obrigatório",
 	"pattern": "Formato inválido.",
 	"email": "E-mail inválido",
-	"password.errors": "Escolha no mínimo 8 caracteres. Letras e números são obrigatórios",
+	"password.errors": "Escolha no mínimo 4 caracteres. Letras e números são obrigatórios",
 	"password.identical": "As senhas devem ser idênticas.",
 	"auth.notify.mail.sent": "e-mail enviado.",
 	"auth.notify.mobile.sent": "Mensagem enviada.",

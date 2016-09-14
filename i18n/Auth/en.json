@@ -73,7 +73,7 @@
 	"required": "Required field",
 	"pattern": "Invalid format",
 	"email": "Invalid email",
-	"password.errors": "Choose a minimum of 8 characters, using both letters and numbers.",
+	"password.errors": "Choose a minimum of 4 characters, using both letters and numbers.",
 	"password.identical": "The passwords must be the same",
 	"auth.notify.mail.sent": "Email sent.",
 	"auth.notify.mobile.sent": "SMS sent.",

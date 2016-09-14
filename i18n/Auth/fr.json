@@ -73,7 +73,7 @@
 	"required": "Champ obligatoire",
 	"pattern": "Format invalide",
 	"email": "Email invalide",
-	"password.errors": "Choisissez 8 caractères minimum, lettres et chiffres obligatoires.",
+	"password.errors": "Choisissez 4 caractères au minimum, avec au moins 1 lettre et 1 chiffre.",
 	"password.identical": "Les mots de passe doivent être identiques",
 	"auth.notify.mail.sent": "Courriel envoyé.",
 	"auth.notify.mobile.sent": "Texto envoyé.",
