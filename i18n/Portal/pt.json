@@ -244,5 +244,15 @@
 	"admin.welcomeMessage": "texto de boas-vindas",
 	"auth.admin.welcome.title": "texto de boas-vindas",
 	"auth.admin.welcome.hide": "Esconder a saudação",
-	"plus": "Mais"
+	"plus": "Mais",
+	"editor.mode.wysiwyg": "Editor de texto",
+	"editor.mode.html": "HTML",
+	"editor.mode.mixed": "Misto",
+	"editor.format.paragraph": "Parágrafo",
+	"editor.format.title1": "Título 1",
+	"editor.format.title2": "Título 2",
+	"editor.format.title3": "Título 3",
+	"size": "Tamanho",
+	"editor.format.warning": "Aviso",
+	"editor.format.info": "Informação"
 }

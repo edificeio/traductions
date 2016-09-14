@@ -244,5 +244,15 @@
 	"admin.welcomeMessage": "",
 	"auth.admin.welcome.title": "",
 	"auth.admin.welcome.hide": "",
-	"plus": "More"
+	"plus": "More",
+	"editor.mode.wysiwyg": "Text editor",
+	"editor.mode.html": "HTML",
+	"editor.mode.mixed":  "Mixed",
+	"editor.format.paragraph": "Paragraph",
+	"editor.format.title1": "Title 1",
+	"editor.format.title2": "Title 2",
+	"editor.format.title3": "Title 3",
+	"size": "Size",
+	"editor.format.warning": "Warning",
+	"editor.format.info": "Information"
 }

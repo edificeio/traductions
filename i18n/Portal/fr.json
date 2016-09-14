@@ -244,5 +244,15 @@
 	"admin.welcomeMessage": "Message d'accueil",
 	"auth.admin.welcome.title": "Message d'accueil de l'ENT",
 	"auth.admin.welcome.hide": "Masquer le message d'accueil",
-	"plus": "Plus"
+	"plus": "Plus",
+	"editor.mode.wysiwyg": "Editeur de texte",
+	"editor.mode.html": "Code HTML",
+	"editor.mode.mixed": "Mode mixte",
+	"editor.format.paragraph": "Paragraphe",
+	"editor.format.title1": "Titre 1",
+	"editor.format.title2": "Titre 2",
+	"editor.format.title3": "Titre 3",
+	"size": "Taille",
+	"editor.format.warning": "Avertissement",
+	"editor.format.info": "Information"
 }
