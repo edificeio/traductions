@@ -15,6 +15,8 @@
 	"communication.innerGroupRule": "Regras de comunicação personalizada usuários para grupo:",
 	"communication.innerRelationships": "Regras internas",
 	"communication.legend": "Legenda",
+	"communication.legend.both": "Ambos os grupos podem se comunicar.",
+	"communication.legend.oneWay": "O grupo pode se comunicar com o grupo-alvo , mas o inverso não é válido.",
 	"communication.modify": "Modificar",
 	"communication.notify.groupLinkAdded": "Link com o grupo adicionado",
 	"communication.notify.groupLinkRemoved": "Link com o grupo suprimido",

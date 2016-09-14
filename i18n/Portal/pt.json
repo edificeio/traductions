@@ -240,5 +240,9 @@
 	"next": "Seguinte",
 	"sharebigfiles": "Envio de arquivos pesados",
 	"admin.xiti": "XiTi",
-	"linker.address.tooltip": "http://endereco-do-site.com"
+	"linker.address.tooltip": "http://endereco-do-site.com",
+	"admin.welcomeMessage": "texto de boas-vindas",
+	"auth.admin.welcome.title": "texto de boas-vindas",
+	"auth.admin.welcome.hide": "Esconder a saudação",
+	"Plus": "Más"
 }

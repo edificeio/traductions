@@ -69,5 +69,6 @@
 	"tuto.action.select": "Cliquez",
 	"tuto.text.select": "pour séléctionner et accéder au menu d'options,",
 	"tuto.action.open": "Cliquez sur l'icône",
-	"tuto.text.open": "pour télécharger le document."
+	"tuto.text.open": "pour télécharger le document.",
+	"rack.download": "Télécharger le document"
 }

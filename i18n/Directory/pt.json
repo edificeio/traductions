@@ -461,7 +461,7 @@
 	"required": "Campo obrigatório",
 	"pattern": "Formato inválido",
 	"email": "E-mail inválido",
-	"password.errors": "Erro de digitação da senha",
+	"password.errors": "Erro(s) na digitação da senha",
 	"password.identical": "As senhas devem ser idênticas",
 	"origin": "Origem",
 	"properties": "Propriedades",
@@ -519,5 +519,15 @@
 	"userbook.userbook_mood": "Modificar humor",
 	"userbook.updated.mood": "atualizou seu humor",
 	"userbook.userbook_motto": "Modificar lema",
-	"userbook.updated.motto": "atualizou seu lema"
+	"userbook.updated.motto": "atualizou seu lema",
+	"directory.params.tab": "Configurações",
+	"directory.params.title": "Bloquear a conexão",
+	"directory.params.validate": "Validar",
+	"directory.params.success": "Operação realizada com sucesso",
+	"auth.reset.header": "Reinicialização da senha",
+	"auth.old.password": "Senha antiga",
+	"auth.activation.password": "Senha",
+	"password.recommandations": "É recomendável combinar números, letras, maiúsculas, minúsculas, e caractéres especiais",
+	"auth.reset": "Reinicialização",
+	"cancel": "Cancelar"
 }

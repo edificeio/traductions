@@ -240,5 +240,9 @@
 	"next": "Suivant",
 	"sharebigfiles": "Poste-fichiers",
 	"admin.xiti": "XiTi",
-	"linker.address.tooltip": "http://adresse-du-site.com"
+	"linker.address.tooltip": "http://adresse-du-site.com",
+	"admin.welcomeMessage": "Message d'accueil",
+	"auth.admin.welcome.title": "Message d'accueil de l'ENT",
+	"auth.admin.welcome.hide": "Masquer le message d'accueil",
+	"Plus": "More"
 }

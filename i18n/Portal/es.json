@@ -240,5 +240,9 @@
 	"next": "Siguiente",
 	"sharebigfiles": "Envío de archivos pesados",
 	"admin.xiti": "XiTi",
-	"linker.address.tooltip": "http://direccion-del-sitio-web.com"
+	"linker.address.tooltip": "http://direccion-del-sitio-web.com",
+	"admin.welcomeMessage": "Texto de bienvenida",
+	"auth.admin.welcome.title": "Texto de bienvenida",
+	"auth.admin.welcome.hide": "Ocultar el saludo",
+	"Plus": ""
 }

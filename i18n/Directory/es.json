@@ -510,8 +510,6 @@
 	"wizard.tooltip.file.Guest": "",
 	"wizard.tooltip.predelete": "Opción para seleccionar durante un nuevo año escolar",
 	"wizard.tooltip.transition": "Opción para seleccionar durante un nuevo año escolar",
-	"timeline.userbook.updated.mood": "ha actualizado su humor",
-	"timeline.userbook.updated.motto": "ha actualizado su lema",
 	"e400": "La aplicación ha detectado un error. Si el problema persiste, póngase en contacto con soporte.",
 	"e401": "No tiene derechos de acceso a este contenido.",
 	"e403": "El servidor ha rechazado su solicitud",
@@ -522,5 +520,14 @@
 	"userbook.updated.mood": "ha actualizado su humor",
 	"userbook.userbook_motto": "Cambio de lema",
 	"userbook.updated.motto": "ha actualizado su lema",
-	"auth.reset.header": "Restablecimiento de contraseña"
+	"directory.params.tab": "Configuración",
+	"directory.params.title": "Bloquear la conexión",
+	"directory.params.validate": "Validar",
+	"directory.params.success": "Operación realisada con éxito",
+	"auth.reset.header": "Restablecimiento de contraseña",
+	"auth.old.password": "Antigua contraseña",
+	"auth.activation.password": "Nueva contraseña",
+	"password.recommandations": "Se recomienda combinar cifras, letras, mayúsculas, minúsculas y caracteres especiales.",
+	"auth.reset": "Restablecer",
+	"cancel": "Cancelar"
 }

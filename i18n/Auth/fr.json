@@ -62,7 +62,7 @@
 	"phone.regards": "Cordialement,",
 	"phone.signature": "l'équipe Ent-Core",
 	"forgot.id.error": "Utilisateur inconnu ou aucune adresse mail renseignée pour cet utilisateur. Veuillez contacter votre administrateur ENT.",
-	"forgot.mail.error": "Courriel inconnu. Veuillez contacter votre administrateur ENT.",
+	"Have you lost your username?": "Courriel inconnu. Veuillez contacter votre administrateur ENT.",
 	"missing.id": "Identifiant oublié",
 	"need.help": "Besoin d'aide ?",
 	"show.password": "Afficher le mot de passe",

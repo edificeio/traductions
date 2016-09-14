@@ -36,5 +36,5 @@
 	"group.school.Relative": "Todos os pais de {0}.",
 	"group.school.Student": "Todos os alunos de {0}.",
 	"group.school.Teacher": "Todos os professores de {0}.",
-	"group.school.Guest": ""
+	"group.school.Guest": "Todos os convidados de {0}."
 }

@@ -119,7 +119,7 @@
 	"share.groups": "Groups",
 	"share.me": "Me",
 	"share.more": "See more",
-	"share.publish.differed": "Posts must be validated",
+	"share.publish.differed": "Posts must be approved",
 	"share.publish.immediate": "Publication is immediate",
 	"share.publish.title": "Moderation",
 	"share.search.placeholder": "E.g.: Sophie, Smith, All teachers",
@@ -170,7 +170,7 @@
 	"timelinegenerator": "Timeline",
 	"personnel": "Staff",
 	"Teacher": "Teacher",
-	"Student": "Pupil",
+	"Student": "Student",
 	"Relative": "Parent",
 	"Guest": "Guest",
 	"Structure": "School",
@@ -240,5 +240,9 @@
 	"next": "",
 	"sharebigfiles": "",
 	"admin.xiti": "XiTi",
-	"linker.address.tooltip": ""
+	"linker.address.tooltip": "",
+	"admin.welcomeMessage": "",
+	"auth.admin.welcome.title": "",
+	"auth.admin.welcome.hide": "",
+	"Plus": "Mais"
 }

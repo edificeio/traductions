@@ -266,7 +266,7 @@
 	"rbs.header.resource.picked": "1-Recurso",
 	"rbs.header.booking.picked": "2-Horário",
 	"rbs.type.info.adml": "Os administradores locais do estabelecimento são também administradores desse tipo de recurso",
-	"rbs.type.info.change": "",
+	"rbs.type.info.change": "Aviso: alterar o tipo de recurso pode ter um impacto em reservas e validação !",
 	"rbs.period.days.all": "Todos os dias",
 	"rbs.period.days.none": "Nenhum dia",
 	"rbs.period.days.some": "Alguns dias",

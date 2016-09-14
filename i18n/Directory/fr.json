@@ -510,8 +510,6 @@
 	"wizard.tooltip.file.Guest": "",
 	"wizard.tooltip.predelete": "Option à sélectionner lors d'une nouvelle rentrée scolaire",
 	"wizard.tooltip.transition": "Option à sélectionner lors d'une nouvelle rentrée scolaire",
-	"timeline.userbook.updated.mood": "a mis à jour son humeur",
-	"timeline.userbook.updated.motto": "a mis à jour sa devise",
 	"e400": "L'application a rencontré une erreur. Si ce problème se reproduit, veuillez vous adresser au support.",
 	"e401": "Vous n'avez pas les droits d'accès pour ce contenu",
 	"e403": "Le serveur a refusé votre requête",
@@ -521,5 +519,15 @@
 	"userbook.userbook_mood": "Changement d'humeur",
 	"userbook.updated.mood": "a mis à jour son humeur",
 	"userbook.userbook_motto": "Changement de devise",
-	"userbook.updated.motto": "a mis à jour sa devise"
+	"userbook.updated.motto": "a mis à jour sa devise",
+	"directory.params.tab": "Paramétrages",
+	"directory.params.title": "Bloquer la connexion",
+	"directory.params.validate": "Valider",
+	"directory.params.success": "Opération réalisée avec succès",
+	"auth.reset.header": "Réinitialisation du mot de passe",
+	"auth.old.password": "Ancien mot de passe",
+	"auth.activation.password": "Nouveau mot de passe",
+	"password.recommandations": "Il est recommandé de mélanger chiffres, lettres, majuscules, minuscules et caractères spéciaux.",
+	"auth.reset": "Enregistrer",
+	"cancel": "Annuler"
 }

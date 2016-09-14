@@ -27,7 +27,7 @@
 	"folder.empty": "A pasta está vazia",
 	"folder.new.title": "Nova pasta",
 	"folder.rename": "Renomear pasta",
-	"folder.title": "",
+	"folder.title": "Título de la pasta",
 	"from": "De",
 	"from.to": "De/Para",
 	"group.AdminLocal": "Todos os administradores locais de {0}.",

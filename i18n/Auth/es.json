@@ -62,7 +62,7 @@
 	"phone.regards": "Atentamente,",
 	"phone.signature": "El equipo Ent-Core",
 	"forgot.id.error": "Usuario desconocido o ninguna dirección de correo electrónico indicada para este usuario. Póngase en contacto con el administrador de EAV (Entorno de aprendizaje virtual).",
-	"forgot.mail.error": "Dirección de correo electrónico desconocida. Póngase en contacto con el administrador de EAV.",
+	"Have you lost your username?": "Dirección de correo electrónico desconocida. Póngase en contacto con el administrador de EAV.",
 	"missing.id": "Nombre de usuario olvidado",
 	"need.help": "¿Necesita ayuda?",
 	"show.password": "Mostrar contraseña",
