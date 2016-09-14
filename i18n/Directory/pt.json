@@ -529,5 +529,6 @@
 	"auth.activation.password": "Senha",
 	"password.recommandations": "É recomendável combinar números, letras, maiúsculas, minúsculas, e caractéres especiais",
 	"auth.reset": "Reinicialização",
-	"cancel": "Cancelar"
+	"cancel": "Cancelar",
+	"auth.activation.confirm.password": "Confirmar a senha"
 }

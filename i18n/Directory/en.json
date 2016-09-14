@@ -529,5 +529,6 @@
 	"auth.activation.password": "New password",
 	"password.recommandations": "We recommend that you use a mix of numbers, upper and lower-case letters and special characters.",
 	"auth.reset": "Reset",
-	"cancel": "Cancel"
+	"cancel": "Cancel",
+	"auth.activation.confirm.password": "Confirm password"
 }

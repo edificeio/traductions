@@ -529,5 +529,6 @@
 	"auth.activation.password": "Nouveau mot de passe",
 	"password.recommandations": "Il est recommandé de mélanger chiffres, lettres, majuscules, minuscules et caractères spéciaux.",
 	"auth.reset": "Enregistrer",
-	"cancel": "Annuler"
+	"cancel": "Annuler",
+	"auth.activation.confirm.password": "Confirmation du nouveau mot de passe"
 }
