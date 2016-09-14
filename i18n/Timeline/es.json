@@ -341,5 +341,17 @@
 	"workspace.comment-folder": "Añadir comentario(s) en la carpeta",
 	"workspace.share": "Compartir archivo",
 	"workspace.comment": "Añadir comentario(s) en el archivo",
-	"workspace.storage": "Espacio de almacenamiento casi lleno."
+	"workspace.storage": "Espacio de almacenamiento casi lleno.",
+	"actualites.widget.author": "Autor",
+	"actualites.widget.bad.request.invalid.size": "El parámetro resultSize no es válido, debe estar entre 1 y 20",
+	"actualites.widget.bad.request.size.must.be.an.integer": "El parámetro resultSize debe ser un número entero",
+	"actualites.widget.config": "Configurar",
+	"actualites.widget.config.cancel": "Cancelar",
+	"actualites.widget.config.nbr": "Cantidad de noticias para mostrar",
+	"actualites.widget.config.save": "Guardar",
+	"actualites.widget.config.title": "Configuración",
+	"actualites.widget.empty": "Ninguna noticia",
+	"actualites.widget.thread": "Suministro de noticias",
+	"actualites.widget.title": "Noticias",
+	"last-infos-widget": "Noticias",
 }

@@ -66,17 +66,6 @@
 	"actualites.title.admin": "Administración de las noticias",
 	"actualites.title.edition": "Gestión de noticias",
 	"actualites.title.new": "Nueva noticia",
-	"actualites.widget.author": "Autor",
-	"actualites.widget.bad.request.invalid.size": "El parámetro resultSize no es válido, debe estar entre 1 y 20",
-	"actualites.widget.bad.request.size.must.be.an.integer": "El parámetro resultSize debe ser un número entero",
-	"actualites.widget.config": "Configurar",
-	"actualites.widget.config.cancel": "Cancelar",
-	"actualites.widget.config.nbr": "Cantidad de noticias para mostrar",
-	"actualites.widget.config.save": "Guardar",
-	"actualites.widget.config.title": "Configuración",
-	"actualites.widget.empty": "Ninguna noticia",
-	"actualites.widget.thread": "Suministro de noticias",
-	"actualites.widget.title": "Noticias",
 	"filters.drafts": "Borradores",
 	"filters.published": "Publicadas",
 	"filters.submitted": "Enviadas",
@@ -119,6 +108,5 @@
 	"title.missing": "Introduzca el título",
 	"this.week": "Esta semana",
 	"before.this.week": "Antes",
-	"this.week.empty": "No hay noticias nuevas esta semana",
-	"last-infos-widget": "Noticias"
+	"this.week.empty": "No hay noticias nuevas esta semana"
 }

@@ -336,5 +336,17 @@
 	"workspace.comment-folder": "Adicionar comentário na pasta",
 	"workspace.share": "Compartilhar",
 	"workspace.comment": "Comentar",
-	"workspace.storage": "Espaço de armazenamento quase cheio."
+	"workspace.storage": "Espaço de armazenamento quase cheio.",
+	"actualites.widget.author": "Autor",
+	"actualites.widget.bad.request.invalid.size": "O parâmetro resultSize é inválido. Ele deve estar contido entre 1 e 20",
+	"actualites.widget.bad.request.size.must.be.an.integer": "O parâmetro resultSize deve ser um número inteiro",
+	"actualites.widget.config": "Configurar",
+	"actualites.widget.config.cancel": "Anular",
+	"actualites.widget.config.nbr": "Número de notícias que serão visualizadas",
+	"actualites.widget.config.save": "Salvar",
+	"actualites.widget.config.title": "Configuração",
+	"actualites.widget.empty": "Nenhuma notícia",
+	"actualites.widget.thread": "Feed",
+	"actualites.widget.title": "Notícias",
+	"last-infos-widget": "Notícias"
 }
