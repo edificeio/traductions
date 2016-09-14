@@ -244,5 +244,5 @@
 	"admin.welcomeMessage": "Message d'accueil",
 	"auth.admin.welcome.title": "Message d'accueil de l'ENT",
 	"auth.admin.welcome.hide": "Masquer le message d'accueil",
-	"Plus": "More"
+	"plus": "Plus"
 }
