@@ -244,7 +244,7 @@
 	"admin.welcomeMessage": "Texto de bienvenida",
 	"auth.admin.welcome.title": "Texto de bienvenida",
 	"auth.admin.welcome.hide": "Ocultar el saludo",
-	"Plus": "Más",
+	"plus": "Más",
 	"editor.mode.wysiwyg": "Editor de texto",
 	"editor.mode.html": "HTML",
 	"editor.mode.mixed": "Mixto",
