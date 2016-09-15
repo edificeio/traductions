@@ -177,6 +177,7 @@
 	"Class": "Turma",
 	"help.notfound.title": "Ajuda não encontrada",
 	"help.notfound.text": "A ajuda online desse aplicativo não está disponível no momento.",
+	"editor.font.placeholder": "Fonte",
 	"editor.option.undo": "Anular",
 	"editor.option.redo": "Refazer",
 	"editor.option.bold": "Negrito",

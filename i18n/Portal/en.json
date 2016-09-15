@@ -177,6 +177,7 @@
 	"Class": "Class",
 	"help.notfound.title": "Help not found",
 	"help.notfound.text": "Online help for this application is not available yet.",
+	"editor.font.placeholder": "Font",
 	"editor.option.undo": "",
 	"editor.option.redo": "",
 	"editor.option.bold": "",

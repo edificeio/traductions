@@ -177,6 +177,7 @@
 	"Class": "Clase",
 	"help.notfound.title": "Ayuda no encontrada",
 	"help.notfound.text": "La ayuda en línea de esta aplicación no está disponible actualmente.",
+	"editor.font.placeholder": "Fuente",
 	"editor.option.undo": "Cancelar",
 	"editor.option.redo": "Restablecer",
 	"editor.option.bold": "Negrita",
