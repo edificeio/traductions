@@ -1,0 +1,17 @@
+{
+	"news": "News",
+	"news.info-shared": "Share news",
+	"timeline.actu.info.shared": "shared this news with you",
+	"news.thread-shared": "Share a newsfeed",
+	"timeline.actu.thread.shared": "shared this newsfeed with you",
+	"news.news-comment": "Comment on this news",
+	"timeline.actu.info.comment": "commented on this news",
+	"news.news-published": "Publish news",
+	"timeline.actu.info.published": "published this news",
+	"news.news-submitted": "Request news approval",
+	"timeline.actu.info.submitted": "submitted a new news item for validation:",
+	"news.news-unpublished": "Cancel news publication",
+	"timeline.actu.info.unpublished": "unpublished this news",
+	"news.news-unsubmitted": "Cancel news approval request",
+	"timeline.actu.info.unsubmitted": "cancelled the validation request for this news"
+}

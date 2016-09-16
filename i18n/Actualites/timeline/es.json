@@ -1,0 +1,17 @@
+{
+	"news": "Noticias",
+	"news.info-shared": "Compartir la noticia",
+	"timeline.actu.info.shared": "Compartir con usted la noticia",
+	"news.thread-shared": "Compartir un suministro de noticias",
+	"timeline.actu.thread.shared": "Compartir con usted el suministro de noticias",
+	"news.news-comment": "Comentar una noticia",
+	"timeline.actu.info.comment": "ha comentado la noticia",
+	"news.news-published": "Publicación de una noticia",
+	"timeline.actu.info.published": "ha publicado la noticia",
+	"news.news-submitted": "Solicitud de validación de una noticia",
+	"timeline.actu.info.submitted": "ha enviado una nueva noticia para validar:",
+	"news.news-unpublished": "Cancelación de la publicación de una noticia",
+	"timeline.actu.info.unpublished": "ha cancelado la publicación de la noticia",
+	"news.news-unsubmitted": "Cancelación de la solicitud de validación de la noticia",
+	"timeline.actu.info.unsubmitted": "ha cancelado la solicitud de validación de la noticia"
+}
