@@ -112,5 +112,6 @@
 	"wiki.sniplet.default.homepage.content": "<p>You can add new pages by clicking on the 'New page' button above or by going directly to the Wiki application. Your visitors will be able to follow your wiki from your website or from the Wiki app. They will be notified when the wiki is updated.</p>",
 	"wiki.contains.no.page": "The wiki contains no pages",
 	"wiki.search.description.one": "",
-	"wiki.search.description.several": ""
+	"wiki.search.description.several": "",
+	"wiki.version.time": "Version of"
 }

@@ -112,5 +112,6 @@
 	"wiki.sniplet.default.homepage.content": "<p>Crie páginas clicando no botão acima \"Nova página\" ou através do aplicativo Wiki. Visitantes poderão seguir seu wiki a partir do site web ou do aplicativo Wiki. Eles serão notificados quando seu wiki for atualizado.</p>",
 	"wiki.contains.no.page": "O wiki não contém nenhuma página",
 	"wiki.search.description.one": "Uma página intitulada, {0}, responde aos seus critérios de busca",
-	"wiki.search.description.several": "{0} páginas correspondem a seus critérios de busca, dentre as quais a página intitulada, {1)."
+	"wiki.search.description.several": "{0} páginas correspondem a seus critérios de busca, dentre as quais a página intitulada, {1).",
+	"wiki.version.time": "Versão"
 }
