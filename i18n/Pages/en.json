@@ -67,5 +67,16 @@
 	"community.back.to": "Communities",
 	"pages.websites.removed": "The websites have been deleted",
 	"pages.default.content": "<h1>Your personal page</h1><p>Enter your content here: click the text box to edit. You can also edit the image above (or delete it by clicking on the x in the top right). The menu on the left will be automatically updated as you add pages.</p><h1>Publish your page</h1><p>To publish your page, you have to publish the website that contains it. You can do this in the Properties section of your site management space.</p>",
-	"pages.default.column": "<h2>One column</h2><p>This text column lets you enter content on your site. You can adjust its width by moving the border to the left or right. You can also move it using drag and drop.</p>"
+	"pages.default.column": "<h2>One column</h2><p>This text column lets you enter content on your site. You can adjust its width by moving the border to the left or right. You can also move it using drag and drop.</p>",
+	"pages.publication": "",
+	"pages.share": "Share",
+	"pages.websites": "Websites",
+	"pages.browse": "",
+	"pages.update": "",
+	"pages.properties": "Properties",
+	"pages.add.video": "Add a video",
+	"pages.add.grid": "",
+	"pages.add.sniplet": "",
+	"pages.add": "Add",
+	"pages.insert.video": ""
 }

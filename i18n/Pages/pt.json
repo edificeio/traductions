@@ -67,5 +67,16 @@
 	"community.back.to": "Comunidades",
 	"pages.websites.removed": "Os sites web foram suprimidos",
 	"pages.default.content": "<h1>Sua página pessoal</h1><p>Coloque aqui as informações que desejar: clique na área de texto para modificar o seu conteúdo. Você também pode modificar a imagem acima (ou suprimi-la clicando no X no canto direito). A navegação à esquerda será completada automaticamente, cada vez que você adicionar uma página.</p><h1>Publique sua página</h1><p>Para publicar sua página, antes precisará publicar o site web em que ela está contida. Isso pode ser feito na rubrica Propriedades do espaço de gestão de seu site.</p>",
-	"pages.default.column": "<h2>Uma coluna</h2><p>Essa coluna de texto possibilita a inserção de conteúdo no site. Você pode modificar a largura, utilizando o cursor na margem direita ou esquerda. Você também pode deslocá-la, arrastando e soltando.</p>"
+	"pages.default.column": "<h2>Uma coluna</h2><p>Essa coluna de texto possibilita a inserção de conteúdo no site. Você pode modificar a largura, utilizando o cursor na margem direita ou esquerda. Você também pode deslocá-la, arrastando e soltando.</p>",
+	"pages.publication": "",
+	"pages.share": "Compartilhar",
+	"pages.websites": "Sites web",
+	"pages.browse": "",
+	"pages.update": "",
+	"pages.properties": "Propriedades",
+	"pages.add.video": "Adicionar vídeo",
+	"pages.add.grid": "",
+	"pages.add.sniplet": "",
+	"pages.add": "Adicionar",
+	"pages.insert.video": ""
 }

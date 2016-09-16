@@ -61,5 +61,7 @@
 	"group.school.Student": "All students in the {0}.",
 	"group.school.Teacher": "All teachers in the {0}.",
 	"group.school.Guest": "",
-	"timelinegenerator.event": "Event"
+	"timelinegenerator.event": "Event",
+	"timelinegenerator.event.date": "",
+	"timelinegenerator.date.format": ""
 }

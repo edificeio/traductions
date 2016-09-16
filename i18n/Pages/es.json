@@ -67,5 +67,16 @@
 	"community.back.to": "Comunidades",
 	"pages.websites.removed": "Los sitios web se han eliminado",
 	"pages.default.content": "<h1>Su página personal</h1><p>Aquí puede introducir la información que desee: haga clic en el recuadro de texto para modificar el contenido. También puede cambiar la imagen de arriba (o eliminarla haciendo clic en la pequeña cruz en la parte superior derecha). El menú de navegación de la izquierda se completará automáticamente a medida que agregue páginas.</p><h1>Publicar su página</h1><p>Para publicar su página, debe publicar el sitio web que la contiene. Puede hacerlo en la sección Propiedades del espacio de gestión del sitio.</p>",
-	"pages.default.column": "<h2>Una columna</h2><p>Esta columna de texto le permite introducir contenido en el sitio. Puede cambiar la anchura moviendo el borde hacia la derecha o izquierda. También puede moverla con la opción arrastrar y soltar.</p>"
+	"pages.default.column": "<h2>Una columna</h2><p>Esta columna de texto le permite introducir contenido en el sitio. Puede cambiar la anchura moviendo el borde hacia la derecha o izquierda. También puede moverla con la opción arrastrar y soltar.</p>",
+	"pages.publication": "Publicación",
+	"pages.share": "Compartir",
+	"pages.websites": "Sitios web",
+	"pages.browse": "Examinar los sitios",
+	"pages.update": "Modificar las páginas",
+	"pages.properties": "Propiedades",
+	"pages.add.video": "Agregar video",
+	"pages.add.grid": "Agregar una cuadrícula (cuadrículas hacen posible crear líneas dentro duna célula)",
+	"pages.add.sniplet": "Agregar un sniplet (navegación, documentos a descargar…)",
+	"pages.add": "Agregar",
+	"pages.insert.video": "Insertar imagen"
 }
