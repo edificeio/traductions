@@ -73,5 +73,6 @@
 	"tuto.action.select": "Haga clic",
 	"tuto.text.select": "para seleccionar y acceder al menú de opciones.",
 	"tuto.action.open": "Haga doble clic",
-	"tuto.text.open": "para abrir una carpeta o un cuaderno."
+	"tuto.text.open": "para abrir una carpeta o un cuaderno.",
+	"open": "Abrir"
 }
