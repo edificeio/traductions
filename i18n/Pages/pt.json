@@ -78,5 +78,10 @@
 	"pages.add.grid": "",
 	"pages.add.sniplet": "",
 	"pages.add": "Adicionar",
-	"pages.insert.video": ""
+	"pages.insert.video": "",
+	"pages.about" : "",
+	"smallnote.desc" : "",
+	"pages.welcome.title" : "",
+	"pages.footer" : "",
+	"pages.footer.contac" : ""
 }
