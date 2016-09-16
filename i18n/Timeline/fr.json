@@ -17,9 +17,11 @@
 	"user.personnel.deleted": "Ancien personnel",
 	"user.relative.deleted": "Ancien parent",
 	"user.student.deleted": "Ancien élève",
-	"user.teacher.deleted": "Ancien enseignant",
+	"user.teacher.deleted": "Ancien enseignant
 	"userbook.updated.mood": "a mis à jour son humeur",
 	"userbook.updated.motto": "a mis à jour sa devise",
+	"timeline.userbook.updated.mood": "a mis à jour son humeur",
+	"timeline.userbook.updated.motto": "a mis à jour sa devise",
 	"language.fr": "Français",
 	"language.en": "Anglais",
 	"language.pt": "Portugais",
