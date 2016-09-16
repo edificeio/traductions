@@ -83,5 +83,13 @@
 	"smallnote.desc" : "",
 	"pages.welcome.title" : "",
 	"pages.footer" : "",
-	"pages.footer.contac" : ""
+	"pages.footer.contac" : "",
+	"pages.add.line" : "Adicionar linha",
+	"pages.add.image" : "Adicionar uma imagem",
+	"pages.add.sound" : "Adicionar som",
+	"pages.text.help" : "Digite texto...",
+	"pages.dynamiccontent" : "",
+	"pages.by" : "Por ",
+	"pages.navigation.title" : "Navegação",
+	"pages.navigation.desc" : ""
 }
