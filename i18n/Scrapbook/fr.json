@@ -56,7 +56,7 @@
 	"create": "Créer",
 	"unsetImage": "Supprimer l'image",
 	"video": "Ajouter une vidéo",
-	"video.embed": "Au préalable, votre vidéo doit être enregistrée sur une plateforme de partage (Youtube, Vimeo, ScolaWebTV, etc.). Pour l'insérer ici, copiez le le lien de partage embed\" et collez-le ci-dessous.\"",
+	"video.embed": "Au préalable, votre vidéo doit être enregistrée sur une plateforme de partage (Youtube, Vimeo, ScolaWebTV, etc.). Pour l'insérer ici, copiez le le lien de partage \"embed\" et collez-le ci-dessous.",
 	"scrapbook.duplicate": "Dupliquer",
 	"scrapbook.pages.organize": "Ordre des pages",
 	"copy.title": "- Copie",
