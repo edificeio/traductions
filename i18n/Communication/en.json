@@ -16,7 +16,7 @@
 	"communication.innerRelationships": "Internal rules",
 	"communication.legend": "Key",
 	"communication.legend.both": "Both groups can communicate.",
-	"communication.legend.oneWay": "The group can communicate with the target group , but the converse is not valid .",
+	"communication.legend.oneWay": "The group can communicate with the target group but the opposite is not possible.",
 	"communication.modify": "Edit",
 	"communication.notify.groupLinkAdded": "Link with the group added",
 	"communication.notify.groupLinkRemoved": "Link with the group deleted",

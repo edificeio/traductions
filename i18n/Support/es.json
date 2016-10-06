@@ -104,7 +104,7 @@
 	"support.ticket.histo.bug.tracker.other": "<br>&nbsp;-&nbsp;Otra modificación",
 	"support.ticket.histo.bug.tracker.updated": "A solicitud fue actualizada",
 	"support.ticket.histo.mass.modification": "Modificación de estado de masas",
-	"support.ticket.histo.creation": "Creación dela solicitud",
+	"support.ticket.histo.creation": "Ticket created",
 	"support.ticket.histo.escalate": "Solicitud enviada al soporte por",
 	"support.ticket.histo.modification": "Modificación",
 	"support.ticket.infoRedmine": "Solicitud escalada",

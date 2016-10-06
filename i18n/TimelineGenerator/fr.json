@@ -35,7 +35,7 @@
 	"timelinegenerator.read": "Lire",
 	"timelinegenerator.contrib": "Contribuer",
 	"timelinegenerator.manager": "Gérer",
-	"timelinegenerator.date.format": "Date de l'évènement",
+	"timelinegenerator.date.format": "Format de la date",
 	"timelinegenerator.year": "Année",
 	"timelinegenerator.month": "Mois",
 	"timelinegenerator.day": "Jour",
@@ -62,6 +62,5 @@
 	"group.school.Teacher": "Tous les enseignants de l'{0}.",
 	"group.school.Guest": "Tous les invités de l'{0}.",
 	"timelinegenerator.event": "Evènement",
-	"timelinegenerator.event.date": "Date de l'évènement",
-	"timelinegenerator.date.format": "Format de la date"
+	"timelinegenerator.event.date": "Date de l'évènement"
 }

@@ -19,7 +19,7 @@
 	"e400": "An error has occurred. If this problem persists, please contact support.",
 	"e401": "You do not have permission to access this content",
 	"e401.page": "You do not have permission to send a message to this person.",
-	"e403": "The server has refused your request",
+	"e403": "The server has declined your request",
 	"e404": "Address not found",
 	"e408": "Request timed out, please try again.",
 	"e500": "An error has occurred. If this problem persists, please contact support.",

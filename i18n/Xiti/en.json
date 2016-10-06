@@ -1,10 +1,10 @@
 {
-	"xiti.title": "",
-	"xiti.admin.header": "",
-	"xiti.plateforme.parameters": "",
-	"xiti.structure.parameters": "",
-	"xiti.id.collectivite": "",
-	"xiti.id.plateforme": "",
-	"xiti.id.projet": "",
-	"xiti.id.etab": ""
+	"xiti.title": "Xiti",
+	"xiti.admin.header": "Xiti application settings",
+	"xiti.plateforme.parameters": "Platform parameters",
+	"xiti.structure.parameters": "Structure parameters",
+	"xiti.id.collectivite": "Community ID",
+	"xiti.id.plateforme": "Platform ID",
+	"xiti.id.projet": "Project ID",
+	"xiti.id.etab": "School ID"
 }

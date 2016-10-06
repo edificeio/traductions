@@ -23,7 +23,7 @@
 	"community.services.blog.name": "Blog",
 	"community.services.blog.pretitle": "The community blog",
 	"community.services.blog.firstpost.title": "Your first article!",
-	"community.services.blog.firstpost.content": "<p>This is your community's first article!</p><p>You can add a new article (if you are a contributor) by clicking on Add post above, or by going directly to the blog application. Members of the community can also keep up with your news from their application and will be notified when your site is updated.</p><p>The applications menu to the left of the articles is automatically updated when you add new apps to your community.",
+	"community.services.blog.firstpost.content": "<p>This is your community's first article!</p><p>You can add a new article (if you are a contributor) by clicking on Add post above or by going directly to the blog application. Members of the community can also keep up with your news from their application and will be notified when your site is updated.</p><p>The applications menu to the left of the articles is automatically updated when you add new apps to your community.",
 	"community.services.documents.name": "Documents",
 	"community.services.forum.name": "Forum",
 	"community.services.forum.category.title": "Community forum {0}",

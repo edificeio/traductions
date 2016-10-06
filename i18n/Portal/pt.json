@@ -166,7 +166,7 @@
 	"comment": "Comentar",
 	"unpublish": "Apagar post",
 	"apply": "Aplicar",
-	"support": "Assistência AVA",
+	"support": "Assistência",
 	"timelinegenerator": "Barra cronológica",
 	"personnel": "Pessoal",
 	"Teacher": "Professor(a)",
@@ -177,7 +177,6 @@
 	"Class": "Turma",
 	"help.notfound.title": "Ajuda não encontrada",
 	"help.notfound.text": "A ajuda online desse aplicativo não está disponível no momento.",
-	"editor.font.placeholder": "Fonte",
 	"editor.option.undo": "Anular",
 	"editor.option.redo": "Refazer",
 	"editor.option.bold": "Negrito",
@@ -255,5 +254,6 @@
 	"editor.format.title3": "Título 3",
 	"size": "Tamanho",
 	"editor.format.warning": "Aviso",
-	"editor.format.info": "Informação"
+	"editor.format.info": "Informação",
+	"editor.font.placeholder": "Fonte"
 }
