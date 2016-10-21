@@ -255,5 +255,6 @@
 	"size": "Taille",
 	"editor.format.warning": "Avertissement",
 	"editor.format.info": "Information",
-	"editor.font.placeholder": "Police"
+	"editor.font.placeholder": "Police",
+	"admin.flashMessage": "Message flash"
 }

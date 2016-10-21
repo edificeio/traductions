@@ -255,5 +255,6 @@
 	"size": "Tamaño",
 	"editor.format.warning": "Advertencia",
 	"editor.format.info": "Información",
-	"editor.font.placeholder": "Fuente"
+	"editor.font.placeholder": "Fuente",
+	"admin.flashMessage": "Mensajes flash"
 }
