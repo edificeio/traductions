@@ -103,5 +103,6 @@
 	"widget.title": "messages",
 	"content": "Subject",
 	"e504": "The request has timed out.",
-	"forward.failed.quota": "Attachment failed. Not enough storage is available."
+	"forward.failed.quota": "Attachment failed. Not enough storage is available.",
+	"quota.isStructureQuota": " (for the school)"
 }

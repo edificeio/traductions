@@ -530,5 +530,22 @@
 	"password.recommandations": "É recomendável combinar números, letras, maiúsculas, minúsculas, e caractéres especiais",
 	"auth.reset": "Reinicialização",
 	"cancel": "Cancelar",
-	"auth.activation.confirm.password": "Confirmar a senha"
+	"auth.activation.confirm.password": "Confirmar a senha",
+	"directory.notify.maxquota.exceeded": "",
+	"directory.quota.maximum": "",
+	"directory.quota.name": "",
+	"directory.quota.percentage.limit": "",
+	"directory.quota.percentage.used": "",
+	"directory.quota.profile": "",
+	"directory.quota.rank": "",
+	"directory.quota.sort.by": "",
+	"directory.quota.sort.order": "",
+	"directory.quota.sort.decreasing": "",
+	"directory.quota.sort.increasing": "",
+	"directory.quota.sort.percentage": "",
+	"directory.quota.sort.value": "",
+	"directory.quota.structure.title": "",
+	"directory.quota.used": "",
+	"directory.quota.users": "",
+	"directory.storage": ""
 }

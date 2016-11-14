@@ -530,5 +530,22 @@
 	"password.recommandations": "We recommend that you use a mix of numbers, upper and lower-case letters and special characters.",
 	"auth.reset": "Reset",
 	"cancel": "Cancel",
-	"auth.activation.confirm.password": "Password confirmed"
+	"auth.activation.confirm.password": "Password confirmed",
+	"directory.notify.maxquota.exceeded": "The value cannot exceed the maximum authorized quota.",
+	"directory.quota.maximum": "Authorized maximum",
+	"directory.quota.name": "Name",
+	"directory.quota.percentage.limit": "Percentage limit",
+	"directory.quota.percentage.used": "% used",
+	"directory.quota.profile": "Profile",
+	"directory.quota.rank": "Rank",
+	"directory.quota.sort.by": "Sort by",
+	"directory.quota.sort.order": "Order",
+	"directory.quota.sort.decreasing": "Decreasing",
+	"directory.quota.sort.increasing": "Increasing",
+	"directory.quota.sort.percentage": "Percentage limit",
+	"directory.quota.sort.value": "Value",
+	"directory.quota.structure.title": "Quota for the structure",
+	"directory.quota.used": "Used",
+	"directory.quota.users": "users",
+	"directory.storage": "Quantity stored"
 }

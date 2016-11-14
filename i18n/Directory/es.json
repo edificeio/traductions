@@ -530,5 +530,22 @@
 	"password.recommandations": "Se recomienda combinar cifras, letras, mayúsculas, minúsculas y caracteres especiales.",
 	"auth.reset": "Restablecer",
 	"cancel": "Cancelar",
-	"auth.activation.confirm.password": "Confirmación de la nueva contraseña"
+	"auth.activation.confirm.password": "Confirmación de la nueva contraseña",
+	"directory.notify.maxquota.exceeded": "El valor no puede exceder la cuota máxima autorizada.",
+	"directory.quota.maximum": "Máximo autorizado",
+	"directory.quota.name": "Nombre",
+	"directory.quota.percentage.limit": "Porcentaje limitado",
+	"directory.quota.percentage.used": "% utilizado",
+	"directory.quota.profile": "Perfil",
+	"directory.quota.rank": "Fila",
+	"directory.quota.sort.by": "Ordenar por",
+	"directory.quota.sort.order": "Orden",
+	"directory.quota.sort.decreasing": "Descendente",
+	"directory.quota.sort.increasing": "Ascendente",
+	"directory.quota.sort.percentage": "Porcentaje",
+	"directory.quota.sort.value": "Valor",
+	"directory.quota.structure.title": "Cuota para la estructura",
+	"directory.quota.used": "Usado/a",
+	"directory.quota.users": "usuarios",
+	"directory.storage": "Cantidad almacenada"
 }

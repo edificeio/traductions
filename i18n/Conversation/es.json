@@ -103,5 +103,6 @@
 	"widget.title": "mensajes",
 	"content": "Asunto",
 	"e504": "La solicitud ha superado el límite de tiempo.",
-	"forward.failed.quota": "La transferencia de archivos adjuntos del mensaje ha fallado porque no tiene suficiente espacio libre en su cuota."
+	"forward.failed.quota": "La transferencia de archivos adjuntos del mensaje ha fallado porque no tiene suficiente espacio libre en su cuota.",
+	"quota.isStructureQuota": " (para el establecimiento)"
 }
