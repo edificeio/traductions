@@ -104,5 +104,5 @@
 	"content": "Assunto",
 	"e504": "A solicitação ultrapassou o tempo limite.",
 	"forward.failed.quota": "A transferência dos anexos da mensagem não pode ser concluída porque não há espaço disponível na sua cota.",
-	"quota.isStructureQuota": ""
+	"quota.isStructureQuota": " (para o estabelecimento)"
 }

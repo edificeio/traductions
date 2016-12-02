@@ -325,6 +325,7 @@
 	"timeline.daily.mail.subject.bold": "las novedades del día",
 	"timeline.daily.mail.subject.end": "en el EAV",
 	"timeline.daily.mail.action.text": "Ver novedades",
+	"timeline.daily.mail.action.link": "{{#host}}/timeline/timeline{{/host}}",
 	"timeline.weekly.mail.subject.header": "EAV: ¿alguna novedad esta semana?",
 	"timeline.weekly.mail.subject.start": "Hola, le presentamos",
 	"timeline.weekly.mail.subject.bold": "las novedades de la semana",

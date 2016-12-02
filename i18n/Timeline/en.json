@@ -325,6 +325,7 @@
 	"timeline.daily.mail.subject.bold": "today's news",
 	"timeline.daily.mail.subject.end": "on your VLE",
 	"timeline.daily.mail.action.text": "Here is the news",
+	"timeline.daily.mail.action.link": "{{#host}}/timeline/timeline{{/host}}",
 	"timeline.weekly.mail.subject.header": "VLE - This week's news",
 	"timeline.weekly.mail.subject.start": "Hello, here is",
 	"timeline.weekly.mail.subject.bold": "this week's news",
