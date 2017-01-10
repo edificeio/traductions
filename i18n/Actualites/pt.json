@@ -109,5 +109,9 @@
 	"this.week": "Essa semana",
 	"before.this.week": "Antes",
 	"this.week.empty": "Não há novas notícias essa semana",
-	"last-infos-widget": "Notícias"
+	"last-infos-widget": "Notícias",
+	"user.personnel.deleted": "",
+	"user.relative.deleted": "",
+	"user.student.deleted": "",
+	"user.teacher.deleted": ""
 }

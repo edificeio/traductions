@@ -9,6 +9,7 @@
 	"admin.header": "Consola de administración",
 	"admin.history": "Histórico",
 	"admin.title": "Consola de administración",
+	"admin.timeline.history": "Procesamiento de las notificaciones",
 	"apps.drag": "Coloque aquí sus aplicaciones favoritas.",
 	"archive": "Exportación",
 	"assessments": "Gestión de notas",
@@ -39,6 +40,7 @@
 	"e413": "No hay suficiente espacio para almacenar el archivo.",
 	"e500": "La aplicación ha detectado un error. Si el problema persiste, póngase en contacto con el departamento de soporte.",
 	"edit": "Modificar",
+	"exercizer": "Editor de ejercicio",
 	"file.heavy": "Archivo grande",
 	"file.light": "Archivo pequeño",
 	"file.too.large": "No hay suficiente espacio para almacenar el archivo.",
@@ -80,6 +82,7 @@
 	"options": "Opciones",
 	"pages": "Páginas",
 	"poll": "Sondeo",
+	"poll.none": "",
 	"portal.header.navigation.classMembers": "La clase",
 	"portal.header.navigation.myapps": "Mis aplicaciones",
 	"portal.header.navigation.whatsnew": "¿Hay novedades?",
@@ -256,5 +259,7 @@
 	"editor.format.warning": "Advertencia",
 	"editor.format.info": "Información",
 	"editor.font.placeholder": "Fuente",
-	"admin.flashMessage": "Mensajes flash"
+	"admin.flashMessage": "Mensajes flash",
+	"timeline": "Suministro de noticias",
+	"admin.edtudt": ""
 }

@@ -9,6 +9,7 @@
 	"admin.header": "Administration console",
 	"admin.history": "History",
 	"admin.title": "Administration console",
+	"admin.timeline.history": "Report management",
 	"apps.drag": "Place your favourite applications here.",
 	"archive": "Export",
 	"assessments": "Assessments",
@@ -39,6 +40,7 @@
 	"e413": "Not enough space to store this file.",
 	"e500": "An error has occurred. If this problem persists, please contact support.",
 	"edit": "Edit",
+	"exercizer": "Exercizer",
 	"file.heavy": "Large file",
 	"file.light": "Small file",
 	"file.too.large": "Not enough space to store this file.",
@@ -80,6 +82,7 @@
 	"options": "Options",
 	"pages": "Pages",
 	"poll": "Poll",
+	"poll.none": "There are no available polls.",
 	"portal.header.navigation.classMembers": "Class",
 	"portal.header.navigation.myapps": "My apps",
 	"portal.header.navigation.whatsnew": "What's new?",
@@ -256,5 +259,7 @@
 	"editor.format.warning": "Warning",
 	"editor.format.info": "Information",
 	"editor.font.placeholder": "Font",
-	"admin.flashMessage": "Flash message"
+	"admin.flashMessage": "Flash message",
+	"timeline": "Timeline",
+	"admin.edtudt": "Timetable flow"
 }

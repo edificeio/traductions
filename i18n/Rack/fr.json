@@ -1,6 +1,7 @@
 {
 	"choose": "Parcourir",
 	"from": "De",
+	"group.AdminLocal": "Tous les administrateurs locaux du groupe {0}.",
 	"group.Personnel": "Tous les personnels du groupe {0}.",
 	"group.Relative": "Tous les parents du groupe {0}.",
 	"group.Student": "Tous les élèves du groupe {0}.",
@@ -54,7 +55,7 @@
 	"rack.usedSpace": "Espace utilisé",
 	"root": "Racine",
 	"seemore": "Voir la suite",
-	"sentDate": "Date d'envoi",
+	"sentDate": "Date",
 	"share.groups": "Groupes",
 	"share.more": "Voir la suite",
 	"share.search.placeholder": "Ex : Sabine, Dupont, Enseignants de l'école...",

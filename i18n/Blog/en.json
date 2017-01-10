@@ -90,5 +90,8 @@
 	"confirm.remove.post": "Are you sure you want to delete this post?",
 	"title.empty": "Your post must have a title",
 	"blog.print": "Print the blog",
-	"blog.sniplet.notfound": "This blog has either been deleted or you do not have the required permission."
+	"blog.sniplet.notfound": "This blog has either been deleted or you do not have the required permission.",
+	"blog.search.description.none": "Blog post entited: {0}.",
+	"blog.search.description.one": "Blog post entitled: {0}, including one message that matches your search.",
+	"blog.search.description.several": "Blog post entitled: {0}, including {1} messages that match your search."
 }

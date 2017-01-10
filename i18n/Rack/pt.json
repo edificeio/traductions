@@ -1,6 +1,7 @@
 {
 	"choose": "Folhear",
 	"from": "De",
+	"group.AdminLocal": "Todos os administradores locais de {0}.",
 	"group.Personnel": "Todos os funcionários do grupo {0}.",
 	"group.Relative": "Todos os pais do grupo {0}.",
 	"group.Student": "Todos os alunos do grupo {0}.",
@@ -54,7 +55,7 @@
 	"rack.usedSpace": "Espaço utilizado",
 	"root": "Topo",
 	"seemore": "Ver mais",
-	"sentDate": "Data de envio",
+	"sentDate": "Data",
 	"share.groups": "Grupos",
 	"share.more": "Ver mais",
 	"share.search.placeholder": "Ex: Ana, Ramalho, Professores da escola,...",

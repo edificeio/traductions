@@ -90,5 +90,8 @@
 	"confirm.remove.post": "Confirma a supressão do post?",
 	"title.empty": "Seu post deve ter um título",
 	"blog.print": "Imprimir o blog",
-	"blog.sniplet.notfound": "O blog foi suprimido ou você não possui os direitos de acesso necessários."
+	"blog.sniplet.notfound": "O blog foi suprimido ou você não possui os direitos de acesso necessários.",
+	"blog.search.description.none": "",
+	"blog.search.description.one": "",
+	"blog.search.description.several": ""
 }

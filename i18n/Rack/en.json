@@ -1,6 +1,7 @@
 {
 	"choose": "Browse",
 	"from": "From",
+	"group.AdminLocal": "All local administrators of {0}.",
 	"group.Personnel": "All staff in the group {0}.",
 	"group.Relative": "All parents in the group {0}.",
 	"group.Student": "All students in the group {0}.",
@@ -54,7 +55,7 @@
 	"rack.usedSpace": "Space used",
 	"root": "Root",
 	"seemore": "Next",
-	"sentDate": "Date sent",
+	"sentDate": "Date",
 	"share.groups": "Groups",
 	"share.more": "Next",
 	"share.search.placeholder": "E.g.: Sophie, Smith, Teachers at this school, etc.",

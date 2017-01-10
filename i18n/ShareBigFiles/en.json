@@ -16,6 +16,7 @@
 	"sharebigfile.manager": "Manager",
 	"sharebigfile.contrib": "Contributor",
 	"sharebigfile.read": "Reader",
+	"group.AdminLocal": "All local administrators of {0}.",
 	"group.Teacher": "All teachers in the group {0}.",
 	"group.Personnel": "All staff in the group {0}.",
 	"group.Student": "All students in the group {0}.",

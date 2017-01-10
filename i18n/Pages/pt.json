@@ -49,6 +49,7 @@
 	"website.addForm.public.title": "Site público",
 	"website.pages": "Lista de páginas",
 	"remove.confirm": "Confirma supressão do site web?",
+	"remove.page.confirm": "",
 	"page.form.title": "Título da nova página",
 	"page.create.title": "Nova página",
 	"templates.title": "Modelos",

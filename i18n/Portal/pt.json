@@ -9,6 +9,7 @@
 	"admin.header": "Admin console",
 	"admin.history": "Histórico",
 	"admin.title": "Admin console",
+	"admin.timeline.history": "Processamento das notificações",
 	"apps.drag": "Coloque aqui os seus aplicativos preferidos",
 	"archive": "Exportação",
 	"assessments": "Avaliação",
@@ -39,6 +40,7 @@
 	"e413": "Espaço insuficiente para armazenar o arquivo.",
 	"e500": "Erro Interno de Servidor. Se o problema se reproduzir, entre em contato com o sistema",
 	"edit": "Modificar",
+	"exercizer": "Editor de exercício",
 	"file.heavy": "Arquivo pesado",
 	"file.light": "Arquivo leve",
 	"file.too.large": "Espaço insuficiente para armazenar o arquivo.",
@@ -80,6 +82,7 @@
 	"options": "Opções",
 	"pages": "Páginas",
 	"poll": "Sondagem",
+	"poll.none": "",
 	"portal.header.navigation.classMembers": "A turma",
 	"portal.header.navigation.myapps": "Meus aplicativos",
 	"portal.header.navigation.whatsnew": "O que há de novo?",
@@ -256,5 +259,7 @@
 	"editor.format.warning": "Aviso",
 	"editor.format.info": "Informação",
 	"editor.font.placeholder": "Fonte",
-	"admin.flashMessage": "Mensagem flash"
+	"admin.flashMessage": "Mensagem flash",
+	"timeline": "Feed de notícias",
+	"admin.edtudt": ""
 }

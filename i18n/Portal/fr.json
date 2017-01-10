@@ -9,6 +9,7 @@
 	"admin.header": "Console d'administration",
 	"admin.history": "Historique",
 	"admin.title": "Console d'administration",
+	"admin.timeline.history": "Traitement des signalements",
 	"apps.drag": "Déposez ici vos applications préférées.",
 	"archive": "Export",
 	"assessments": "Gestion des notes",
@@ -39,6 +40,7 @@
 	"e413": "Espace insuffisant pour stocker le fichier.",
 	"e500": "L'application a rencontré une erreur. Si ce problème se reproduit, veuillez vous adresser au support.",
 	"edit": "Modifier",
+	"exercizer": "Exercices et évaluations",
 	"file.heavy": "Fichier lourd",
 	"file.light": "Fichier léger",
 	"file.too.large": "Espace insuffisant pour stocker le fichier.",
@@ -80,6 +82,7 @@
 	"options": "Options",
 	"pages": "Pages",
 	"poll": "Sondage",
+	"poll.none": "Il n'y a aucun sondage disponible",
 	"portal.header.navigation.classMembers": "La classe",
 	"portal.header.navigation.myapps": "Mes applis",
 	"portal.header.navigation.whatsnew": "Quoi de neuf ?",
@@ -126,7 +129,7 @@
 	"share.search.title": "Rechercher des utilisateurs et des groupes",
 	"share.title": "Partager avec...",
 	"share.users": "Utilisateurs",
-	"share.varyingrights": "Attention, vous allez modifier des droits de partage sur plusieurs objets : tous les objets sélectionnés seront affectés.",
+	"share.varyingrights": "Attention, vous allez modifier des droits de partage sur plusieurs objets : tous les objets sélectionnés seront affectés et disposeront uniquement du nouveau partage.",
 	"statistics": "Statistiques",
 	"submit": "Envoyer",
 	"sunday": "dimanche",
@@ -256,5 +259,7 @@
 	"editor.format.warning": "Avertissement",
 	"editor.format.info": "Information",
 	"editor.font.placeholder": "Police",
-	"admin.flashMessage": "Message flash"
+	"admin.flashMessage": "Message flash",
+	"timeline": "Fil de nouveautés",
+	"admin.edtudt": "Flux emploi du temps"
 }

@@ -90,5 +90,8 @@
 	"confirm.remove.post": "¿Está seguro de que desea eliminar esta entrada?",
 	"title.empty": "La entrada de blog debe tener un título",
 	"blog.print": "Imprimir el blog",
-	"blog.sniplet.notfound": "Este blog se ha eliminado o no dispone de los derechos de acceso necesarios."
+	"blog.sniplet.notfound": "Este blog se ha eliminado o no dispone de los derechos de acceso necesarios.",
+	"blog.search.description.none": "",
+	"blog.search.description.one": "",
+	"blog.search.description.several": ""
 }

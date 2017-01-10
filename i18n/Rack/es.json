@@ -1,6 +1,7 @@
 {
 	"choose": "Examinar",
 	"from": "De",
+	"group.AdminLocal": "Todos los administradores locales de {0}.",
 	"group.Personnel": "Todo el personal del grupo {0}.",
 	"group.Relative": "Todos los padres del grupo {0}.",
 	"group.Student": "Todos los alumnos del grupo {0}.",
@@ -54,7 +55,7 @@
 	"rack.usedSpace": "Espacio utilizado",
 	"root": "Raíz",
 	"seemore": "Ver más",
-	"sentDate": "Fecha de envío",
+	"sentDate": "Fecha",
 	"share.groups": "Grupos",
 	"share.more": "Ver más",
 	"share.search.placeholder": "Ej.: María, Gómez, Profesores de escuela...",

@@ -109,5 +109,9 @@
 	"this.week": "This week",
 	"before.this.week": "Before",
 	"this.week.empty": "There are no new news items this week",
-	"last-infos-widget": "News"
+	"last-infos-widget": "News",
+	"user.personnel.deleted": "Former staff member",
+	"user.relative.deleted": "Former parent",
+	"user.student.deleted": "Former student",
+	"user.teacher.deleted": "Former teacher"
 }
