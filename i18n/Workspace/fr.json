@@ -77,7 +77,7 @@
 	"share.search.title": "Rechercher des utilisateurs et des groupes",
 	"share.title": "Partager avec...",
 	"share.users": "Utilisateurs",
-	"share.varyingrights": "Caution, you will modify sharing rights of this folder. All documents and directories in this folder will be affected",
+	"share.varyingrights": "Attention, vous allez modifier des droits de partage sur plusieurs objets : tous les objets sélectionnés seront affectés et disposeront uniquement du nouveau partage.",
 	"shared": "Documents partagés avec moi",
 	"size": "Taille",
 	"terabyte": "TeraOctet(s)",
