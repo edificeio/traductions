@@ -82,7 +82,7 @@
 	"options": "Opciones",
 	"pages": "Páginas",
 	"poll": "Sondeo",
-	"poll.none": "",
+	"poll.none": "No hay ningún sondeo disponible",
 	"portal.header.navigation.classMembers": "La clase",
 	"portal.header.navigation.myapps": "Mis aplicaciones",
 	"portal.header.navigation.whatsnew": "¿Hay novedades?",
@@ -261,5 +261,5 @@
 	"editor.font.placeholder": "Fuente",
 	"admin.flashMessage": "Mensajes flash",
 	"timeline": "Suministro de noticias",
-	"admin.edtudt": ""
+	"admin.edtudt": "Flujo de calendario"
 }

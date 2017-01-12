@@ -91,7 +91,7 @@
 	"title.empty": "La entrada de blog debe tener un título",
 	"blog.print": "Imprimir el blog",
 	"blog.sniplet.notfound": "Este blog se ha eliminado o no dispone de los derechos de acceso necesarios.",
-	"blog.search.description.none": "",
-	"blog.search.description.one": "",
-	"blog.search.description.several": ""
+	"blog.search.description.none": "Entrada de blog titulada: {0}.",
+	"blog.search.description.one": "Entrada de blog titulada: {0}, donde un mensaje coincide con sus criterios de búsqueda.",
+	"blog.search.description.several": "Entrada de blog titulada: {0}, donde {1} mensajes coincide con sus criterios de búsqueda."
 }
