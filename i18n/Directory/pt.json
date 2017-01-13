@@ -110,6 +110,7 @@
 	"directory.admin.showStudents": "Mostrar alunos",
 	"directory.admin.showTeachers": "Mostrar professores",
 	"directory.admin.structureGroup": "Grupo de estrutura",
+	"directory.admin.functionalGroup": "",
 	"directory.admin.student": "Aluno",
 	"directory.admin.teacher": "Professor",
 	"directory.admin.title": "Admin Lista de usuários",

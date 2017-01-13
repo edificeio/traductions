@@ -110,6 +110,7 @@
 	"directory.admin.showStudents": "Show students",
 	"directory.admin.showTeachers": "Show teachers",
 	"directory.admin.structureGroup": "School group",
+	"directory.admin.functionalGroup": "Education group",
 	"directory.admin.student": "Student",
 	"directory.admin.teacher": "Teacher",
 	"directory.admin.title": "Directory admin",
@@ -152,7 +153,7 @@
 	"directory.gigabyte": "Gigabyte(s)",
 	"directory.groupName": "Group name",
 	"directory.groupOps": "Operations on groups",
-	"directory.funcGroupOps": "",
+	"directory.funcGroupOps": "Operations on education groups",
 	"directory.groupUsers": "Users in the group",
 	"directory.guest": "Guest",
 	"directory.ignoreActivation": "No activation filter",
@@ -569,5 +570,5 @@
 	"invalid.epj": "Invalid user",
 	"timetable.import.loading": "Importing...",
 	"attachmentId": "SIECLE username",
-	"default.import": "Default import"
+	"default.import": "Default import (AAF, CSV)"
 }

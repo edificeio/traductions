@@ -110,6 +110,7 @@
 	"directory.admin.showStudents": "Afficher les élèves",
 	"directory.admin.showTeachers": "Afficher les enseignants",
 	"directory.admin.structureGroup": "Groupe de structure",
+	"directory.admin.functionalGroup": "Groupe d'enseignement",
 	"directory.admin.student": "Eleve",
 	"directory.admin.teacher": "Enseignant",
 	"directory.admin.title": "Admin annuaire",
@@ -151,7 +152,7 @@
 	"directory.functionsManagement": "Gestion des fonctions administratives",
 	"directory.gigabyte": "GigaOctet(s)",
 	"directory.groupName": "Nom du groupe",
-	"directory.groupOps": "Opérations sur les groupes",
+	"directory.groupOps": "Opérations sur les groupes manuels",
 	"directory.funcGroupOps": "Opérations sur les groupes d'enseignement",
 	"directory.groupUsers": "Utilisateurs dans le groupe",
 	"directory.guest": "Invité",
@@ -557,8 +558,8 @@
 	"directory.quota.used": "Utilisé",
 	"directory.quota.users": "utilisateurs",
 	"directory.storage": "Quantité stockée",
-	"timetable.title": "Flux emploi du temps",
-	"timetable.type": "Type de flux emploi du temps",
+	"timetable.title": "Mode d'alimentation des groupes d'enseignement",
+	"timetable.type": "Flux d'alimentation",
 	"timetable.update.type": "Valider",
 	"timetable.confirm.change.type": "Attention, le changement du type de flux supprimera tous les groupes d'enseignement de l'établissement et donc tous les partages associés.",
 	"timetable.classes.mapping": "Correspondance des classes non reconnues",
@@ -569,5 +570,5 @@
 	"invalid.epj": "Utilisateur sans identifiant",
 	"timetable.import.loading": "Import en cours...",
 	"attachmentId": "Identifiant SIECLE",
-	"default.import": "Alimentation standard"
+	"default.import": "Alimentation standard (AAF, CSV)"
 }
