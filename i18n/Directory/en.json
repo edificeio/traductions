@@ -152,6 +152,7 @@
 	"directory.gigabyte": "Gigabyte(s)",
 	"directory.groupName": "Group name",
 	"directory.groupOps": "Operations on groups",
+	"directory.funcGroupOps": "",
 	"directory.groupUsers": "Users in the group",
 	"directory.guest": "Guest",
 	"directory.ignoreActivation": "No activation filter",

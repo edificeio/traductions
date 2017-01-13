@@ -69,7 +69,7 @@
 	"calendar.recurrence.repeat.each": "Repeat every",
 	"calendar.recurrence.day.of.month": "day of the month",
 	"calendar.recurrence.day.of.week": "day of the week",
-	"calendar.recurrence.apply": "Apply to the entire recurrence",
+	"calendar.recurrence.apply": "Apply to the entire recurrence list",
 	"calendar.confirm.delete.recurrent.event": "Confirm the deletion of recurring events",
 	"calendar.recurrent.event.remove": "Remove this event from the recurrence list",
 	"calendar.recurrent.event.delete.others": "Delete the other events on this recurrence list",

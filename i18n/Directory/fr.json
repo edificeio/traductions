@@ -152,6 +152,7 @@
 	"directory.gigabyte": "GigaOctet(s)",
 	"directory.groupName": "Nom du groupe",
 	"directory.groupOps": "Opérations sur les groupes",
+	"directory.funcGroupOps": "Opérations sur les groupes d'enseignement",
 	"directory.groupUsers": "Utilisateurs dans le groupe",
 	"directory.guest": "Invité",
 	"directory.ignoreActivation": "Pas de filtre sur l'activation",
