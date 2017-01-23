@@ -110,8 +110,8 @@
 	"before.this.week": "Antes",
 	"this.week.empty": "Não há novas notícias essa semana",
 	"last-infos-widget": "Notícias",
-	"user.personnel.deleted": "",
-	"user.relative.deleted": "",
-	"user.student.deleted": "",
-	"user.teacher.deleted": ""
+	"user.personnel.deleted": "Ex-funcionário",
+	"user.relative.deleted": "Ex-pai/mãe de aluno",
+	"user.student.deleted": "Ex-aluno",
+	"user.teacher.deleted": "Ex-professor"
 }

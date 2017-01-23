@@ -91,7 +91,7 @@
 	"title.empty": "Seu post deve ter um título",
 	"blog.print": "Imprimir o blog",
 	"blog.sniplet.notfound": "O blog foi suprimido ou você não possui os direitos de acesso necessários.",
-	"blog.search.description.none": "",
-	"blog.search.description.one": "",
-	"blog.search.description.several": ""
+	"blog.search.description.none": "Post intitulado: {0} ",
+	"blog.search.description.one": "Post intitulado: {0}, incluindo uma mensagem que corresponde aos seus critérios de busca",
+	"blog.search.description.several": "Post intitulado: {0}, incluindo {1} mensagens que correspondem aos seus critérios de busca"
 }
