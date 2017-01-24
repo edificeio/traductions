@@ -36,7 +36,7 @@
 	"scrapbook.edit.chooseColor": "Seleccionar un color",
 	"scrapbook.edit.coverColor": "Seleccionar el color de la cubierta",
 	"scrapbook.edit.properties": "Modificar propriedades",
-	"scrapbook.infos": "Cuaderno de <a ng-href=/directory/annuaire#/user-view/[[scrapbook.owner]]>[[scrapbook.owner.displayName]]</a>. Publicado el [[$root.longDate(scrapbook.modified.$date)]].",
+	"scrapbook.infos": "Cuaderno de <a ng-href=/directory/annuaire#/user-view/[[scrapbook.owner.userId]]>[[scrapbook.owner.displayName]]</a>. Publicado el [[$root.longDate(scrapbook.modified.$date)]].",
 	"scrapbook.manager": "Gestionar",
 	"scrapbook.myScrapbooks": "Mis cuadernos",
 	"scrapbook.pages.add": "Agregar una página",
