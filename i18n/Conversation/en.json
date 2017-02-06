@@ -104,5 +104,6 @@
 	"content": "Subject",
 	"e504": "The request has timed out.",
 	"forward.failed.quota": "Attachment failed. Not enough storage is available.",
-	"quota.isStructureQuota": " (for the school)"
+	"quota.isStructureQuota": " (for the school)",
+	"wait.attachments.completion": "Your message will be sent once the attachment has finished uploading."
 }

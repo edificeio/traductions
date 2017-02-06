@@ -104,5 +104,6 @@
 	"content": "Objet",
 	"e504": "La demande a dépassé le delai imparti.",
 	"forward.failed.quota": "Le transfert des pièces jointes du message à échoué car vous n'avez pas assez d'espace libre sur votre quota.",
-	"quota.isStructureQuota": " (pour l'établissement)"
+	"quota.isStructureQuota": " (pour l'établissement)",
+	"wait.attachments.completion": "Une pièce jointe est en cours de chargement, le message pourra être envoyé après complétion."
 }

@@ -1,0 +1,23 @@
+{
+	"admin.embed": "Multimedia resources",
+	"create.embed": "Create a new resource",
+	"embed.creation": "Creation of a new resource",
+	"embed.creation.notify": "The resource has been created",
+	"embed.modification.notify": "The resource has been edited",
+	"embed.fields": "Resource properties",
+	"load.image": "Upload an image",
+	"embed.name": "Name",
+	"embed.name.tooltip": "Technical provider name",
+	"embed.displayName": "Display name",
+	"embed.displayName.tooltip": "Platform display name",
+	"embed.url": "Variabilized URL",
+	"embed.url.tooltip": "Variabilized video URL",
+	"embed.logo": "logo",
+	"embed.logo.tooltip": "You can either use an image from a website or your documents folder or upload a square image",
+	"embed.embed": "Embedded",
+	"embed.embed.tooltip": "Variabilized embedded video link",
+	"embed.example": "Example",
+	"embed.example.tooltip": "Example URL in the introductory message",
+	"embed.confirm.deletion": "Would you like to permanently delete this resrouce?",
+	"confirm": "Confirm"
+}

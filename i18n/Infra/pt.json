@@ -1,0 +1,23 @@
+{
+	"admin.embed": "",
+	"create.embed": "",
+	"embed.creation": "",
+	"embed.creation.notify": "",
+	"embed.modification.notify": "",
+	"embed.fields": "",
+	"load.image": "",
+	"embed.name": "Sobrenome",
+	"embed.name.tooltip": "",
+	"embed.displayName": "",
+	"embed.displayName.tooltip": "",
+	"embed.url": "",
+	"embed.url.tooltip": "",
+	"embed.logo": "",
+	"embed.logo.tooltip": "",
+	"embed.embed": "",
+	"embed.embed.tooltip": "",
+	"embed.example": "",
+	"embed.example.tooltip": "",
+	"embed.confirm.deletion": "",
+	"confirm": "Confirmar"
+}
