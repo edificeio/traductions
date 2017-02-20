@@ -86,6 +86,8 @@
 	"last-infos-widget": "News",
 	"calendar": "Calendar",
 	"calendar.share": "Calendar shared",
+	"calendar.create": "Calendar creation",
+	"calendar.update": "Calendar update",
 	"timeline.calendar.has.created": "created an",
 	"timeline.calendar.event": "event",
 	"timeline.calendar.from": "from",
