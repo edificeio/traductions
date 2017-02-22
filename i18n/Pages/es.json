@@ -134,7 +134,7 @@
 	"panel.media.title": "Multimedia",
 	"panel.sniplets.title": "Sniplets",
 	"panel.blocks.title": "Modelos",
-	"wizard.type.title": "What kind of project would you like create?",
+	"wizard.type.title": "¿Qué tipo de proyecto desea crear?",
 	"wizard.type.private": "Crear un proyecto privado",
 	"wizard.type.public": "Crear un proyecto público",
 	"wizard.properties.title": "Propiedades del proyecto",
@@ -142,6 +142,6 @@
 	"page.showurl": "Mostrar la URL de la página",
 	"page.showtitle": "Mostrar el título de la página",
 	"page.editstyle": "Modificar el estilo",
-	"css.help": "The page's style must be written in SASS. This will affect all boxes",
+	"css.help": "El estilo de la página debe estar escrito en SASS. Esto afectará a todos los cuadros.",
 	"css.title": "Modificar el estilo"
 }
