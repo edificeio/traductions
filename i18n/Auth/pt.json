@@ -19,6 +19,7 @@
 	"auth.login": "Conexão",
 	"auth.message.header": "Esqueceu sua senha?",
 	"auth.message.title": "Esqueceu sua senha?",
+	"auth.notify.invalid.mail.login": "Usuário desconhecido ou nenhum e-mail atribuído ao usuário. Entre em contato com o administrador ENT.",
 	"auth.old.password": "Senha antiga",
 	"auth.password": "Senha",
 	"auth.remember.me": "Lembrar",

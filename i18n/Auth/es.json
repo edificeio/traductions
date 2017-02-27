@@ -19,6 +19,7 @@
 	"auth.login": "Conexión",
 	"auth.message.header": "Contraseña olvidada",
 	"auth.message.title": "Contraseña olvidada",
+	"auth.notify.invalid.mail.login": "Usuario desconocido o ninguna dirección de correo electrónico indicada para este usuario. Póngase en contacto con el administrador de EAV (Entorno de aprendizaje virtual).",
 	"auth.old.password": "Antigua contraseña",
 	"auth.password": "Contraseña",
 	"auth.remember.me": "Recordarme",

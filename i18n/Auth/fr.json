@@ -19,6 +19,7 @@
 	"auth.login": "Connexion",
 	"auth.message.header": "Mot de passe oublié",
 	"auth.message.title": "Mot de passe oublié",
+	"auth.notify.invalid.mail.login": "Utilisateur inconnu ou aucune adresse courrielle renseignée pour cet utilisateur. Veuillez contacter votre administrateur ENT.",
 	"auth.old.password": "Ancien mot de passe",
 	"auth.password": "Mot de passe",
 	"auth.remember.me": "Se souvenir de moi",
