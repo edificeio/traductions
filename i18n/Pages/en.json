@@ -143,5 +143,10 @@
 	"page.showtitle": "Show page title",
 	"page.editstyle": "Edit style",
 	"css.help": "The page's style must be written in SASS. This will affect all boxes",
-	"css.title": "Edit style"
+	"css.title": "Edit style",
+	"tuto.title": "Browse within your documents using the thumbnail view",
+	"tuto.action.select": "Click",
+	"tuto.text.select": "to select and access the options menu",
+	"tuto.action.open": "Double click",
+	"tuto.text.open": "to open a folder or a file."
 }

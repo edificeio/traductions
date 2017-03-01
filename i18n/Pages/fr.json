@@ -143,5 +143,10 @@
 	"page.showtitle": "Afficher le titre de la page",
 	"page.editstyle": "Modifier le style",
 	"css.help": "Le style de la page doit être écrit en SASS. Il impactera tous les blocs.",
-	"css.title": "Modifier le style"
+	"css.title": "Modifier le style",
+	"tuto.title": "Naviguez au sein de vos documents en vue vignettes :",
+	"tuto.action.select": "Cliquez",
+	"tuto.text.select": "pour séléctionner et accéder au menu d'options,",
+	"tuto.action.open": "Double-cliquez",
+	"tuto.text.open": "pour ouvrir un dossier ou un fichier."
 }

@@ -143,5 +143,10 @@
 	"page.showtitle": "Mostrar título da página",
 	"page.editstyle": "Editar estilo",
 	"css.help": "O estilo da página deve ser escrito em SASS. Isto impactará todas as caixas.",
-	"css.title": "Editar estilo"
+	"css.title": "Editar estilo",
+	"tuto.title": "Navegue nos seus documentos pelas imagens:",
+	"tuto.action.select": "Clique aqui",
+	"tuto.text.select": "para selecionar e acessar o menu de opções,",
+	"tuto.action.open": "Clique duas vezes",
+	"tuto.text.open": "para abrir uma pasta ou um arquivo"
 }
