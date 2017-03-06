@@ -101,6 +101,7 @@
 	"calendar.winter": "Hiver",
 	"collaborativeeditor": "Pad",
 	"collaborativeeditor.share": "Partage d'un Pad",
+	"collaborativeeditor.unused": "Pad non modifié",
 	"timeline.collaborativeeditor.has.shared": "vous a partagé le Pad",
 	"timeline.notify.unused.title": "Le PAD '",
 	"timeline.notify.unused.title.after": " n’a pas été modifié depuis le ,",
