@@ -283,5 +283,6 @@
 	"userBook.mood.sad": "distrait(e)",
 	"userBook.mood.sick": "impatient(e)",
 	"userBook.mood.tired": "stressé(e)",
-	"userBook.mood.worried": "incertain(e)"
+	"userBook.mood.worried": "incertain(e)",
+	"schoolbook": "Carnet de liaison"
 }
