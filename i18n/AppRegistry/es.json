@@ -121,7 +121,7 @@
 	"tooltip.displayName": "La clave que se utiliza en los archivos de traducción para el nombre de la aplicación",
 	"tooltip.icon": "Icono que se mostrará en la página de las aplicaciones bajo la forma &lt;i class='icone'&gt;",
 	"tooltip.name": "Nombre de la aplicación",
-	"tooltip.password": "Código secreto OAuth para comunicarse con EAV Core",
+	"tooltip.password": "Código secreto OAuth para comunicarse con ENTCore",
 	"tooltip.target": "Vínculo de destino en la página de las aplicaciones. El adaptador permite incluir la aplicación en un iframe",
 	"tooltip.transferSession": "Transmitir la sesión del usuario actual a la aplicación",
 	"tooltip.url": "URL de la aplicación",
@@ -155,7 +155,7 @@
 	"appregistry.refresh.preview": "Actualizar la vista previa",
 	"appregistry.external.app.type": "Tipo de aplicación",
 	"appregistry.cas.pattern": "Patrón CAS (Servicio autenticación central)",
-	"tooltip.cas.pattern": "Expresión regular que valida la dirección URL del cliente CAS (el que llama al servidor CAS del EAV). <br> Este campo es opcional, por defecto, se usa el dominio de la URL más alto que se haya introducido.",
+	"tooltip.cas.pattern": "Expresión regular que valida la dirección URL del cliente CAS (el que llama al servidor CAS de ONE/NEO). <br> Este campo es opcional, por defecto, se usa el dominio de la URL más alto que se haya introducido.",
 	"appregistry.inherits": "Compartir la aplicación con las subestructuras",
 	"tooltip.inherits": "Definido en caso de que la aplicación sea visible; asignable y modificable por parte de los administradores subyacentes. ",
 	"appregistry.locked": "Bloquear la aplicación",
@@ -235,6 +235,6 @@
 	"appregistry.connector.parameters": "Parámetros del conector",
 	"appregistry.show.connector.opts": "Mostrar parámetros del conector",
 	"appregistry.hide.connector.opts": "Ocultar parámetros del conector",
-	"appregistry.connector.opts.header": "<p>Los parámetros del conector permiten propagar la autenticación del usuario a otro sitio para que no tenga que volver a autenticarse.</p><p>Este tipo de vínculo solo es posible con determinados sitios web. Consulte con el departamento de asistencia del sitio web en cuestión o con el servicio de asistencia de EAV para saber qué ajustes se deben realizar.</p>",
+	"appregistry.connector.opts.header": "<p>Los parámetros del conector permiten propagar la autenticación del usuario a otro sitio para que no tenga que volver a autenticarse.</p><p>Este tipo de vínculo solo es posible con determinados sitios web. Consulte con el departamento de asistencia del sitio web en cuestión o con el servicio de asistencia para saber qué ajustes se deben realizar.</p>",
 	"appregistry.external.app.header": "Este vínculo/conector solo lo podrán ver los miembros de los grupos seleccionados en la ficha Derechos de acceso\".\""
 }

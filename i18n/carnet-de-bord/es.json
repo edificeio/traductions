@@ -28,7 +28,7 @@
 	"logBook.for": "para",
 	"logBook.new.homework": "Trabajo en",
 	"pronote.unregistered.error": "No tiene acceso a la aplicación Pronote.",
-	"pronote.uri.error": "La dirección del servidor Pronote no se ha introducido correctamente en la consola de administración del EAV.",
+	"pronote.uri.error": "La dirección del servidor Pronote no se ha introducido correctamente en la consola de administración de NEO.",
 	"pronote.access.error": "Problema de conexión con el servidor Pronote",
 	"pronote.connection.error": "Problema de conexión con el servidor Pronote"
 }
