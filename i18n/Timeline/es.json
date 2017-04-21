@@ -456,5 +456,10 @@
 	"timeline.pulsar.notifications": "",
 	"timeline.pulsar.settings": "",
 	"timeline.pulsar.widgets": "",
-	"timeline.pulsar.filters": ""
+	"timeline.pulsar.filters": "",
+	"exercizer": "Editor de ejercicio",
+	"exercizer.assigncopy": "",
+	"exercizer.submitcopy": "",
+	"exercizer.correctcopy": "",
+	"exercizer.share": ""
 }

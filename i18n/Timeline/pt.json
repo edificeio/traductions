@@ -103,6 +103,7 @@
 	"calendar.winter": "Inverno",
 	"collaborativeeditor": "Pad",
 	"collaborativeeditor.share": "Compartilhar um Pad",
+	"collaborativeeditor.unused": "",
 	"timeline.collaborativeeditor.has.shared": "Você compartilhou o Pad",
 	"timeline.notify.unused.title": "o PAD '",
 	"timeline.notify.unused.title.after": " não foi modificado desde ",
@@ -451,5 +452,14 @@
 	"schoolbook.notify.publish.link.value": "aqui",
 	"system": "Sistema",
 	"userbook.delete-email": "Supressão de um e-mail inválido (hard-bounce)",
-	"timeline.delete.invalid.email": "Seu e-mail era inválido e foi apagado."
+	"timeline.delete.invalid.email": "Seu e-mail era inválido e foi apagado.",
+	"timeline.pulsar.notifications": "",
+	"timeline.pulsar.settings": "",
+	"timeline.pulsar.widgets": "",
+	"timeline.pulsar.filters": "",
+	"exercizer": "Editor de exercício",
+	"exercizer.assigncopy": "",
+	"exercizer.submitcopy": "",
+	"exercizer.correctcopy": "",
+	"exercizer.share": ""
 }

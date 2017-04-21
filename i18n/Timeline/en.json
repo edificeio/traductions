@@ -452,5 +452,14 @@
 	"schoolbook.notify.publish.link.value": "here",
 	"system": "system",
 	"userbook.delete-email": "Invalid email delted (hard bounce)",
-	"timeline.delete.invalid.email": "Your email was invalid and has been deleted."
+	"timeline.delete.invalid.email": "Your email was invalid and has been deleted.",
+	"timeline.pulsar.notifications": "Your timeline shows you all the information you need right on your homepage, so you can access updated content with just one click.",
+	"timeline.pulsar.settings": "Activate or deactivate widgets (tools) depending on what you'd like to see on your homepage.",
+	"timeline.pulsar.widgets": "Personalize your widgets (tools) and simply drag and drop them where you want.",
+	"timeline.pulsar.filters": "The timeline's drop-down filter panel lets you specify which applications you'd like to receive notifications from and hide the applications that you're less interested in. These settings are personal and are saved automatically. But don't worry; you can always change your preferences later on!",
+	"exercizer": "Exercizer",
+	"exercizer.assigncopy": "",
+	"exercizer.submitcopy": "",
+	"exercizer.correctcopy": "",
+	"exercizer.share": ""
 }
