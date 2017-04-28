@@ -1,4 +1,6 @@
 {
+	"wayf.title": "Bem-vindo ao AVA!",
+	"wayf.select.profile": "Selecione seu perfil",
 	"activation.error": "Erro de ativação. Verifique login e código de ativação.",
 	"auth.activate": "Ativar",
 	"auth.activateAccount": "Ativar minha conta",
@@ -38,6 +40,8 @@
 	"browser.outdated.download": "Você também pode baixar um outro navegador suportado:",
 	"browser.outdated.title": "O seu navegador não está atualizado.",
 	"browser.outdated.update": "Para uma melhor experiência, utilizar a última versão do navegador :",
+	"cookies.missing.title": "Cookies desativados",
+	"cookies.missing.text": "",
 	"cancel": "Cancelar",
 	"cgu": "-",
 	"cgu.title": "Condições gerais de utilização",

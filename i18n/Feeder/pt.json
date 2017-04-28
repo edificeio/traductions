@@ -48,5 +48,6 @@
 	"invalid.edt.key": "Chave de criptografia EDT inválida",
 	"invalid.epj": "Usuário inválido: {0}",
 	"not.found.users.not.empty": "Usuário não encontrado no banco de dados",
-	"missing.student": "Falta aluno: {0}"
+	"missing.student": "Falta aluno: {0}",
+	"out.columns": "Linha {0}: colunas demais"
 }

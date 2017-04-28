@@ -1,4 +1,6 @@
 {
+	"wayf.title": "Welcome to your VLE!",
+	"wayf.select.profile": "Select your profile:",
 	"activation.error": "Error during activation: please check your username and activation code.",
 	"auth.activate": "Activate",
 	"auth.activateAccount": "Activate account",
@@ -38,6 +40,8 @@
 	"browser.outdated.download": "Alternatively, you can download another supported browser:",
 	"browser.outdated.title": "Your current browser is outdated",
 	"browser.outdated.update": "For an optimal user experience, we recommend you download the latest version of your browser:",
+	"cookies.missing.title": "Cookies disactivated",
+	"cookies.missing.text": "Web browser cookies are disactivated. You must <a href=\"http://www.accepterlescookies.com\" target=\"_blank\">activate cookies</a> to connect to the VLE.",
 	"cancel": "Cancel",
 	"cgu": " ",
 	"cgu.title": "Terms of Use",

@@ -48,5 +48,6 @@
 	"invalid.edt.key": "Clave de cifrado EDT no válida",
 	"invalid.epj": "Usuario no válido: {0}",
 	"not.found.users.not.empty": "Usuarios no presentes en la base de datos",
-	"missing.student": "Falta alumno : {0}"
+	"missing.student": "Falta alumno : {0}",
+	"out.columns": "Línea {0}: demasiadas columnas."
 }

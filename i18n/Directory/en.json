@@ -570,5 +570,8 @@
 	"invalid.epj": "Invalid user",
 	"timetable.import.loading": "Importing...",
 	"attachmentId": "SIECLE username",
-	"default.import": "Default import (AAF, CSV)"
+	"default.import": "Default import (AAF, CSV)",
+	"directory.ignoreMail": "No filters on the email",
+	"directory.withMail": "Users with email",
+	"directory.withoutMail": "Users without email"
 }

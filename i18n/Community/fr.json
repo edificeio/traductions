@@ -81,5 +81,13 @@
 	"group.school.Teacher": "Tous les enseignants de l'{0}",
 	"community.back.to": "Communautés",
 	"community.edit": "Modifier",
-	"show.more": "Afficher plus de résultats"
+	"show.more": "Afficher plus de résultats",
+	"open": "Ouvrir",
+	"home": "Accueil",
+	"blog": "Blog",
+	"documents": "Documents",
+	"wiki": "Wiki",
+	"forum": "Forum",
+	"edit.message": "Modifier le message",
+	"wizard.finish": "Créer"
 }

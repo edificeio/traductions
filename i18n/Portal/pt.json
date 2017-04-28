@@ -53,6 +53,7 @@
 	"help.icon": "",
 	"hiboutheque": "Corujoteca",
 	"homeworks": "Caderno de exercícios",
+	"ignore": "Ignorar",
 	"info.video.embed": "Grave primeiramente o seu vídeo em uma plataforma de compartilhamento (Youtube, Vimeo, etc.). Em seguida, copie o link de compartilhamento \"embed\" e cole abaixo.",
 	"video.embed.pickProvider": "Selecionar o. tipo de conteúdo multimídia",
 	"video.embed.placeholder.provider": "Digitar URL",
@@ -125,6 +126,7 @@
 	"saturday": "sábado",
 	"save": "Salvar",
 	"school.website": "Site web da escola",
+	"schoolbook": "Caderno de correspondência",
 	"scrapbook": "Caderno multimídia",
 	"search": "Buscar",
 	"seemore": "Ver mais",
@@ -250,6 +252,7 @@
 	"editor.b64.uploaded": "A imagem foi gravada na sua área de trabalho",
 	"recorder.filename": "Capturar ",
 	"finish": "Terminar",
+	"wizard.finish": "Terminar",
 	"previous": "Anterior",
 	"next": "Seguinte",
 	"sharebigfiles": "Envio de arquivos pesados",
@@ -284,5 +287,11 @@
 	"userBook.mood.sick": "impaciente",
 	"userBook.mood.tired": "estressado(a)",
 	"userBook.mood.worried": "preocupado(a)",
-	"schoolbook": "Caderno de correspondência"
+	"quickstart.discover": "Sobre o AVA",
+	"quickstart.see.later": "Ver mais tarde",
+	"quickstart.done": "Terminado",
+	"portal.pulsar.apps": "Aqui você pode acessar todos os aplicativos (mensagens, documentos, administração, etc.) e selecionar seus favoritos mais rapidamente.",
+	"portal.pulsar.search": "Buscar diretamente a partir da página de entrada uma informação ou um documento no AVA.",
+	"portal.pulsar.help": "Precisa de ajuda para utilizar o aplicativo?  Abra o aplicativo, depois clique no ícone para obter ajuda online.",
+	"portal.pulsar.account": "No espaço \"Minha conta\", você pode atualizar seu perfil (e-mail, foto, telefone para reiniciar sua senha, etc.) e suas preferências (frequência de recepção de e-mails). Você também pode consultar seu histórico de notificações."
 }

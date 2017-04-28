@@ -48,5 +48,6 @@
 	"invalid.edt.key": "Invalid EDT encryption key",
 	"invalid.epj": "Invalid user: {0}",
 	"not.found.users.not.empty": "Users not found in the database.",
-	"missing.student": "Missing student: {0}"
+	"missing.student": "Missing student: {0}",
+	"out.columns": "Line {0}: too many columns."
 }
