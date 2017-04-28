@@ -1,4 +1,5 @@
 {
+	"sniplet.add.poll": "Ajouter un sondage\n",
 	"poll.title": "Sondage",
 	"poll.head.create": "Création d'un nouveau sondage",
 	"poll.head.modify": "Modification d'un sondage",

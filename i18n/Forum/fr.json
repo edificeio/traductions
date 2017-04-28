@@ -46,6 +46,7 @@
 	"forum.title": "Forum",
 	"forum.view.error.404": "Ce contenu n'existe plus ou vous n'avez pas les droits d'accès nécessaires.",
 	"forum.you.can.share.this.category": "Vous pouvez donner accès à cette catégorie aux autres utilisateurs.",
+	"sniplet.add.forum": "Ajouter un forum",
 	"group.AdminLocal": "Tous les administrateurs locaux de {0}.",
 	"group.Personnel": "Tous les personnels du groupe {0}.",
 	"group.Relative": "Tous les parents du groupe {0}.",

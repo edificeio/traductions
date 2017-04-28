@@ -46,6 +46,7 @@
 	"forum.title": "Fórum",
 	"forum.view.error.404": "Esse conteúdo não existe mais ou você não possui permissão de acesso",
 	"forum.you.can.share.this.category": "Você pode autorizar o acesso a essa categoria aos outros usuários",
+	"sniplet.add.forum": "Adicionar fórum",
 	"group.AdminLocal": "Todos os administradores locais de {0}.",
 	"group.Personnel": "Todos os funcionários do grupo {0}.",
 	"group.Relative": "Todos os pais do grupo {0}.",
