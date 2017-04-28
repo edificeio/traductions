@@ -116,7 +116,6 @@
 	"rbs.booking.status.partial": "Partial",
 	"rbs.booking.status.refused": "Declined",
 	"rbs.booking.status.declined": "Declined",
-	"rbs.booking.status.refused": "Declined",
 	"rbs.booking.status.validated": "Confirmed",
 	"rbs.booking.title": "Reservation request",
 	"rbs.booking.title.booking": "Details of the request:",
