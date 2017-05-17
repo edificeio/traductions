@@ -21,7 +21,7 @@
 	"e401.page": "Vous n'avez pas le droit d'envoyer un message à cette personne.",
 	"e403": "Le serveur a refusé votre requête",
 	"e404": "Adresse introuvable",
-	"e408": "Temps d'attente dépassé, veuillez réessayer",
+	"e408": "Temps d'attente dépassé, veuillez réessayer.",
 	"e500": "L'application a rencontré une erreur. Si ce problème se reproduit, veuillez vous adresser au support.",
 	"file.too.large": "Quota de stockage : espace disponible insuffisant.",
 	"folder.empty": "Ce dossier est vide",

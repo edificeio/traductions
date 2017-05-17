@@ -30,7 +30,7 @@
 	"comments.hide": "Ocultar os comentários ([[nbComments(post)]])",
 	"comments.show": "Mostrar os comentários ([[nbComments(post)]])",
 	"confirm": "Confirma supressão?",
-	"draft": "Rascunho",
+	"draft": "(Rascunho)",
 	"draft.empty": "O seu rascunho está vazio",
 	"draft.saved": "Rascunho salvo",
 	"e404": "A página solicitada não existe",

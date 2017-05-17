@@ -27,7 +27,7 @@
 	"logBook.since": "desde o",
 	"logBook.for": "para",
 	"logBook.new.homework": "Dever de casa em",
-	"pronote.unregistered.error": "Você não tem acesso ao aplicativo Pronote",
+	"pronote.unregistered.error": "Você não tem acesso ao aplicativo Pronote.",
 	"pronote.uri.error": "O endereço do servidor Pronote não foi corretamente digitado na console de administração do AVA.",
 	"pronote.access.error": "Não foi possível conectar ao servidor Pronote",
 	"pronote.connection.error": "Não foi possível conectar ao servidor Pronote"

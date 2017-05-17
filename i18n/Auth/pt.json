@@ -1,6 +1,6 @@
 {
 	"wayf.title": "Bem-vindo ao AVA!",
-	"wayf.select.profile": "Selecione seu perfil",
+	"wayf.select.profile": "Selecione seu perfil:",
 	"activation.error": "Erro de ativação. Verifique login e código de ativação.",
 	"auth.activate": "Ativar",
 	"auth.activateAccount": "Ativar minha conta",

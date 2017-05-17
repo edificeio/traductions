@@ -26,7 +26,7 @@
 	"communication.notify.groupUserLinksDeleted": "Links between users deleted",
 	"communication.outgoing": "Incoming communication",
 	"communication.parentsToChildren": "Communication from parents to children",
-	"communication.relativeRule": "Custom communication rule, parents / children:",
+	"communication.relativeRule": "Custom communication rule, parents/children:",
 	"communication.relativesRelationships": "Parent rules",
 	"communication.rule.enabled": "Communication rule activated",
 	"communication.search": "Search",

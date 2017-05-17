@@ -27,7 +27,7 @@
 	"logBook.since": "since",
 	"logBook.for": "for",
 	"logBook.new.homework": "Homework in",
-	"pronote.unregistered.error": "You don't have access to the Pronote application",
+	"pronote.unregistered.error": "You don't have access to the Pronote application.",
 	"pronote.uri.error": "The Pronote server address is not currently entered into the VLE administration console. ",
 	"pronote.access.error": "Cannot connect to the Pronote server",
 	"pronote.connection.error": "Cannot connect to the Pronote server"

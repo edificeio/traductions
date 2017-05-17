@@ -6,7 +6,7 @@
 	"e401": "Você não possui permissão para acessar esse conteúdo",
 	"e403": "O servidor recusou o pedido",
 	"e404": "A página solicitada não existe",
-	"e408": "Tempo limite de espera esgotado. Tente de novo.",
+	"e408": "Tempo limite de espera esgotado. Tente de novo",
 	"e500": "O aplicativo encontrou um erro. Se o problema se repetir, entre em contato com o suporte.",
 	"export": "Baixar meus dados",
 	"export.class.admin.donotanswer": "Esta mensagem foi gerada automaticamente, favor não responder.",

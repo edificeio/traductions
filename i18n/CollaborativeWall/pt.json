@@ -23,7 +23,7 @@
 	"collaborativewall.read": "Leitor",
 	"collaborativewall.contrib": "Contribuidor",
 	"collaborativewall.manager": "Administrador",
-	"collaborativewall.notfound.or.unauthorized": "O mural não existe, foi suprimido ou você não possui autorização para acessá-lo",
+	"collaborativewall.notfound.or.unauthorized": "O mural não existe, foi suprimido ou você não possui autorização para acessá-lo.",
 	"group.AdminLocal": "Todos os administradores locais de {0}.",
 	"group.Personnel": "Todos os funcionários do grupo {0}.",
 	"group.Relative": "Todos os pais do grupo {0}.",

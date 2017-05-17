@@ -23,7 +23,7 @@
 	"e404": "Dirección no encontrada",
 	"e408": "Tiempo de espera superado, inténtelo de nuevo.",
 	"e500": "La aplicación ha detectado un error. Si el problema persiste, póngase en contacto con soporte.",
-	"file.too.large": "Cuota de almacenamiento: espacio insuficiente",
+	"file.too.large": "Cuota de almacenamiento: espacio insuficiente.",
 	"folder.empty": "Esta carpeta está vacía",
 	"folder.new.title": "Nueva carpeta",
 	"folder.rename": "Cambiar el nombre de la carpeta",

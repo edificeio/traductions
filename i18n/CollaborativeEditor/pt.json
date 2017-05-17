@@ -8,7 +8,7 @@
 	"collaborativeeditor.contrib": "Contribuidor",
 	"collaborativeeditor.manager": "Administrador",
 	"collaborativeeditor.delete.confirm": "Confirma supressão do(s) Pad(s) selecionado(s)?",
-	"collaborativeeditor.or.page.notfound.or.unauthorized": "O Pad ou página solicitada não existe, foi suprimido(a), ou você não possui autorização para acessá-lo(a)",
+	"collaborativeeditor.or.page.notfound.or.unauthorized": "O Pad ou página solicitada não existe, foi suprimido(a), ou você não possui autorização para acessá-lo(a).",
 	"group.AdminLocal": "Todos os administradores locais de {0}.",
 	"group.Personnel": "Todos os funcionários do grupo {0}.",
 	"group.Relative": "Todos os pais do grupo {0}.",

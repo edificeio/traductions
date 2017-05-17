@@ -63,7 +63,7 @@
 	"community.service.notupdated": "Page update failed for the app",
 	"community.service.notdeleted": "Delete page failed for the app",
 	"community.rights.notsynced": "Sharing for the apps has failed to synchronise. Community members will not be able to access the content of some apps.",
-	"group.AdminLocal": "All local administrators of {0}.",
+	"group.AdminLocal": "All local administrators of {0}",
 	"group.Personnel": "All staff in the group {0}",
 	"group.Relative": "All parents in the group {0}",
 	"group.Student": "All students in the group {0}",

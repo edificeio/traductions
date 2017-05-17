@@ -21,7 +21,7 @@
 	"auth.login": "Log in",
 	"auth.message.header": "Password forgotten",
 	"auth.message.title": "Password forgotten",
-	"auth.notify.invalid.mail.login": "User unknown or no email address provided for this user.Please contact your VLE administrator.",
+	"auth.notify.invalid.mail.login": "User unknown or no email address provided for this user. Please contact your VLE administrator.",
 	"auth.old.password": "Old password",
 	"auth.password": "Password",
 	"auth.remember.me": "Remember me",

@@ -29,7 +29,7 @@
 	"app.registry.title": "Registro de aplicaciones",
 	"app.registry.unselect.all": "Ninguno",
 	"app.registry.valid": "Validar",
-	"appregistry.adaptor": "Adaptador",
+	"appregistry.adaptor": "Iframe",
 	"appregistry.advancedParams": "Configuraciones avanzadas",
 	"appregistry.appParam": "Configuración de aplicaciones",
 	"appregistry.appRoles": "Roles de aplicación",

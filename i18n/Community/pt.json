@@ -63,7 +63,7 @@
 	"community.service.notupdated": "Não foi possível atualizar a página para o serviço",
 	"community.service.notdeleted": "Não foi possível suprimir a página para o serviço",
 	"community.rights.notsynced": "Não foi possível sincronizar o compartilhamento para os serviços. Os membros da comunidade não poderão acessar o conteúdo de alguns serviços",
-	"group.AdminLocal": "Todos os administradores locais de {0}.",
+	"group.AdminLocal": "Todos os administradores locais de {0}",
 	"group.Personnel": "Todos os funcionários do grupo {0}",
 	"group.Relative": "Todos os pais do grupo {0}",
 	"group.Student": "Todos os alunos do grupo {0}",
