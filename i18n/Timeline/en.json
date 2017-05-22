@@ -115,6 +115,7 @@
 	"timeline.cwall.in": "on the collaborative wall",
 	"community": "Communities",
 	"community.share": "Community shared",
+	"community.shared": "Community shared",
 	"community.notify.shared": "added you to the community",
 	"community.notify.shared2": "as",
 	"manager": "an administrator",
@@ -485,5 +486,11 @@
 	"assistant.student.inform": "Use its services to inform you about school events...",
 	"assistant.student.communicate": "Use its services to easily contact your teachers and classmates...",
 	"assistant.teacher.accompany": "Use its services to help students complete their work...",
-	"assistant.teacher.visibility": "Use its services to increase a project's visibility..."
+	"assistant.teacher.visibility": "Use its services to increase a project's visibility...",
+	"userbook.userbook_motto": "",
+	"timeline.actu.info.update": "",
+	"userbook.userbook_mood": "",
+	"timeline.rbs.has.refused": "",
+	"timeline.calendar.add": "",
+	"timeline.calendar.update": ""
 }

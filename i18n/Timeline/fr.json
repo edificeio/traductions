@@ -115,6 +115,7 @@
 	"timeline.cwall.in": "dans le mur collaboratif",
 	"community": "Communautés",
 	"community.share": "Partage d'une communauté",
+	"community.shared": "Partage d'une communauté",
 	"community.notify.shared": "vous a ajouté à la communauté",
 	"community.notify.shared2": "en tant que",
 	"manager": "gestionnaire",
@@ -485,5 +486,11 @@
 	"assistant.student.inform": "Vous informer sur les événements de la vie de l'établissement grâce aux services...",
 	"assistant.student.communicate": "Communiquer facilement avec vos enseignants et vos camarades grâce aux services...",
 	"assistant.teacher.accompany": "Accompagner le travail des élèves grâce aux services...",
-	"assistant.teacher.visibility": "Donner de la visibilité à un projet grâce aux services..."
+	"assistant.teacher.visibility": "Donner de la visibilité à un projet grâce aux services...",
+	"userbook.userbook_motto": "Changement de devise",
+	"timeline.actu.info.update": "a mis à jour l'actualité",
+	"userbook.userbook_mood": "Changement d'humeur",
+	"timeline.rbs.has.refused": "a refusé votre",
+	"timeline.calendar.add": "a ajouté un évènement à l'agenda",
+	"timeline.calendar.update": "a mis à jour un évènement dans l'agenda"
 }

@@ -115,6 +115,7 @@
 	"timeline.cwall.in": "en el muro de colaboración",
 	"community": "Comunidades",
 	"community.share": "Compartir comunidad",
+	"community.shared": "Compartir comunidad",
 	"community.notify.shared": "le ha agregado en la comunidad",
 	"community.notify.shared2": "como",
 	"manager": "gestor",
@@ -485,5 +486,11 @@
 	"assistant.student.inform": "Mantenerse informado acerca de los eventos de la actividad del establecimiento a través de los servicios...",
 	"assistant.student.communicate": "Comunicar fácilmente con los profesores y colegas a través de los servicios...",
 	"assistant.teacher.accompany": "Apoyar el trabajo de los alumnos a través de los servicios...",
-	"assistant.teacher.visibility": "Dar visibilidad a un proyecto a través de los servicios..."
+	"assistant.teacher.visibility": "Dar visibilidad a un proyecto a través de los servicios...",
+	"userbook.userbook_motto": "",
+	"timeline.actu.info.update": "",
+	"userbook.userbook_mood": "",
+	"timeline.rbs.has.refused": "",
+	"timeline.calendar.add": "",
+	"timeline.calendar.update": ""
 }
