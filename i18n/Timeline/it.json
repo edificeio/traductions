@@ -105,7 +105,7 @@
 	"collaborativeeditor.share": "Condivisione di un Pad",
 	"collaborativeeditor.unused": "Pad inutilizzato",
 	"timeline.collaborativeeditor.has.shared": "ha condiviso  con te il Pad",
-	"timeline.notify.unused.title": "Il PAD'",
+	"timeline.notify.unused.title": "Il PAD '",
 	"timeline.notify.unused.title.after": "' non è stato modificato dal ",
 	"timeline.notify.unused.body": "Se hai concluso ti consigliamo di esportare il lavoro e rimuovere il Pad.",
 	"collaborativewall": "Lavagna collaborativa",
