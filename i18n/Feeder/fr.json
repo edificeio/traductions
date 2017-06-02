@@ -25,7 +25,7 @@
 	"unknown.error.line": "Erreur ligne {0}.",
 	"invalid.class.line": "La classe {1} à la ligne {0} est invalide.",
 	"error.line": "Ligne {0} : {1}",
-	"invalid.student.line": "Le parent ligne {0} contient un élève invalide B50 : {1}.",
+	"invalid.student.line": "Le parent ligne {0} contient un élève invalide : {1}.",
 	"structure.error": "Erreur sur l'établissement",
 	"file.error": "Erreur lors du traitement du fichier {0}.",
 	"error.find.preDelete": "Erreur lors de la recherche des utilisateurs à pré-supprimer.",

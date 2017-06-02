@@ -15,7 +15,7 @@
 	"sniplet.addLink": "Ajouter un lien",
 	"pages.add.sound": "Ajouter du son",
 	"cell.add.text": "Ajouter du texte",
-	"group.manager": "Tous les gestionnnaires de la communauté {0}.",
+	"group.manager": "Tous les gestionnaires de la communauté {0}.",
 	"group.contrib": "Tous les contributeurs de la communauté {0}.",
 	"group.school.Guest": "Tous les invités de l'{0}.",
 	"group.class.Guest": "Tous les invités de la classe {0}.",
@@ -196,5 +196,6 @@
 	"blocks.quote-right.description": "Ajoutez une citation accompagnée d'une image",
 	"blocks.quote-right.keywords": "texte paragraphe citation illustration image gauche",
 	"tooltip.grid": "Afficher/masquer la grille",
-	"tooltip.shared": "Projet partagé"
+	"tooltip.shared": "Projet partagé",
+	"cell.change.title": "Modifier le titre"
 }

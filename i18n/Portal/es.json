@@ -248,7 +248,7 @@
 	"editor.templates.dominos.textfiller": "Escriba aquí el texto",
 	"editor.templates.coltitle": "Título de la columna",
 	"editor.templates.colfiller": "Puede escribir aquí el texto de la columna",
-	"editor.templates.illustration.textfiller": "Puede escribir aquí el texto. Para cambiar la imagen del modelo, haga clic en la imagen y después en el botón Insertar imagen \"en la barra de los botones del editor.\"",
+	"editor.templates.illustration.textfiller": "Puede escribir aquí el texto. Para cambiar la imagen del modelo, haga clic en la imagen y después en el botón \"Insertar imagen\" en la barra de los botones del editor.",
 	"editor.b64.uploaded": "La imagen se ha guardado en su espacio documental",
 	"recorder.filename": "Capturar ",
 	"finish": "Finalizar",
