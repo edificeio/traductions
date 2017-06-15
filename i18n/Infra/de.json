@@ -1,0 +1,23 @@
+{
+	"admin.embed": "Multimediaressourcen",
+	"create.embed": "Neue Ressource erstellen",
+	"embed.creation": "Erstellung einer neuen Ressource",
+	"embed.creation.notify": "Die Ressource wurde erstellt",
+	"embed.modification.notify": "Die Ressource wurde geändert",
+	"embed.fields": "Eigenschaften der Ressource",
+	"load.image": "Bild laden",
+	"embed.name": "Name",
+	"embed.name.tooltip": "Technischer Name des Lieferanten",
+	"embed.displayName": "Anzeigename",
+	"embed.displayName.tooltip": "Auf der Plattform angezeigter Name",
+	"embed.url": "Variabilisierte URL",
+	"embed.url.tooltip": "Variabilisierte URL des Videos",
+	"embed.logo": "Logo",
+	"embed.logo.tooltip": "Sie können entweder ein Bild von einer Website oder aus Ihrem Dokumentenbereich verwenden oder ein quadratisches Bild laden",
+	"embed.embed": "Embed",
+	"embed.embed.tooltip": "Variabilisierter Embed-Link des Videos",
+	"embed.example": "Beispiel",
+	"embed.example.tooltip": "Beispiel-URL in der Informationsnachricht",
+	"embed.confirm.deletion": "Bitte bestätigen Sie das endgültige Löschen der Ressource",
+	"confirm": "Bestätigen"
+}

@@ -1,0 +1,10 @@
+{
+	"xiti.title": "Xiti",
+	"xiti.admin.header": "Einstellungen der Anwendung Xiti",
+	"xiti.plateforme.parameters": "Plattformparameter",
+	"xiti.structure.parameters": "Strukturparameter",
+	"xiti.id.collectivite": "ID der Gebietskörperschaft",
+	"xiti.id.plateforme": "Plattform-ID",
+	"xiti.id.projet": "Projekt-ID",
+	"xiti.id.etab": "Einrichtungs-ID"
+}
