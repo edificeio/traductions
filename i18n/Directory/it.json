@@ -173,7 +173,7 @@
 	"directory.localAdmin": "Amministratore locale",
 	"directory.localAdminAttribution": "Assegnazione del ruolo di amministratore locale",
 	"directory.login": "Nome utente",
-	"directory.mail": "email",
+	"directory.mail": "Email",
 	"directory.megabyte": "Megabyte(s)",
 	"directory.modify": "Modifica",
 	"directory.modifyDate": "Modifica la data",
@@ -556,7 +556,7 @@
 	"directory.quota.sort.value": "Valore",
 	"directory.quota.structure.title": "Quota per la struttura",
 	"directory.quota.used": "Utilizzato",
-	"directory.quota.users": "Utenti",
+	"directory.quota.users": "utenti",
 	"directory.storage": "Quantità archiviata",
 	"timetable.title": "Flusso gruppi didattici",
 	"timetable.type": "Tipo di flusso",
@@ -573,5 +573,6 @@
 	"default.import": "Importazione standard (AAF, CSV)",
 	"directory.ignoreMail": "Nessun filtro applicato alle email",
 	"directory.withMail": "Utenti con email",
-	"directory.withoutMail": "Utenti senza email"
+	"directory.withoutMail": "Utenti senza email",
+	"directory.metrics": ""
 }

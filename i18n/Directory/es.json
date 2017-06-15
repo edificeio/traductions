@@ -573,5 +573,6 @@
 	"default.import": "Importación estándar (AAF, CSV)",
 	"directory.ignoreMail": "Sin filtros en el correo electrónico",
 	"directory.withMail": "Usuarios con correo electrónico",
-	"directory.withoutMail": "Usuarios sin correo electrónico"
+	"directory.withoutMail": "Usuarios sin correo electrónico",
+	"directory.metrics": ""
 }
