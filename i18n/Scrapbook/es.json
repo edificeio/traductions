@@ -69,9 +69,9 @@
 	"copy": "Copiar",
 	"folder.remove.confirm": "¿Está seguro de que desea eliminar esta(s) carpeta(s)?",
 	"scrapbook.remove.confirm": "¿Está seguro de que desea eliminar este (estos) cuaderno(s) multimedia?",
-	"tuto.title": "Navegue por sus cuadernos multimedia en la vista de viñetas:",
+	"tuto.title": "Navegue por sus Cuadernos Multimedia en la vista de viñetas:",
 	"tuto.action.select": "Haga clic",
-	"tuto.text.select": "para seleccionar y acceder al menú de opciones.",
+	"tuto.text.select": "para seleccionar y acceder al menú de opciones,",
 	"tuto.action.open": "Haga doble clic",
 	"tuto.text.open": "para abrir una carpeta o un cuaderno.",
 	"open": "Abrir"
