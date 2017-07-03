@@ -75,7 +75,7 @@
 	"library.upload.import": "Importieren",
 	"library.upload.title": "Dateien auswählen",
 	"linker.notfound": "Ihre Suche brachte keine Ergebnisse!",
-	"guest": "Suchen Sie Dokumente in Ihren Anwendungen, um einen Link zu erstellen. Vergessen Sie nicht, sie zu teilen, damit sie Ihren Lesern zugänglich sind.",
+	"linker.warning": "Suchen Sie Dokumente in Ihren Anwendungen, um einen Link zu erstellen. Vergessen Sie nicht, sie zu teilen, damit sie Ihren Lesern zugänglich sind.",
 	"lock": "Sperren",
 	"maxicours": "Maxicours",
 	"messagerie": "E-Mail",
