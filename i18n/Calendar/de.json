@@ -96,5 +96,6 @@
 	"calendar.search.description.location": "Ereignis, {0}, vom {1} bis zum {2}, findet statt in {3}.",
 	"calendar.search.description.desc": "Ereignis, {0}, vom {1} bis zum {2}: {3}",
 	"calendar.search.description.min": "Ereignis, {0}, vom {1} bis zum {2}",
-	"calendar.search.date.to": "in"
+	"calendar.search.date.to": "in",
+	"import.browse": ""
 }

@@ -96,5 +96,6 @@
 	"calendar.search.description.location": "Evento, {0}, del {1} al {2}, tiene lugar en {3}.",
 	"calendar.search.description.desc": "Evento, {0}, del {1} al {2} : {3}",
 	"calendar.search.description.min": "Evento, {0}, del {1} al {2}",
-	"calendar.search.date.to": "en"
+	"calendar.search.date.to": "en",
+	"import.browse": ""
 }
