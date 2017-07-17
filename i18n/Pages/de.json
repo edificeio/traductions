@@ -1,7 +1,8 @@
 {
-        "Ressource": "Libellé allemand", 
+        "add": "Hinzufügen", 
         "addrow": "", 
         "app.notify.e409": "Eine Anwendung mit diesem Namen existiert bereits", 
+        "audio.pick": "", 
         "bloc.help": "Inhalt per Drag and Drop ein oder", 
         "bloc.write": "beginnen Sie zu schreiben", 
         "blocks.image-col.description": "", 
@@ -110,6 +111,7 @@
         "pages.add.sniplet": "Sniplet hinzufügen (Navigation, Dokumente zum Herunterladen,...)", 
         "pages.add.sound": "Ton hinzufügen", 
         "pages.add.video": "Video hinzufügen", 
+        "pages.app.title": "Seiten", 
         "pages.browse": "Websites durchsuchen", 
         "pages.default.column": "<h2>Eine Spalte</h2><p>In dieser Textspalte können Sie Inhalt in Ihr Projekt eingeben. Sie können ihre Breite ändern, indem Sie ihren Rand nach rechts oder nach links verschieben. Sie können sie auch durch Ziehen und Ablegen verschieben.</p>", 
         "pages.default.content": "<h1>Ihre Persönliche Seite</h1><p>Hier können Sie die von Ihnen gewünschten Informationen eingeben: Klicken Sie auf das Textfeld, um dessen Inhalt zu ändern. Sie können auch das Bild oben ändern (oder löschen, indem Sie auf das kleine Kreuz oben rechts klicken). Der Navigationsbereich links wird automatisch entsprechend ergänzt, wenn Sie Seiten hinzufügen.</p><h1>Ihre Seite veröffentlichen</h1><p>Um Ihre Seite in den Anwendungen zu veröffentlichen (nur Administratoren), müssen Sie das Projekt veröffentlichen, das sie enthält. Dies können Sie unter \"Eigenschaften\" im Verwaltungsbereich Ihres Projekts bewerkstelligen.</p>", 

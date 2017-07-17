@@ -1,7 +1,8 @@
 {
-        "Ressource": "Libellé portugais", 
+        "add": "Adicionar", 
         "addrow": "Adicionar conteúdo", 
         "app.notify.e409": "Um aplicativo já possui esse nome", 
+        "audio.pick": "", 
         "bloc.help": " conteúdo ou ", 
         "bloc.write": "começar a escrever", 
         "blocks.image-col.description": "Adicionar uma coluna composta de uma imagem seguida de um texto", 
@@ -110,6 +111,7 @@
         "pages.add.sniplet": "Acrescentar sniplet (navegação, documentos para baixar, etc.)", 
         "pages.add.sound": "Adicionar som", 
         "pages.add.video": "Adicionar vídeo", 
+        "pages.app.title": "Páginas", 
         "pages.browse": "Navegar nos sites", 
         "pages.default.column": "<h2>Uma coluna</h2><p> Essa coluna de texto permite adicionar conteúdo ao projeto. Você pode modificar a largura, movendo a borda para a direita ou para a esquerda. Também é possível arrastar e soltar em um outro lugar.</p>", 
         "pages.default.content": "<h1>Construa sua página</h1><ul><li>Digite aqui as informações que desejar: clique numa caixa de texto como esta para modificar seu conteúdo.​</li><li>Utilize o menu à direita do aplicativo para arrastar e soltar o conteúdona sua página.</li></ul><hr /><div class=\"row\"><video style=\"max-width: 70%; display: block; margin: auto\" controls src=\"/pages/public/tutorial.mp4\"></video></div><hr /><h1>Navegue na sua página</h1><ul><li>A nevegação à esquerda será completada automaticamente à medida que você adicionar páginas.​</li><li>Você pode publicar ou retirar a sua página a qualquer momento da edição, par controlar a visibilidade.</li></ul>", 

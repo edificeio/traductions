@@ -1,7 +1,8 @@
 {
-        "Ressource": "Libellé espagnol", 
+        "add": "Agregar", 
         "addrow": "Agregar contenido", 
         "app.notify.e409": "Ya hay una aplicación guardada con este nombre", 
+        "audio.pick": "", 
         "bloc.help": " el contenido o ", 
         "bloc.write": "empezar a escribir", 
         "blocks.image-col.description": "Agregar una columna compuesta de una imagen seguida de un texto", 
@@ -110,6 +111,7 @@
         "pages.add.sniplet": "Agregar un sniplet (navegación, documentos a descargar…)", 
         "pages.add.sound": "Agregar sonido", 
         "pages.add.video": "Agregar video", 
+        "pages.app.title": "Páginas", 
         "pages.browse": "Examinar los sitios", 
         "pages.default.column": "<h2>Una columna</h2><p>Esta columna de texto le permite introducir contenido en su proyecto. Puede cambiar su anchura desplazando el borde hacia la derecha o la izquierda. Y además, puede arrastrarla y soltarla en una nueva ubicación.</p>", 
         "pages.default.content": "<h1>Cree su página</h1><ul><li>Aquí puede introducir la información que desee: haga clic en un cuadro de texto como este para modificar el contenido.​</li><li>Utilice el menú de la derecha de la aplicación para arrastrar y soltar el contenido en su página.</li></ul><hr /><div class=\"row\"><video style=\"max-width: 70%; display: block; margin: auto\" controls src=\"/pages/public/tutorial.mp4\"></video></div><hr /><h1>Navegue por su página</h1><ul><li>La navegación de la izquierda se completará automáticamente a medida que vaya agregando páginas.​</li><li>Tiene la opción de publicar o anular la publicación de su página en cualquier momento de la edición a fin de controlar la visibilidad.</li></ul>", 
