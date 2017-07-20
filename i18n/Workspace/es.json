@@ -60,7 +60,7 @@
         "import.file": "Importar", 
         "kilobyte": "Kilobyte(s)", 
         "loading": "Cargando...", 
-        "max.file.size": 52428800, 
+        "max.file.size": "52428800", 
         "mb": "MB", 
         "megabyte": "Megabyte(s)", 
         "modified": "Fecha", 

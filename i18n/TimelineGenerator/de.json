@@ -54,6 +54,8 @@
         "timelinegenerator.no.event.created.in.timeline": "Kein Ereignis in der Zeitleiste erstellt", 
         "timelinegenerator.read": "Lesen", 
         "timelinegenerator.select.media.type": "Miniaturbild auswählen", 
+        "timelinegenerator.sniplet.desc": "", 
+        "timelinegenerator.sniplet.title": "", 
         "timelinegenerator.the.timeline": "Die Zeitleiste", 
         "timelinegenerator.timeline.headline": "Titel", 
         "timelinegenerator.timeline.modification.saved": "Änderung der Zeitleiste gespeichert", 

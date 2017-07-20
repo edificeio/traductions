@@ -40,6 +40,8 @@
         "poll.save.info": "Umfrage aktualisiert", 
         "poll.select": "Wählen Sie eine Umfrage, die angezeigt werden soll", 
         "poll.share": "Teilen", 
+        "poll.sniplet.desc": "", 
+        "poll.sniplet.title": "Umfrage", 
         "poll.submitted": "Umfragen, die ich gestartet habe", 
         "poll.title": "Umfrage", 
         "poll.total.vote": "Gesamtzahl der Teilnehmer", 

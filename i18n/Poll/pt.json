@@ -40,6 +40,8 @@
         "poll.save.info": "Pesquisa atualizada", 
         "poll.select": "Escolha uma pesquisa para visualizar", 
         "poll.share": "Compartilhar", 
+        "poll.sniplet.desc": "", 
+        "poll.sniplet.title": "Pesquisa", 
         "poll.submitted": "Pesquisas que lancei", 
         "poll.title": "Pesquisa", 
         "poll.total.vote": "Número total de consultados", 

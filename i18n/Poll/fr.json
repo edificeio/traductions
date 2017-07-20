@@ -40,6 +40,8 @@
         "poll.save.info": "Sondage mis à jour", 
         "poll.select": "Choisissez un sondage à afficher", 
         "poll.share": "Partager", 
+        "poll.sniplet.desc": "Participer à un sondage", 
+        "poll.sniplet.title": "Sondage", 
         "poll.submitted": "Les sondages que j’ai lancés", 
         "poll.title": "Sondage", 
         "poll.total.vote": "Nombre total de votant(s)", 

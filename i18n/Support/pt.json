@@ -80,7 +80,7 @@
         "support.ticket.histo.add.bug.tracker.comment": "Um comentário foi adicionado ao pedido escalado", 
         "support.ticket.histo.bug.tracker.attachment": "<br>&nbsp;-&nbsp;Anexo", 
         "support.ticket.histo.bug.tracker.attr": "<br>&nbsp;-&nbsp;Alterar atributos", 
-        "support.ticket.histo.bug.tracker.notes": "<br>&nbsp;-&nbsp;\r\nAdicionar comentário", 
+        "support.ticket.histo.bug.tracker.notes": "<br>&nbsp;-&nbsp;\nAdicionar comentário", 
         "support.ticket.histo.bug.tracker.other": "<br>&nbsp;-&nbsp;Outra modificação", 
         "support.ticket.histo.bug.tracker.updated": "O pedido foi atualizado", 
         "support.ticket.histo.creation": "Criação do pedido", 

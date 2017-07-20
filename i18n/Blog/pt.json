@@ -84,9 +84,9 @@
         "share.groups": "Grupos", 
         "share.me": "Eu", 
         "share.more": "Ver mais", 
-        "share.search.placeholder": "Ex : Ana, Ribeiro, Professores da escola", 
+        "share.search.placeholder": "Ex : Ana, Ribeiro, Professores da escola...", 
         "share.search.title": "Buscar usuários e grupos", 
-        "share.title": "Compartilhar com", 
+        "share.title": "Compartilhar com...", 
         "share.users": "Usuários", 
         "share.varyingrights": "Atenção: ao modificar as regras de compartilhamento da pasta, todos os documentos e subpastas nessa pasta terão suas regras de compartilhamento alteradas.", 
         "sniplet.add.blog": "Adicionar blog", 

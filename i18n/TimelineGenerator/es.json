@@ -54,6 +54,8 @@
         "timelinegenerator.no.event.created.in.timeline": "Ningún evento creado en la barra cronológica", 
         "timelinegenerator.read": "Leer", 
         "timelinegenerator.select.media.type": "Seleccionar viñeta", 
+        "timelinegenerator.sniplet.desc": "", 
+        "timelinegenerator.sniplet.title": "", 
         "timelinegenerator.the.timeline": "La barra cronológica", 
         "timelinegenerator.timeline.headline": "Título", 
         "timelinegenerator.timeline.modification.saved": "Modificación de la línea de tiempo grabada", 

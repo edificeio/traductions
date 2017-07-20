@@ -40,6 +40,8 @@
         "poll.save.info": "Sondeo actualizado", 
         "poll.select": "Seleccionar sondeo para visualizar", 
         "poll.share": "Compartir", 
+        "poll.sniplet.desc": "", 
+        "poll.sniplet.title": "Sondeo", 
         "poll.submitted": "Sondeos que he iniciado", 
         "poll.title": "Sondeo", 
         "poll.total.vote": "Número total de votante(s)", 

@@ -60,7 +60,7 @@
         "import.file": "Importer", 
         "kilobyte": "KiloOctet(s)", 
         "loading": "Chargement", 
-        "max.file.size": 52428800, 
+        "max.file.size": "52428800", 
         "mb": "Mo", 
         "megabyte": "MegaOctet(s)", 
         "modified": "Date", 

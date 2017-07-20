@@ -60,7 +60,7 @@
         "import.file": "Importar", 
         "kilobyte": "KiloByte(s)", 
         "loading": "Carregando...", 
-        "max.file.size": 52428800, 
+        "max.file.size": "52428800", 
         "mb": "MB", 
         "megabyte": "MegaByte(s)", 
         "modified": "Data", 
@@ -78,9 +78,9 @@
         "share.groups": "Grupos", 
         "share.me": "Eu", 
         "share.more": "Ver mais", 
-        "share.search.placeholder": "Ex : Ana, Ribeiro, Professores da escola...", 
+        "share.search.placeholder": "Ex : Ana, Ribeiro, Professores da escola...", 
         "share.search.title": "Buscar usuários e grupos", 
-        "share.title": "Compartilhar com", 
+        "share.title": "Compartilhar com...", 
         "share.users": "Usuários", 
         "share.varyingrights": "Atenção: a modificação das regras de compartilhamento desta pasta afetará todos os documentos incluídos na pasta.", 
         "shared": "Documentos compartilhados comigo", 
