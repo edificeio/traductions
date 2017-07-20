@@ -54,6 +54,8 @@
         "timelinegenerator.no.event.created.in.timeline": "No events have been created on the timeline", 
         "timelinegenerator.read": "Read", 
         "timelinegenerator.select.media.type": "Select media type", 
+        "timelinegenerator.sniplet.desc": "Allow timelines on your page", 
+        "timelinegenerator.sniplet.title": "Timeline", 
         "timelinegenerator.the.timeline": "The timeline", 
         "timelinegenerator.timeline.headline": "Title", 
         "timelinegenerator.timeline.modification.saved": "Timeline modification saved", 
