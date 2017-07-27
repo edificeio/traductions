@@ -46,13 +46,13 @@
         "calendar.recurrence.apply": "Applica a tutte le ricorrenze", 
         "calendar.recurrence.day.of.month": "giorni del mese", 
         "calendar.recurrence.day.of.week": "giorni della settimana", 
-        "calendar.recurrence.daymap.fri": "", 
-        "calendar.recurrence.daymap.mon": "", 
-        "calendar.recurrence.daymap.sat": "", 
-        "calendar.recurrence.daymap.sun": "", 
-        "calendar.recurrence.daymap.thu": "", 
-        "calendar.recurrence.daymap.tue": "", 
-        "calendar.recurrence.daymap.wed": "", 
+        "calendar.recurrence.daymap.fri": "Ven", 
+        "calendar.recurrence.daymap.mon": "Lun", 
+        "calendar.recurrence.daymap.sat": "Sa", 
+        "calendar.recurrence.daymap.sun": "Do", 
+        "calendar.recurrence.daymap.thu": "Gio", 
+        "calendar.recurrence.daymap.tue": "Mar", 
+        "calendar.recurrence.daymap.wed": "Mer", 
         "calendar.recurrence.days": "giorni", 
         "calendar.recurrence.end": "Fine", 
         "calendar.recurrence.end.after": "Dopo", 
@@ -104,5 +104,5 @@
         "group.school.Relative": "Tutti i genitori della {0}.", 
         "group.school.Student": "Tutti gli studenti della {0}.", 
         "group.school.Teacher": "Tutti gli insegnanti della {0}.", 
-        "import.browse": ""
+        "import.browse": "Esplora"
 }
