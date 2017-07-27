@@ -1,6 +1,7 @@
 {
         "Class": "Turma", 
         "Guest": "Convidado", 
+        "Personnel": "Pessoal", 
         "Relative": "Pai/Mãe", 
         "Structure": "Estrutura", 
         "Student": "Aluno(a)", 
@@ -184,7 +185,6 @@
         "oops": "Ops!", 
         "options": "Opções", 
         "pages": "Páginas", 
-        "personnel": "Pessoal", 
         "plus": "Mais", 
         "poll": "Sondagem", 
         "poll.none": "Não há nenhuma sondagem disponível", 

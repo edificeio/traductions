@@ -1,6 +1,7 @@
 {
         "Class": "Classe", 
         "Guest": "Invité", 
+        "Personnel": "Personnel", 
         "Relative": "Parent", 
         "Structure": "Structure", 
         "Student": "Elève", 
@@ -184,7 +185,6 @@
         "oops": "Oups !", 
         "options": "Options", 
         "pages": "Pages", 
-        "personnel": "Personnel", 
         "plus": "Plus", 
         "poll": "Sondage", 
         "poll.none": "Il n'y a aucun sondage disponible", 

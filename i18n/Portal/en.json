@@ -1,6 +1,7 @@
 {
         "Class": "Class", 
         "Guest": "Guest", 
+        "Personnel": "Staff", 
         "Relative": "Parent", 
         "Structure": "School", 
         "Student": "Student", 
@@ -184,7 +185,6 @@
         "oops": "Oops!", 
         "options": "Options", 
         "pages": "Pages", 
-        "personnel": "Staff", 
         "plus": "More", 
         "poll": "Poll", 
         "poll.none": "There are no available polls.", 

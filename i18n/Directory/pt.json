@@ -231,7 +231,7 @@
         "directory.massmail.users.total": "total de contas", 
         "directory.maxQuota": "Cota máxima autorizada para esse perfil", 
         "directory.megabyte": "MegaByte(s)", 
-        "directory.metrics": "", 
+        "directory.metrics": "Métrica", 
         "directory.modify": "Modificar", 
         "directory.modifyDate": "Modificar data", 
         "directory.name": "Sobrenome:", 

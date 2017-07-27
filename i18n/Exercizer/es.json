@@ -94,7 +94,7 @@
         "exercizer.simple.submit": "", 
         "exercizer.simple.submit.from.library": "", 
         "exercizer.simple.update": "", 
-        "exercizer.simple.upload.choose": "", 
+        "exercizer.simple.upload.choose": "Examinar", 
         "exercizer.simple.upload.replace": "", 
         "exercizer.subject.duplicate.error": "Se ha producido un error al duplicar el tema que se iba a copiar.", 
         "exercizer.subject.move.error": "Se ha producido un error al mover los temas seleccionados.", 
