@@ -374,6 +374,7 @@
         "invalid.column": "Columna no válida", 
         "invalid.epj": "Usuario no válido", 
         "invalid.file": "El archivo no es válido", 
+        "invalid.file.extension": "", 
         "invalid.firstName": "El nombre no es válido en la línea", 
         "invalid.import.type": "Tipo de importación incompatible.", 
         "invalid.lastName": "El apellido no es válido en la línea", 

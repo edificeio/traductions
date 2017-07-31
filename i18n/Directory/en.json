@@ -374,6 +374,7 @@
         "invalid.column": "Invalid column", 
         "invalid.epj": "Invalid user", 
         "invalid.file": "The file is invalid.", 
+        "invalid.file.extension": "", 
         "invalid.firstName": "First name invalid at line", 
         "invalid.import.type": "Import type not supported.", 
         "invalid.lastName": "Last name invalid at line", 

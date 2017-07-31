@@ -55,6 +55,7 @@
         "timelinegenerator.read": "Lesen", 
         "timelinegenerator.select.media.type": "Miniaturbild auswählen", 
         "timelinegenerator.sniplet.desc": "", 
+        "timelinegenerator.sniplet.list.empty": "", 
         "timelinegenerator.sniplet.title": "", 
         "timelinegenerator.the.timeline": "Die Zeitleiste", 
         "timelinegenerator.timeline.headline": "Titel", 

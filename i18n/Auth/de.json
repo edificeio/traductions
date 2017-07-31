@@ -21,6 +21,8 @@
         "auth.forgot.text": "Liefern Sie einfach folgende Informationen und wir helfen Ihnen beim Zugang zu Ihrem Konto.", 
         "auth.forgot.title": "Benutzername oder Passwort vergessen", 
         "auth.header": "Login", 
+        "auth.info.firstName": "", 
+        "auth.info.structure": "", 
         "auth.login": "Login", 
         "auth.lost.id": "Haben Sie Ihren Benutzernamen verloren?", 
         "auth.lost.id.text": "Geben Sie Ihre E-Mail-Adresse ein, um Ihren Benutzernamen zu erhalten.", 

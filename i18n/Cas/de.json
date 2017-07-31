@@ -1,4 +1,6 @@
 {
+        "AcademicSuffixRegisteredService.description": "", 
+        "AcademicSuffixRegisteredService.name": "", 
         "DefaultRegisteredService.description": "Service CAS par défaut, renvoie l'intégralité des informations utilisateur au client CAS (exhaustif).", 
         "DefaultRegisteredService.name": "Predeterminado", 
         "EduMediaRegisteredService.description": "Service CAS spécifique <a href='https//www.edumedia-sciences.com/fr/' target='_blank'>EduMedia</a>, catalogue de ressources interactives.", 

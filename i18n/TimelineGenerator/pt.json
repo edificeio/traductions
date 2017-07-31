@@ -55,6 +55,7 @@
         "timelinegenerator.read": "Ler", 
         "timelinegenerator.select.media.type": "Selecionar tipo", 
         "timelinegenerator.sniplet.desc": "Permite incluir linhas do tempo na sua página", 
+        "timelinegenerator.sniplet.list.empty": "", 
         "timelinegenerator.sniplet.title": "Linha do tempo", 
         "timelinegenerator.the.timeline": "Linha do tempo", 
         "timelinegenerator.timeline.headline": "Título", 

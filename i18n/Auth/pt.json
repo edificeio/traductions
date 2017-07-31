@@ -21,6 +21,8 @@
         "auth.forgot.text": "Forneça apenas as informações seguintes para que possamos ajudá-lo a acessar a sua conta.", 
         "auth.forgot.title": "Esqueceu sua senha?", 
         "auth.header": "Conexão", 
+        "auth.info.firstName": "", 
+        "auth.info.structure": "", 
         "auth.login": "Conexão", 
         "auth.lost.id": "Esqueceu o login?", 
         "auth.lost.id.text": "Digite o seu e-mail para receber o seu login.", 

@@ -374,6 +374,7 @@
         "invalid.column": "Spalte ungültig", 
         "invalid.epj": "Benutzer ohne ID", 
         "invalid.file": "Die Datei ist ungültig.", 
+        "invalid.file.extension": "", 
         "invalid.firstName": "Der Vorname ist ungültig in Zeile", 
         "invalid.import.type": "Importtyp nicht unterstützt.", 
         "invalid.lastName": "Der Name ist ungültig in Zeile", 

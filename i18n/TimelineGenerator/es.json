@@ -55,6 +55,7 @@
         "timelinegenerator.read": "Leer", 
         "timelinegenerator.select.media.type": "Seleccionar viñeta", 
         "timelinegenerator.sniplet.desc": "Permite agregar barras cronológicas en su página", 
+        "timelinegenerator.sniplet.list.empty": "", 
         "timelinegenerator.sniplet.title": "Barra cronológica", 
         "timelinegenerator.the.timeline": "La barra cronológica", 
         "timelinegenerator.timeline.headline": "Título", 

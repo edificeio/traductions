@@ -374,6 +374,7 @@
         "invalid.column": "Colonne invalide", 
         "invalid.epj": "Utilisateur sans identifiant", 
         "invalid.file": "Le fichier est invalide.", 
+        "invalid.file.extension": "Le format du fichier n’est pas valide. Votre fichier doit être au format CSV (séparateur point virgule).", 
         "invalid.firstName": "Le prénom est invalide à la ligne", 
         "invalid.import.type": "Type d'import non supporté.", 
         "invalid.lastName": "Le nom est invalide à la ligne", 

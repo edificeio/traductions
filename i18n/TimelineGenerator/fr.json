@@ -55,6 +55,7 @@
         "timelinegenerator.read": "Lire", 
         "timelinegenerator.select.media.type": "Sélectionner une vignette", 
         "timelinegenerator.sniplet.desc": "Permet d'ajouter des frises chronologiques sur votre page", 
+        "timelinegenerator.sniplet.list.empty": "Vous n'avez pas encore créé de frise chronologique. Allez dans l'application <a href=\"/timelinegenerator\" target=\"_blank\">Frise chronologique</a> pour ajouter une frise.", 
         "timelinegenerator.sniplet.title": "Frise chronologique", 
         "timelinegenerator.the.timeline": "La frise chronologique", 
         "timelinegenerator.timeline.headline": "Titre", 

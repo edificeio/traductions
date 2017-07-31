@@ -55,6 +55,7 @@
         "timelinegenerator.read": "Read", 
         "timelinegenerator.select.media.type": "Select media type", 
         "timelinegenerator.sniplet.desc": "Allow timelines on your page", 
+        "timelinegenerator.sniplet.list.empty": "", 
         "timelinegenerator.sniplet.title": "Timeline", 
         "timelinegenerator.the.timeline": "The timeline", 
         "timelinegenerator.timeline.headline": "Title", 
