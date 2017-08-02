@@ -27,7 +27,7 @@
         "blog.search.description.none": "Billet intitulé : {0}.", 
         "blog.search.description.one": "Billet intitulé : {0}, dont un message répond à vos critères de recherche.", 
         "blog.search.description.several": "Billet intitulé : {0}, dont {1} messages répondent à vos critères de recherche.", 
-        "blog.search.internal": "Saisir votre recherche et appuyer sur entrée", 
+        "blog.search.internal": "Saisissez votre recherche et appuyez sur entrée", 
         "blog.search.internal.empty": "Aucun titre de blog ne correspond à votre recherche.", 
         "blog.sniplet.notfound": "Ce blog a été supprimé, ou vous n'avez pas les droits d'accès nécessaires.", 
         "blog.starthere": "Vous pouvez commencer à écrire en cliquant sur ce lien.", 
