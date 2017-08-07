@@ -143,7 +143,7 @@
         "appregistry.widget.unlocked": "Widget entsperren", 
         "appregistry.widget.workflow.linked": "Die Benutzer müssen für diese Anwendung auch zugriffsberechtigt sein, um das Widget sehen zu können.", 
         "appregistry.widgets": "Widgets", 
-        "appregistry.widgets.attribution.header": "Wählen Sie unten die Gruppen, deren die Benutzer das Widget auf der Startseite sehen können.", 
+        "appregistry.widgets.attribution.header": "Wählen Sie unten die Gruppen, deren Benutzer das Widget auf der Startseite sehen können.", 
         "archive.export": "Export: Export starten", 
         "archive.view": "Export: Anwendung aufrufen", 
         "blog.create": "Blog: Blogs erstellen", 

@@ -80,7 +80,7 @@
         "actualites.set.as.headline": "Publicar en primera página", 
         "actualites.thread.empty": "Ninguna noticia", 
         "actualites.thread.empty.info": "Este suministro de noticias no contiene ninguna noticia", 
-        "actualites.thread.thread.counter": "noticia(s) en el suministro de noticias", 
+        "actualites.thread.thread.counter": " noticia(s) en el suministro de noticias", 
         "actualites.threads.all": "Todos los suministros de noticias", 
         "actualites.threads.default.title": "Título del suministro de noticias", 
         "actualites.threads.latest": "Últimas noticias", 

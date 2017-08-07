@@ -22,7 +22,7 @@
         "auth.forgot.title": "Identifiant ou mot de passe oublié", 
         "auth.header": "Connexion", 
         "auth.info.firstName": "Veuillez entrer votre prénom :", 
-        "auth.info.structure": "Veuillez choisir votre etablisement :", 
+        "auth.info.structure": "Veuillez choisir votre établissement :", 
         "auth.login": "Connexion", 
         "auth.lost.id": "Vous avez perdu votre identifiant ?", 
         "auth.lost.id.text": "Entrez votre adresse courrielle pour recevoir votre identifiant.", 
