@@ -46,7 +46,7 @@
         "homeworks.notify.trashed": "Das Heft wurde in den Papierkorb verschoben", 
         "homeworks.placeholder.title": "Bitte geben Sie den Titel Ihres Hefts ein", 
         "homeworks.read": "Lesen", 
-        "homeworks.remove.confirm": "", 
+        "homeworks.remove.confirm": "Bestätigen Sie das Löschen dieser Aktivität?", 
         "homeworks.saturday": "Samstag", 
         "homeworks.shared": "Mit mir geteilte Hefte", 
         "homeworks.thursday": "Donnerstag", 
