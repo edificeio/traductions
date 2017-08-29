@@ -59,7 +59,7 @@
         "homeworks.trash": "Trash", 
         "homeworks.tuesday": "Tuesday", 
         "homeworks.wednesday": "Wednesday", 
-        "homeworks.weekTitle": "Week from [[getFormattedFirstOfWeek(pickedDayOfWeek)]] to [[getFormattedLastOfWeek(pickedDayOfWeek)]]", 
+        "homeworks.weekTitle": "Week from [[getFormattedFirstOfWeek(display.pickedDayOfWeek)]] to [[getFormattedLastOfWeek(display.pickedDayOfWeek)]]", 
         "import.file": "Import", 
         "loading": "Loading...", 
         "root": "Root", 

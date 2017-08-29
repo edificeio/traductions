@@ -59,7 +59,7 @@
         "homeworks.trash": "Corbeille", 
         "homeworks.tuesday": "Mardi", 
         "homeworks.wednesday": "Mercredi", 
-        "homeworks.weekTitle": "Semaine du [[getFormattedFirstOfWeek(pickedDayOfWeek)]] au [[getFormattedLastOfWeek(pickedDayOfWeek)]]", 
+        "homeworks.weekTitle": "Semaine du [[getFormattedFirstOfWeek(display.pickedDayOfWeek)]] au [[getFormattedLastOfWeek(display.pickedDayOfWeek)]]", 
         "import.file": "Importer", 
         "loading": "Chargement", 
         "root": "Racine", 
