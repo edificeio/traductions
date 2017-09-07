@@ -59,7 +59,7 @@
         "homeworks.trash": "Lixeira", 
         "homeworks.tuesday": "Terça", 
         "homeworks.wednesday": "Quarta", 
-        "homeworks.weekTitle": "Semana de [[getFormattedFirstOfWeek(pickedDayOfWeek)]] ao [[getFormattedLastOfWeek(pickedDayOfWeek)]]", 
+        "homeworks.weekTitle": "Semana de [[getFormattedFirstOfWeek(display.pickedDayOfWeek)]] ao [[getFormattedLastOfWeek(display.pickedDayOfWeek)]]", 
         "import.file": "Importar", 
         "loading": "Carregando", 
         "root": "Topo", 
