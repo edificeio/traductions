@@ -59,7 +59,7 @@
         "word.parameter.category.various": "Diversos", 
         "word.parameter.title": "Editar as configurações da mensagem", 
         "word.print.title": "Número de cupons a imprimir", 
-        "word.read": "Lido por", 
+        "word.read": "lido", 
         "word.recipient": "Destinatários", 
         "word.recipient.title": "Adicionar destinatários", 
         "word.remove.confirm": "Confirma supressão do post?", 
@@ -78,7 +78,6 @@
         "word.search.users": "Buscar usuário ou grupo", 
         "word.share": "Compartilhar", 
         "word.share.title": "Compartilhar com...", 
-        "word.students": "aluno(s)", 
         "word.title.placeholder": "Digite o título da mensagem", 
         "yes": "Sim"
 }

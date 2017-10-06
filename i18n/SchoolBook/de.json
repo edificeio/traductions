@@ -59,7 +59,7 @@
         "word.parameter.category.various": "Verschiedenes", 
         "word.parameter.title": "Parameter der Nachricht festlegen", 
         "word.print.title": "Anzahl zu druckender Exemplare:", 
-        "word.read": "Gelesen von", 
+        "word.read": "gelesen", 
         "word.recipient": "Empfänger", 
         "word.recipient.title": "Empfänger hinzufügen", 
         "word.remove.confirm": "Möchten Sie diesen Post wirklich löschen?", 
@@ -78,7 +78,6 @@
         "word.search.users": "Benutzer oder Gruppe suchen", 
         "word.share": "Teilen", 
         "word.share.title": "Teilen mit ...", 
-        "word.students": "Schüler", 
         "word.title.placeholder": "Geben Sie den Titel Ihrer Nachricht ein", 
         "yes": "Ja"
 }

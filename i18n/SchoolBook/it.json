@@ -59,7 +59,7 @@
         "word.parameter.category.various": "Altro", 
         "word.parameter.title": "Imposta i parametri del messaggio", 
         "word.print.title": "Numero di coupon da stampare:", 
-        "word.read": "Letto da", 
+        "word.read": "letto", 
         "word.recipient": "Destinatari", 
         "word.recipient.title": "Aggiungi destinatari", 
         "word.remove.confirm": "Vuoi davvero eliminare questo post?", 
@@ -78,7 +78,6 @@
         "word.search.users": "Trova un utente o un gruppo", 
         "word.share": "Condivisione", 
         "word.share.title": "Condividi con...", 
-        "word.students": "studente(i)", 
         "word.title.placeholder": "Inserisci il titolo del messaggio", 
         "yes": "Sì"
 }

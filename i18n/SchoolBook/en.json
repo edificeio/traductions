@@ -59,7 +59,7 @@
         "word.parameter.category.various": "Miscellaneous", 
         "word.parameter.title": "Change message settings", 
         "word.print.title": "Number of coupons to print:", 
-        "word.read": "Read by", 
+        "word.read": "read", 
         "word.recipient": "Recipients", 
         "word.recipient.title": "Add recipients", 
         "word.remove.confirm": "Are you sure you want to delete this post?", 
@@ -78,7 +78,6 @@
         "word.search.users": "Find a user or group", 
         "word.share": "Share", 
         "word.share.title": "Share with...", 
-        "word.students": "student(s)", 
         "word.title.placeholder": "Type the title of your message", 
         "yes": "Yes"
 }

@@ -59,7 +59,7 @@
         "word.parameter.category.various": "Divers", 
         "word.parameter.title": "Définir les paramètres du mot", 
         "word.print.title": "Nombre de coupons à imprimer :", 
-        "word.read": "Lu par", 
+        "word.read": "lus", 
         "word.recipient": "Destinataires", 
         "word.recipient.title": "Ajouter des destinataires", 
         "word.remove.confirm": "Voulez-vous vraiment supprimer ce billet ?", 
@@ -78,7 +78,6 @@
         "word.search.users": "Rechercher un utilisateur ou un groupe", 
         "word.share": "Partage", 
         "word.share.title": "Partager avec ...", 
-        "word.students": "élève(s)", 
         "word.title.placeholder": "Entrez le titre de votre mot", 
         "yes": "Oui"
 }
