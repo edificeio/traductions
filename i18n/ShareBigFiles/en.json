@@ -46,7 +46,7 @@
         "sharebigfiles.label.consult": "Consult", 
         "sharebigfiles.label.edit": "Edit", 
         "sharebigfiles.onStorage": "$", 
-        "sharebigfiles.sizeLeft": "Time remaining:", 
+        "sharebigfiles.sizeLeft": "Time remaining: ", 
         "sharebigfiles.time": "times", 
         "sharebigfiles.title": "Big file sharing tool", 
         "sharebigfiles.tooltip.download": "Download", 

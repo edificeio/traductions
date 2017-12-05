@@ -46,7 +46,7 @@
         "sharebigfiles.label.consult": "Consultar", 
         "sharebigfiles.label.edit": "Editar", 
         "sharebigfiles.onStorage": "$", 
-        "sharebigfiles.sizeLeft": "Faltam:", 
+        "sharebigfiles.sizeLeft": "Faltam: ", 
         "sharebigfiles.time": "vezes", 
         "sharebigfiles.title": "Envio de Arquivos Pesados", 
         "sharebigfiles.tooltip.download": "Download", 
