@@ -8,6 +8,7 @@
         "exercizer.back.library": "Return to library", 
         "exercizer.back.subject": "Return to my subjects", 
         "exercizer.cancel": "Cancel", 
+        "exercizer.check.corrected": "", 
         "exercizer.check.title": "Please add a title.", 
         "exercizer.choose": "What type of subject would you like to create?", 
         "exercizer.choose.interactive": "An interactive subject lets you make a test by writing questions that will be corrected automatically.", 

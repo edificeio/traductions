@@ -89,6 +89,7 @@
         "moderate": "Moderada", 
         "need.help": "¿Necesita ayuda?", 
         "notify.saved": "Cambios guardados", 
+        "panda": "", 
         "password.errors": "Seleccione un mínimo obligatorio de 8 caracteres, letras y cifras.", 
         "password.identical": "Las contraseñas deben ser idénticas", 
         "password.recommandations": "Se recomienda combinar cifras, letras, mayúsculas, minúsculas y caracteres especiales.", 
@@ -102,6 +103,9 @@
         "reset.error": "Error al restablecer la contraseña.", 
         "show.password": "Mostrar contraseña", 
         "strong": "Segura", 
+        "theme-open-ent": "", 
+        "themes.title": "", 
+        "validate": "", 
         "wayf.select.profile": "Seleccione su perfil:", 
         "wayf.title": "¡Bienvenido a su EAV!", 
         "weak": "Débil"

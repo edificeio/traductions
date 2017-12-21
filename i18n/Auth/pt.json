@@ -89,6 +89,7 @@
         "moderate": "Moderada", 
         "need.help": "Precisa de ajuda?", 
         "notify.saved": "Salvar modificações", 
+        "panda": "", 
         "password.errors": "Escolha no mínimo 8 caracteres. Letras e números são obrigatórios", 
         "password.identical": "As senhas devem ser idênticas.", 
         "password.recommandations": "É recomendável combinar números, letras, maiúsculas, minúsculas, e caractéres especiais", 
@@ -102,6 +103,9 @@
         "reset.error": "Erro durante a reinicialização da senha.", 
         "show.password": "Mostrar senha", 
         "strong": "Forte", 
+        "theme-open-ent": "", 
+        "themes.title": "", 
+        "validate": "", 
         "wayf.select.profile": "Selecione seu perfil:", 
         "wayf.title": "Bem-vindo ao AVA!", 
         "weak": "Fraca"

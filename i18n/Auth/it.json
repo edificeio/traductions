@@ -89,6 +89,7 @@
         "moderate": "Media", 
         "need.help": "Serve aiuto?", 
         "notify.saved": "Modifiche salvate", 
+        "panda": "", 
         "password.errors": "La password deve essere composta da almeno 8 caratteri  e deve necessariamente contenere lettere e numeri.", 
         "password.identical": "Le due password devono essere identiche.", 
         "password.recommandations": "Si consiglia di alternare numeri, lettere maiuscole, minuscole e caratteri speciali.", 
@@ -102,6 +103,9 @@
         "reset.error": "Errore durante la reimpostazione della password.", 
         "show.password": "Mostra password", 
         "strong": "Sicura", 
+        "theme-open-ent": "", 
+        "themes.title": "", 
+        "validate": "", 
         "wayf.select.profile": "Seleziona profilo:", 
         "wayf.title": "Benvenuto nel tuo VLE!", 
         "weak": "Debole"

@@ -8,6 +8,7 @@
         "exercizer.back.library": "Zurück zur Bibliothek", 
         "exercizer.back.subject": "Zurück zu meinen Themen", 
         "exercizer.cancel": "Abbrechen", 
+        "exercizer.check.corrected": "", 
         "exercizer.check.title": "Bitte Titel eingeben.", 
         "exercizer.choose": "Welche Art von Thema möchten Sie erstellen?", 
         "exercizer.choose.interactive": "Ein interaktives Thema ermöglicht es Ihnen, eine Leistungsermittlung auf der Grundlage von Fragen durchzuführen, die automatisch korrigiert werden.", 

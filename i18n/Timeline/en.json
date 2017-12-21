@@ -218,6 +218,7 @@
         "panel.themes": "My themes", 
         "panel.title": "Customization", 
         "panel.user.history": "My history", 
+        "panel.user.pickTheme": "", 
         "panel.widgets": "My widgets", 
         "plus": "More", 
         "poll": "Poll", 

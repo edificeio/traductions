@@ -89,6 +89,7 @@
         "moderate": "Moderate", 
         "need.help": "Need help?", 
         "notify.saved": "Modifications saved", 
+        "panda": "", 
         "password.errors": "Choose a minimum of 8 characters, using both letters and numbers.", 
         "password.identical": "The passwords must be the same", 
         "password.recommandations": " We recommend that you use a mix of numbers, upper and lower-case letters and special characters.", 
@@ -102,6 +103,9 @@
         "reset.error": "Error while resetting password.", 
         "show.password": "Show password", 
         "strong": "Strong", 
+        "theme-open-ent": "", 
+        "themes.title": "", 
+        "validate": "", 
         "wayf.select.profile": "Select your profile:", 
         "wayf.title": "Welcome to your VLE!", 
         "weak": "Weak"

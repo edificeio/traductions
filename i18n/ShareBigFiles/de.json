@@ -46,7 +46,7 @@
         "sharebigfiles.label.consult": "Anschauen", 
         "sharebigfiles.label.edit": "Bearbeiten", 
         "sharebigfiles.onStorage": "$", 
-        "sharebigfiles.sizeLeft": "Es verbleiben: ", 
+        "sharebigfiles.sizeLeft": "Es verbleiben:", 
         "sharebigfiles.time": "mal", 
         "sharebigfiles.title": "Filesharing-Tool", 
         "sharebigfiles.tooltip.download": "Herunterladen", 

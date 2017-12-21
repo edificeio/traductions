@@ -8,6 +8,7 @@
         "exercizer.back.library": "Torna alla libreria", 
         "exercizer.back.subject": "Torna a miei soggetti", 
         "exercizer.cancel": "Annulla", 
+        "exercizer.check.corrected": "", 
         "exercizer.check.title": "Si prega di inserire un titolo.", 
         "exercizer.choose": "Che tipo di soggetto vuoi creare?", 
         "exercizer.choose.interactive": "Un soggetto interattivo consente di formulare una valutazione sulla base di un questionario che verrà corretto automaticamente.", 

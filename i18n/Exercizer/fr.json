@@ -8,6 +8,7 @@
         "exercizer.back.library": "Retour à la bibliothèque", 
         "exercizer.back.subject": "Retour à mes sujets", 
         "exercizer.cancel": "Annuler", 
+        "exercizer.check.corrected": "Votre copie est en cours de correction ou déjà corrigée par l'enseignant.", 
         "exercizer.check.title": "Veuillez renseigner un titre.", 
         "exercizer.choose": "Quel type de sujet voulez-vous créer ?", 
         "exercizer.choose.interactive": "Un sujet interactif vous permet de construire une évaluation en créant des questions qui seront corrigées automatiquement.", 

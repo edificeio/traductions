@@ -89,6 +89,7 @@
         "moderate": "Mittel", 
         "need.help": "Benötigen Sie Hilfe?", 
         "notify.saved": "Änderungen gespeichert", 
+        "panda": "", 
         "password.errors": "Es müssen mindestens 8 Zeichen enthalten sein, darunter Buchstaben und Zahlen.", 
         "password.identical": "Die Passwörter müssen identisch sein", 
         "password.recommandations": " Es wird empfohlen, Zahlen, Buchstaben, Groß- und Kleinbuchstaben sowie Sonderzeichen zu mischen.", 
@@ -102,6 +103,9 @@
         "reset.error": "Fehler beim Zurücksetzen des Passworts.", 
         "show.password": "Passwort anzeigen", 
         "strong": "Hoch", 
+        "theme-open-ent": "", 
+        "themes.title": "", 
+        "validate": "", 
         "wayf.select.profile": "Wählen sie Ihr Profil aus:", 
         "wayf.title": "Willkommen in Ihrer ENT!", 
         "weak": "Gering"
