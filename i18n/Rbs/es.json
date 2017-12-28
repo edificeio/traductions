@@ -115,6 +115,7 @@
         "rbs.booking.headers.resource": "Recurso", 
         "rbs.booking.headers.start_date": "Fecha de inicio", 
         "rbs.booking.headers.status": "Estado", 
+        "rbs.booking.invalid.datetimes.equals": "", 
         "rbs.booking.invalid.datetimes.past": "Horario no válido: seleccione un horario superior a la fecha y hora actuales.", 
         "rbs.booking.missing.days": "Seleccione como mínimo un día de la semana para repetir la reserva.", 
         "rbs.booking.new": "Nueva reserva", 

@@ -27,6 +27,7 @@
         "invalid.array.type": "Das Attribut {0} müsste eine Tabelle sein, ist aber vom Typ {1}.", 
         "invalid.attribute": "Das Attribut {0} ist ungültig.", 
         "invalid.bounce.email": "Das Attribut {0} enthält die E-Mail-Adresse {1}, die nicht zu verwenden ist.", 
+        "invalid.child.mapping": "", 
         "invalid.class.line": "Die Klasse {1} in Zeile {0} ist ungültig.", 
         "invalid.column": "Spalte {0} ungültig.", 
         "invalid.edt.key": "Der EDT-Verschlüsselungscode ist ungültig", 
@@ -66,5 +67,6 @@
         "unknown.profile": "Profil nicht erkannt.", 
         "unknown.student.line": "Zeile {0}: Elternteil ohne erkannten Schüler.", 
         "validate.error": "Fehler bei der Bestätigung.", 
-        "validation.error": "Fehler bei der Freigabe der Dateien."
+        "validation.error": "Fehler bei der Freigabe der Dateien.", 
+        "validator.errorWithLine": ""
 }

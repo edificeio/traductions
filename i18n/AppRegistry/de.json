@@ -68,6 +68,7 @@
         "appregistry.external.apps": "Connectors & Links", 
         "appregistry.external.apps.list.header": "Liste der für die Struktur verfügbaren Connectors und Links.", 
         "appregistry.failed.app": "Fehler beim Erstellen oder bei der Änderung der Anwendung.<br><small>Möglicherweise hat eine andere Anwendung diesen Namen.</small>", 
+        "appregistry.failed.app.url": "", 
         "appregistry.groups.attribution": "Zugriffsrechte", 
         "appregistry.groups.attribution.header": "Wählen Sie unten die Benutzergruppen, die auf die Anwendung zugreifen und sie in der Ansicht 'Meine Anwendungen' anzeigen lassen können.", 
         "appregistry.groups.massAttribution": "Massenzuweisung", 

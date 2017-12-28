@@ -68,6 +68,7 @@
         "appregistry.external.apps": "Collegamenti e link", 
         "appregistry.external.apps.list.header": "Elenco dei collegamenti e dei link disponibili per la struttura.", 
         "appregistry.failed.app": "Errore durante la creazione o modifica dell'applicazione.<br><small>Il nome potrebbe essere già in uso per un'altra applicazione.</small>", 
+        "appregistry.failed.app.url": "", 
         "appregistry.groups.attribution": "Diritti di accesso", 
         "appregistry.groups.attribution.header": "Scegli qui sotto i gruppi di utenti che possono accedere all'applicazione ed aggiungerla alla schermata 'le mie applicazioni'.", 
         "appregistry.groups.massAttribution": "Assegnazione in blocco", 

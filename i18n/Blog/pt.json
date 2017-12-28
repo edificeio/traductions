@@ -40,7 +40,6 @@
         "comment.placeholder": "Escreva o seu comentário", 
         "comments.hide": "Ocultar os comentários ([[nbComments(post)]])", 
         "comments.show": "Mostrar os comentários ([[nbComments(post)]])", 
-        "confirm": "Confirma supressão?", 
         "confirm.remove.blog": "Confirma a supressão do blog?", 
         "confirm.remove.post": "Confirma a supressão do post?", 
         "draft": "(Rascunho)", 

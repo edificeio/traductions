@@ -27,6 +27,7 @@
         "invalid.array.type": "O atributo {0} deveria ser uma tabela. Mas ele é de tipo {1}.", 
         "invalid.attribute": "O atributo {0} é inválido.", 
         "invalid.bounce.email": "O atributo {0} contém o e-mail {1} que não é mais utilizável.", 
+        "invalid.child.mapping": "", 
         "invalid.class.line": "A turma {1} na linha {0} é inválida.", 
         "invalid.column": "Coluna {0} inválida.", 
         "invalid.edt.key": "Chave de criptografia EDT inválida", 
@@ -66,5 +67,6 @@
         "unknown.profile": "Perfil desconhecido", 
         "unknown.student.line": "Linha {0}: pai/mãe sem aluno reconhecido.", 
         "validate.error": "Um erro ocorreu durante a confirmação.", 
-        "validation.error": "Erro durante a validação dos arquivos."
+        "validation.error": "Erro durante a validação dos arquivos.", 
+        "validator.errorWithLine": ""
 }

@@ -22,6 +22,7 @@
         "community.mine": "Mes communautés", 
         "community.name.label": "Titre", 
         "community.name.placeholder": "Entrez un nom pour la communauté", 
+        "community.name.unique.error": "Le nom d'une communauté au sein de l'établissement doit être renseigné et unique", 
         "community.norights": "Vous n'avez pas de droits suffisants pour éditer cette communauté", 
         "community.notfound": "La communauté a été supprimée ou n'est pas accessible", 
         "community.properties.directions": "", 
@@ -90,6 +91,7 @@
         "group.school.Teacher": "Tous les enseignants de l'{0}", 
         "home": "Accueil", 
         "open": "Ouvrir", 
+        "selection.suppression": "La séléction a été supprimée", 
         "show.more": "Afficher plus de résultats", 
         "wiki": "Wiki", 
         "wizard.finish": "Créer"

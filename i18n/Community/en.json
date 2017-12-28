@@ -22,6 +22,7 @@
         "community.mine": "My communities", 
         "community.name.label": "Title:", 
         "community.name.placeholder": "Enter a name for the community", 
+        "community.name.unique.error": "", 
         "community.norights": "You do not have permission to edit this community", 
         "community.notfound": "The community has been deleted or is no longer accessible", 
         "community.properties.directions": "", 
@@ -90,6 +91,7 @@
         "group.school.Teacher": "All teachers in the {0}", 
         "home": "Homepage", 
         "open": "Open", 
+        "selection.suppression": "", 
         "show.more": "Show more results", 
         "wiki": "Wiki", 
         "wizard.finish": "Create"

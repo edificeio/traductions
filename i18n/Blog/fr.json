@@ -40,7 +40,6 @@
         "comment.placeholder": "Entrez votre commentaire", 
         "comments.hide": "Masquer les commentaires ([[post.comments.length()]])", 
         "comments.show": "Afficher les commentaires ([[post.comments.length()]])", 
-        "confirm": "Do you really want to delete this?", 
         "confirm.remove.blog": "Voulez-vous vraiment supprimer ce blog?", 
         "confirm.remove.post": "Voulez-vous vraiment supprimer ce billet?", 
         "draft": "(Brouillon)", 

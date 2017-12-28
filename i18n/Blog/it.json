@@ -40,7 +40,6 @@
         "comment.placeholder": "Lascia un commento", 
         "comments.hide": "Nascondi i commenti ([[post.comments.length()]])", 
         "comments.show": "Mostra i commenti ([[post.comments.length()]])", 
-        "confirm": "Sei sicuro di voler eliminare questo elemento?", 
         "confirm.remove.blog": "Vuoi davvero eliminare questo blog?", 
         "confirm.remove.post": "Vuoi davvero eliminare questo post?", 
         "draft": "(Bozza)", 

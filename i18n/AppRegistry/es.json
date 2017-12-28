@@ -68,6 +68,7 @@
         "appregistry.external.apps": "Conectores y vínculos", 
         "appregistry.external.apps.list.header": "Lista de los conectores y vínculos disponibles para la estructura.", 
         "appregistry.failed.app": "Error de creación o modificación de la aplicación.<br><small>Es posible que otra aplicación ya tenga este nombre.</small>", 
+        "appregistry.failed.app.url": "", 
         "appregistry.groups.attribution": "Derechos de acceso", 
         "appregistry.groups.attribution.header": "Seleccione aquí abajo los grupos de usuarios que podrán acceder a la aplicación y visualizarla en la vista \"Mis aplicaciones\".", 
         "appregistry.groups.massAttribution": "Asignación en masa", 

@@ -40,7 +40,6 @@
         "comment.placeholder": "Introduzca su comentario", 
         "comments.hide": "Ocultar los comentarios ([[post.comments.length()]])", 
         "comments.show": "Mostrar los comentarios ([[post.comments.length()]])", 
-        "confirm": "¿Está seguro de que desea eliminar esto?", 
         "confirm.remove.blog": "¿Está seguro de que desea eliminar esto?", 
         "confirm.remove.post": "¿Está seguro de que desea eliminar esta entrada?", 
         "draft": "(Borrador)", 

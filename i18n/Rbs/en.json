@@ -115,6 +115,7 @@
         "rbs.booking.headers.resource": "Resource", 
         "rbs.booking.headers.start_date": "Start date", 
         "rbs.booking.headers.status": "Status", 
+        "rbs.booking.invalid.datetimes.equals": "", 
         "rbs.booking.invalid.datetimes.past": "Invalid time slot: Select a slot after the current date and time", 
         "rbs.booking.missing.days": "Select at least one day a week to repeat the reservation", 
         "rbs.booking.new": "New reservation", 

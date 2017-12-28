@@ -68,6 +68,7 @@
         "appregistry.external.apps": "Connectors and links", 
         "appregistry.external.apps.list.header": "List of connectors and links available for this structure.", 
         "appregistry.failed.app": "Error during the creation or modification of the application.<br><small>Another application may have the same name.</small>", 
+        "appregistry.failed.app.url": "", 
         "appregistry.groups.attribution": "Permissions", 
         "appregistry.groups.attribution.header": "Below please choose the user groups that will be able to access the application and see it appear in \"my applications.\"", 
         "appregistry.groups.massAttribution": "Mass attribution", 

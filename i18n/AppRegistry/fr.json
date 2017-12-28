@@ -68,6 +68,7 @@
         "appregistry.external.apps": "Connecteurs & liens", 
         "appregistry.external.apps.list.header": "Liste des connecteurs et liens disponibles pour la structure.", 
         "appregistry.failed.app": "Erreur lors de la création ou modification de l'application.<br><small>Une autre application porte peut être ce nom.</small>", 
+        "appregistry.failed.app.url": "Erreur lors de la création ou modification de l'application.<br><small>L'URL saisie est invalide.</small>", 
         "appregistry.groups.attribution": "Droits d'accès", 
         "appregistry.groups.attribution.header": "Choisissez ci-dessous les groupes d'utilisateurs qui pourront accéder à l'application et la voir apparaître dans la vue 'mes applications'.", 
         "appregistry.groups.massAttribution": "Attribution en masse", 

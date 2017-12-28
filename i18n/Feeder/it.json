@@ -27,6 +27,7 @@
         "invalid.array.type": "L'attributo {0} deve essere una tabella. Ma è di tipo {1}.", 
         "invalid.attribute": "L'attributo {0} non è valido.", 
         "invalid.bounce.email": "L' attributo {0} contiene un indirizzo email {1} ​​non utilizzabile.", 
+        "invalid.child.mapping": "", 
         "invalid.class.line": "La classe {1} alla riga {0} non è valida.", 
         "invalid.column": "Colonna {0} non valida.", 
         "invalid.edt.key": "La chiave di crittografia EDT non è valida", 
@@ -66,5 +67,6 @@
         "unknown.profile": "Profilo sconosciuto.", 
         "unknown.student.line": "Riga {0} Genitore associato a studente sconosciuto.", 
         "validate.error": "Errore di convalida.", 
-        "validation.error": "Errore di lettura dei file."
+        "validation.error": "Errore di lettura dei file.", 
+        "validator.errorWithLine": ""
 }

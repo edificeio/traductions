@@ -27,6 +27,7 @@
         "invalid.array.type": "L'attribut {0} devrait être un tableau. Mais, il est de type {1}.", 
         "invalid.attribute": "L'attribut {0} est invalide.", 
         "invalid.bounce.email": "L'attribut {0} contient l'adresse email {1} qui n'est pas utilisable.", 
+        "invalid.child.mapping": "Ligne {0} : valeur(s) invalide(s) associée(s) au(x) champs {1} ", 
         "invalid.class.line": "La classe {1} à la ligne {0} est invalide.", 
         "invalid.column": "Colonne {0} invalide.", 
         "invalid.edt.key": "La clé de cryptage EDT est invalide", 
@@ -66,5 +67,6 @@
         "unknown.profile": "Profil non reconnu.", 
         "unknown.student.line": "Ligne {0} : Parent sans élève reconnu.", 
         "validate.error": "Erreur lors de la validation.", 
-        "validation.error": "Erreur lors de la validation des fichiers."
+        "validation.error": "Erreur lors de la validation des fichiers.", 
+        "validator.errorWithLine": "Ligne {0} : {1}"
 }

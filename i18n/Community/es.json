@@ -22,6 +22,7 @@
         "community.mine": "Mis comunidades", 
         "community.name.label": "Título:", 
         "community.name.placeholder": "Introduzca un nombre para la comunidad", 
+        "community.name.unique.error": "", 
         "community.norights": "No tiene suficientes derechos para editar esta comunidad", 
         "community.notfound": "La comunidad se ha eliminado o no es accesible", 
         "community.properties.directions": "", 
@@ -90,6 +91,7 @@
         "group.school.Teacher": "Todos los profesores de {0}.", 
         "home": "Página de inicio", 
         "open": "Abrir", 
+        "selection.suppression": "", 
         "show.more": "Mostrar más resultados", 
         "wiki": "Wiki", 
         "wizard.finish": "Crear"

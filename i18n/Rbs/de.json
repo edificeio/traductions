@@ -115,6 +115,7 @@
         "rbs.booking.headers.resource": "Ressource", 
         "rbs.booking.headers.start_date": "Anfangsdatum", 
         "rbs.booking.headers.status": "Status", 
+        "rbs.booking.invalid.datetimes.equals": "", 
         "rbs.booking.invalid.datetimes.past": "Ungültiges Zeitfenster: Wählen Sie ein Zeitfenster nach dem aktuellen Datum und der aktuellen Uhrzeit", 
         "rbs.booking.missing.days": "Wählen Sie mindestens einen Wochentag, um die Reservierung zu wiederholen", 
         "rbs.booking.new": "Neue Reservierung", 

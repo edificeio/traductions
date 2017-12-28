@@ -40,7 +40,6 @@
         "comment.placeholder": "Enter your comment", 
         "comments.hide": "Hide comments ([[post.comments.length()]])", 
         "comments.show": "Show comments ([[post.comments.length()]])", 
-        "confirm": "Do you really want to delete this?", 
         "confirm.remove.blog": "Are you sure you want to delete this blog?", 
         "confirm.remove.post": "Are you sure you want to delete this post?", 
         "draft": "(Draft)", 
