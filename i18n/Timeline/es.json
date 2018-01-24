@@ -231,7 +231,7 @@
         "pronote.access.error": "Problema de conexión con el servidor Pronote", 
         "pronote.connection.error": "Problema de conexión con el servidor Pronote", 
         "pronote.unregistered.error": "No tiene acceso a la aplicación Pronote.", 
-        "pronote.uri.error": "La dirección del servidor Pronote no se ha introducido correctamente en la consola de administración de NEO.", 
+        "pronote.uri.error": "La dirección del servidor Pronote no se ha introducido correctamente en la consola de administración.", 
         "rack": "Casilla", 
         "rack.rack-post": "Documento depositado en una casilla", 
         "rack.storage": "Espacio de almacenamiento casi lleno", 
