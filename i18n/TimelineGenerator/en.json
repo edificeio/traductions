@@ -55,7 +55,7 @@
         "timelinegenerator.read": "Read", 
         "timelinegenerator.select.media.type": "Select media type", 
         "timelinegenerator.sniplet.desc": "Allows to add timelines to your page", 
-        "timelinegenerator.sniplet.list.empty": "", 
+        "timelinegenerator.sniplet.list.empty": "You have not yet created a timeline. Go to the application <a href=\"/timelinegenerator\" target=\"_blank\">Timeline</a> to create one.", 
         "timelinegenerator.sniplet.title": "Timeline", 
         "timelinegenerator.the.timeline": "The timeline", 
         "timelinegenerator.timeline.headline": "Title", 

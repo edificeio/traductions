@@ -55,7 +55,7 @@
         "timelinegenerator.read": "Leggi", 
         "timelinegenerator.select.media.type": "Seleziona un'anteprima", 
         "timelinegenerator.sniplet.desc": "Consente di aggiungere delle sequenze temporali sulla tua pagina", 
-        "timelinegenerator.sniplet.list.empty": "", 
+        "timelinegenerator.sniplet.list.empty": "Non hai ancora creato una sequenza temporale. Val all'applicazione <a href=\"/timelinegenerator\" target=\"_blank\">Sequenza temporale</a> per aggiungere una sequenza.", 
         "timelinegenerator.sniplet.title": "Sequenza temporale", 
         "timelinegenerator.the.timeline": "La sequenza temporale", 
         "timelinegenerator.timeline.headline": "Titolo", 

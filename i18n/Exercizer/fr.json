@@ -1,4 +1,5 @@
 {
+        "Grade": "6ème", 
         "exercizer.add.file": "Ajouter un fichier", 
         "exercizer.add.grain": "Ajouter un élément", 
         "exercizer.all.corrected": "Corrigés", 
@@ -353,7 +354,6 @@
         "exercizer.subject.desc": "Description", 
         "exercizer.subject.duplicate.error": "Une erreur est survenue lors de la duplication du sujet à copier.", 
         "exercizer.subject.empty": "La copie ne contient pas d'éléments.", 
-        "exercizer.subject.lesson.level1": "6ème", 
         "exercizer.subject.lesson.level10": "BTS 1ère année", 
         "exercizer.subject.lesson.level11": "BTS 2nde année", 
         "exercizer.subject.lesson.level12": "CPGE 1ère année", 
@@ -374,7 +374,7 @@
         "exercizer.subject.lesson.level8": "1ère", 
         "exercizer.subject.lesson.level9": "Terminale", 
         "exercizer.subject.lesson.type1": "Arts appliqués", 
-        "exercizer.subject.lesson.type10": "Lettres et Langues et Culture de l''Antiquité", 
+        "exercizer.subject.lesson.type10": "Lettres et Langues et Culture de l'Antiquité", 
         "exercizer.subject.lesson.type11": "Mathématiques", 
         "exercizer.subject.lesson.type12": "Physique chimie", 
         "exercizer.subject.lesson.type13": "Sciences Économiques et Sociales", 

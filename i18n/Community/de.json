@@ -22,7 +22,7 @@
         "community.mine": "Meine Communities", 
         "community.name.label": "Titel", 
         "community.name.placeholder": "Geben Sie einen Namen für die Community ein", 
-        "community.name.unique.error": "", 
+        "community.name.unique.error": "Der Name einer Community in der Einrichtung muss ausgefüllt werden und einmalig sein", 
         "community.norights": "Sie haben keine ausreichenden Rechte, um diese Community zu bearbeiten", 
         "community.notfound": "Die Community wurde gelöscht oder ist nicht zugänglich.", 
         "community.properties.directions": "", 
@@ -91,7 +91,7 @@
         "group.school.Teacher": "Alle Lehrpersonen der {0}", 
         "home": "Startseite", 
         "open": "Öffnen", 
-        "selection.suppression": "", 
+        "selection.suppression": "Die Auswahl wurde gelöscht", 
         "show.more": "Mehr Ergebnisse anzeigen", 
         "wiki": "Wiki", 
         "wizard.finish": "Erstellen"

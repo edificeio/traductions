@@ -68,7 +68,7 @@
         "appregistry.external.apps": "Conectores e links", 
         "appregistry.external.apps.list.header": "Lista de conectores e links disponíveis para a estrutura", 
         "appregistry.failed.app": "Erro durante a criação ou modificação do aplicativo.<br><small>Um outro aplicativo talvez já possua esse mesmo nome.</small>", 
-        "appregistry.failed.app.url": "", 
+        "appregistry.failed.app.url": "Erro durante a criação ou modificação do aplicativo.<br><small>URL inválido.</small>", 
         "appregistry.groups.attribution": "Direito de acesso", 
         "appregistry.groups.attribution.header": "Escolha abaixo os grupos de usuários que poderão acessar o aplicativo e visualizá-lo em \"Meus aplicativos\"", 
         "appregistry.groups.massAttribution": "Atribuição em massa", 

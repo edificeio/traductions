@@ -22,7 +22,7 @@
         "community.mine": "Minhas comunidades", 
         "community.name.label": "Título:", 
         "community.name.placeholder": "Escolha o nome da comunidade:", 
-        "community.name.unique.error": "", 
+        "community.name.unique.error": "O nome de uma comunidade dentro de um estabelecimento deve ser informado, e ele deve único", 
         "community.norights": "Você não possui permissão para editar essa comunidade", 
         "community.notfound": "A comunidade foi suprimida e não pode ser acessada", 
         "community.properties.directions": "", 
@@ -91,7 +91,7 @@
         "group.school.Teacher": "Todos os professores de {0}", 
         "home": "Página de entrada", 
         "open": "Abrir", 
-        "selection.suppression": "", 
+        "selection.suppression": "A seleção foi apagada", 
         "show.more": "Mostrar mais resultados", 
         "wiki": "Wiki", 
         "wizard.finish": "Criar"
