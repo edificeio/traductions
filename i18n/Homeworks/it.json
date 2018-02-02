@@ -25,7 +25,7 @@
         "homeworks.copy": "Copia nei miei diari", 
         "homeworks.edit.properties": "Modifica le proprietà", 
         "homeworks.friday": "Venerdì", 
-        "homeworks.infos": "Diario di <a ng-href=\"/directory/annuaire#/user-view/[[$root.notebook.owner.userId]]\">[[$root.notebook.owner.displayName]]</a>. Ultima modifica il [[formatInfos($root.notebook.modified)]].", 
+        "homeworks.infos": "Diario di <a ng-href=\"/directory/annuaire#/user-view/[[notebook.current.owner.userId]]\">[[notebook.current.owner.displayName]]</a>. Ultima modifica il [[formatInfos($root.notebook.modified)]].", 
         "homeworks.manager": "Gestisci", 
         "homeworks.mine": "I miei diari scolastici", 
         "homeworks.monday": "Lunedì", 

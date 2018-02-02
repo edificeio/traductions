@@ -25,7 +25,7 @@
         "homeworks.copy": "Copiar em meus cadernos", 
         "homeworks.edit.properties": "Modificar as propriedades", 
         "homeworks.friday": "Sexta", 
-        "homeworks.infos": "Caderno de <a ng-href=/directory/annuaire#/user-view/[[$root.notebook.owner.userId]]>[[$root.notebook.owner.displayName]]</a>. Última actualização o [[formatInfos($root.notebook.modified)]].", 
+        "homeworks.infos": "Caderno de <a ng-href=\"/directory/annuaire#/user-view/[[notebook.current.owner.userId]]>[[notebook.current.owner.displayName]]</a>. Última actualização o [[formatInfos($root.notebook.modified)]].", 
         "homeworks.manager": "Administrar", 
         "homeworks.mine": "Meus cadernos de exercícios", 
         "homeworks.monday": "Segunda", 

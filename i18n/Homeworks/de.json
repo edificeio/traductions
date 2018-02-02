@@ -25,7 +25,7 @@
         "homeworks.copy": "In Meine Hefte kopieren", 
         "homeworks.edit.properties": "Eigenschaften ändern", 
         "homeworks.friday": "Freitag", 
-        "homeworks.infos": "Heft von <a ng-href=/directory/annuaire#/user-view/[[$root.notebook.owner.userId]]>[[$root.notebook.owner.displayName]]</a>. Letzte Änderung am [[formatInfos($root.notebook.modified)]].", 
+        "homeworks.infos": "Heft von <a ng-href=\"/directory/annuaire#/user-view/[[notebook.current.owner.userId]]\">[[notebook.current.owner.displayName]]</a>. Letzte Änderung am [[formatInfos($root.notebook.modified)]].", 
         "homeworks.manager": "Verwalten", 
         "homeworks.mine": "Meine Hausaufgabenhefte", 
         "homeworks.monday": "Montag", 
