@@ -414,6 +414,7 @@
         "password.errors": "Erreur(s) lors de la saisie du mot de passe", 
         "password.identical": "Les mots de passe doivent être identiques", 
         "password.recommandations": "Il est recommandé de mélanger chiffres, lettres, majuscules, minuscules et caractères spéciaux.", 
+        "password.warning.federated": "Le mot de passe que vous allez changer corrrespond à celui de l'ENT et non celui du portail académique. Vous avez besoin de votre ancien mot de passe ENT.", 
         "pattern": "Format invalide", 
         "prive": "Cette information n'est visible que de vous", 
         "pronote.id": "Identifiant pronote", 

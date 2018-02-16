@@ -37,6 +37,7 @@
         "appregistry.activate.CAS": "Ativar o CAS para o aplicativo", 
         "appregistry.adaptor": "Iframe", 
         "appregistry.advancedParams": "Configurações avançadas", 
+        "appregistry.app.is.applocked": "", 
         "appregistry.app.is.locked": "O aplicativo está bloqueado", 
         "appregistry.app.is.not.scopeable": "Você não possui autorização para modificar os parâmetros dos conectores, porque ele é compartilhado com outros estabelecimentos.", 
         "appregistry.app.properties": "Propriedades", 

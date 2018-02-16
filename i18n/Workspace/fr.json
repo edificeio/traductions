@@ -1,6 +1,7 @@
 {
         "appDocuments": "Documents ajoutés dans les applis", 
         "bit": "Bit(s)", 
+        "blocked.extension": "Erreur l'extension du fichier est interdite.", 
         "blur": "Flouter", 
         "byte": "Octet(s)", 
         "cancel": "Annuler", 

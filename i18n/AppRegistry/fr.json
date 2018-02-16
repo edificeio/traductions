@@ -37,6 +37,7 @@
         "appregistry.activate.CAS": "Activer le CAS pour l'application", 
         "appregistry.adaptor": "Iframe", 
         "appregistry.advancedParams": "Paramètres avancés", 
+        "appregistry.app.is.applocked": "Cette application est à la responsabilité du service pages, veuillez contacter l'auteur pour toute modification.", 
         "appregistry.app.is.locked": "L'application est verrouillée", 
         "appregistry.app.is.not.scopeable": "Vous n'avez pas le droit de modifier les paramètres de ce connecteur car il est partagé avec d'autres établissements.", 
         "appregistry.app.properties": "Propriétés", 
