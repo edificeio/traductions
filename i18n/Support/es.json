@@ -21,7 +21,7 @@
         "support.attachment.processing.failed.ticket.cannot.be.updated": "Error de procesamiento de los archivos adjuntos. La solicitud no se ha podido actualizar.", 
         "support.category.other": "Otro", 
         "support.comment.issue.successful": "Se ha agregado su comentario a la solicitud enviada.", 
-        "support.comment.status.modification.successful": "Los estatados han sido modificados", 
+        "support.comment.status.modification.successful": "Los estados han sido modificados", 
         "support.error.comment.added.to.escalated.ticket.but.synchronization.failed": "Error: el comentario se ha agregado a la solicitud enviada pero no se ha podido sincronizar.", 
         "support.error.comment.has.not.been.added.to.escalated.ticket": "Error: el comentario no se ha podido agregar a la solicitud enviada.", 
         "support.error.escalation.conflict": "Error: no es posible enviar. Actualice la página y vuelva a enviar.", 

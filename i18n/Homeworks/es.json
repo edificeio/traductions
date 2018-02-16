@@ -23,7 +23,7 @@
         "homeworks.backToWeek": "Mostrar semana", 
         "homeworks.contrib": "Contribuir", 
         "homeworks.copy": "Copiar en mis cuadernos", 
-        "homeworks.edit.properties": "Modificar propriedades", 
+        "homeworks.edit.properties": "Modificar propiedades", 
         "homeworks.friday": "Viernes", 
         "homeworks.infos": "Cuaderno de <a ng-href=\"/directory/annuaire#/user-view/[[notebook.current.owner.userId]]\">[[notebook.current.owner.displayName]]</a>. Última modificación el [[formatInfos($root.notebook.modified)]].", 
         "homeworks.manager": "Gestionar", 

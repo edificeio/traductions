@@ -143,7 +143,7 @@
         "rbs.booking.warning.no.resources": "Ningún recurso de este tipo disponible para la reserva", 
         "rbs.booking.warning.no.types": "Ningún tipo de recurso disponible para la reserva", 
         "rbs.booking.warning.periodic": "Advertencia: está a punto de modificar el conjunto de horarios de la reserva periódica.", 
-        "rbs.bookings.empty": "Ninguna reserva: selccione los recursos o un filtro del menú", 
+        "rbs.bookings.empty": "Ninguna reserva: seleccione los recursos o un filtro del menú", 
         "rbs.bookings.selected.empty": "Ninguna reserva seleccionada", 
         "rbs.calendar.under.construction": "Creando calendario de reservas...", 
         "rbs.close": "Cerrar", 
