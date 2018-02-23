@@ -72,7 +72,7 @@
         "outbox": "Messaggi inviati", 
         "progress": "Avanzamento", 
         "put.trash": "Sposta nel cestino", 
-        "quota.isStructureQuota": "(per l'istituto)", 
+        "quota.isStructureQuota": " (per l'istituto)", 
         "remove.attachment": "Rimuovi l'allegato", 
         "remove.from.folder": "Elimina dalla cartella", 
         "remove.link": "elimina", 

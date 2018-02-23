@@ -101,7 +101,7 @@
         "transfer.to": "To:", 
         "trash": "Trash", 
         "undelivered": "have not received the message.<br/><i><small>Common reasons: inactive account, mailbox full, mailbox blocked, etc.</small></i>", 
-        "updating": "Updating…", 
+        "updating": "Updating...", 
         "used.space": "Space used", 
         "user.folders": "Folders", 
         "wait.attachments.completion": "Your message will be sent once the attachment has finished uploading.", 

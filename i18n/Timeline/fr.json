@@ -445,7 +445,7 @@
         "timeline.notify.report.text3": "cliquez ici", 
         "timeline.notify.unused.body": "Vous êtes invités à faire un export de votre travail et à supprimer le PAD si vous n’en avez plus l’usage.", 
         "timeline.notify.unused.title": "Le PAD '", 
-        "timeline.notify.unused.title.after": "' n’a pas été modifié depuis le ", 
+        "timeline.notify.unused.title.after": " n'a pas été modifié depuis le ", 
         "timeline.of.forum": "du forum", 
         "timeline.of.timelinegenerator": "du module de génération de frises chronologiques", 
         "timeline.page.has.shared": "vous a partagé la page", 

@@ -48,7 +48,7 @@
         "scrapbook.edit.chooseColor": "Wählen Sie eine Farbe aus", 
         "scrapbook.edit.coverColor": "Umschlagfarbe wählen", 
         "scrapbook.edit.properties": "Eigenschaften ändern", 
-        "scrapbook.infos": "Heft von <a ng-href=/directory/annuaire#/user-view/[[scrapbook.owner]]\">[[scrapbook.owner.displayName]]</a>. Veröffentlicht am [[$root.longDate(scrapbook.modified.$date)]].", 
+        "scrapbook.infos": "Heft von <a ng-href=\"/directory/annuaire#/user-view/[[scrapbook.owner.userId]]\">[[scrapbook.owner.displayName]]</a>. Veröffentlicht am [[$root.longDate(scrapbook.modified.$date)]].", 
         "scrapbook.manager": "Verwalten", 
         "scrapbook.myScrapbooks": "Meine Hefte", 
         "scrapbook.pages.add": "Seite hinzufügen", 
