@@ -37,7 +37,6 @@
         "appregistry.activate.CAS": "CAS aktivieren für die Anwendung", 
         "appregistry.adaptor": "Iframe", 
         "appregistry.advancedParams": "Erweiterte Einstellungen", 
-        "appregistry.app.is.applocked": "", 
         "appregistry.app.is.locked": "Die Anwendung ist gesperrt", 
         "appregistry.app.is.not.scopeable": "Sie sind nicht berechtigt, die Parameter dieses Connectors zu ändern, da er mit anderen Einrichtungen geteilt wird.", 
         "appregistry.app.properties": "Eigenschaften", 

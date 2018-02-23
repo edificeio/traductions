@@ -36,6 +36,7 @@
         "auth.admin.welcome.hide": "Masquer le message d'accueil", 
         "auth.admin.welcome.title": "Message d'accueil de l'ENT", 
         "back": "Retour", 
+        "blocked.extension": "Erreur l'extension du fichier est interdite.", 
         "blog": "Blog", 
         "blur": "Flouter", 
         "books": "Lecture", 

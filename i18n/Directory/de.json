@@ -414,7 +414,6 @@
         "password.errors": "Fehler bei der Passworteingabe", 
         "password.identical": "Die Passwörter müssen identisch sein", 
         "password.recommandations": "Es wird empfohlen, Zahlen, Buchstaben, Groß- und Kleinbuchstaben sowie Sonderzeichen zu mischen.", 
-        "password.warning.federated": "", 
         "pattern": "Ungültiges Format", 
         "prive": "Diese Information ist nur für Sie sichtbar", 
         "pronote.id": "Pronote-ID", 

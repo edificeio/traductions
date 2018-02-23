@@ -414,7 +414,6 @@
         "password.errors": "Erro de digitação da senha", 
         "password.identical": "As senhas devem ser idênticas", 
         "password.recommandations": "É recomendável combinar números, letras, maiúsculas, minúsculas, e caractéres especiais.", 
-        "password.warning.federated": "", 
         "pattern": "Formato inválido", 
         "prive": "Esta informação só pode ser visualizada por você", 
         "pronote.id": "Nome de usuário Pronote", 
