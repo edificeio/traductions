@@ -29,11 +29,11 @@ publish () {
     *SNAPSHOT) nexusRepository='snapshots' ;;
     *)         nexusRepository='releases' ;;
   esac
-  for i in "${!LANGUAGES[@]}"
-  do
-    LANGUAGE=${LANGUAGES[$i]}
-    mvn deploy:deploy-file -DgroupId=com.opendigitaleducation -DartifactId=ong-i18n -Dversion=$VERSION -Dpackaging=tar.gz -Dclassifier=$LANGUAGE -Dfile=$LANGUAGE-${VERSION}.tar.gz -DrepositoryId=ode-$nexusRepository -Durl=https://maven.opendigitaleducation.com/nexus/content/repositories/ode-$nexusRepository/
-  done
+#  for i in "${!LANGUAGES[@]}"
+#  do
+#    LANGUAGE=${LANGUAGES[$i]}
+    mvn deploy:deploy-file -DgroupId=com.opendigitaleducation -DartifactId=ong-i18n -Dversion=$VERSION -Dpackaging=tar.gz -Dclassifier=fr -Dfile=fr-${VERSION}.tar.gz -Dfiles=en-${VERSION}.tar.gz,pt-${VERSION}.tar.gz,es-${VERSION}.tar.gz,de-${VERSION}.tar.gz,it-${VERSION}.tar.gz -Dclassifiers=en,pt,es,de,it -Dtypes=tar.gz,tar.gz,tar.gz,tar.gz,tar.gz -DrepositoryId=ode-$nexusRepository -Durl=https://maven.opendigitaleducation.com/nexus/content/repositories/ode-$nexusRepository/
+#  done
 }
 
 for param in "$@"
