@@ -20,7 +20,7 @@ archive () {
         find $LANGUAGE -name ${LANGUAGES[$j]}.json -exec rm '{}' \;
       fi
     done
-    tar cfz $LANGUAGE-${VERSION}.tar.gz $LANGUAGE
+    tar cfz $LANGUAGE-${VERSION}.tar.gz -C $LANGUAGE .
   done
 }
 
