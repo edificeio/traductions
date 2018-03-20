@@ -37,6 +37,7 @@
         "appregistry.activate.CAS": "Activate CAS for the operation", 
         "appregistry.adaptor": "Iframe", 
         "appregistry.advancedParams": "Advanced settings", 
+        "appregistry.app.is.applocked": "This application is managed by the webpage service. Please contact the author regarding any changes.", 
         "appregistry.app.is.locked": "The application is locked", 
         "appregistry.app.is.not.scopeable": "You do not have the right to modify this connector's settings because it is shared with other schools.", 
         "appregistry.app.properties": "Properties", 

@@ -37,7 +37,7 @@
         "auth.notify.mail.sent": "Courriel envoyé.", 
         "auth.notify.mobile.sent": "Texto envoyé.", 
         "auth.notify.no.match.login": "Utilisateur inconnu ou aucune adresse courriel renseignée pour cet utilisateur. Veuillez contacter votre administrateur ENT.", 
-        "auth.notify.no.match.mail": "Adresse courielle inconnue. Veuillez contacter votre administrateur ENT.", 
+        "auth.notify.no.match.mail": "Adresse courriel inconnue. Veuillez contacter votre administrateur ENT.", 
         "auth.notify.non.unique.result.mail": "L'adresse courriel correspond à plusieurs utilisateurs à la fois. Veuillez contacter votre administrateur ENT.", 
         "auth.old.password": "Ancien mot de passe", 
         "auth.password": "Mot de passe", 
