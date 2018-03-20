@@ -57,7 +57,7 @@
         "statistics.bad.request.invalid.date.format": "Le date devono essere immesse nel formato 'timestamp unix' (numero di secondi dal 01/01/1970).", 
         "statistics.bad.request.invalid.dates": "La data di fine deve essere successiva alla data di inizio.", 
         "statistics.bad.request.invalid.export.format": "Il formato richiesto per l'esportazione di dati non è supportato.", 
-        "statistics.bad.request.invalid.indicator": "Indicatore  non valido", 
+        "statistics.bad.request.invalid.indicator": "Indicatore non valido", 
         "statistics.bad.request.invalid.module": "Applicazione non valida", 
         "statistics.bad.request.invalid.schools": "Scuola(e) selezionata(e) non valida(e)", 
         "statistics.chart.separate.by.profile": "Ripartizione per profilo", 

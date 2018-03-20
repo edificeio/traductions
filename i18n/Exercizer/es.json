@@ -20,7 +20,7 @@
         "exercizer.check.corrected": "Su copia se está corrigiendo o ya la ha corregido el profesor.", 
         "exercizer.check.title": "Introduzca un título.", 
         "exercizer.choose": "¿Qué tipo de tema desea crear?", 
-        "exercizer.choose.interactive": "El tema interactivo le permite elaborar una  evaluación mediante la creación de preguntas que se corregirán automáticamente.", 
+        "exercizer.choose.interactive": "El tema interactivo le permite elaborar una evaluación mediante la creación de preguntas que se corregirán automáticamente.", 
         "exercizer.choose.interactive.button": "Crear un tema interactivo", 
         "exercizer.choose.simple": "Un tema simple le permite programar fechas de entrega de tareas bajo forma de archivo y hacer un seguimiento de las tareas entregadas.", 
         "exercizer.choose.simple.button": "Crear tema simple", 

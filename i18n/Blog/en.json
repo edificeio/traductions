@@ -51,7 +51,7 @@
         "filters.published": "Published ([[display.countPublished]])", 
         "filters.submitted": "Submitted ([[display.countSubmitted]])", 
         "group.AdminLocal": "All local administrators of {0}.", 
-        "group.Guest": "Guests from group  {0}.", 
+        "group.Guest": "Guests from group {0}.", 
         "group.Personnel": "All staff in the group {0}.", 
         "group.Relative": "All parents in the group {0}.", 
         "group.Student": "All students in the group {0}.", 

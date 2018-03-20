@@ -146,7 +146,7 @@
         "workspace.removed.message": "O documento foi movido para a lixeira", 
         "workspace.rename": "Renomear", 
         "workspace.return": "Voltar", 
-        "workspace.search.description.one": "Um comentário contendo  '{0}' responde a seus critérios de busca", 
+        "workspace.search.description.one": "Um comentário contendo '{0}' responde a seus critérios de busca", 
         "workspace.search.description.several": "{0} comentários correpondem a seus critérios de busca, dentre os quais o mais recente contém: '{1}'.", 
         "workspace.select.all": "Todos", 
         "workspace.send.rack": "Colocar no escaninho", 

@@ -36,7 +36,7 @@
         "forum.remove": "eliminar", 
         "forum.replies": "Respuestas", 
         "forum.reply": "Respuesta", 
-        "forum.search.description.none": "Discusión titulada:  {0}.", 
+        "forum.search.description.none": "Discusión titulada: {0}.", 
         "forum.search.description.one": "Discusión titulada: {0}, donde un mensaje coincide con sus criterios de búsqueda.", 
         "forum.search.description.several": "Discusión titulada: {0}, donde {1} mensajes coinciden con sus criterios de búsqueda.", 
         "forum.show.subjects": "Mostrar todos los temas", 

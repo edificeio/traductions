@@ -16,7 +16,7 @@
         "stats.day": "Tag", 
         "stats.def.connectionsByUniqueVisitor": "Mit diesem Indikator lässt sich die Häufigkeit der Verwendung von ONE pro Benutzer bewerten. Bei einem Indikator von 8 monatlichen Besuchen / Einzelbesucher lässt sich zum Beispiel ableiten, dass jeder Benutzer sich durchschnittlich 2 mal pro Woche anmeldet.", 
         "stats.def.contents": "Die Inhalte beziehen sich auf alle Elemente, die Benutzer in ONE erstellen können (Blog, Multimediaheft, Dokument, Nachricht usw.).", 
-        "stats.def.uniqueVisitor": "Dies ist ein Besucher, der sich bei ONE anmeldet und über einen gegebenen Zeitraum als Einzelbesucher  erfasst wird.", 
+        "stats.def.uniqueVisitor": "Dies ist ein Besucher, der sich bei ONE anmeldet und über einen gegebenen Zeitraum als Einzelbesucher erfasst wird.", 
         "stats.definitions": "*Definitionen", 
         "stats.firstDayOfMonth": "seit Anfang des Monats", 
         "stats.friday": "Freitag", 

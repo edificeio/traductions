@@ -22,7 +22,7 @@
         "exercizer.choose": "Que tipo de tema gostaria de criar?", 
         "exercizer.choose.interactive": "Um tema interativo permite que você crie uma avaliação através de perguntas que serão corrigidas automaticamente", 
         "exercizer.choose.interactive.button": "Criar um tema interativo", 
-        "exercizer.choose.simple": "Um tema simples permite programar data de entrega  de um dever e acompanhar os deveres entregues", 
+        "exercizer.choose.simple": "Um tema simples permite programar data de entrega de um dever e acompanhar os deveres entregues", 
         "exercizer.choose.simple.button": "Criar um tema simples", 
         "exercizer.close": "Fechar", 
         "exercizer.contrib": "Contribuição", 
