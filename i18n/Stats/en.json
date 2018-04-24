@@ -54,7 +54,7 @@
         "stats.uniqueVisitors": "Unique visitor(s)*", 
         "stats.wednesday": "Wednesday", 
         "stats.week": "Week", 
-        "stats.weekOf": "Week from", 
+        "stats.weekOf": "Week from ", 
         "stats.weeklyPeak": "Weekly peak", 
         "workspace": "Filespace"
 }

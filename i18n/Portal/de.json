@@ -233,7 +233,7 @@
         "portal.pulsar.help": "Sie benötigen Hilfe zur Bedienung einer Anwendung? Öffnen Sie die betreffende Anwendung und klicken auf dieses Icon, um Zugang zur Online­Hilfe zu erhalten.", 
         "portal.pulsar.search": "Suchen Sie direkt von der Startseite aus eine Information oder ein Dokument in der ENT.", 
         "portal.title": "Ent-Core", 
-        "post.author": "Geschrieben von", 
+        "post.author": "Geschrieben von ", 
         "post.date": "am", 
         "preview": "Überblick", 
         "previous": "Zurück", 

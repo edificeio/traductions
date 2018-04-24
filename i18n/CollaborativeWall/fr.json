@@ -1,7 +1,9 @@
 {
+        "collaborativewall.access.concurrent.error": "Cette note a été modifiée par un autre utilisateur : vos modifications n'ont pas été appliquées.", 
         "collaborativewall.back": "Retour", 
         "collaborativewall.contrib": "Contributeur", 
         "collaborativewall.create": "Créer", 
+        "collaborativewall.error": "Erreur inattendue", 
         "collaborativewall.fullscreen.open": "Ouvrir le mur", 
         "collaborativewall.head.create": "Creation d'un nouveau mur", 
         "collaborativewall.head.modify": "Modification du mur", 
@@ -13,6 +15,7 @@
         "collaborativewall.last.modification.by": "Modifiée le", 
         "collaborativewall.manager": "Gestionnaire", 
         "collaborativewall.new": "Créer un mur", 
+        "collaborativewall.not.exists.error": "Cette note n'existe plus : l'opération est impossible.", 
         "collaborativewall.note.create": "Nouvelle note", 
         "collaborativewall.note.delete.confirm": "Voulez-vous vraiment supprimer cette note ?", 
         "collaborativewall.notfound.or.unauthorized": "Le mur demandé n'existe pas, a été supprimé, ou vous n'avez pas les droits pour y accéder.", 

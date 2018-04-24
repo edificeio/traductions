@@ -2,7 +2,7 @@
         "archive": "Arquivo", 
         "blog": "Blog", 
         "conversation": "Mensagens", 
-        "homeworks": "Agenda de tarefas", 
+        "homeworks": "Agenda", 
         "rack": "Escaninho", 
         "scrapbook": "Caderno multimídia", 
         "stats": "Estatísticas", 
@@ -54,7 +54,7 @@
         "stats.uniqueVisitors": "Visitante(s) único(s)*", 
         "stats.wednesday": "Quarta", 
         "stats.week": "Semana", 
-        "stats.weekOf": "Semana do dia", 
+        "stats.weekOf": "Semana do dia ", 
         "stats.weeklyPeak": "Pico de conexões semanais", 
         "workspace": "Área de trabalho"
 }

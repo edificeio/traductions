@@ -54,7 +54,7 @@
         "stats.uniqueVisitors": "Visiteur(s) unique(s)*", 
         "stats.wednesday": "Mercredi", 
         "stats.week": "Semaine", 
-        "stats.weekOf": "Semaine du", 
+        "stats.weekOf": "Semaine du ", 
         "stats.weeklyPeak": "Pic de connexions hebdomadaire", 
         "workspace": "Espace documentaire"
 }

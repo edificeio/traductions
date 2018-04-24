@@ -53,7 +53,7 @@
         "appregistry.choose.structure": "Struktur wählen", 
         "appregistry.clientId": "Client IDs", 
         "appregistry.code": "Code", 
-        "appregistry.confirm.app.deletion": "Bitte bestätigen Sie das endgültige Löschen der Anwendung", 
+        "appregistry.confirm.app.deletion": "Bitte bestätigen Sie das endgültige Löschen der Anwendung ", 
         "appregistry.connector.opts.header": "<p>Über die Parameter des Connectors können Sie die Benutzerauthentifizierung an eine andere Website weitergeben, damit der Benutzer sich nicht erneut authentifizieren muss.</p><p>Dieser Linktyp ist nur bei bestimmten Websites möglich. Erkundigen Sie sich wegen der nötigen Einstellungen beim Support der betreffenden Website oder beim Support-Service der ENT.</p>", 
         "appregistry.connector.parameters": "Parameter des Connectors", 
         "appregistry.create": "Erstellen", 
