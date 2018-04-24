@@ -421,7 +421,7 @@
         "properties": "Propriétés", 
         "public": "Cette information est visible par tous", 
         "required": "Champ obligatoire", 
-        "search": "Chercher", 
+        "search": "Rechercher", 
         "search.in.directory": "Rechercher dans tout l'annuaire", 
         "search.run": "Rechercher", 
         "select.all": "Tout sélectionner", 

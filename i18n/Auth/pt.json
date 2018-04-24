@@ -38,7 +38,7 @@
         "auth.notify.mobile.sent": "Mensagem enviada.", 
         "auth.notify.no.match.login": "Usuário desconhecido ou nenhum e-mail atribuído ao usuário. Entre em contato com o administrador ENT.", 
         "auth.notify.no.match.mail": "e-mail desconhecido. Entre em contato com o administrador ENT.", 
-        "auth.notify.non.unique.result.mail": "E-mail corresponde a vários usuários. Entre em contato com o administrador ENT.", 
+        "auth.notify.non.unique.result.mail": "E-mail corresponde a vários usuários. Entre em contato com o administrador.", 
         "auth.old.password": "Senha antiga", 
         "auth.password": "Senha", 
         "auth.phone": "Telefone celular", 
