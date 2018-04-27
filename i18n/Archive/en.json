@@ -12,7 +12,7 @@
         "export": "Download my data", 
         "export.class.admin.donotanswer": "This is an automatically generated email, please do not reply.", 
         "export.download": "here.", 
-        "export.download.uri": "To download your archive click", 
+        "export.download.uri": "To download your archive click ", 
         "export.error": "We are currently unable to perform this export. Please try again later.", 
         "export.hi": "Hello,", 
         "export.info": "You requested an export of your data.", 

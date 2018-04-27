@@ -12,7 +12,7 @@
         "export": "Descargar mis datos", 
         "export.class.admin.donotanswer": "Este mensaje se genera automáticamente, por favor no conteste.", 
         "export.download": "aquí.", 
-        "export.download.uri": "Para descargar el archivo haga clic en", 
+        "export.download.uri": "Para descargar el archivo haga clic en ", 
         "export.error": "No es posible realizar esta exportación ahora. Inténtelo de nuevo más tarde.", 
         "export.hi": "Hola:", 
         "export.info": "Ha solicitado una exportación de sus datos.", 

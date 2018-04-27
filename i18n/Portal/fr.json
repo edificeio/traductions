@@ -164,7 +164,7 @@
         "imageeditor.scale": "L'image d'origine est [[scale()]]x plus grande que cet aperçu", 
         "imageeditor.title": "Retouche d'image", 
         "import": "Importer", 
-        "info.video.embed": "Au préalable, votre vidéo doit être enregistrée sur une plateforme de partage (Youtube, Vimeo, etc.). Pour l'insérer ici, copiez le lien de partage 'embed' et collez-le ci-dessous.", 
+        "info.video.embed": "Au préalable, votre vidéo doit être enregistrée sur une plateforme de partage (Youtube, Vimeo, etc.). Pour l'insérer ici, copiez le lien de partage \"embed\" et collez-le ci-dessous.", 
         "legend": "Légende", 
         "legend.help": "Légende de l'image", 
         "library.browse.add": "Ajouter", 

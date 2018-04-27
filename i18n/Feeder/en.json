@@ -13,7 +13,7 @@
         "email.signature": "Best regards,", 
         "empty.attribute": "The attribute {0} is empty.", 
         "empty.required.user.attribute": "User does not have a first or last name: {0}.", 
-        "error.find.externalIds": "Your files contain errors. Please check that it is a .csv (semicolon delimited) file, the columns match the templates from the link \\\"More information...\\, the classes are labeled with exactly the same terms in every file, and references to students in the relative file correspond to existing students.", 
+        "error.find.externalIds": "Your files contain errors. Please check that it is a .csv (semicolon delimited) file, the columns match the templates from the link \"More information...\", the classes are labeled with exactly the same terms in every file, and references to students in the relative file correspond to existing students.", 
         "error.find.ids": "Error when searching for usernames.", 
         "error.find.preDelete": "Error when looking for users to pre-delete.", 
         "error.line": "Line {0}: {1}", 

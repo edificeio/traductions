@@ -15,7 +15,7 @@
         "community.members.group.tooltip.manager": "Add all group members as Administrators", 
         "community.members.group.tooltip.read": "Add all group members as Readers", 
         "community.members.me": "Me", 
-        "community.members.search.placeholder": "E.g.: Sophie, Smith, All teachers", 
+        "community.members.search.placeholder": "E.g.: Sophie, Smith, All teachers...", 
         "community.members.tooltip.contrib": "Add as a Contributor", 
         "community.members.tooltip.manager": "Add as an Administrator", 
         "community.members.tooltip.read": "Add as a Reader", 
