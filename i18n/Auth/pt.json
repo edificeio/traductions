@@ -1,5 +1,4 @@
 {
-        "Lors de votre première connexion, munissez-vous de l'identifiant et du code d'activation distribués par votre établissement. Cliquez ensuite sur \"Activer mon compte\" sous le bouton \"Connexion\". Lors des connexions suivantes, saisissez directement votre identifiant et le mot de passe choisi.": "Para acessar pela primeira vez, utilize login e código de ativação distribuídos pelo estabelecimento. Clique em \"Ativar minha conta\", que se encontra abaixo do link \"Conexão\". Para as conexões seguintes, digite diretamente login e senha escolhidos.", 
         "activation.error": "Erro de ativação. Verifique login e código de ativação.", 
         "auth.activate": "Ativar", 
         "auth.activateAccount": "Ativar minha conta", 
@@ -54,6 +53,7 @@
         "auth.welcome.disable": "Desativar mensagem de boas-vindas", 
         "auth.welcome.p1": "Bem-vindo ao AVA-Core, o motor AVA versátill, baseado em JVM!", 
         "auth.welcome.p2": "", 
+        "auth.welcome.p3": "Para acessar pela primeira vez, utilize login e código de ativação distribuídos pelo estabelecimento. Clique em \"Ativar minha conta\", que se encontra abaixo do link \"Conexão\". Para as conexões seguintes, digite diretamente login e senha escolhidos.", 
         "browser.not.supported.download": "Para uma melhor experiência, utilize um dos navegadores abaixo: ", 
         "browser.not.supported.title": "Navegador não suportado", 
         "browser.outdated.download": "Você também pode baixar um outro navegador suportado: ", 

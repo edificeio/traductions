@@ -1,5 +1,4 @@
 {
-        "Lors de votre première connexion, munissez-vous de l'identifiant et du code d'activation distribués par votre établissement. Cliquez ensuite sur \"Activer mon compte\" sous le bouton \"Connexion\". Lors des connexions suivantes, saisissez directement votre identifiant et le mot de passe choisi.": "Halten Sie beim ersten Login den von Ihrer Einrichtung vergebenen Benutzernamen und Aktivierungscode bereit. Klicken Sie dann auf \"Mein Konto aktivieren\" unter der Schaltfläche \"Login\". Beim den folgenden Logins geben Sie direkt Ihren Benutzernamen und das gewählte Passwort ein.", 
         "activation.error": "Fehler bei der Aktivierung, bitte überprüfen sie Ihren Benutzernamen und Ihren Aktivierungscode.", 
         "auth.activate": "Aktivieren", 
         "auth.activateAccount": "Mein Konto aktivieren", 
@@ -54,6 +53,7 @@
         "auth.welcome.disable": "Willkommensnachricht deaktivieren", 
         "auth.welcome.p1": "Willkommen bei ENT-Core, der vielseitigen JVM-basierten ENT-Maschine!", 
         "auth.welcome.p2": "", 
+        "auth.welcome.p3": "Halten Sie beim ersten Login den von Ihrer Einrichtung vergebenen Benutzernamen und Aktivierungscode bereit. Klicken Sie dann auf \"Mein Konto aktivieren\" unter der Schaltfläche \"Login\". Beim den folgenden Logins geben Sie direkt Ihren Benutzernamen und das gewählte Passwort ein.", 
         "browser.not.supported.download": "Für ein optimales Benutzererlebnis empfehlen wir Ihnen, einen der folgenden unterstützten Browser zu verwenden: ", 
         "browser.not.supported.title": "Ihr Browser wird nicht unterstützt", 
         "browser.outdated.download": "Alternativ können Sie auch einen anderen unterstützten Browser benutzen: ", 

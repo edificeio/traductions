@@ -1,5 +1,4 @@
 {
-        "Lors de votre première connexion, munissez-vous de l'identifiant et du code d'activation distribués par votre établissement. Cliquez ensuite sur \"Activer mon compte\" sous le bouton \"Connexion\". Lors des connexions suivantes, saisissez directement votre identifiant et le mot de passe choisi.": "Al primo accesso, è necessario inserire il nome utente e il codice di attivazione forniti dall'istituto. Poi clicca su \"Attiva account\" sotto il tasto \"Login\". Per le connessioni successive, inserisci direttamente il tuo nome utente e la password scelta.", 
         "activation.error": "Errore di attivazione, si prega di controllare il proprio nome utente e il proprio codice di attivazione.", 
         "auth.activate": "Attiva", 
         "auth.activateAccount": "Attiva account", 
@@ -54,6 +53,7 @@
         "auth.welcome.disable": "Disabilita il messaggio di benvenuto", 
         "auth.welcome.p1": "Benvenuto su VLE-Core, il motore VLE versatile di tipo JVM!", 
         "auth.welcome.p2": "", 
+        "auth.welcome.p3": "Al primo accesso, è necessario inserire il nome utente e il codice di attivazione forniti dall'istituto. Poi clicca su \"Attiva account\" sotto il tasto \"Login\". Per le connessioni successive, inserisci direttamente il tuo nome utente e la password scelta.", 
         "browser.not.supported.download": "Per ottimizzare le prestazioni, si consiglia di scaricare uno dei browser supportati qui sotto: ", 
         "browser.not.supported.title": "Il tuo browser non è supportato", 
         "browser.outdated.download": "In alternativa è possibile scaricare un altro browser supportato: ", 

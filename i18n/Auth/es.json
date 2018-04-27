@@ -1,5 +1,4 @@
 {
-        "Lors de votre première connexion, munissez-vous de l'identifiant et du code d'activation distribués par votre établissement. Cliquez ensuite sur \"Activer mon compte\" sous le bouton \"Connexion\". Lors des connexions suivantes, saisissez directement votre identifiant et le mot de passe choisi.": "La primera vez que inicie sesión, utilice el nombre de usuario y el código de activación suministrado por su establecimiento. A continuación, haga clic en \"Activar mi cuenta\" en el botón \"Iniciar sesión\". En conexiones posteriores, introduzca directamente su nombre de usuario y la contraseña elegidos.", 
         "activation.error": "Error durante la activación, compruebe su nombre de usuario y código de activación.", 
         "auth.activate": "Activar", 
         "auth.activateAccount": "Activar mi cuenta", 
@@ -54,6 +53,7 @@
         "auth.welcome.disable": "Desactivar mensaje de bienvenida", 
         "auth.welcome.p1": "¡Bienvenido a Ent-Core, el versátil motor de EAV (Entorno de aprendizaje virtual) basado en la JVM!", 
         "auth.welcome.p2": "", 
+        "auth.welcome.p3": "La primera vez que inicie sesión, utilice el nombre de usuario y el código de activación suministrado por su establecimiento. A continuación, haga clic en \"Activar mi cuenta\" en el botón \"Iniciar sesión\". En conexiones posteriores, introduzca directamente su nombre de usuario y la contraseña elegidos.", 
         "browser.not.supported.download": "Con el fin de disfrutar de una experiencia de usuario óptima, le aconsejamos que descargue uno de los navegadores compatibles siguientes: ", 
         "browser.not.supported.title": "Su navegador no es compatible", 
         "browser.outdated.download": "También puede descargar, alternativamente, otro navegador compatible: ", 
