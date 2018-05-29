@@ -36,7 +36,7 @@
         "sharebigfiles.days.update": "día(s), el archivo se ha creado el ", 
         "sharebigfiles.days.updateBis": " y la fecha de caducidad es efectiva a partir de ", 
         "sharebigfiles.downloadedFileLog": "Registro de descargas", 
-        "sharebigfiles.downloadedFileLog.label": "del archivo: ", 
+        "sharebigfiles.downloadedFileLog.label": " del archivo: ", 
         "sharebigfiles.editBigFiles": "Edición de un archivo", 
         "sharebigfiles.empty.filename": "Debe escribir el nombre del archivo.", 
         "sharebigfiles.empty.files": "Debe seleccionar un archivo.", 

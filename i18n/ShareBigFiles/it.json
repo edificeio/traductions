@@ -36,7 +36,7 @@
         "sharebigfiles.days.update": "giorno(i), file creato il ", 
         "sharebigfiles.days.updateBis": " e la relativa data di scadenza è il ", 
         "sharebigfiles.downloadedFileLog": "Registro download", 
-        "sharebigfiles.downloadedFileLog.label": "del file: ", 
+        "sharebigfiles.downloadedFileLog.label": " del file: ", 
         "sharebigfiles.editBigFiles": "Modifica del file", 
         "sharebigfiles.empty.filename": "È necessario immettere il nome del file.", 
         "sharebigfiles.empty.files": "È necessario scegliere un file.", 

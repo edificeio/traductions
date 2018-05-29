@@ -132,7 +132,7 @@
         "thread.list.view.error.401": "Non disponi delle autorizzazioni per accedere a questo contenuto", 
         "thread.list.view.error.404": "Questo contenuto non esiste più.", 
         "thread.manager": "Gestisci", 
-        "thread.owner": "Proprietario:", 
+        "thread.owner": "Proprietario: ", 
         "thread.publish": "Pubblica", 
         "thread.read": "Leggi", 
         "thread.title": "Titolo del newsfeed", 

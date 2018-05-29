@@ -328,7 +328,7 @@
         "video.embed.provider.info": "Copia il link (URL) dalla barra degli indirizzi del tuo browser e incollalo qui sotto.<br>Esempio: [[provider.example]]", 
         "video.embed.provider.title": "Aggiungi un contenuto multimediale del tipo [[provider.displayName]]", 
         "wednesday": "mercoledì", 
-        "welcome": "Ciao [[Nome utente]], benvenuto!", 
+        "welcome": "Ciao [[username]], benvenuto!", 
         "widget.notes.placeholder": "Inserisci note personali", 
         "wiki": "Wiki", 
         "wizard.finish": "Termina", 

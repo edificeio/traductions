@@ -132,7 +132,7 @@
         "thread.list.view.error.401": "Sie haben keine Zugriffsrechte für diesen Inhalt.", 
         "thread.list.view.error.404": "Dieser Inhalt existiert nicht mehr.", 
         "thread.manager": "Verwalten", 
-        "thread.owner": "Eigentümer:", 
+        "thread.owner": "Eigentümer: ", 
         "thread.publish": "Veröffentlichen", 
         "thread.read": "Lesen", 
         "thread.title": "Titel des Newsfeeds", 

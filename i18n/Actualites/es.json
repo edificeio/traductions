@@ -132,7 +132,7 @@
         "thread.list.view.error.401": "No dispone de derechos de acceso a este contenido", 
         "thread.list.view.error.404": "Este contenido ya no existe.", 
         "thread.manager": "Gestionar", 
-        "thread.owner": "Propietario:", 
+        "thread.owner": "Propietario: ", 
         "thread.publish": "Publicar", 
         "thread.read": "Leer", 
         "thread.title": "Título del suministro de noticias", 

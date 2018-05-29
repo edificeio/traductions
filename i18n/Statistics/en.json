@@ -44,7 +44,7 @@
         "group.school.Student": "All students in the {0}.", 
         "group.school.Teacher": "All teachers in the {0}.", 
         "plus": "More", 
-        "statictics.no.data.found": "No results found for this selection", 
+        "statictics.no.data.found": "No results found for this selection.", 
         "statistics.accounts.activated.on": " accounts {0} activated on ", 
         "statistics.accounts.not.activated": "Non-activated accounts", 
         "statistics.accounts.not.activated.on": " non-activated accounts {0} on ", 

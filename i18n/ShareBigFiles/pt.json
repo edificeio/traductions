@@ -36,7 +36,7 @@
         "sharebigfiles.days.update": "dia(s), o arquivo foi criado em ", 
         "sharebigfiles.days.updateBis": " e sua data de expiração é ", 
         "sharebigfiles.downloadedFileLog": "Diário de downloads", 
-        "sharebigfiles.downloadedFileLog.label": "do arquivo: ", 
+        "sharebigfiles.downloadedFileLog.label": " do arquivo: ", 
         "sharebigfiles.editBigFiles": "Edição do arquivo", 
         "sharebigfiles.empty.filename": "Você precisa digitar o nome do arquivo.", 
         "sharebigfiles.empty.files": "Você precisa escolher um arquivo.", 

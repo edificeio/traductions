@@ -132,7 +132,7 @@
         "thread.list.view.error.401": "You do not have permission to access this content.", 
         "thread.list.view.error.404": "This content no longer exists", 
         "thread.manager": "Manage", 
-        "thread.owner": "Owner:", 
+        "thread.owner": "Owner: ", 
         "thread.publish": "Publish", 
         "thread.read": "Read", 
         "thread.title": "Title of the newsfeed", 
