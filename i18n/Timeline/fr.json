@@ -380,7 +380,7 @@
         "timeline.calendar.update": "a mis à jour un évènement dans l'agenda", 
         "timeline.collaborativeeditor.has.shared": "vous a partagé le Pad", 
         "timeline.confirm.report": "Vous allez signaler une notification", 
-        "timeline.confirm.report.text": "Attention ! Vous souhaitez signaler une notification inappropriée ou qui ne respecte pas les conditions d'utilisation de l'ENT. L’heure et l’origine de ce signalement seront enregistrées et transmises à un référent ENT pour traitement.", 
+        "timeline.confirm.report.text": "Attention ! Vous souhaitez signaler une notification inappropriée ou qui ne respecte pas les conditions d'utilisation de l'ENT. L'heure et l'origine de ce signalement seront enregistrées et transmises à un référent ENT pour traitement.", 
         "timeline.content.mail.border": "border-bottom: 1px solid #999;", 
         "timeline.conversation.sent.message": "vous a envoyé un message ", 
         "timeline.conversation.storage.size.alert": "Votre espace de stockage est bientôt plein.", 

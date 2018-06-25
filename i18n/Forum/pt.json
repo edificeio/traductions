@@ -41,7 +41,7 @@
         "forum.search.description.several": "Discussão intitulada: {0}, com {1} mensagens correspondendo aos seus critérios de busca", 
         "forum.show.subjects": "Mostrar todos os assuntos", 
         "forum.sniplet.auto.category.title": "Fórum do site {0}", 
-        "forum.sniplet.auto.first.message": "<h1>Bem-vindo ao fórum do site{0}</h1><p>Ao redigir seus posts, lembre-se de manter um registro respeituoso.</p>", 
+        "forum.sniplet.auto.first.message": "<h1>Bem-vindo ao fórum do site {0}</h1><p>Ao redigir seus posts, lembre-se de manter um registro respeituoso.</p>", 
         "forum.sniplet.auto.subject.title": "Regras de utilização do fórum", 
         "forum.sniplet.select": "Selecione uma categoria", 
         "forum.sniplet.source.create": "Criar", 

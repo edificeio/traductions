@@ -55,7 +55,7 @@
         "description": "Beschreibung meiner Website", 
         "drag.and.drop": "Geben Sie", 
         "duplicate": "Duplizieren", 
-        "editing": "Sie bearbeiten: [[page.title]]", 
+        "editing": "Sie bearbeiten: ", 
         "filters.mine": "Meine Projekte", 
         "filters.privateSites": "Interne Projekte", 
         "filters.publicSites": "Öffentliche Projekte", 

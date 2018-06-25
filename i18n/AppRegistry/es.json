@@ -208,7 +208,6 @@
         "tooltip.cas.pattern": "Expresión regular que valida la dirección URL del cliente CAS (el que llama al servidor CAS de ONE/NEO). <br> Este campo es opcional, por defecto, se usa el dominio de la URL más alto que se haya introducido.", 
         "tooltip.cas.server.type": "Especifica la respuesta así como los campos enviados de nuevo al cliente CAS al solicitar la ruta/servicio Validate.", 
         "tooltip.displayName": "La clave que se utiliza en los archivos de traducción para el nombre de la aplicación", 
-        "tooltip.icon": "Icono que se mostrará en la página de las aplicaciones bajo la forma &lt;i class='icone'&gt;", 
         "tooltip.inherits": "Definido en caso de que la aplicación sea visible; asignable y modificable por parte de los administradores subyacentes. ", 
         "tooltip.locked": "Impide las modificaciones y asignaciones.", 
         "tooltip.name": "Nombre de la aplicación", 

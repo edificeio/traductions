@@ -208,7 +208,6 @@
         "tooltip.cas.pattern": "Regular expression that approves the URL of the CAS client (the one that calls the VLE CAS server).<br>This field is optional, by default, the domain of the URL entered above is used.", 
         "tooltip.cas.server.type": "Specifies the response and therefore the fields sent back to the CAS client when they call the path/serviceValidate.", 
         "tooltip.displayName": "The key used in the translation files for the name of the application", 
-        "tooltip.icon": "Icon to display in the applications page, in the form &lt;i class='icone'&gt;", 
         "tooltip.inherits": "Defines whether the application can be seen, assigned and modified by the administrators of the underlying structures.", 
         "tooltip.locked": "Prohibits editing and attributions.", 
         "tooltip.name": "Application name", 

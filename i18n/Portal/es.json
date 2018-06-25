@@ -182,7 +182,7 @@
         "library.upload.import": "Importar", 
         "library.upload.title": "Seleccionar archivos", 
         "linker.address": "Dirección del sitio web", 
-        "linker.address.tooltip": "Copiar el vínculo (URL) en la barra de búsqueda del navegador y pegarlo aquí abajo.<br />Ejemplo: [[provider.example]]", 
+        "linker.address.tooltip": "http://direccion-sitio-web.com", 
         "linker.blank": "Abrir el vínculo en una pestaña nueva", 
         "linker.create": "Crear un vínculo", 
         "linker.external": "Dirección de un sitio web", 
