@@ -237,6 +237,8 @@
         "pronote.uri.error": "L'adresse du serveur Pronote n'est pas correctement renseignée dans la console d'administration.", 
         "push.notif.actu.info.published": "Nouvelle actualité ", 
         "push.notif.blog.published.post": "Nouveau billet de blog ", 
+        "push.notif.file.share": "Un fichier a été partagé avec vous", 
+        "push.notif.folder.share": "Un dossier a été partagé avec vous", 
         "push.notif.new.message": "Nouveau message", 
         "rack": "Casier", 
         "rack.rack-post": "Dépôt de document dans un casier", 

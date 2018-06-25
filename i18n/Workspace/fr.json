@@ -152,6 +152,8 @@
         "workspace.select.all": "Tous", 
         "workspace.send.rack": "Déposer dans un casier", 
         "workspace.share": "Partager", 
+        "workspace.shared.document": "a partagé avec vous le document", 
+        "workspace.shared.folder": "a partagé avec vous le dossier", 
         "workspace.shared.message": "L'attribution des droits a bien été prise en compte", 
         "workspace.show.versions": "Voir les versions archivées", 
         "workspace.sniplet.carousel.add": "Ajouter une image", 
