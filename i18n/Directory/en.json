@@ -300,7 +300,6 @@
         "directory.show.user.page": "Link to the user's page", 
         "directory.showHide": "Show/Hide", 
         "directory.storage": "Quantity stored", 
-        "directory.structure": "Structure", 
         "directory.structure.children": "Attached school(s)", 
         "directory.structure.parents": "Parent school(s)", 
         "directory.structureById": "Structure (by ID)", 

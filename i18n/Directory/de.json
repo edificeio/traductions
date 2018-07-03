@@ -300,7 +300,6 @@
         "directory.show.user.page": "Link zur Seite des Benutzers", 
         "directory.showHide": "Anzeigen / ausblenden", 
         "directory.storage": "Gespeicherte Menge", 
-        "directory.structure": "Struktur", 
         "directory.structure.children": "Zugewiesene Struktur(en)", 
         "directory.structure.parents": "Übergeordnete Struktur(en)", 
         "directory.structureById": "Struktur (nach ID)", 

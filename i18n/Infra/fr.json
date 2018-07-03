@@ -2,7 +2,7 @@
         "admin.embed": "Ressources multimédias", 
         "confirm": "Confirmer", 
         "create.embed": "Créer une nouvelle ressource", 
-        "embed.confirm.deletion": "Veuillez confirmer la suppression définitive de la ressource", 
+        "embed.confirm.deletion": "Veuillez confirmer la suppression définitive de la ressource ", 
         "embed.creation": "Création d'une nouvelle ressource", 
         "embed.creation.notify": "La ressource a été créée", 
         "embed.displayName": "Nom d’affichage", 
