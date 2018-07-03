@@ -29,7 +29,6 @@
         "invalid.bounce.email": "L' attributo {0} contiene un indirizzo email {1} ​​non utilizzabile.", 
         "invalid.child.mapping": "Riga {0} : valore(i) non valido(i) associato(i) al(i) campi {1}", 
         "invalid.class.line": "La classe {1} alla riga {0} non è valida.", 
-        "invalid.column": "Colonna {0} non valida.", 
         "invalid.edt.key": "La chiave di crittografia EDT non è valida", 
         "invalid.epj": "Utente senza credenziali: {0}", 
         "invalid.student.line": "La riga genitore {0} contiene uno studente non valido B50: {1}.", 

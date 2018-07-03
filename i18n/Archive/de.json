@@ -17,7 +17,7 @@
         "export.hi": "Guten Tag,", 
         "export.info": "Sie haben einen Export Ihrer Daten angefordert.", 
         "export.regards": "Mit herzlichen Grüßen", 
-        "export.signature": "Das ENT-Core-Team", 
+        "export.signature": "Das Open Digital Education Team", 
         "exportId.not.found": "Der gewünschte Export existiert nicht.", 
         "get.export.path.error": "Fehler bei der Suche des Exports.", 
         "zip.export.error": "Fehler beim Anlegen des Archivs"

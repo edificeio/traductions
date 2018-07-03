@@ -17,7 +17,7 @@
         "export.hi": "Oi,", 
         "export.info": "Você pediu para exportar os dados.", 
         "export.regards": "Cordialmente,", 
-        "export.signature": "A equipe AVA-Core", 
+        "export.signature": "A equipe Open Digital Education", 
         "exportId.not.found": "A exportação solicitada não existe.", 
         "get.export.path.error": "Erro de busca de exportação.", 
         "zip.export.error": "Erro ao criar o arquivo"

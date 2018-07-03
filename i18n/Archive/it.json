@@ -17,7 +17,7 @@
         "export.hi": "Ciao,", 
         "export.info": "Hai richiesto l'esportazione dei tuoi dati.", 
         "export.regards": "Cordiali saluti,", 
-        "export.signature": "Il team VLE-Core", 
+        "export.signature": "Il team Open Digital Education", 
         "exportId.not.found": "L'esportazione richiesta non esiste.", 
         "get.export.path.error": "Si è verificato un errore nella ricerca dell'archivio.", 
         "zip.export.error": "Si è verificato un errore durante la creazione dell'archivio"
