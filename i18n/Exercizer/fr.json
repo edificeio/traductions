@@ -328,7 +328,7 @@
         "exercizer.scheduled.simple.subject.start": "Date de début de la remise", 
         "exercizer.scheduled.start": "Commence le", 
         "exercizer.scheduled.subject.count.made": "Elève(s) ayant rendu le devoir", 
-        "exercizer.scheduled.subject.delay": "Temps de réalisation estimé du devoir", 
+        "exercizer.scheduled.subject.delay": "Temps indicatif de réalisation du devoir", 
         "exercizer.scheduled.subject.end": "Date de fin", 
         "exercizer.scheduled.subject.group": "Groupe", 
         "exercizer.scheduled.subject.group.add": "Groupes ajoutés", 

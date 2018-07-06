@@ -286,7 +286,6 @@
         "exercizer.scheduled.simple.subject.start": "Data di inizio dell'assegnazione", 
         "exercizer.scheduled.start": "Comincia il", 
         "exercizer.scheduled.subject.count.made": "Studente/i che ha consegnato il compito", 
-        "exercizer.scheduled.subject.delay": "Tempo previsto per lo svolgimento del compito", 
         "exercizer.scheduled.subject.end": "Data di fine", 
         "exercizer.scheduled.subject.group": "Gruppo", 
         "exercizer.scheduled.subject.group.add": "Gruppi aggiunti", 

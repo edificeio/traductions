@@ -286,7 +286,6 @@
         "exercizer.scheduled.simple.subject.start": "Return start date", 
         "exercizer.scheduled.start": "Starts on", 
         "exercizer.scheduled.subject.count.made": "Student(s) having turned in the assignment", 
-        "exercizer.scheduled.subject.delay": "Estimated time to complete the assignment", 
         "exercizer.scheduled.subject.end": "End date", 
         "exercizer.scheduled.subject.group": "Group", 
         "exercizer.scheduled.subject.group.add": "Groups added", 
