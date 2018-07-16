@@ -267,7 +267,6 @@
         "exercizer.remove": "Delete", 
         "exercizer.root.folder": "Root folder", 
         "exercizer.schedule": "Schedule", 
-        "exercizer.schedule.confirm": "Are you sure you'd like to send out this subject?", 
         "exercizer.schedule.empty.corrected.date": "You must add a publication date for the solution.", 
         "exercizer.schedule.empty.date": "You must enter a start and end date.", 
         "exercizer.schedule.empty.groups": "The selected groups of recipients do not contain any users.", 

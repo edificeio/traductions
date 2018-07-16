@@ -267,7 +267,6 @@
         "exercizer.remove": "Elimina", 
         "exercizer.root.folder": "Root", 
         "exercizer.schedule": "Assegna", 
-        "exercizer.schedule.confirm": "Sei sicuro di voler inviare questo oggetto?", 
         "exercizer.schedule.empty.corrected.date": "È necessario specificare una data di pubblicazione della copia corretta.", 
         "exercizer.schedule.empty.date": "È necessario specificare una data di inizio e una data di fine.", 
         "exercizer.schedule.empty.groups": "I gruppi di destinatari selezionati non contengono utenti.", 

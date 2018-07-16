@@ -2,6 +2,7 @@
         "admin.embed": "Recursos multimedia", 
         "confirm": "Confirmar", 
         "create.embed": "Crear un nuevo recurso", 
+        "embed.confirm.deletion": "Confirme la eliminación definitiva del recurso", 
         "embed.creation": "Creación de un nuevo recurso", 
         "embed.creation.notify": "El recurso se ha creado", 
         "embed.displayName": "Nombre para mostrar", 
