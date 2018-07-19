@@ -306,7 +306,7 @@
         "exercizer.schedule.rule.copies": "Des élèves ont rendu leurs copies, vous ne pouvez donc plus modifier la date de début du sujet.", 
         "exercizer.schedule.rule.date": "La date de début de la programmation doit être antérieure ou égale à la date de fin.", 
         "exercizer.schedule.rule.date.start": "La date de début de la programmation ne peut être antérieure à la date courante.    ", 
-        "exercizer.schedule.simple.title": "Distribuer une remise de devoir", 
+        "exercizer.schedule.simple.title": "Distribuer un sujet simple", 
         "exercizer.schedule.stats": "Statistiques du sujet", 
         "exercizer.schedule.stats.average": "Moyenne", 
         "exercizer.schedule.stats.info1": "Moyenne générale (score final sur", 
