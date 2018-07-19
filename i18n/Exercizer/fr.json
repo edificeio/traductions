@@ -310,7 +310,7 @@
         "exercizer.schedule.stats": "Statistiques du sujet", 
         "exercizer.schedule.stats.average": "Moyenne", 
         "exercizer.schedule.stats.info1": "Moyenne générale (score final sur", 
-        "exercizer.schedule.stats.info2": "copies corrigées)", 
+        "exercizer.schedule.stats.info2": "copie(s) corrigée(s))", 
         "exercizer.schedule.stats.more": "Plus de stats", 
         "exercizer.schedule.stats.score": "Score final différent du score automatique", 
         "exercizer.scheduled.assign.exclude": "Exclu(s)", 

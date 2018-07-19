@@ -2,6 +2,7 @@
         "admin.embed": "Multimedia resources", 
         "confirm": "Confirm", 
         "create.embed": "Create a new resource", 
+        "embed.confirm.deletion": "Please confirm you'd like to permanently delete this resource", 
         "embed.creation": "Creation of a new resource", 
         "embed.creation.notify": "The resource has been created", 
         "embed.displayName": "Display name", 
