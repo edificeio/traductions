@@ -325,7 +325,7 @@
         "exercizer.scheduled.simple.subject.start": "Anfangsdatum für die Zuweisung", 
         "exercizer.scheduled.start": "Beginnt am", 
         "exercizer.scheduled.subject.count.made": "Schüler mit abgegebener Hausaufgabe", 
-        "exercizer.scheduled.subject.delay": "Richtzeit für die Erledigung der Hausaufgabe", 
+        "exercizer.scheduled.subject.delay": "Richtzeit für die Erledigung der Hausaufgabe:", 
         "exercizer.scheduled.subject.end": "Enddatum", 
         "exercizer.scheduled.subject.group": "Gruppe", 
         "exercizer.scheduled.subject.group.add": "Hinzugefügte Gruppen", 
