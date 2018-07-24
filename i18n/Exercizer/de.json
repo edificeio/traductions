@@ -237,7 +237,7 @@
         "exercizer.minute": "Minute(n)", 
         "exercizer.move": "Verschieben", 
         "exercizer.move.confirm": "Bestätigen Sie das Verschieben der Auswahl?", 
-        "exercizer.move.title": ">Auswahl verschieben", 
+        "exercizer.move.title": "Auswahl verschieben", 
         "exercizer.new.folder": "Neuen Ordner erstellen", 
         "exercizer.new.subject": "Neues Thema", 
         "exercizer.next": "Nächstes Thema", 

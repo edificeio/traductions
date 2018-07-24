@@ -325,7 +325,7 @@
         "video.embed.placeholder.htmlCode": "Pegar el código para insertar", 
         "video.embed.placeholder.provider": "Introducir URL", 
         "video.embed.preview": "Previsualización", 
-        "video.embed.provider.info": "Copiar el vínculo (URL) en la barra de búsqueda del navegador y pegarlo aquí abajo.<br />Ejemplo : [[provider.example]]", 
+        "video.embed.provider.info": "Copiar el vínculo (URL) en la barra de búsqueda del navegador y pegarlo aquí abajo.<br />Ejemplo: [[provider.example]]", 
         "video.embed.provider.title": "Agregar un contenido multimedia de tipo [[provider.displayName]]", 
         "wednesday": "Miércoles", 
         "welcome": "¡Hola [[username]], bienvenido!", 

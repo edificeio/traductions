@@ -237,7 +237,7 @@
         "exercizer.minute": "minute(s)", 
         "exercizer.move": "Move", 
         "exercizer.move.confirm": "Are you sure you want to move the selected item?", 
-        "exercizer.move.title": ">Move the selected item", 
+        "exercizer.move.title": "Move the selected item", 
         "exercizer.new.folder": "Create a new folder", 
         "exercizer.new.subject": "New subject", 
         "exercizer.next": "Next", 

@@ -88,7 +88,7 @@
         "exercizer.fold.all": "Piega tutto", 
         "exercizer.folder": "Nome della cartella", 
         "exercizer.folder.check": "La cartella di destinazione non può essere la cartella di origine o una sua sotto-cartella.", 
-        "exercizer.folder.duplicate.error": "Si è verificato un errore durante la copia delle cartelle selezionate.", 
+        "exercizer.folder.duplicate.error": "Si è verificato un errore durante la duplicazione delle cartelle selezionate.", 
         "exercizer.folder.move.error": "Si è verificato un errore durante lo spostamento delle cartelle selezionate.", 
         "exercizer.folder.notarget": "ove non specificato, la copia verrà fatta alla radice", 
         "exercizer.folder.target": "Selezione della cartella di destinazione", 
