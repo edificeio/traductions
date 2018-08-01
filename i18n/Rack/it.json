@@ -45,6 +45,7 @@
         "rack.notify.restored.plural": "I documenti sono stati ripristinati.", 
         "rack.notify.trashed": "Il documento è stato spostato nel cestino", 
         "rack.notify.trashed.plural": "I documenti sono stati spostati nel cestino.", 
+        "rack.push.notif.rack-post.body": "{0} ha salvato il documento {1} nel tuo schedario", 
         "rack.racktodocs": "Copia nei miei documenti", 
         "rack.read": "Lettura", 
         "rack.resetReceivers": "Reimposta destinatari", 

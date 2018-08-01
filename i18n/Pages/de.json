@@ -138,6 +138,7 @@
         "pages.publish.groups.info": "Wählen Sie die Gruppen von Benutzern aus (Sie inbegriffen), denen die Anwendung zur Verfügung stehen soll", 
         "pages.publish.reconnexion": "Diese Änderung wird bei der nächsten Anmeldung wirksam", 
         "pages.publish.title": "In den Anwendungen anzeigen", 
+        "pages.push.notif.shared.body": "{0} teilte mit Ihnen eine Seite", 
         "pages.share": "In der ENT teilen", 
         "pages.text.help": "Geben hier Sie Ihren Text ein...", 
         "pages.title": "Projekte", 

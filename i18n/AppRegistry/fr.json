@@ -162,7 +162,7 @@
         "forum.list": "Forum : lister des catégories", 
         "forum.view": "Forum : accéder au service", 
         "forum.view.admin": "Forum : gérer les catégories", 
-        "group.AdminLocal": "Admins locaux de {0}.", 
+        "group.AdminLocal": "Administrateurs locaux de {0}.", 
         "group.Discipline": "Enseignants de discipline {0}.", 
         "group.Func": "Personnels de fonction {0}.", 
         "group.Guest": "Invités du groupe {0}.", 

@@ -45,6 +45,7 @@
         "rack.notify.restored.plural": "Die Dokumente wurden wiederhergestellt.", 
         "rack.notify.trashed": "Das Dokument wurde in den Papierkorb verschoben.", 
         "rack.notify.trashed.plural": "Die Dokumente wurden in den Papierkorb verschoben.", 
+        "rack.push.notif.rack-post.body": "{0} hat das Dokument {1} in Ihr Ablagefach gelegt", 
         "rack.racktodocs": "In meinen Dokumentenbereich kopieren", 
         "rack.read": "Lesen", 
         "rack.resetReceivers": "Empfänger reinitialisieren", 

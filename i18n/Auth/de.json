@@ -1,5 +1,6 @@
 {
         "activation.error": "Fehler bei der Aktivierung, bitte überprüfen sie Ihren Benutzernamen und Ihren Aktivierungscode.", 
+        "activation.error.duplicated": "Ihr Konto wurde als Duplikat eines anderen Kontos identifiziert, wodurch seine Aktivierung verhindert wird. Bitte wenden Sie sich an den Administrator Ihres Bereichs.", 
         "auth.activate": "Aktivieren", 
         "auth.activateAccount": "Mein Konto aktivieren", 
         "auth.activation.code": "Aktivierungscode", 

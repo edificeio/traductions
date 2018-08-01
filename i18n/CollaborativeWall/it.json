@@ -22,6 +22,7 @@
         "collaborativewall.print": "Stampa lavagna", 
         "collaborativewall.printNotes": "Stampa i post-it", 
         "collaborativewall.printNotesWallFull": "Stampa i post-it", 
+        "collaborativewall.push.notif.shared": "{0} ha condiviso con te la lavagna collaborativa {1}", 
         "collaborativewall.read": "Lettore", 
         "collaborativewall.title": "Lavagna collaborativa", 
         "collaborativewall.wall.delete.confirm": "Vuoi davvero eliminare questa(e) lavagna(e)?", 

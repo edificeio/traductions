@@ -22,6 +22,7 @@
         "collaborativewall.print": "Print the wall", 
         "collaborativewall.printNotes": "Print the Post-its", 
         "collaborativewall.printNotesWallFull": "Print the Post-its", 
+        "collaborativewall.push.notif.shared": "{0} shared the {1} collaborative wall with you", 
         "collaborativewall.read": "Reader", 
         "collaborativewall.title": "Collaborative wall", 
         "collaborativewall.wall.delete.confirm": "Are you sure you want to delete this wall?", 

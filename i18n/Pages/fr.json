@@ -138,6 +138,7 @@
         "pages.publish.groups.info": "Sélectionner les groupes utilisateurs (vous y compris) qui disposeront de l'application", 
         "pages.publish.reconnexion": "Ce changement sera effectif lors de votre prochaine connexion", 
         "pages.publish.title": "Afficher dans les applications", 
+        "pages.push.notif.shared.body": "{0} vous a partagé une page", 
         "pages.share": "Partager dans l'ENT", 
         "pages.text.help": "Entrez ici votre texte...", 
         "pages.title": "Projets", 

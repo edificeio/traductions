@@ -1,5 +1,6 @@
 {
         "activation.error": "Errore di attivazione, si prega di controllare il proprio nome utente e il proprio codice di attivazione.", 
+        "activation.error.duplicated": "Il tuo account risulta già esistente e non è possibile attivarlo. Rivolgiti all'amministratore della tua piattaforma.", 
         "auth.activate": "Attiva", 
         "auth.activateAccount": "Attiva account", 
         "auth.activation.code": "Codice di attivazione", 

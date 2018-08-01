@@ -540,7 +540,7 @@
         "userBook.directory.group.members": "membro(s)", 
         "userBook.directory.group.write-message": "Enviar mensagem ao grupo", 
         "userBook.directory.groups": "Grupos", 
-        "userBook.directory.noresults.groups.footer": "Nenhum grupo corresponde à sua busca. Modifique os critérios e tente novamente.", 
+        "userBook.directory.noresults.groups.footer": "Nenhum grupo corresponde à sua busca.<br/>Modifique os critérios e tente novamente.", 
         "userBook.directory.noresults.groups.header": "Nenhum grupo à vista...", 
         "userBook.directory.noresults.users.footer": "Nenhum usuário corresponde à sua busca.<br/>Modifique seus critérios e tente novamente!", 
         "userBook.directory.noresults.users.header": "Ninguém à vista...", 

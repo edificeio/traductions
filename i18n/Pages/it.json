@@ -138,6 +138,7 @@
         "pages.publish.groups.info": "Seleziona i gruppi di utenti (voi compresi) che potranno usare l'applicazione", 
         "pages.publish.reconnexion": "Questa modifica sarà efficace al vostro prossimo accesso", 
         "pages.publish.title": "Visualizza nelle applicazioni", 
+        "pages.push.notif.shared.body": "{0} ha condiviso con te una pagina", 
         "pages.share": "Condividi nel VLE", 
         "pages.text.help": "Inserisci il testo qui...", 
         "pages.title": "Progetti", 

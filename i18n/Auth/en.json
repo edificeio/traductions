@@ -1,5 +1,6 @@
 {
         "activation.error": "Error during activation: please check your username and activation code.", 
+        "activation.error.duplicated": "Your account has been identified as a duplicate of another account and cannot be activated. Please contact your administrator.", 
         "auth.activate": "Activate", 
         "auth.activateAccount": "Activate account", 
         "auth.activation.code": "Activation code", 

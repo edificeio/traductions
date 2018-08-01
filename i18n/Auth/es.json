@@ -1,5 +1,6 @@
 {
         "activation.error": "Error durante la activación, compruebe su nombre de usuario y código de activación.", 
+        "activation.error.duplicated": "Su cuenta ha sido identificada como una duplicación de otra cuenta y esto impide su activación. Póngase en contacto con el administrador de su espacio.", 
         "auth.activate": "Activar", 
         "auth.activateAccount": "Activar mi cuenta", 
         "auth.activation.code": "Código de activación", 

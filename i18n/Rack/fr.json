@@ -1,7 +1,7 @@
 {
         "choose": "Parcourir", 
         "from": "De", 
-        "group.AdminLocal": "Administrateurs locaux du groupe {0}.", 
+        "group.AdminLocal": "Administrateurs locaux de {0}.", 
         "group.Discipline": "Enseignants de discipline {0}.", 
         "group.Func": "Personnels de fonction {0}.", 
         "group.Guest": "Invités du groupe {0}.", 
@@ -45,6 +45,7 @@
         "rack.notify.restored.plural": "Les documents ont été restaurés.", 
         "rack.notify.trashed": "Le document a été mis à la corbeille.", 
         "rack.notify.trashed.plural": "Les documents ont été mis à la corbeille.", 
+        "rack.push.notif.rack-post.body": "{0} a déposé le document {1} dans votre casier", 
         "rack.racktodocs": "Copier dans mes documents", 
         "rack.read": "Lecture", 
         "rack.resetReceivers": "Réinitialiser les destinataires", 

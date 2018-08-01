@@ -45,6 +45,7 @@
         "rack.notify.restored.plural": "The documents have been restored.", 
         "rack.notify.trashed": "The file has been moved to the trash.", 
         "rack.notify.trashed.plural": "The documents have been moved to the trash.", 
+        "rack.push.notif.rack-post.body": "{0} added the document {1} to your rack", 
         "rack.racktodocs": "Add to my documents", 
         "rack.read": "Reading", 
         "rack.resetReceivers": "Reset recipients", 

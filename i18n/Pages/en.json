@@ -138,6 +138,7 @@
         "pages.publish.groups.info": "Select the user groups (you included) that will have access to the application", 
         "pages.publish.reconnexion": "This change will become effective the next time you connect to the site", 
         "pages.publish.title": "Show in applications", 
+        "pages.push.notif.shared.body": "{0} shared a page with you", 
         "pages.share": "Share", 
         "pages.text.help": "Enter your text here", 
         "pages.title": "Projects", 

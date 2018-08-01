@@ -22,6 +22,7 @@
         "collaborativewall.print": "Wand drucken", 
         "collaborativewall.printNotes": "Post-Its drucken", 
         "collaborativewall.printNotesWallFull": "Post-Its drucken", 
+        "collaborativewall.push.notif.shared": "{0} teilte mit Ihnen die kooperative Pinnwand {1}", 
         "collaborativewall.read": "Leser", 
         "collaborativewall.title": "Kooperative Pinnwand", 
         "collaborativewall.wall.delete.confirm": "Möchten Sie diese Wand (Wände) wirklich löschen?", 

@@ -45,6 +45,7 @@
         "rack.notify.restored.plural": "Los documentos se han restaurado", 
         "rack.notify.trashed": "El documento se ha movido a la papelera", 
         "rack.notify.trashed.plural": "Los documentos se han movido a la papelera", 
+        "rack.push.notif.rack-post.body": "{0} ha colocado el documento {1} en su casilla", 
         "rack.racktodocs": "Copiar en mis documentos", 
         "rack.read": "Lectura", 
         "rack.resetReceivers": "Reinicializar los destinatarios", 

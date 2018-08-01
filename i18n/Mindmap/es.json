@@ -35,6 +35,7 @@
         "mindmap.manager": "Gestor", 
         "mindmap.name": "Nombre", 
         "mindmap.new": "Crear mapa mental", 
+        "mindmap.notification.shared.two": "{0} ha compartido un mapa mental", 
         "mindmap.or.page.notfound.or.unauthorized": "La página o el mapa mental solicitados no existen, se han eliminado o usted no tiene permiso para acceder a ellos.", 
         "mindmap.read": "Lector", 
         "mindmap.save": "Guardar", 
