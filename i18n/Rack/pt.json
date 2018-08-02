@@ -45,6 +45,7 @@
         "rack.notify.restored.plural": "Os documentos foram suprimidos", 
         "rack.notify.trashed": "O documento foi movido para a lixeira", 
         "rack.notify.trashed.plural": "Os documentos foram movidos para a lixeira", 
+        "rack.push.notif.rack-post.body": "{0} adicionou o documento {1} ao seu escaninho", 
         "rack.racktodocs": "Copiar em meus documentos", 
         "rack.read": "Leitura", 
         "rack.resetReceivers": "Reinicializar os destinatários", 

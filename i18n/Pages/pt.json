@@ -138,6 +138,7 @@
         "pages.publish.groups.info": "Selecione os grupos de usuários (incluindo você) que terão acesso ao aplicativo", 
         "pages.publish.reconnexion": "Essa modificação será efetivada na sua próxima conexão", 
         "pages.publish.title": "Mostrar no aplicativo", 
+        "pages.push.notif.shared.body": "{0} compartilhou uma página com você", 
         "pages.share": "Compartilhar", 
         "pages.text.help": "Digite texto...", 
         "pages.title": "Projetos", 

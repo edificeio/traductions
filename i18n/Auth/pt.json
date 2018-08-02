@@ -1,5 +1,6 @@
 {
         "activation.error": "Erro de ativação. Verifique login e código de ativação.", 
+        "activation.error.duplicated": "Sua conta foi identificada como a duplicação de uma outra conta. Por essa razão, ela não pôde ser ativada. Entre em contato com o administrador do AVA.", 
         "auth.activate": "Ativar", 
         "auth.activateAccount": "Ativar minha conta", 
         "auth.activation.code": "Código de ativação", 

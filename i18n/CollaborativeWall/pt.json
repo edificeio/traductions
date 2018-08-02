@@ -22,6 +22,7 @@
         "collaborativewall.print": "Imprimir o mural", 
         "collaborativewall.printNotes": "Imprimirs os posts", 
         "collaborativewall.printNotesWallFull": "Imprimir os posts", 
+        "collaborativewall.push.notif.shared": "{0} compartilhou o {1} mural colaborativo com você.", 
         "collaborativewall.read": "Leitor", 
         "collaborativewall.title": "Mural colaborativo", 
         "collaborativewall.wall.delete.confirm": "Confirma a supressão do(s) mural(is)?", 
