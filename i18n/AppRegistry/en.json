@@ -214,7 +214,7 @@
         "tooltip.cas.pattern": "Regular expression that approves the URL of the CAS client (the one that calls the VLE CAS server).<br>This field is optional, by default, the domain of the URL entered above is used.", 
         "tooltip.cas.server.type": "Specifies the response and therefore the fields sent back to the CAS client when they call the path/serviceValidate.", 
         "tooltip.displayName": "The key used in the translation files for the name of the application", 
-        "tooltip.icon": "You can use an image from a website (in the form of http(s)://[link-to-image]).<br>This image can be taken from your document space if it is in “document added to my apps”. <br>Right click, then select “copy the address of the image”.", 
+        "tooltip.icon": "You can use an image from a website (in the form of http(s)://[link-to-image]).<br>This image can be taken from your document space if it is in \"document added to my apps\". <br>Right click, then select \"copy the address of the image\".", 
         "tooltip.inherits": "Defines whether the application can be seen, assigned and modified by the administrators of the underlying structures.", 
         "tooltip.locked": "Prohibits editing and attributions.", 
         "tooltip.name": "Application name", 

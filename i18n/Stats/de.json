@@ -1,4 +1,5 @@
 {
+        "Anzahl der Besuche - pro Wochentag - seit dem 1. September": "Anzahl der Besuche - stundenbezogen - seit dem 1. September", 
         "archive": "Export", 
         "blog": "Blog", 
         "conversation": "E-Mail", 
@@ -24,7 +25,6 @@
         "stats.labels.activatedAccounts": "Entwicklung der Anzahl aktivierter Konten", 
         "stats.labels.connections": "Entwicklung der Anzahl von Logins", 
         "stats.labels.connectionsByUniqueVisitors": "Entwicklung der Anzahl von Logins pro Einzelbesucher", 
-        "stats.labels.dailyPeak": "Anzahl der Besuche – stundenbezogen – seit dem 1. September", 
         "stats.labels.mostUsedTool": "Meistverwendete Apps", 
         "stats.labels.uniqueVisitors": "Entwicklung der Anzahl von Einzelbesuchern", 
         "stats.labels.weeklyPeak": "Anzahl der Besuche – pro Wochentag – seit dem 1. September", 

@@ -301,7 +301,7 @@
         "exercizer.root.folder": "Pasta raiz", 
         "exercizer.schedule": "Distribuir", 
         "exercizer.schedule.at": "Distribuido em", 
-        "exercizer.schedule.confirm": "Confirma programação do dever de  {0} a {1} a {2} a {3} ?", 
+        "exercizer.schedule.confirm": "Confirma programação do dever de {0} a {1} a {2} a {3} ?", 
         "exercizer.schedule.edit.confirm": "Confirma a modificação do período de distribuição do dever?", 
         "exercizer.schedule.edit.confirm.notif": "Todos os alunos receberão uma notificação.", 
         "exercizer.schedule.edit.title": "Confirmar edição", 

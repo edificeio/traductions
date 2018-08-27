@@ -57,7 +57,7 @@
         "sharebigfiles.title": "Poste-fichiers", 
         "sharebigfiles.tooltip.download": "Télécharger", 
         "sharebigfiles.tooltip.marked": "Le téléchargement est arrivé à échéance, le fichier sera supprimé dans les prochaines 24h", 
-        "sharebigfiles.tooltip.outdated": "Téléchargement terminé, le fichier volumineux n’est plus disponible", 
+        "sharebigfiles.tooltip.outdated": "Téléchargement terminé, le fichier volumineux n'est plus disponible", 
         "sharebigfiles.uploadBigFiles": "Dépôt d'un fichier", 
         "size": "Taille", 
         "title": "Titre", 

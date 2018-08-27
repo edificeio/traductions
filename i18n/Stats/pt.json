@@ -1,4 +1,5 @@
 {
+        "Anzahl der Besuche - pro Wochentag - seit dem 1. September": "Número de visitas por faixa horária desde 1o de setembro.", 
         "archive": "Arquivo", 
         "blog": "Blog", 
         "conversation": "Mensagens", 
@@ -24,7 +25,6 @@
         "stats.labels.activatedAccounts": "Evolução do número de contas ativadas", 
         "stats.labels.connections": "Evolução do número de conexões", 
         "stats.labels.connectionsByUniqueVisitors": "Evolução do número de conexões por visitantes únicos", 
-        "stats.labels.dailyPeak": "Número de visitas por faixa horária desde 1o de setembro.", 
         "stats.labels.mostUsedTool": "Aplicativos mais utilizados", 
         "stats.labels.uniqueVisitors": "Evolução do número de visitantes únicos", 
         "stats.labels.weeklyPeak": "Número de visitas por dia da semana, desde 1o de setembro", 
