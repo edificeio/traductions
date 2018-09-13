@@ -9,7 +9,7 @@
         "community.filters.manager": "Communities I administer", 
         "community.icon.label": "Image:", 
         "community.list.empty": "No communities found", 
-        "community.members.add.group": "", 
+        "community.members.add.group": " ", 
         "community.members.directions": "As there are three levels of access to the community, three groups will be created, which can be re-used outside the community.", 
         "community.members.group.tooltip.contrib": "Add all group members as Contributors", 
         "community.members.group.tooltip.manager": "Add all group members as Administrators", 

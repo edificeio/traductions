@@ -62,7 +62,7 @@
         "folder.new": "Nouveau dossier", 
         "folder.new.create": "Créer un nouveau dossier", 
         "folder.trash": "Corbeille", 
-        "group.AdminLocal": "Administrateurs locaux du groupe {0}.", 
+        "group.AdminLocal": "Administrateurs locaux de {0}.", 
         "group.Discipline": "Enseignants de discipline {0}.", 
         "group.Func": "Personnels de fonction {0}.", 
         "group.Guest": "Invités du groupe {0}.", 

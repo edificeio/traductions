@@ -480,7 +480,7 @@
         "exercizer.update": "Enregistrer", 
         "exercizer.users": "utilisateur(s)", 
         "exercizer.validate": "Valider", 
-        "group.AdminLocal": "Administrateurs locaux", 
+        "group.AdminLocal": "Administrateurs locaux de {0}.", 
         "group.Discipline": "Enseignants de discipline {0}.", 
         "group.Func": "Personnels de fonction {0}.", 
         "group.Guest": "Invités du groupe {0}.", 

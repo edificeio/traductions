@@ -9,7 +9,7 @@
         "community.filters.manager": "Communities, in den ich Manager bin", 
         "community.icon.label": "Bild", 
         "community.list.empty": "Keine Community gefunden", 
-        "community.members.add.group": "", 
+        "community.members.add.group": " ", 
         "community.members.directions": "Bedingt durch die 3 Ebenen des Zugangs zur Community werden 3 Gruppen erstellt, die außerhalb der Community wiederverwendet werden können.", 
         "community.members.group.tooltip.contrib": "Alle Mitglieder der Gruppe als Beiträger hinzufügen", 
         "community.members.group.tooltip.manager": "Alle Mitglieder der Gruppe als Manager hinzufügen", 

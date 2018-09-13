@@ -9,7 +9,7 @@
         "community.filters.manager": "Community di cui sono amministratore", 
         "community.icon.label": "Immagine:", 
         "community.list.empty": "Nessuna community trovata", 
-        "community.members.add.group": "", 
+        "community.members.add.group": " ", 
         "community.members.directions": "Per ciascuno dei 3 livelli di accesso alla community verrà creato un gruppo che potrà essere riutilizzato al di fuori della community.", 
         "community.members.group.tooltip.contrib": "Aggiungi tutti i membri del gruppo come Contributori", 
         "community.members.group.tooltip.manager": "Aggiungi tutti i membri del gruppo come Amministratori", 
