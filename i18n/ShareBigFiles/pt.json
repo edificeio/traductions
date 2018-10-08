@@ -54,7 +54,7 @@
         "sharebigfiles.onStorage": "do seu espaço de armazenamento de ", 
         "sharebigfiles.sizeLeft": "Ainda tem: ", 
         "sharebigfiles.time": "vezes", 
-        "sharebigfiles.title": "Envio de Arquivos Pesados", 
+        "sharebigfiles.title": "Arquivos Pesados", 
         "sharebigfiles.tooltip.download": "Download", 
         "sharebigfiles.tooltip.marked": "O download chegou à data de expiração. O arquivo será suprimido nas próximas 24 horas.", 
         "sharebigfiles.tooltip.outdated": "Download finalizado. O arquivo não está mais disponível.", 
