@@ -209,6 +209,7 @@
         "show.linked.groups": "Afficher seulement les groupes ayant accès à l'application", 
         "sort": "Tri", 
         "support.ticket.create": "Aide et support : créer des demandes", 
+        "support.ticket.escalate": "Aide et support: Escalader un ticket", 
         "support.ticket.list": "Aide et support : lister les demandes", 
         "support.view": "Aide et support : accéder au module", 
         "tooltip.cas.pattern": "Expression régulière qui valide l'URL du client CAS (celui qui appelle le serveur CAS de l'ENT).<br>Ce champ est facultatif, par défaut, le domaine de l'URL saisie plus haut est utilisé.", 

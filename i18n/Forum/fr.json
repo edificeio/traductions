@@ -68,6 +68,7 @@
         "forum.subjects.header.title": "Titre", 
         "forum.the.category": "La catégorie", 
         "forum.title": "Forum", 
+        "forum.user.answer": "Ma réponse", 
         "forum.view.error.404": "Ce contenu n'existe plus ou vous n'avez pas les droits d'accès nécessaires.", 
         "forum.you.can.share.this.category": "Vous pouvez donner accès à cette catégorie aux autres utilisateurs.", 
         "group.AdminLocal": "Administrateurs locaux de {0}.", 

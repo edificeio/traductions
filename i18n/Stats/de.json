@@ -27,7 +27,7 @@
         "stats.labels.dailyPeak": "Anzahl der Besuche - stundenbezogen - seit dem 1. September", 
         "stats.labels.mostUsedTool": "Meistverwendete Apps", 
         "stats.labels.uniqueVisitors": "Entwicklung der Anzahl von Einzelbesuchern", 
-        "stats.labels.weeklyPeak": "Anzahl der Besuche – pro Wochentag – seit dem 1. September", 
+        "stats.labels.weeklyPeak": "Anzahl der Besuche - pro Wochentag - seit dem 1. September", 
         "stats.last30days": "in den letzten 30 Tagen", 
         "stats.lastMonth": "seit dem letzten Monat", 
         "stats.lastSeptember": "seit dem 1. September", 

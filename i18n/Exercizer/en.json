@@ -480,7 +480,7 @@
         "exercizer.update": "Save", 
         "exercizer.users": "user(s)", 
         "exercizer.validate": "Confirm", 
-        "group.AdminLocal": "{0} local administrators", 
+        "group.AdminLocal": "{0} local administrators.", 
         "group.Discipline": "{0} teachers.", 
         "group.Func": "{0} staff.", 
         "group.Guest": "{0} group guests.", 

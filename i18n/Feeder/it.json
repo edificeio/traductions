@@ -59,7 +59,7 @@
         "report.loadedFiles": "File caricati", 
         "report.modified": "Numero di utenti modificati", 
         "report.source": "Fonte", 
-        "report.start": "Début import", 
+        "report.start": "Inizio importazione", 
         "structure.contains.errors": "La scuola {0} contiene i seguenti errori: {1}.", 
         "structure.error": "Errore istituto", 
         "transition.error": "Errore durante il processo.", 
