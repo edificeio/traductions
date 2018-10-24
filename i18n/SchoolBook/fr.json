@@ -33,7 +33,7 @@
         "schoolbook.notify.saved": "Le mot a bien été envoyé", 
         "schoolbook.other.noWord": "Il n'y a pas encore de mot à consulter !", 
         "schoolbook.owner.noWord": "Vous n'avez échangé aucun mot pour le moment. Cliquez sur \"Créer un mot\" pour envoyer votre premier mot.", 
-        "schoolbook.owner.noWord.shared": "Personne n'a partagé de mots avec vous pour le moment. Cliquez sur \"Créer un mot\" pour envoyer votre premier mot.", 
+        "schoolbook.owner.noWord.shared": "Personne n'a partagé de mot avec vous pour le moment.", 
         "schoolbook.read": "Lecture", 
         "schoolbook.report.word.author": "Par", 
         "schoolbook.resend.failed": "Une erreur a empêché l'envoi du rappel de lecture", 
