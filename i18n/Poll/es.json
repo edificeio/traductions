@@ -37,6 +37,7 @@
         "poll.manager": "Gestor", 
         "poll.new": "Crear sondeo", 
         "poll.none": "No hay ningún sondeo disponible", 
+        "poll.notification.shared.two": "{0} ha compartido un sondeo", 
         "poll.or.page.notfound.or.unauthorized": "El sondeo solicitado no existe, se ha eliminado o usted no tiene permiso para acceder a él.", 
         "poll.question": "Pregunta", 
         "poll.read": "Lector", 

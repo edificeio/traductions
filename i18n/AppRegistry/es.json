@@ -209,6 +209,7 @@
         "show.linked.groups": "Mostrar solo los grupos con acceso a la aplicación", 
         "sort": "Selección", 
         "support.ticket.create": "Ayuda y soporte: crear solicitudes", 
+        "support.ticket.escalate": "Ayuda y soporte: remitir ticket", 
         "support.ticket.list": "Ayuda y soporte: listar solicitudes", 
         "support.view": "Ayuda y soporte: acceder al módulo", 
         "tooltip.cas.pattern": "Expresión regular que valida la dirección URL del cliente CAS (el que llama al servidor CAS de ONE/NEO). <br> Este campo es opcional, por defecto, se usa el dominio de la URL más alto que se haya introducido.", 

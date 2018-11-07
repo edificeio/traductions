@@ -33,6 +33,7 @@
         "mb": "MB", 
         "sharebigfile.contrib": "Beiträger", 
         "sharebigfile.manager": "Manager", 
+        "sharebigfile.push-notif.shared.body": "{0} hat eine umfangreiche Datei mit Ihnen geteilt", 
         "sharebigfile.read": "Leser", 
         "sharebigfiles.create": "Datei senden", 
         "sharebigfiles.cron.notify.body": "Ihre am {0} abgelegte Datei mit Ablaufdatum {1} wurde von der Anwendung gelöscht. Lediglich das Download-Log ist jetzt noch verfügbar.", 

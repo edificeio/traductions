@@ -30,6 +30,7 @@
         "invalid.child.mapping": "Zeile {0}: Ungültige(r) Wert(e) verbunden mit Feld(ern) {1} ", 
         "invalid.class.line": "Die Klasse {1} in Zeile {0} ist ungültig.", 
         "invalid.column": "Spaltenname \"{0}\" ungültig. Bitte die bereitgestellten Beispieldateien beachten.", 
+        "invalid.duplicate": "Das Attribut {0} enthält einen bereits vorhandenen Wert {1}.", 
         "invalid.edt.key": "Der EDT-Verschlüsselungscode ist ungültig", 
         "invalid.epj": "Benutzer ohne Benutzername: {0}", 
         "invalid.student.line": "Der Elternteil in Zeile {0} enthält einen ungültigen Schüler B50: {1}.", 

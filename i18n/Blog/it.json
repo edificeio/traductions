@@ -82,12 +82,15 @@
         "group.school.Teacher": "Insegnanti della {0}.", 
         "label.search": "Cerca", 
         "loading": "Caricamento", 
+        "no": "No", 
         "noblog": "Nessun blog è stato ancora creato", 
         "notfound": "Il blog non esiste o non puoi accedervi.", 
         "post.empty": "Il post è vuoto", 
         "post.search.internal.empty": "Nessun post (titolo, contenuto, e/o filtri) corrisponde alla tua ricerca.", 
         "post.title.placeholder": "Inserisci il titolo del post", 
         "posts.filter": "Filtra", 
+        "print.include.comments": "Uno o più post di questo blog contengono commenti. Vuoi includerli nella stampa?", 
+        "print.option": "Opzioni di stampa", 
         "seemore": "Continua", 
         "share": "Condividi", 
         "share.groups": "Gruppi", 
@@ -108,5 +111,6 @@
         "sniplet.desc": "Lo sniplet consente di visualizzare gli elementi di un blog sulla tua pagina.", 
         "sniplet.title": "Blog", 
         "submitted": "(Post da approvare)", 
-        "title.empty": "Il tuo post deve avere un titolo"
+        "title.empty": "Il tuo post deve avere un titolo", 
+        "yes": "Si"
 }

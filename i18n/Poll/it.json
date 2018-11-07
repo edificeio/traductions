@@ -37,6 +37,7 @@
         "poll.manager": "Amministratore", 
         "poll.new": "Crea un sondaggio", 
         "poll.none": "Non c'è alcun sondaggio disponibile", 
+        "poll.notification.shared.two": "{0} ha condiviso un Sondaggio", 
         "poll.or.page.notfound.or.unauthorized": "Il sondaggio che stai cercando non esiste, è stata rimosso, o non disponi delle autorizzazioni di accesso", 
         "poll.question": "Domanda", 
         "poll.read": "Lettore", 

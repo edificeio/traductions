@@ -33,6 +33,7 @@
         "mb": "Mb", 
         "sharebigfile.contrib": "Contribuidor", 
         "sharebigfile.manager": "Gestor", 
+        "sharebigfile.push-notif.shared.body": "{0} ha compartido con usted un archivo grande", 
         "sharebigfile.read": "Lector", 
         "sharebigfiles.create": "Enviar un archivo", 
         "sharebigfiles.cron.notify.body": "El archivo entregado el {0}, y que caduca el {1}, se ha eliminado de la aplicación. A partir de ahora solo está disponible el registro de descargas.", 

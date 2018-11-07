@@ -209,6 +209,7 @@
         "show.linked.groups": "Nur Gruppen mit Zugriffsrecht für die Anwendung anzeigen", 
         "sort": "Sortieren", 
         "support.ticket.create": "Hilfe und Support: Anfragen erstellen", 
+        "support.ticket.escalate": "Hilfe und Support: Ein Ticket eskalieren", 
         "support.ticket.list": "Hilfe und Support: Anfragen auflisten", 
         "support.view": "Hilfe und Support: Modul aufrufen", 
         "tooltip.cas.pattern": "Regulärer Ausdruck, der die URL des CAS Clients (der den CAS-Server der ENT aufruft) validiert.<br>Dieses Feld ist optional, standardmäßig wird die Domain der oben eingegebenen URL verwendet.", 

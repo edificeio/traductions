@@ -33,6 +33,7 @@
         "mb": "MB", 
         "sharebigfile.contrib": "Contributor", 
         "sharebigfile.manager": "Manager", 
+        "sharebigfile.push-notif.shared.body": "{0} has shared a large file with you", 
         "sharebigfile.read": "Reader", 
         "sharebigfiles.create": "Send a file", 
         "sharebigfiles.cron.notify.body": "Your file uploaded on {0}, which expires on {1}, was erased by the application. Only the download log is still available.", 

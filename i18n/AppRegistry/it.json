@@ -209,6 +209,7 @@
         "show.linked.groups": "Mostra solo i gruppi che hanno accesso all'applicazione", 
         "sort": "Selezione", 
         "support.ticket.create": "Guida e supporto tecnico: crea una richiesta", 
+        "support.ticket.escalate": "Guida e supporto tecnico: inoltra un ticket", 
         "support.ticket.list": "Guida e supporto tecnico: elenco richieste", 
         "support.view": "Guida e supporto tecnico: accedi al modulo", 
         "tooltip.cas.pattern": "Espressione regolare che approva l'URL del cliente CAS (quello che contatta il server CAS del VLE).<br>Questo campo è facoltativo. Di default, viene utilizzato il dominio dell' URL immesso sopra.", 

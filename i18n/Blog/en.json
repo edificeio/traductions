@@ -82,12 +82,15 @@
         "group.school.Teacher": "{0} teachers.", 
         "label.search": "Search", 
         "loading": "Loading...", 
+        "no": "No", 
         "noblog": "No blogs have been created yet", 
         "notfound": "The blog doesn't exist or you don't have access to it.", 
         "post.empty": "Your post is empty", 
         "post.search.internal.empty": "No post (title, content, and/or filters) match your search.", 
         "post.title.placeholder": "Enter the title of your post", 
         "posts.filter": "See posts", 
+        "print.include.comments": "One or several posts in this blog contain comments. Would you like to print them?", 
+        "print.option": "Print options", 
         "seemore": "See more", 
         "share": "Share", 
         "share.groups": "Groups", 
@@ -108,5 +111,6 @@
         "sniplet.desc": "This sniplet lets you show the articles from a blog on your page.", 
         "sniplet.title": "Blog", 
         "submitted": "(Post submitted)", 
-        "title.empty": "Your post must have a title"
+        "title.empty": "Your post must have a title", 
+        "yes": "Yes"
 }

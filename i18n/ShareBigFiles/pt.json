@@ -33,6 +33,7 @@
         "mb": "Mb", 
         "sharebigfile.contrib": "Contribuidor", 
         "sharebigfile.manager": "Administrador", 
+        "sharebigfile.push-notif.shared.body": "{0} compartilhou um arquivo pesado com você", 
         "sharebigfile.read": "Leitor", 
         "sharebigfiles.create": "Envio de arquivo", 
         "sharebigfiles.cron.notify.body": "Seu arquivo enviado no dia {0}, com expiração no dia {1}, foi apagado do aplicativo. Apenas o diário de downloads continua acessível.", 

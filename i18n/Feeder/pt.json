@@ -30,6 +30,7 @@
         "invalid.child.mapping": "Linha {0}: valor(es) inválidos relacionado(s) ao(s) campo(s) {1}", 
         "invalid.class.line": "A turma {1} na linha {0} é inválida.", 
         "invalid.column": "Nome de coluna \"{0}\" inválido. Consulte os arquivos fornecidos como exemplos.", 
+        "invalid.duplicate": "O atributo {0} contém um valor {1} que já existe.", 
         "invalid.edt.key": "Chave de criptografia EDT inválida", 
         "invalid.epj": "Usuário inválido: {0}", 
         "invalid.student.line": "A linha Pai/Mãe {0} contém um aluno inválido B50: {1}.", 

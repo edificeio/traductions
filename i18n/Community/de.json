@@ -24,6 +24,7 @@
         "community.name.placeholder": "Geben Sie einen Namen für die Community ein", 
         "community.name.unique.error": "Der Name einer Community in der Einrichtung muss ausgefüllt werden und einmalig sein", 
         "community.norights": "Sie haben keine ausreichenden Rechte, um diese Community zu bearbeiten", 
+        "community.notfound": "Die gesuchte Community ist nicht zugänglich oder wurde gelöscht", 
         "community.properties.directions": "", 
         "community.rights.notsynced": "Die Synchronisation der Freigabe für die Dienste ist fehlgeschlagen, die Mitglieder der Community können nicht auf die Inhalte bestimmter Dienste zugreifen", 
         "community.roles.contrib": "Beiträger", 

@@ -6,6 +6,7 @@
         "collaborativeeditor.name": "Name", 
         "collaborativeeditor.new": "Pad erstellen", 
         "collaborativeeditor.or.page.notfound.or.unauthorized": "Das gewünschte Pad oder die gewünschte Seite existiert nicht, wurde gelöscht oder Sie haben nicht die nötigen Zugriffsrechte", 
+        "collaborativeeditor.push-notif.share.body": "{0} teilte mit Ihnen ein Pad", 
         "collaborativeeditor.read": "Leser", 
         "collaborativeeditor.save": "Speichern", 
         "collaborativeeditor.title": "Pad", 

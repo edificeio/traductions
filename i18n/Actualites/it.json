@@ -125,6 +125,8 @@
         "group.school.Student": "Studenti della {0}.", 
         "group.school.Teacher": "Insegnanti della {0}.", 
         "info.comment": "Commenta", 
+        "info.error.create.need.thread": "Devi selezionare il newsfeed", 
+        "info.error.create.need.title": "Devi indicare un titolo", 
         "info.read": "Leggi", 
         "journal": "Registro attività", 
         "last-infos-widget": "Notizie", 

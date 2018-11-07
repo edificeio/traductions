@@ -286,6 +286,7 @@
         "directory.notify.import": "Import terminé", 
         "directory.notify.loginAlias": "Identifiant personnalisé mis à jour", 
         "directory.notify.loginUpdate.error.alreadyExists": "L'identifiant existe déjà.", 
+        "directory.notify.loginUpdate.error.invalid": "L'identifiant n'est pas valide.", 
         "directory.notify.mailError": "Erreur lors de l'envoi", 
         "directory.notify.mailSent": "Email envoyé", 
         "directory.notify.markDuplicates": "Marquage des doublons terminé", 

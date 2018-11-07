@@ -30,6 +30,7 @@
         "invalid.child.mapping": "Línea {0}: valor(es) no válido(s) asociado(s) al(a los) campo(s) {1}", 
         "invalid.class.line": "La clase {1} de la línea {0} no es válida.", 
         "invalid.column": "Nombre de columna \"{0}\" no válido. Consulte los archivos de referencia suministrados.", 
+        "invalid.duplicate": "El atributo {0} contiene un valor {1} que ya existe.", 
         "invalid.edt.key": "Clave de cifrado EDT no válida", 
         "invalid.epj": "Usuario no válido: {0}", 
         "invalid.student.line": "La línea principal {0} contiene un alumno no válido B50: {1}.", 

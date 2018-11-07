@@ -37,6 +37,7 @@
         "poll.manager": "Administrador", 
         "poll.new": "Criar uma pesquisa", 
         "poll.none": "Não existe nenhuma pesquisa disponível", 
+        "poll.notification.shared.two": "{0} compartilhou uma pesquisa", 
         "poll.or.page.notfound.or.unauthorized": "A pesquisa solicitada não existe, foi suprimida ou você não tem autorização para acessá-la", 
         "poll.question": "Pergunta", 
         "poll.read": "Leitor", 

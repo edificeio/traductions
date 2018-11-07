@@ -209,6 +209,7 @@
         "show.linked.groups": "Only show the groups that have access to the application", 
         "sort": "Sort", 
         "support.ticket.create": "Help and support: make a request", 
+        "support.ticket.escalate": "Help and support: flag a ticket", 
         "support.ticket.list": "Help and support: list requests", 
         "support.view": "Help and support: open the module", 
         "tooltip.cas.pattern": "Regular expression that approves the URL of the CAS client (the one that calls the VLE CAS server).<br>This field is optional, by default, the domain of the URL entered above is used.", 

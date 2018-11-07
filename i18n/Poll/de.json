@@ -37,6 +37,7 @@
         "poll.manager": "Manager", 
         "poll.new": "Umfrage erstellen", 
         "poll.none": "Es ist keine Umfrage verfügbar", 
+        "poll.notification.shared.two": "{0} teilte eine Umfrage", 
         "poll.or.page.notfound.or.unauthorized": "Die gewünschte Umfrage existiert nicht, wurde gelöscht oder Sie haben nicht die nötigen Zugriffsrechte.", 
         "poll.question": "Frage", 
         "poll.read": "Leser", 

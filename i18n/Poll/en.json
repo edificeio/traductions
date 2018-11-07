@@ -37,6 +37,7 @@
         "poll.manager": "Manager", 
         "poll.new": "Create a poll", 
         "poll.none": "No polls are available", 
+        "poll.notification.shared.two": "{0} shared a Poll", 
         "poll.or.page.notfound.or.unauthorized": "The requested poll either does not exist, has been deleted or you don't have permission to access it.", 
         "poll.question": "Question", 
         "poll.read": "Reader", 

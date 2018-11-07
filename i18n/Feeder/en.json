@@ -30,6 +30,7 @@
         "invalid.child.mapping": "Line {0}: invalid value(s) linked to field(s) {1}", 
         "invalid.class.line": "The class {1} on line {0} is invalid.", 
         "invalid.column": "\"{0}\" is an invalid column name. Please refer to the example files.", 
+        "invalid.duplicate": "The attribute {0} contains a value {1} that already exists.", 
         "invalid.edt.key": "Invalid EDT encryption key", 
         "invalid.epj": "Invalid user: {0}", 
         "invalid.student.line": "The relative line {0} contains an invalid B50 student: {1}.", 

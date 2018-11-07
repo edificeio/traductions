@@ -24,6 +24,7 @@
         "community.name.placeholder": "Enter a name for the community", 
         "community.name.unique.error": "School communities must have a unique name", 
         "community.norights": "You do not have permission to edit this community", 
+        "community.notfound": "The community you searched for cannot be accessed or has been deleted.", 
         "community.properties.directions": "", 
         "community.rights.notsynced": "Sharing for the apps has failed to synchronize. Community members will not be able to access the content of some apps.", 
         "community.roles.contrib": "Contributors", 
