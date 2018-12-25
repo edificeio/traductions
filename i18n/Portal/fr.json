@@ -384,6 +384,5 @@
         "workspace.appDocuments": "Documents ajoutés dans les applis", 
         "workspace.myDocuments": "Mes documents", 
         "workspace.publicDocuments": "Documents publics", 
-        "workspace.sharedDocuments": "Documents partagés avec moi", 
         "write.file.error": "Votre enregistrement audio n'a pas pu être sauvegardé"
 }

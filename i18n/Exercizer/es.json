@@ -472,7 +472,6 @@
         "exercizer.unfold": "Desplegar", 
         "exercizer.unpublish.error": "Se ha producido un error al cancelar la publicación del tema.", 
         "exercizer.unschedule": "Cancelar programación", 
-        "exercizer.unschedule.confirm": "¿Está seguro de que desea cancelar la programación del tema? Los alumnos ya no podrán acceder.", 
         "exercizer.unschedule.title": "Confirmación de cancelación de la programación", 
         "exercizer.unsup.export.type1": "Texto con espacios en blanco (solo para tipo de respuesta abierta)", 
         "exercizer.unsup.export.type2": "Ordenar", 

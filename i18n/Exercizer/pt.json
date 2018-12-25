@@ -472,7 +472,6 @@
         "exercizer.unfold": "Desdobrar", 
         "exercizer.unpublish.error": "Um erro ocorreu durante o cancelamento da publicação do tema.", 
         "exercizer.unschedule": "Desprogramada", 
-        "exercizer.unschedule.confirm": "Confirma a desprogramação? Os alunos não terão mais acesso ao dever.", 
         "exercizer.unschedule.title": "Confirmação de desprogramação", 
         "exercizer.unsup.export.type1": "Texto com lacunas a serem completadas (apenas para os exercícios de entrada livre)", 
         "exercizer.unsup.export.type2": "Colocar em ordem", 
