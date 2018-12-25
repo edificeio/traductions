@@ -1,6 +1,7 @@
 {
         "archive.info": "Puede descargar todos los documentos haciendo clic en el siguiente vínculo:", 
         "archive.title": "Exportación", 
+        "archive.waiting": "La descarga comenzará automáticamente en breve", 
         "e400": "La aplicación ha detectado un error. Si el problema persiste, póngase en contacto con el departamento de soporte.", 
         "e401": "No dispone de derechos de acceso a este contenido", 
         "e403": "El servidor ha rechazado su solicitud", 

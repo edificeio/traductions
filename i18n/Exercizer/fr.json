@@ -472,6 +472,7 @@
         "exercizer.unfold": "Déplier", 
         "exercizer.unpublish.error": "Une erreur est survenue lors de l'annulation de la publication du sujet.", 
         "exercizer.unschedule": "Déprogrammer", 
+        "exercizer.unschedule.confirm": "Êtes-vous sûr de vouloir déprogrammer ce sujet ? Les élèves ne pourront plus y accéder.", 
         "exercizer.unschedule.title": "Confirmation de déprogrammation", 
         "exercizer.unsup.export.type1": "Texte à trou (seulement pour le type saisie libre)", 
         "exercizer.unsup.export.type2": "Mise en ordre", 

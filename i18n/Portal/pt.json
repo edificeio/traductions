@@ -372,5 +372,6 @@
         "workspace": "Documentos", 
         "workspace.appDocuments": "Documentos adicionados nos aplicativos", 
         "workspace.myDocuments": "Meus documentos", 
-        "workspace.publicDocuments": "Documentos públicos"
+        "workspace.publicDocuments": "Documentos públicos", 
+        "workspace.sharedDocuments": "Documentos compartilhados comigo"
 }
