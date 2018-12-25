@@ -3,6 +3,8 @@
         "confirmRemove": "Attention : si vous supprimez cette page, elle sera perdue et vous ne pourrez plus la récupérer. Confirmez-vous la suppression de cette page ?", 
         "copy": "Copier", 
         "copy.done": "Le cahier a été copié", 
+        "copy.error": "Une erreur s'est produite lors de la copie", 
+        "copy.ongoing": "La copie est en cours, veuillez patienter", 
         "copy.page": "Copier vers un cahier", 
         "copy.page.done": "La copie est faite", 
         "copy.page.help": "Sélectionnez le cahier dans lequel la page sera copiée.", 

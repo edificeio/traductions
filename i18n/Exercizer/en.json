@@ -472,7 +472,6 @@
         "exercizer.unfold": "Unfold", 
         "exercizer.unpublish.error": "An error occurred when cancelling the subject's publication.", 
         "exercizer.unschedule": "Unschedule", 
-        "exercizer.unschedule.confirm": "Are you sure you want to unschedule this exercise? Students will no longer be able to access it.", 
         "exercizer.unschedule.title": "Confirm unscheduling", 
         "exercizer.unsup.export.type1": "Fill in the blank (only for free response quizzes)", 
         "exercizer.unsup.export.type2": "Put them in order", 

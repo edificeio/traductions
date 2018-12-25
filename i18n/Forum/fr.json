@@ -10,6 +10,7 @@
         "forum.category.edit.finish": "Terminer", 
         "forum.category.icon": "Icône", 
         "forum.category.new": "Créer une catégorie", 
+        "forum.category.share.return": "Retour", 
         "forum.confirm.delete.categories": "Voulez-vous vraiment supprimer les catégories sélectionnées et toutes les discussions qu'elles contiennent ?", 
         "forum.confirm.delete.category": "Voulez-vous vraiment supprimer cette catégorie et toutes les discussions qu'elle contient ?", 
         "forum.confirm.delete.message": "Voulez-vous vraiment supprimer ce message ?", 
