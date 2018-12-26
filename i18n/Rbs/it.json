@@ -94,7 +94,6 @@
         "rbs.booking.edit.period.end.occurrences": "ricorrenze", 
         "rbs.booking.edit.period.end.on": "il", 
         "rbs.booking.edit.period.label": "Ripeti ogni ", 
-        "rbs.booking.edit.period.start.label": "Primo orario", 
         "rbs.booking.edit.period.summary": "Riepilogo:", 
         "rbs.booking.edit.period.unit": "settimane", 
         "rbs.booking.edit.periodic_booking.false": "No", 

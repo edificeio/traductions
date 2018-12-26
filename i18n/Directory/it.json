@@ -357,6 +357,7 @@
         "directory.structure.parents": "Istituto principale", 
         "directory.structureById": "Scuola (per id)", 
         "directory.structureOps": "Operazioni sulle scuole", 
+        "directory.structures": "Scuole", 
         "directory.student": "Studente", 
         "directory.students": "Studenti", 
         "directory.teacher": "Insegnante", 

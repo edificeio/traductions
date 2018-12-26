@@ -94,7 +94,6 @@
         "rbs.booking.edit.period.end.occurrences": "ocurrencias", 
         "rbs.booking.edit.period.end.on": "el", 
         "rbs.booking.edit.period.label": "Repetir cada ", 
-        "rbs.booking.edit.period.start.label": "Primer horario", 
         "rbs.booking.edit.period.summary": "Resumen:", 
         "rbs.booking.edit.period.unit": "semanas", 
         "rbs.booking.edit.periodic_booking.false": "No", 

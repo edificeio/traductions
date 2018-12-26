@@ -94,7 +94,6 @@
         "rbs.booking.edit.period.end.occurrences": "occurrences", 
         "rbs.booking.edit.period.end.on": "on", 
         "rbs.booking.edit.period.label": "Repeat every ", 
-        "rbs.booking.edit.period.start.label": "First time slot", 
         "rbs.booking.edit.period.summary": "Summary:", 
         "rbs.booking.edit.period.unit": "weeks", 
         "rbs.booking.edit.periodic_booking.false": "No", 

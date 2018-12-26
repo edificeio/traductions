@@ -142,6 +142,7 @@
         "workspace.rack.name": "Document name", 
         "workspace.rack.to": "Recipient", 
         "workspace.read": "View", 
+        "workspace.removed.message": "The file has been moved to trash", 
         "workspace.rename": "Rename", 
         "workspace.return": "Cancel", 
         "workspace.search.description.one": "A comment containing, '{0}', meets your search criteria.", 

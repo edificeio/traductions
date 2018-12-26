@@ -94,7 +94,6 @@
         "rbs.booking.edit.period.end.occurrences": "Termine", 
         "rbs.booking.edit.period.end.on": "am", 
         "rbs.booking.edit.period.label": "Wiederholung jede ", 
-        "rbs.booking.edit.period.start.label": "Erstes Zeitfenster", 
         "rbs.booking.edit.period.summary": "Überblick:", 
         "rbs.booking.edit.period.unit": "Woche", 
         "rbs.booking.edit.periodic_booking.false": "Nein", 
