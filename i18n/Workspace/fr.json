@@ -199,7 +199,7 @@
         "workspace.move.window.processing": "Déplacement en cours...", 
         "workspace.move.window.title": "Déplacer de(s) fichier(s) et/ou dossier(s)", 
         "workspace.move.window.toown": "Vous aller déplacer vos fichiers et dossiers dans vos documents personnels et les retirer des partages avec les autres utilisateurs.", 
-        "workspace.move.window.toshare": "Vous aller déplacer vos fichiers et dossiers dans un espace partagé, <b>ils ne seront plus visibles dans leur emplacement d'origine.</b> Vous pouvez créer une copie des fichiers et dossiers au lieu de les déplacer.", 
+        "workspace.move.window.toshare": "Vous aller déplacer vos fichiers et dossiers dans un espace partagé, <b>ils ne seront plus visibles dans leur emplacement d'origine.</b><br/> Vous pouvez créer une copie des fichiers et dossiers au lieu de les déplacer.", 
         "workspace.name": "Titre du dossier", 
         "workspace.open": "Ouvrir", 
         "workspace.open.location": "Voir l'emplacement du fichier", 

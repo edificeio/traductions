@@ -3,6 +3,8 @@
         "confirmRemove": "Achtung: Wenn Sie diese Seite löschen, ist sie unwiderruflich verloren. Bestätigen Sie das Löschen dieser Seite?", 
         "copy": "Kopieren", 
         "copy.done": "Das Heft wurde kopiert", 
+        "copy.error": "Beim Kopieren ist ein Fehler aufgetreten", 
+        "copy.ongoing": "Kopiervorgang läuft, bitte warten", 
         "copy.page": "In ein Heft kopieren", 
         "copy.page.done": "Die Kopie ist fertig", 
         "copy.page.help": "Wählen Sie das Heft aus, in das die Seite kopiert werden soll.", 

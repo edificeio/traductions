@@ -77,6 +77,8 @@
         "me": "Yo", 
         "message": "el mensaje", 
         "message.draft.saved": "Mensaje guardado en borrador", 
+        "message.history.hide": "Ocultar el historial de mensajes", 
+        "message.history.show": "Mostrar el historial de mensajes", 
         "message.save.fail": "Error: el mensaje no se pudo guardar", 
         "messages": "Mensajes", 
         "ml.sent": "Mensaje enviado", 

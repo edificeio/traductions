@@ -77,6 +77,8 @@
         "me": "Ich", 
         "message": "die Nachricht", 
         "message.draft.saved": "Nachricht als Entwurf gespeichert", 
+        "message.history.hide": "Nachrichtenhistorie ausblenden", 
+        "message.history.show": "Nachrichtenhistorie anzeigen", 
         "message.save.fail": "Fehler: Nachricht konnte nicht gespeichert werden", 
         "messages": "Nachrichten", 
         "ml.sent": "Nachricht gesendet", 

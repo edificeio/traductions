@@ -3,6 +3,8 @@
         "confirmRemove": "Advertencia: si elimina esta página, se perderá y no se podrá recuperar. ¿Confirma la eliminación de esta página?", 
         "copy": "Copiar", 
         "copy.done": "El cuaderno se ha copiado", 
+        "copy.error": "Se ha producido un error durante la copia", 
+        "copy.ongoing": "Copia en curso, espere", 
         "copy.page": "Copiar página", 
         "copy.page.done": "La copia se ha completado", 
         "copy.page.help": "Seleccione el cuaderno en el que se copiará la página.", 

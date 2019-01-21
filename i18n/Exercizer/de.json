@@ -471,6 +471,7 @@
         "exercizer.unfold": "Aufklappen", 
         "exercizer.unpublish.error": "Beim Abbruch der Veröffentlichung der Aufgabe ist ein Fehler aufgetreten.", 
         "exercizer.unschedule": "Aus der Planung entfernen", 
+        "exercizer.unschedule.confirm": "Sind Sie sicher, dass Sie dieses Thema aus der Planung entfernen möchten? ACHTUNG: Diese Aktion ist unumkehrbar, bereits an diesem Thema vorgenommene Korrekturen werden endgültig gelöscht, die Arbeiten der Schüler ebenfalls.", 
         "exercizer.unschedule.title": "Bestätigung des Entfernens aus der Planung", 
         "exercizer.unsup.export.type1": "Lückentext (nur beim Typ Freie Eingabe)", 
         "exercizer.unsup.export.type2": "Richtige Reihenfolge", 

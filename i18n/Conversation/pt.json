@@ -77,6 +77,8 @@
         "me": "Eu", 
         "message": "a mensagem", 
         "message.draft.saved": "Mensagem salva como rascunho", 
+        "message.history.hide": "Ocultar histórico de mensagens", 
+        "message.history.show": "Mostrar histórico de mensagens", 
         "message.save.fail": "Erro: mensagem não foi salva", 
         "messages": "Mensagens", 
         "ml.sent": "Mensagem enviada", 

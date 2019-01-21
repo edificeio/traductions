@@ -3,6 +3,8 @@
         "confirmRemove": "Attenzione: se elimini questa pagina non sarà possibile recuperarla. Confermi di voler eliminare questa pagina?", 
         "copy": "Copia", 
         "copy.done": "Il diario è stato copiato", 
+        "copy.error": "E' sopraggiunto un errore durante la copia ", 
+        "copy.ongoing": "Copia in corso, si prega di attendere", 
         "copy.page": "Copia in un diario", 
         "copy.page.done": "Copia riuscita", 
         "copy.page.help": "Seleziona il diario in cui la pagina verrà copiata.", 

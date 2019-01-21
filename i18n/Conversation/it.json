@@ -77,6 +77,8 @@
         "me": "Io", 
         "message": "il messaggio", 
         "message.draft.saved": "Messaggio salvato in bozza", 
+        "message.history.hide": "Nascondi la cronologia messaggi", 
+        "message.history.show": "Mostra la cronologia messaggi", 
         "message.save.fail": "Errore: il messaggio non è stato salvato", 
         "messages": "Messaggi", 
         "ml.sent": "Messaggio inviato", 

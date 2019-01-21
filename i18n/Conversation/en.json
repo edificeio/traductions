@@ -77,6 +77,8 @@
         "me": "Me", 
         "message": "the message", 
         "message.draft.saved": "Draft saved", 
+        "message.history.hide": "Hide message history", 
+        "message.history.show": "Show message history", 
         "message.save.fail": "Error: message not saved", 
         "messages": "Messages", 
         "ml.sent": "Message sent", 

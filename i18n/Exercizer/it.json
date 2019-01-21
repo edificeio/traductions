@@ -472,6 +472,7 @@
         "exercizer.unfold": "Apri", 
         "exercizer.unpublish.error": "Si è verificato un errore durante l' annullamento della pubblicazione dell'oggetto.", 
         "exercizer.unschedule": "Elimina programmazione", 
+        "exercizer.unschedule.confirm": "Sei certo di voler eliminare la programmazione di questo soggetto? ATTENZIONE: tale operazione è irreversibile, tutte le correzioni apportate al soggetto saranno cancellate definitivamente così come le copie degli alunni", 
         "exercizer.unschedule.title": "Confema l'eliminazione della programmazione", 
         "exercizer.unsup.export.type1": "Riempi gli spazi (solo per la tipologia a risposta aperta)", 
         "exercizer.unsup.export.type2": "Ordina", 

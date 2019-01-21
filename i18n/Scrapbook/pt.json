@@ -3,6 +3,8 @@
         "confirmRemove": "Atenção: Após suprimida, a página não poderá mais ser recuperada. Confirma supressão?", 
         "copy": "Copiar", 
         "copy.done": "O caderno foi copiado", 
+        "copy.error": "Ocorreu um erro durante a cópia", 
+        "copy.ongoing": "Copiando, por favor aguarde", 
         "copy.page": "Copiar página", 
         "copy.page.done": "A cópia foi realizada", 
         "copy.page.help": "Selecionar o caderno no qual a página será copiada.", 
