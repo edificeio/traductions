@@ -84,7 +84,7 @@
         "nofile": "Ningún archivo", 
         "owner": "Propietario", 
         "quota.title": "Espacio utilizado", 
-        "rack": "Mi casilla", 
+        "rack": "Mi casillero", 
         "rack.sent.message": "Su documento se ha enviado", 
         "resize": "Cambiar tamaño", 
         "root": "Raíz", 
@@ -219,7 +219,7 @@
         "workspace.search.results.infolder": "Resultados de la búsqueda en", 
         "workspace.search.results.inworkspace": "Resultados de la búsqueda en todo el espacio documental", 
         "workspace.select.all": "Todos", 
-        "workspace.send.rack": "Colocar en una casilla", 
+        "workspace.send.rack": "Colocar en un casillero", 
         "workspace.share": "Compartir", 
         "workspace.share.removeall": "El elemento se ha movido a la carpeta personal del propietario.", 
         "workspace.shared.document": "ha compartido con usted el documento", 
@@ -246,5 +246,8 @@
         "workspace.trash.restore": "Restaurar", 
         "workspace.unselect.all": "Ningún", 
         "workspace.valid": "Aplicar", 
-        "workspace.versions.list": "Versiones"
+        "workspace.versions.list": "Versiones", 
+        "workspace.warning.cancel": "Cancelar", 
+        "workspace.warning.copy": "Copiar y compartir", 
+        "workspace.warning.notcopy": "Compartir sin copiar"
 }

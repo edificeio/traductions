@@ -246,5 +246,8 @@
         "workspace.trash.restore": "Wiederherstellen", 
         "workspace.unselect.all": "Kein", 
         "workspace.valid": "Anwenden", 
-        "workspace.versions.list": "Versionen"
+        "workspace.versions.list": "Versionen", 
+        "workspace.warning.cancel": "Abbrechen", 
+        "workspace.warning.copy": "Kopieren und freigeben", 
+        "workspace.warning.notcopy": "Ohne Kopieren freigeben"
 }

@@ -143,7 +143,7 @@
         "workspace.deleted.message": "L'élément a été supprimé définitivement.", 
         "workspace.document.comment": "Commenter", 
         "workspace.document.comment.hide": "Masquer les commentaires", 
-        "workspace.document.comment.show": "Afficher les commentaires", 
+        "workspace.document.comment.show": "Voir les commentaires", 
         "workspace.document.delete": "Supprimer un document", 
         "workspace.document.file": "Fichier", 
         "workspace.document.get": "Lire un document", 
@@ -151,6 +151,8 @@
         "workspace.documents.warning.move": "Le déplacement d'un fichier supprimera tous les partages attribués au fichier et lui réattribuera les droits du dossier de destination.", 
         "workspace.download": "Télécharger", 
         "workspace.empty.trash": "Vider la corbeille", 
+        "workspace.files.warning.content": "<p>Le partage d'un fichier entraîne <b>son déplacement dans l'espace Documents partagés.</b> Pour garder le fichier dans vos documents personnels, faites une copie avant de le partager.</p>", 
+        "workspace.files.warning.title": "Partage d'un fichier", 
         "workspace.folder.already.exists": "Le dossier existe déjà.", 
         "workspace.folder.create": "Créer", 
         "workspace.folder.invalid.name": "Le nom d'un dossier ne doit pas contenir le caractère _", 
@@ -246,5 +248,8 @@
         "workspace.trash.restore": "Restaurer", 
         "workspace.unselect.all": "Aucun", 
         "workspace.valid": "Appliquer", 
-        "workspace.versions.list": "Versions"
+        "workspace.versions.list": "Versions", 
+        "workspace.warning.cancel": "Annuler", 
+        "workspace.warning.copy": "Copier et partager", 
+        "workspace.warning.notcopy": "Partager sans copier"
 }

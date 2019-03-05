@@ -164,8 +164,8 @@
         "workspace.folders.warning.title": "Folder shared", 
         "workspace.folders.warning.title.toshare": "Share and move", 
         "workspace.forbidden.move.folder.in.itself": "You can't move a folder into itself.", 
-        "workspace.header": "Workspace", 
-        "workspace.headers": "Workspace", 
+        "workspace.header": "Filespace", 
+        "workspace.headers": "Filespace", 
         "workspace.help.1": "Folder contribution permissions allow authorized users to add documents to your shared folders.", 
         "workspace.help.2": "This means all shared folders are visible to everyone and located in the same place. Your shared files are now all located there. If you share a folder or file from your personal space, they will automatically appear there as well.", 
         "workspace.help.title": "In the workspace once again!", 
@@ -246,5 +246,8 @@
         "workspace.trash.restore": "Restore", 
         "workspace.unselect.all": "None", 
         "workspace.valid": "Apply", 
-        "workspace.versions.list": "Versions"
+        "workspace.versions.list": "Versions", 
+        "workspace.warning.cancel": "Cancel", 
+        "workspace.warning.copy": "Copy and share", 
+        "workspace.warning.notcopy": "Share without copying"
 }

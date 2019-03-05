@@ -246,5 +246,8 @@
         "workspace.trash.restore": "Restaurar", 
         "workspace.unselect.all": "Nenhum", 
         "workspace.valid": "Validar", 
-        "workspace.versions.list": "Versões do documento"
+        "workspace.versions.list": "Versões do documento", 
+        "workspace.warning.cancel": "Cancelar", 
+        "workspace.warning.copy": "Copiar e compartilhar", 
+        "workspace.warning.notcopy": "Compartilhar sem copiar"
 }

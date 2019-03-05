@@ -36,7 +36,7 @@
         "forum.or": "o", 
         "forum.push.notif.category.shared": "{0} ha compartido con usted la categoría {1}", 
         "forum.push.notif.message.new.title": "Foro: nuevo mensaje sobre el tema {0}", 
-        "forum.push.notif.subject.new.title": "Foro: nuevo mensaje sobre la categoría {0}", 
+        "forum.push.notif.subject.new.title": "Foro: nuevo tema sobre la categoría {0}", 
         "forum.remove": "eliminar", 
         "forum.replies": "Respuestas", 
         "forum.reply": "Respuesta", 
