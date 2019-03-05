@@ -55,7 +55,7 @@
         "rack.read": "Lectura", 
         "rack.resetReceivers": "Reinicializar los destinatarios", 
         "rack.root": "Mis documentos", 
-        "rack.sendRack": "{0} ha colocado el documento {1} en su casillero", 
+        "rack.sendRack": "Colocar en un casillero", 
         "rack.sent.message": "Su documento se ha enviado", 
         "rack.sent.message.error": "Eror de envío del documento", 
         "rack.sent.message.error.plural": "Eror de envío de los documentos", 
