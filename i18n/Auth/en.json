@@ -17,6 +17,7 @@
         "auth.close": "Close", 
         "auth.email": "Username", 
         "auth.error.authenticationFailed": "Invalid username or password.", 
+        "auth.force.change.pw.header": "You must reset your password", 
         "auth.forgot.header": "Username or password forgotten", 
         "auth.forgot.send": "Send", 
         "auth.forgot.text": "Please provide the following information and we will help you access your account.", 

@@ -188,7 +188,7 @@
         "directory.blocked.link": "Consulta la lista degli utenti bloccati", 
         "directory.byte": "Byte(s)", 
         "directory.calendarOps": "Operazioni sulle tabelle orari", 
-        "directory.centralAdmin": "Amministratore centrale", 
+        "directory.centralAdmin": "Amministratore nascosto", 
         "directory.children": "Figli", 
         "directory.choose.existingFavorite": "Scegli fra i preferiti esistenti", 
         "directory.classById": "Classe (per id)", 

@@ -17,6 +17,7 @@
         "auth.close": "Fermer", 
         "auth.email": "Identifiant", 
         "auth.error.authenticationFailed": "L'identifiant ou le mot de passe est incorrect.", 
+        "auth.force.change.pw.header": "Vous devez renouveler votre mot de passe", 
         "auth.forgot.header": "Identifiant ou mot de passe oublié", 
         "auth.forgot.send": "Envoyer", 
         "auth.forgot.text": "Fournissez simplement les informations suivantes et nous vous aiderons à accéder à votre compte.", 
