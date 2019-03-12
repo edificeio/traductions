@@ -338,7 +338,7 @@
         "sharepanel.close.confirm": "Bestätigen", 
         "sharepanel.close.confirmation": "Sind Sie sicher, dass Sie die Freigabeänderungen verwerfen wollen?", 
         "sharepanel.close.explanation": "Wenn Sie dieses Fenster schließen, werden die von Ihnen vorgenommenen Freigabeänderungen nicht übernommen", 
-        "sharepanel.close.inherited": "Diese Freigabe wurde vererbt. Um die zugehörigen Rechte zu erweitern, fügen Sie eine neue Freigabe hinzu. Achtung – die Rechte können nicht eingeschränkt werden.", 
+        "sharepanel.close.inherited": "Diese Freigabe wurde vererbt. Um die zugehörigen Rechte zu erweitern, fügen Sie eine neue Freigabe hinzu. Achtung - die Rechte können nicht eingeschränkt werden.", 
         "sharepanel.close.title": "Freigabeänderungen verwerfen", 
         "size": "Größe", 
         "statistics": "Statistiken", 

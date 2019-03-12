@@ -12,7 +12,7 @@
         "clickhere": "Cliquez ici pour ", 
         "confirm.empty.trash": "Attention ! Vous allez supprimer définitivement l'ensemble des messages et dossiers présents dans votre corbeille", 
         "content": "Objet", 
-        "conversation.cci.info": "Les utilisateurs/groupes inscrits en copie cachée n’apparaissent pas dans le message reçu par les autres destinataires", 
+        "conversation.cci.info": "Les utilisateurs/groupes inscrits en copie cachée n'apparaissent pas dans le message reçu par les autres destinataires", 
         "conversation.copy.action": "Copier", 
         "conversation.copy.all.toworkspace": "Copier toutes les pièces jointes dans l'espace documentaire", 
         "conversation.copy.finished": "Copie effectuée avec succès!", 

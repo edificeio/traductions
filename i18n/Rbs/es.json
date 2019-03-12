@@ -296,7 +296,7 @@
         "rbs.period.weeks.2": "dos", 
         "rbs.period.weeks.3": "tres", 
         "rbs.period.weeks.4": "cuatro", 
-        "rbs.period.weeks.all": "todas las semanas ", 
+        "rbs.period.weeks.all": "todas las semanas", 
         "rbs.period.weeks.partial": "una semana cada ", 
         "rbs.periodic.booking": "Reserva periódica", 
         "rbs.processing": "Guardando...", 

@@ -133,7 +133,7 @@
         "workspace.create.cancel.delete": "Eliminar carpeta", 
         "workspace.create.cancel.own": "Crear en mis documentos personales", 
         "workspace.create.cancel.title": "¡Advertencia!", 
-        "workspace.create.share.warning": "Advertencia: debe compartir obligatoriamente la carpeta creada o  ", 
+        "workspace.create.share.warning": "Advertencia: debe compartir obligatoriamente la carpeta creada o", 
         "workspace.create.share.warning2": "crearla en su espacio personal", 
         "workspace.delete": "Eliminar", 
         "workspace.delete.confirm.action": "Confirmar eliminación", 

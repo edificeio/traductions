@@ -296,7 +296,7 @@
         "rbs.period.weeks.2": "due", 
         "rbs.period.weeks.3": "tre", 
         "rbs.period.weeks.4": "quattro", 
-        "rbs.period.weeks.all": "ogni settimana ", 
+        "rbs.period.weeks.all": "ogni settimana", 
         "rbs.period.weeks.partial": "una settimana su ", 
         "rbs.periodic.booking": "Prenotazione periodica", 
         "rbs.processing": "Salvataggio in corso", 
