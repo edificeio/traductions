@@ -17,6 +17,7 @@
         "auth.close": "Fechar", 
         "auth.email": "Login", 
         "auth.error.authenticationFailed": "Login inválido ou senha incorreta", 
+        "auth.force.change.pw.header": "Você precisa redefinir a sua senha", 
         "auth.forgot.header": "Esqueceu sua senha?", 
         "auth.forgot.send": "Enviar", 
         "auth.forgot.text": "Forneça apenas as informações seguintes para que possamos ajudá-lo a acessar a sua conta.", 

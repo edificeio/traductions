@@ -17,6 +17,7 @@
         "auth.close": "Cerrar", 
         "auth.email": "Id.", 
         "auth.error.authenticationFailed": "El nombre de usuario o la contraseña son incorrectos", 
+        "auth.force.change.pw.header": "Debe restablecer su contraseña", 
         "auth.forgot.header": "Nombre de usuario o contraseña olvidados", 
         "auth.forgot.send": "Enviar", 
         "auth.forgot.text": "Basta con proporcionar la siguiente información y le ayudaremos a acceder a su cuenta.", 

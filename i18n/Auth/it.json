@@ -17,6 +17,7 @@
         "auth.close": "Chiudi", 
         "auth.email": "Nome utente", 
         "auth.error.authenticationFailed": "Il nome utente o la password sono errati.", 
+        "auth.force.change.pw.header": "E' necessario aggiornare la tua password.", 
         "auth.forgot.header": "Nome utente o password dimenticati", 
         "auth.forgot.send": "Invia", 
         "auth.forgot.text": "Basta fornire le seguenti informazioni e ti aiuteremo ad accedere al tuo account.", 

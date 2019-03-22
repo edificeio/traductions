@@ -4,6 +4,8 @@
         "blog.changeimage.caps": "CAMBIA IMMAGINE", 
         "blog.comment": "Commenta", 
         "blog.comment.post": "Commenta", 
+        "blog.comment.update.by": "da", 
+        "blog.comment.update.date": "modificato il", 
         "blog.comments": "Commenti", 
         "blog.contrib": "Lascia un contributo", 
         "blog.create.blog": "Crea un blog", 
