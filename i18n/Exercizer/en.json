@@ -320,7 +320,7 @@
         "exercizer.schedule.stats": "Exercise statistics", 
         "exercizer.schedule.stats.average": "Average", 
         "exercizer.schedule.stats.info1": "Overall average (final grade of", 
-        "exercizer.schedule.stats.info2": "corrected work", 
+        "exercizer.schedule.stats.info2": "corrected work)", 
         "exercizer.schedule.stats.more": "More statistics", 
         "exercizer.schedule.stats.score": "Final score different than automatic score", 
         "exercizer.scheduled.assign.exclude": "Excluded", 

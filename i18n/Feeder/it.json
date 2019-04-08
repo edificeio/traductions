@@ -30,7 +30,7 @@
         "invalid.child.mapping": "Riga {0} : valore(i) non valido(i) associato(i) al(i) campi {1}", 
         "invalid.class.line": "La classe {1} alla riga {0} non è valida.", 
         "invalid.column": "Nome della colonna \"{0}\" non valido. Si prega di far riferimento ai file forniti a mo' di esempio.", 
-        "invalid.duplicate": "L'attributo {0} contiene un valore {1}  già esistente", 
+        "invalid.duplicate": "L'attributo {0} contiene un valore {1} già esistente", 
         "invalid.edt.key": "La chiave di crittografia EDT non è valida", 
         "invalid.epj": "Utente senza credenziali: {0}", 
         "invalid.student.line": "La riga genitore {0} contiene uno studente non valido B50: {1}.", 

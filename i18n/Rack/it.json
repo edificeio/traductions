@@ -32,7 +32,7 @@
         "rack.copy.finished": "Copia riuscita!", 
         "rack.copy.info": "Cerca e/o seleziona la cartella in cui vuoi copiare", 
         "rack.copy.processing": "Copia in corso...", 
-        "rack.copy.title": "Copia  file e/o cartelle", 
+        "rack.copy.title": "Copia file e/o cartelle", 
         "rack.createFolder": "Crea nuova cartella", 
         "rack.download": "Scarica il documento", 
         "rack.file": "File", 

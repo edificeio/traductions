@@ -416,7 +416,7 @@
         "directory.userId": "Identifiant :", 
         "directory.userLastName": "Nom :", 
         "directory.userLogin": "Login", 
-        "directory.userLoginAlias": "Identifiant personnalisé (Alias)", 
+        "directory.userLoginAlias": "Login personnalisé (Alias)", 
         "directory.userOps": "Opérations sur les utilisateurs", 
         "directory.userSource": "Source", 
         "directory.userType": "Profil :", 
