@@ -86,6 +86,7 @@
         "rbs.booking.details.validated.date.label": "Date de validation", 
         "rbs.booking.details.validated.moderator.label": "Validé par", 
         "rbs.booking.edit": "Edition : ", 
+        "rbs.booking.edit.date.label": "Date de réservation : ", 
         "rbs.booking.edit.description.empty": "Cette ressource n'a pas de description renseignée.", 
         "rbs.booking.edit.description.label": "Description", 
         "rbs.booking.edit.end.hour": " à ", 
@@ -114,6 +115,7 @@
         "rbs.booking.edit.start.hour": " à ", 
         "rbs.booking.edit.start.label": "Début de la réservation", 
         "rbs.booking.edit.structure.label": "Établissement", 
+        "rbs.booking.edit.time.label": "Horaire de réservation : ", 
         "rbs.booking.edit.toggle.nonperiodic": "Basculer vers une réservation ponctuelle", 
         "rbs.booking.edit.toggle.periodic": "Basculer vers une réservation périodique", 
         "rbs.booking.edit.type.label": "Type de ressource", 
@@ -335,7 +337,7 @@
         "rbs.resource.new": "Nouvelle Ressource", 
         "rbs.resource.unavailable.flag": "(HS)", 
         "rbs.resources.empty": "Aucune ressource", 
-        "rbs.resourcetype.edit": "Edition du type de ressources : ", 
+        "rbs.resourcetype.edit": "Édition du type de ressources : ", 
         "rbs.resourcetype.edit.color.heritage.label": "Les ressources de ce type ont la même couleur.", 
         "rbs.resourcetype.edit.color.label": "Couleur", 
         "rbs.resourcetype.edit.name.label": "Nom du type", 
@@ -374,6 +376,7 @@
         "rbs.types.empty": "Aucun type de ressources", 
         "rbs.unsubscribe": "Se désabonner", 
         "rbs.validate": "Valider", 
+        "shared.resources": "Ressources partagées", 
         "to": "à", 
         "type.form.validation.required": "Les demandes de réservation doivent être validées"
 }

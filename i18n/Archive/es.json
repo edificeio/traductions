@@ -3,7 +3,6 @@
         "archive.download.all": "Se exportarán todos sus datos pero no todos estarán en un formato legible.", 
         "archive.download.docs": "Se exportarán sus documentos del espacio documental y del casillero .", 
         "archive.error": "No fue posible exportar sus datos. Se le va a redirigir.", 
-        "archive.info": "Puede descargar todos los documentos haciendo clic en el siguiente vínculo:", 
         "archive.title": "Exportación", 
         "archive.waiting": "La descarga comenzará automáticamente en unos instantes. La espera puede llevar varios minutos para archivos grandes. Si abandona esta página antes del inicio de la descarga, se le enviará un enlace a su suministro de noticias.", 
         "e400": "La aplicación ha detectado un error. Si el problema persiste, póngase en contacto con el departamento de soporte.", 

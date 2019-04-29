@@ -49,5 +49,6 @@
         "group.school.Personnel": "Personnels de l'{0}.", 
         "group.school.Relative": "Parents de l'{0}.", 
         "group.school.Student": "Élèves de l'{0}.", 
-        "group.school.Teacher": "Enseignants de l'{0}."
+        "group.school.Teacher": "Enseignants de l'{0}.", 
+        "warning.no.mobile": "L'édition du mur collaboratif n'est pas optimisée sur support mobile. Pour toute modification, nous vous recommandons d'utiliser un ordinateur."
 }

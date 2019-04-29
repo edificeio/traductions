@@ -150,7 +150,6 @@
         "user.folders": "Ordner", 
         "wait.attachments.completion": "Die Nachricht wird gesendet, wenn der Anhang vollständig geladen ist.", 
         "warning.close": "Ich habe verstanden", 
-        "warning.inactive": "Die folgenden Empfänger konnten die Nachricht nicht empfangen, da ihr Konto nicht aktiviert ist.", 
         "warning.title": "Achtung!", 
         "warning.undelivered": "Die folgenden Empfänger konnten die Nachricht nicht empfangen. Häufige Gründe: Konto inaktiv, Kontingent erschöpft, E-Mail gesperrt ...", 
         "widget.empty": "Sie haben keine Nachricht", 

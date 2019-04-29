@@ -150,7 +150,6 @@
         "user.folders": "Cartelle", 
         "wait.attachments.completion": "Caricamento di un allegato in corso, il messaggio verrà inviato dopo il completamento.", 
         "warning.close": "Ho capito", 
-        "warning.inactive": "I seguenti destinatari non hanno ricevuto il messaggio poiché il loro account non è attivo", 
         "warning.title": "Attenzione!", 
         "warning.undelivered": "I seguenti destinatari non hanno ricevuto il messaggio. Motivi frequenti: account inattivo, casella piena, messagistica bloccata...", 
         "widget.empty": "Non ci sono nuovi messaggi", 

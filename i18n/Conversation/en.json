@@ -150,7 +150,6 @@
         "user.folders": "Folders", 
         "wait.attachments.completion": "Your message will be sent once the attachment has finished uploading.", 
         "warning.close": "I understand", 
-        "warning.inactive": "The following recipients did not receive the message because their accounts are inactive.", 
         "warning.title": "Careful!", 
         "warning.undelivered": "The following recipients did not receive the message. Common reasons include an inactive account, insufficient storage space, a blocked inbox, etc.", 
         "widget.empty": "You have no messages", 

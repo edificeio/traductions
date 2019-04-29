@@ -69,5 +69,6 @@
         "timelinegenerator.title": "Frise chronologique", 
         "timelinegenerator.video": "Vidéo", 
         "timelinegenerator.year": "Année", 
-        "timelinegenerator.you.can.share.this.timeline": "Vous pouvez partager cette frise chronologique"
+        "timelinegenerator.you.can.share.this.timeline": "Vous pouvez partager cette frise chronologique", 
+        "warning.no.mobile": "L'édition des frises chronologiques n'est pas optimisée sur support mobile. Pour toute modification, nous vous recommandons d'utiliser un ordinateur."
 }
