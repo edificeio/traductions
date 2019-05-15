@@ -60,7 +60,7 @@
         "cancel": "Annulla", 
         "cgu.revalidate.accept": "Ho letto i nuovi <a href=\"[[linkUrl]]\" target=\"_blank\">Termini Generali di Utilizzo.</a>", 
         "cgu.revalidate.action": "Accetto", 
-        "cgu.revalidate.content": "Per continuare a navigare nel VLE è necessario accettare i  nuovi Termini Generali di Utilizzo.", 
+        "cgu.revalidate.content": "Per continuare a navigare nel VLE è necessario accettare i nuovi Termini Generali di Utilizzo.", 
         "cgu.revalidate.failed": " E' sopraggiunto un errore. Si prega di riprovare.", 
         "cgu.revalidate.link.text": "Leggi i nuovi Termini di Utilizzo.", 
         "cgu.revalidate.logout": "Disconnetti", 

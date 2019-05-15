@@ -405,7 +405,7 @@
         "user.communication.back-to-user-details": "Back to user details", 
         "user.communication.groups-of-user": "User groups", 
         "user.communication.groups-that-user-can-communicate-with": "Groups the user can see", 
-        "user.communication.help": "Communication rights are granted through group membership. The platform provides a list of the user’s groups and the groups that are visible. Click on a group to see the rights that are associated with it.", 
+        "user.communication.help": "Communication rights are granted through group membership. The platform provides a list of the user's groups and the groups that are visible. Click on a group to see the rights that are associated with it.", 
         "user.communication.remove-communication.confirm.content": "The communication right you removed from the group {{groupName}} will be applied to <b>all</b> group members.", 
         "user.communication.remove-communication.error.content": "An error occurred while removing communication rights for the group <b>{{groupName}}</b>.", 
         "user.communication.remove-communication.error.title": "An error occurred.", 

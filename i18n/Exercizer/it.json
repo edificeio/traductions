@@ -24,7 +24,7 @@
         "exercizer.choose": "Che tipo di soggetto vuoi creare?", 
         "exercizer.choose.interactive": "Un soggetto interattivo consente di formulare una valutazione sulla base di un questionario che verrà corretto automaticamente.", 
         "exercizer.choose.interactive.button": "Crea un soggetto interattivo", 
-        "exercizer.choose.library": "Consente di importare un soggetto pubblicato dagli insegnanti della rete  nella biblioteca. ", 
+        "exercizer.choose.library": "Consente di importare un soggetto pubblicato dagli insegnanti della rete nella biblioteca. ", 
         "exercizer.choose.library.button": "Importa un soggetto esistente", 
         "exercizer.choose.simple": "Un soggetto semplice consente di programmare la consegna dei compiti sotto forma di file e di tenerne traccia.", 
         "exercizer.choose.simple.button": "Crea un soggetto semplice", 

@@ -33,7 +33,7 @@
         "auth.mail": "Email", 
         "auth.message.header": "Password forgotten", 
         "auth.message.title": "Password forgotten", 
-        "auth.notify.invalid.mail.login": "An email address has not been entered for this user. Please contact your school’s VLE administrator.", 
+        "auth.notify.invalid.mail.login": "An email address has not been entered for this user. Please contact your school's VLE administrator.", 
         "auth.notify.invalid.receivers.all.login": "Send failed, the telephone number is invalid.", 
         "auth.notify.invalid.receivers.all.mail": "Send failed, the telephone number is invalid.", 
         "auth.notify.mail.sent": "Email sent.", 
