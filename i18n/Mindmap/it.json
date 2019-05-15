@@ -40,5 +40,6 @@
         "mindmap.read": "Lettore", 
         "mindmap.save": "Salva", 
         "mindmap.submit": "Invia", 
-        "mindmap.title": "Mappa mentale"
+        "mindmap.title": "Mappa mentale", 
+        "warning.no.mobile": "L'utilizzo della Mappa Mentale non è ottimizzato per i dispositivi mobili. Per apportare modifiche si consiglia di accedere da un computer. "
 }

@@ -69,5 +69,6 @@
         "timelinegenerator.title": "Sequenza temporale", 
         "timelinegenerator.video": "Video", 
         "timelinegenerator.year": "Anno", 
-        "timelinegenerator.you.can.share.this.timeline": "È possibile condividere questa sequenza temporale"
+        "timelinegenerator.you.can.share.this.timeline": "È possibile condividere questa sequenza temporale", 
+        "warning.no.mobile": "L'utilizzo delle squenze temporali non  è ottimizzato per dispositivi mobili. Per apportare modifiche si consiglia di accedere da computer."
 }

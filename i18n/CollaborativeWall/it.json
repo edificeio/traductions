@@ -49,5 +49,6 @@
         "group.school.Personnel": "Personale della {0}.", 
         "group.school.Relative": "Genitori della {0}.", 
         "group.school.Student": "Studenti della {0}.", 
-        "group.school.Teacher": "Insegnanti della {0}."
+        "group.school.Teacher": "Insegnanti della {0}.", 
+        "warning.no.mobile": "La lavagna collaborativa non è ottimizzata per l'utilizzo da dispositivo mobile. Per apportare modifiche si consiglia l'utilizzo di un computer."
 }

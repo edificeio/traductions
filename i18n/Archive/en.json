@@ -3,6 +3,7 @@
         "archive.download.all": "All your data will be exported, but not everything will be in a readable format.", 
         "archive.download.docs": "The documents in your Filespace and Rack will be exported.", 
         "archive.error": "Your data could not be exported. You will be redirected.", 
+        "archive.info": "Select the applications from which you would like to export data and documents.<br/>Please note: exports from all applications except Filespace and Rack will be in raw JSON format.", 
         "archive.title": "Export", 
         "archive.waiting": "The download will start automatically in a few moments. Large files might take several minutes to download. If you leave this page before the download begins, a link will be sent to your newsfeed.", 
         "e400": "An error has occurred. If this problem persists, please contact support.", 

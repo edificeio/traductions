@@ -69,5 +69,6 @@
         "timelinegenerator.title": "Barra cronológica", 
         "timelinegenerator.video": "Video", 
         "timelinegenerator.year": "Año", 
-        "timelinegenerator.you.can.share.this.timeline": "Puede compartir esta barra cronológica"
+        "timelinegenerator.you.can.share.this.timeline": "Puede compartir esta barra cronológica", 
+        "warning.no.mobile": "La edición de la barra cronológica no está disponible en el teléfono móvil. Para realizar cualquier modificación, recomendamos utilizar una computadora."
 }

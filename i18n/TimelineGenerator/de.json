@@ -69,5 +69,6 @@
         "timelinegenerator.title": "Zeitleiste", 
         "timelinegenerator.video": "Video", 
         "timelinegenerator.year": "Jahr", 
-        "timelinegenerator.you.can.share.this.timeline": "Sie können diese Zeitleiste teilen"
+        "timelinegenerator.you.can.share.this.timeline": "Sie können diese Zeitleiste teilen", 
+        "warning.no.mobile": "Die Bearbeitung der Zeitleisten auf mobilen Endgeräten ist nicht optimal. Wir empfehlen Ihnen, für Änderungen einen Computer zu verwenden."
 }

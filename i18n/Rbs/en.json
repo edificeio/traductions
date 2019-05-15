@@ -86,6 +86,7 @@
         "rbs.booking.details.validated.date.label": "Date of confirmation", 
         "rbs.booking.details.validated.moderator.label": "Confirmed by", 
         "rbs.booking.edit": "Edit: ", 
+        "rbs.booking.edit.date.label": "Reservation date:", 
         "rbs.booking.edit.description.empty": "Not provided", 
         "rbs.booking.edit.description.label": "Description", 
         "rbs.booking.edit.end.hour": " at ", 
@@ -114,6 +115,7 @@
         "rbs.booking.edit.start.hour": " at ", 
         "rbs.booking.edit.start.label": "Start of the reservation", 
         "rbs.booking.edit.structure.label": "School", 
+        "rbs.booking.edit.time.label": "Reservation time:", 
         "rbs.booking.edit.toggle.nonperiodic": "Change to one-off reservation", 
         "rbs.booking.edit.toggle.periodic": "Change to standing reservation", 
         "rbs.booking.edit.type.label": "Type of resource", 
@@ -374,6 +376,7 @@
         "rbs.types.empty": "No types of resource", 
         "rbs.unsubscribe": "Unsubscribe", 
         "rbs.validate": "Confirm", 
+        "shared.resources": "Shared resources", 
         "to": "to", 
         "type.form.validation.required": "Reservations requests must be confirmed"
 }

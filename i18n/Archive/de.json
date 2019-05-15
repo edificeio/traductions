@@ -3,6 +3,7 @@
         "archive.download.all": "Ihre gesamten Daten werden exportiert, werden aber nicht alle in lesbarem Format vorliegen.", 
         "archive.download.docs": "Ihre Dokumente aus dem Dokumentenbereich und dem Ablagefach werden exportiert.", 
         "archive.error": "Ihre Daten konnten nicht exportiert werden. Sie werden weitergeleitet.", 
+        "archive.info": "Wählen Sie die Anwendungen aus, von denen Sie Daten und Dokumente exportieren möchten.<br/>Anmerkung: Der Export von allen Anwendungen außer Dokumentenbereich und Ablagefach erfolgt im rohen JSON-Format.", 
         "archive.title": "Export", 
         "archive.waiting": "Der Download startet in Kürze automatisch. Bei umfangreichen Dateien kann dies einige Minuten dauern. Wenn Sie diese Seite vor dem Start des Downloads verlassen, wird ein Link auf Ihren Newsfeed geschickt.", 
         "e400": "In der Anwendung ist ein Fehler aufgetreten. Falls dieses Problem wiederholt auftritt, wenden Sie sich bitte an den Support.", 

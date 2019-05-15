@@ -110,6 +110,7 @@
         "support.ticket.status.my.demands": "My tickets", 
         "support.ticket.status.new": "New", 
         "support.ticket.status.opened": "Open", 
+        "support.ticket.status.other.demands": "Other tickets", 
         "support.ticket.status.resolved": "Resolved", 
         "support.ticket.subject": "Subject", 
         "support.ticket.suivi": "Follow-up on my requests", 

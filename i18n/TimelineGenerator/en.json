@@ -69,5 +69,6 @@
         "timelinegenerator.title": "Timeline", 
         "timelinegenerator.video": "Video", 
         "timelinegenerator.year": "Year", 
-        "timelinegenerator.you.can.share.this.timeline": "You can share this timeline"
+        "timelinegenerator.you.can.share.this.timeline": "You can share this timeline", 
+        "warning.no.mobile": "Timelines are not optimized for mobile editing. If you would like to make any changes, we recommend using a computer."
 }

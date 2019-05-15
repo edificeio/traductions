@@ -3,6 +3,7 @@
         "archive.download.all": "Tutti i tuoi dati verranno esportati ma alcuni di essi non saranno in formato leggibile.", 
         "archive.download.docs": "I documenti contenuti nella tua area documentale e nel tuo schedario saranno esportati.", 
         "archive.error": "Non è stato possibile esportare i tuoi dati. A breve verrai reindirizzato.", 
+        "archive.info": "Seleziona le applicazioni da cui esportare dati e documenti.<br/>Nota bene : l'esportazione di applicazioni, ad eccezione dell'Area Documentale o dello Schedario, avverrà nel formato JSON grezzo..", 
         "archive.title": "Esporta", 
         "archive.waiting": "Il download inizierà automaticamente tra pochi istanti. L'attesa può richiedere diversi minuti per file di grandi dimensioni. Se abbandoni questa pagina prima di iniziare il download, verrà inviato un link sul tuo feed di notizie.", 
         "e400": "L'applicazione ha rilevato un errore. Se il problema persiste, contattare il supporto.", 

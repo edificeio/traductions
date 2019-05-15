@@ -24,6 +24,8 @@
         "exercizer.choose": "What type of subject would you like to create?", 
         "exercizer.choose.interactive": "An interactive subject lets you make a test by writing questions that will be corrected automatically.", 
         "exercizer.choose.interactive.button": "Create an interactive subject", 
+        "exercizer.choose.library": "Imports a subject published by teachers within the library network.", 
+        "exercizer.choose.library.button": "Import an existing subject", 
         "exercizer.choose.simple": "A simple subject lets you schedule file-based homework deadlines and track submitted assignments.", 
         "exercizer.choose.simple.button": "Create a simple subject", 
         "exercizer.close": "Close", 

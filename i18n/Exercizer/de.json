@@ -24,6 +24,8 @@
         "exercizer.choose": "Welche Art von Thema möchten Sie erstellen?", 
         "exercizer.choose.interactive": "Ein interaktives Thema ermöglicht es Ihnen, eine Leistungsermittlung auf der Grundlage von Fragen durchzuführen, die automatisch korrigiert werden.", 
         "exercizer.choose.interactive.button": "Interaktives Thema erstellen", 
+        "exercizer.choose.library": "Ermöglicht den Import eines von den Lehrpersonen des Netzwerks in der Bibliothek veröffentlichten Themas.", 
+        "exercizer.choose.library.button": "Bereits vorhandenes Thema importieren", 
         "exercizer.choose.simple": "Ein einfaches Thema ermöglicht es Ihnen, die Zuteilung einer Hausaufgabe in Dateiform vorzusehen und die abgegebenen Aufgaben zu verfolgen.", 
         "exercizer.choose.simple.button": "Einfaches Thema erstellen", 
         "exercizer.close": "Schließen", 

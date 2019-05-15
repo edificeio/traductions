@@ -49,5 +49,6 @@
         "group.school.Personnel": "Personalmitglieder der {0}.", 
         "group.school.Relative": "Eltern der {0}.", 
         "group.school.Student": "Schüler der {0}.", 
-        "group.school.Teacher": "Lehrpersonen der {0}."
+        "group.school.Teacher": "Lehrpersonen der {0}.", 
+        "warning.no.mobile": "Die Bearbeitung der kooperativen Pinnwand auf mobilen Endgeräten ist nicht optimal. Wir empfehlen Ihnen, für Änderungen einen Computer zu verwenden."
 }

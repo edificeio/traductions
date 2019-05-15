@@ -86,6 +86,7 @@
         "rbs.booking.details.validated.date.label": "Fecha de validación", 
         "rbs.booking.details.validated.moderator.label": "Validado por", 
         "rbs.booking.edit": "Edición: ", 
+        "rbs.booking.edit.date.label": "Fecha de la reserva:", 
         "rbs.booking.edit.description.empty": "No se ha especificado", 
         "rbs.booking.edit.description.label": "Descripción", 
         "rbs.booking.edit.end.hour": " a ", 
@@ -114,6 +115,7 @@
         "rbs.booking.edit.start.hour": " a ", 
         "rbs.booking.edit.start.label": "Inicio de la reserva", 
         "rbs.booking.edit.structure.label": "Establecimiento", 
+        "rbs.booking.edit.time.label": "Horario de la reserva:", 
         "rbs.booking.edit.toggle.nonperiodic": "Cambiar a una reserva ocasional", 
         "rbs.booking.edit.toggle.periodic": "Cambiar a una reserva ocasional", 
         "rbs.booking.edit.type.label": "Tipo de recurso", 
@@ -374,6 +376,7 @@
         "rbs.types.empty": "Ningún tipo de recursos", 
         "rbs.unsubscribe": "Anular suscripción", 
         "rbs.validate": "Validar", 
+        "shared.resources": "Recursos compartidos", 
         "to": "a", 
         "type.form.validation.required": "Las solicitudes de reserva se deben validar."
 }

@@ -150,6 +150,7 @@
         "user.folders": "Carpetas", 
         "wait.attachments.completion": "El mensaje se enviará cuando se haya cargado el documento adjunto.", 
         "warning.close": "He entendido", 
+        "warning.inactive": "Los siguientes destinatarios no han podido recibir el mensaje porque su cuenta no está activa. Los usuarios podrán consultarla una vez activada.", 
         "warning.title": "¡Atención!", 
         "warning.undelivered": "Los siguientes destinatarios no han podido recibir el mensaje. Motivos frecuentes: cuenta inactiva, espacio de almacenamiento insuficiente, correo bloqueado, etc.", 
         "widget.empty": "No tiene mensajes", 

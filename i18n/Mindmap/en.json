@@ -40,5 +40,6 @@
         "mindmap.read": "Reader", 
         "mindmap.save": "Save", 
         "mindmap.submit": "Submit", 
-        "mindmap.title": "Mindmap"
+        "mindmap.title": "Mindmap", 
+        "warning.no.mobile": "Mindmap is not optimized for mobile editing. If you would like to make any changes, we recommend using a computer."
 }

@@ -49,5 +49,6 @@
         "group.school.Personnel": "Personal de {0}.", 
         "group.school.Relative": "Padres de {0}.", 
         "group.school.Student": "Alumnos de {0}.", 
-        "group.school.Teacher": "Profesores de {0}."
+        "group.school.Teacher": "Profesores de {0}.", 
+        "warning.no.mobile": "La edición del muro de colaboración no está disponible en el teléfono móvil. Para realizar cualquier modificación, recomendamos utilizar una computadora."
 }
