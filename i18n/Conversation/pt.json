@@ -150,6 +150,7 @@
         "user.folders": "Pastas", 
         "wait.attachments.completion": "Sua mensagem será enviada assim que o anexo for carregado.", 
         "warning.close": "Estou ciente", 
+        "warning.inactive": "Os seguintes destinatários não puderam receber a mensagem por suas contas não estarem ativadas. Os usuários poderão consultar a mensagem assim que ativarem suas contas.", 
         "warning.title": "Atenção!", 
         "warning.undelivered": "Os seguintes destinatários não receberam a mensagem. Os motivos mais comuns são: conta inativa, espaço de armazenamento insuficiente, inbox bloqueado, etc.", 
         "widget.empty": "Você não possui nenhuma mensagem", 

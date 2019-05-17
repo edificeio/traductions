@@ -69,5 +69,6 @@
         "timelinegenerator.title": "Linha do tempo", 
         "timelinegenerator.video": "Vídeo", 
         "timelinegenerator.year": "Ano", 
-        "timelinegenerator.you.can.share.this.timeline": "Você pode compartilhar essa linha do tempo"
+        "timelinegenerator.you.can.share.this.timeline": "Você pode compartilhar essa linha do tempo", 
+        "warning.no.mobile": "A edição das linhas do tempo não está otimizada para ser realizada em smartfone ou tablet. Para modificar, recomendamos a utilização de um computador."
 }

@@ -49,5 +49,6 @@
         "group.school.Personnel": "Funcionários de {0}.", 
         "group.school.Relative": "Pais de {0}.", 
         "group.school.Student": "Alunos de {0}.", 
-        "group.school.Teacher": "Professores de {0}."
+        "group.school.Teacher": "Professores de {0}.", 
+        "warning.no.mobile": "A edição do mural colaborativo não foi otimizada para ser realizada em smartfones ou tablets. Para modificar, recomendamos a utilização de computadores."
 }

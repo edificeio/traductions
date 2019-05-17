@@ -3,6 +3,7 @@
         "archive.download.all": "Todos os seus dados serão exportados, mas nem todos estarão disponíveis em formato legível.", 
         "archive.download.docs": "Seus arquivos do espaço de documentos e do escaninho serão exportados", 
         "archive.error": "Seus dados não puderam ser exportados. Espere para ser redirecionado.", 
+        "archive.info": "Selecione os aplicativos cujos dados e documentos deseja exportar.<br/>Atenção: com a exceção dos aplicativos Espaço de Documentos e Escaninho, todos os outros aplicativos serão exportados em formato json.", 
         "archive.title": "Exportação", 
         "archive.waiting": "O download começará automaticamente em alguns instantes. Arquivos pesados podem levar vários minutos para serem baixados. Se sair da página antes do início do download, um link será enviado ao seu feed de notícias.", 
         "e400": "O aplicativo encontrou um erro. Se o problema se repetir, entre em contato com o suporte.", 
