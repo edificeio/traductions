@@ -1,7 +1,7 @@
 {
         "admin.keyring": "Chaveiro", 
         "confirm": "Confirmar", 
-        "delete": "Suprimir", 
+        "delete": "Apagar", 
         "keyring.add.account.title": "Adicionar uma conta", 
         "keyring.add.line": "Acrescentar campo", 
         "keyring.confirm.deletion": "Confirma supressão do chaveiro?", 
@@ -10,7 +10,7 @@
         "keyring.createKeyring": "Criar um chaveiro", 
         "keyring.creation": "Criar um novo chaveiro", 
         "keyring.current": "Chaveiro", 
-        "keyring.delete": "Suprimir", 
+        "keyring.delete": "Apagar", 
         "keyring.description": "Descrição", 
         "keyring.edit.credentials": "Modificar", 
         "keyring.edit.credentials.text": "Para atualizar os logins, clique em ", 

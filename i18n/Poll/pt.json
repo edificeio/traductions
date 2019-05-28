@@ -25,7 +25,7 @@
         "poll.answers": "Respostas", 
         "poll.contrib": "Consultado", 
         "poll.create": "Criar", 
-        "poll.delete": "Suprimir", 
+        "poll.delete": "Apagar", 
         "poll.delete.confirm": "Confirma a supressão da(s) pesquisa(s)?", 
         "poll.deleted.vote": "Essa pesquisa não está mais disponível", 
         "poll.end": "Data de fim", 

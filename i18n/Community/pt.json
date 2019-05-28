@@ -1,7 +1,7 @@
 {
         "blog": "Blog", 
         "community.back.to": "Comunidades", 
-        "community.confirm.delete": "Confirma supressão da comunidade? Todas as páginas e dados dos serviços da comunidade serão suprimidos", 
+        "community.confirm.delete": "Confirma supressão da comunidade? Todas as páginas e dados dos serviços da comunidade serão apagados", 
         "community.create": "Criar uma comunidade", 
         "community.description.label": "Descrição", 
         "community.description.placeholder": "Redija uma descrição", 
@@ -34,7 +34,7 @@
         "community.roles.read": "Leitores", 
         "community.roles.read.single": "Leitor", 
         "community.service.notcreated": "Não foi possível criar a página para o serviço ", 
-        "community.service.notdeleted": "Não foi possível suprimir a página para o serviço ", 
+        "community.service.notdeleted": "Não foi possível apagar a página para o serviço ", 
         "community.service.notupdated": "Não foi possível atualizar a página para o serviço ", 
         "community.services.blog.firstpost.content": "<p>Esse é o primeiro post da comunidade!</p><p>Você pode criar novos posts (se for um contribuidor) clicando no botão Adicionar um post, acima, ou acessando diretamente o aplicativo Blog. Os membros da comunidade poderão seguir as notícias através do aplicativo e receberão notificações quando o site for atualizado.</p><p>A navegação, à esquerda dos posts, é automaticamente atualizada quando você inclui serviços à sua comunidade.</p>", 
         "community.services.blog.firstpost.title": "Seu primeiro post!", 

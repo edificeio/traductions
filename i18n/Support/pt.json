@@ -98,7 +98,7 @@
         "support.ticket.infoRedmine": "Pedido escalado", 
         "support.ticket.modification.date": "Última modificação", 
         "support.ticket.new.comment": "Novo comentário", 
-        "support.ticket.notfound.or.unauthorized": "O pedido de suporte não existe, foi suprimido ou você não tem permissão para acessá-lo", 
+        "support.ticket.notfound.or.unauthorized": "O pedido de suporte não existe, foi apagado ou você não tem permissão para acessá-lo", 
         "support.ticket.processing": "Salvando...", 
         "support.ticket.save": "Salvar", 
         "support.ticket.save.and.escalate": "Gravar e enviar o pedido ao suporte", 

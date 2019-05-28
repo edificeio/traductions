@@ -30,5 +30,5 @@
         "pronote.access.error": "Não foi possível conectar ao servidor Pronote", 
         "pronote.connection.error": "Não foi possível conectar ao servidor Pronote", 
         "pronote.unregistered.error": "Você não tem acesso ao aplicativo Pronote.", 
-        "pronote.uri.error": "O endereço do servidor Pronote não foi corretamente digitado na console de administração do AVA."
+        "pronote.uri.error": "O endereço do servidor Pronote não foi corretamente digitado nas configurações do AVA."
 }

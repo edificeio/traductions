@@ -75,7 +75,7 @@
         "calendar.recurrence.start": "Início", 
         "calendar.recurrence.weeks": "semanas", 
         "calendar.recurrence.years": "anos", 
-        "calendar.recurrent.event.delete.others": "Suprimir os outros eventos da recorrência", 
+        "calendar.recurrent.event.delete.others": "Apagar os outros eventos da recorrência", 
         "calendar.recurrent.event.remove": "Retirar este evento da recorrência", 
         "calendar.search.date.to": "em", 
         "calendar.search.description.desc": "Evento, {0}, de {1} a {2} : {3}", 
