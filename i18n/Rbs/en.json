@@ -306,7 +306,7 @@
         "rbs.push.notif.booking-created.body": "{0} requested to book the resource {1} from {2} to {3}", 
         "rbs.push.notif.booking-deleted.body": "{0} deleted a request to book the resource {1} from {2} to {3}", 
         "rbs.push.notif.booking-refused.body": "{0} denied the request to book the resource {1} from {2} to {3}", 
-        "rbs.push.notif.booking-updated.body": "{0} udpated a request to book the resource {1} from {2} to {3}", 
+        "rbs.push.notif.booking-updated.body": "{0} updated a request to book the resource {1} from {2} to {3}", 
         "rbs.push.notif.booking-validated.body": "{0} approved the request to book the resource {1} from {2} to {3}", 
         "rbs.push.notif.periodic-booking-created.body": "{0} requested to book the resource {1} from {2} to {3} on a regular basis", 
         "rbs.push.notif.periodic-booking-deleted.body": "{0} deleted a request to book the resource {1} from {2} to {3} on a regular basis", 

@@ -162,7 +162,7 @@
         "massmail.link.user": "Open user file", 
         "massmail.mail": "Send via email", 
         "massmail.mail.done": "Mass email sent", 
-        "massmail.modeltitle": "PDF massmail template:", 
+        "massmail.modeltitle": "PDF mass email template:", 
         "massmail.none": "None", 
         "massmail.notice": "By default, the mass email list is shown in alphabetical order", 
         "massmail.pdf": "Create PDF", 

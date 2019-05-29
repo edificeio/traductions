@@ -39,7 +39,7 @@
         "support.escalated.ticket.ticket.id": "ID of the request in the VLE", 
         "support.escalated.ticket.ticket.owner": "Request made by", 
         "support.escalation.error": "Error: unable to submit request", 
-        "support.escalation.error.data.cannot.be.retrieved.from.database": "Error: the database has been unable to send the request.Unable to start submission", 
+        "support.escalation.error.data.cannot.be.retrieved.from.database": "Error: the database has been unable to send the request. Unable to start submission", 
         "support.escalation.error.upload.attachment.failed": "Error: one or more attachments have not been submitted", 
         "support.escalation.failed": "Submission failed.", 
         "support.escalation.in.progress": "Submitting...", 

@@ -1,6 +1,6 @@
 {
         "collaborativeeditor.contrib": "Contributor", 
-        "collaborativeeditor.delete.confirm": "Are you sure you want to delect the selected pad(s)?", 
+        "collaborativeeditor.delete.confirm": "Are you sure you want to delete the selected pad(s)?", 
         "collaborativeeditor.description": "Description", 
         "collaborativeeditor.manager": "Manager", 
         "collaborativeeditor.name": "Name", 

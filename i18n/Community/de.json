@@ -1,7 +1,7 @@
 {
         "blog": "Blog", 
         "community.back.to": "Communities", 
-        "community.confirm.delete": "Möchten Sie die Community wirklich löschen?Alle Seiten und Daten der verlinkten Dienste werden ebenfalls gelöscht", 
+        "community.confirm.delete": "Möchten Sie die Community wirklich löschen? Alle Seiten und Daten der verlinkten Dienste werden ebenfalls gelöscht", 
         "community.create": "Community erstellen", 
         "community.description.label": "Beschreibung", 
         "community.description.placeholder": "Geben Sie eine Beschreibung ein", 

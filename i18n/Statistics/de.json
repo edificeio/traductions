@@ -87,7 +87,7 @@
         "statistics.admin.access": "Zugriff auf die Administrationsoptionen", 
         "statistics.admin.generate": "Statistiken erstellen", 
         "statistics.admin.generate.info.end": "Erstellung der Statistiken beendet.", 
-        "statistics.admin.generate.info.start": "Erstellung beginnt.Die Erstellung kann einige Minuten dauern.", 
+        "statistics.admin.generate.info.start": "Erstellung beginnt. Die Erstellung kann einige Minuten dauern.", 
         "statistics.admin.generate.stats": "Erstellung der Statistiken", 
         "statistics.all.my.schools": "All meine Einrichtungen", 
         "statistics.bad.request.invalid.connector": "Ungültiger Connector", 

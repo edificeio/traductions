@@ -8,7 +8,7 @@
         "choose": "Browse", 
         "comments": "[[document.comments.length]] [[folder.comments.length]] comment(s)", 
         "confirm": "Confirm", 
-        "confirm.remove": "Please note, if you delete an image or sound, it will no longer be visible in the applications using it (blog, news, etc). Are you sure you want to delete the file?", 
+        "confirm.remove": "Please note, if you delete an image or sound, it will no longer be visible in the applications using it (blog, news, etc.). Are you sure you want to delete the file?", 
         "crop": "Crop", 
         "documents": "Personal documents", 
         "dropzone.overlay.action": "I understand", 

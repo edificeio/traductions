@@ -401,7 +401,7 @@
         "user.communication.add-communication.error.impossible.content": "Dieser Vorgang zieht eine größere Änderung der Kommunikationsregeln Ihrer Struktur nach sich. Zur Durchführung dieser Änderung müssen Sie den Support kontaktieren.", 
         "user.communication.add-communication.error.impossible.title": "Unzulässiger Vorgang.", 
         "user.communication.add-communication.error.title": "Es ist ein Fehler aufgetreten.", 
-        "user.communication.add-communication.success": "Die Kommunikationsregel wurde erfolgreich anwandt.", 
+        "user.communication.add-communication.success": "Die Kommunikationsregel wurde erfolgreich angewandt.", 
         "user.communication.back-to-user-details": "Zurück zum Datenblatt", 
         "user.communication.groups-of-user": "Gruppen des Benutzers", 
         "user.communication.groups-that-user-can-communicate-with": "Gruppen, die der Benutzer sehen kann", 
