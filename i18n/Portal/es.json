@@ -353,7 +353,7 @@
         "sharepanel.close.inherited": "Este archivo ya se ha compartido previamente. Para incrementar sus derechos de acceso, debe compartirlo de nuevo. Tenga en cuenta que los derechos de acceso no se pueden reducir.", 
         "sharepanel.close.title": "Cancelar cambios en las opciones de compartir", 
         "size": "Tamaño", 
-        "smartbanner.action": "Ver", 
+        "smartbanner.action": "Descargar", 
         "smartbanner.android.store": "Google Play", 
         "smartbanner.android.uri": "https://play.google.com/store/apps/details?id=com.ode.one", 
         "smartbanner.description": "¡Lo esencial de ONE al alcance de la mano!", 
