@@ -38,7 +38,7 @@
         "auth.notify.invalid.receivers.all.mail": "Error de envío, el número de teléfono registrado no es válido.", 
         "auth.notify.mail.sent": "Correo electrónico enviado.", 
         "auth.notify.mobile.sent": "SMS enviado", 
-        "auth.notify.no.match.login": "Usuario desconocido, compruebe que haya introucido el nombre de usuario correcto.", 
+        "auth.notify.no.match.login": "Usuario desconocido, compruebe que haya introducido el nombre de usuario correcto.", 
         "auth.notify.no.match.mail": "Dirección de correo electrónico desconocida. Póngase en contacto con el administrador.", 
         "auth.notify.no.match.mail.laststep": "El nombre no coincide con la dirección. Póngase en contacto con su administrador del EAV.", 
         "auth.notify.non.unique.result.mail": "La dirección de correo electrónico corresponde a varios usuarios. Póngase en contacto con el administrador.", 

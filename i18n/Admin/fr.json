@@ -325,7 +325,7 @@
         "quota.kilobyte": "kilo-octet(s)", 
         "quota.maxQuota": "Quota maximum autorisé pour ce profil :", 
         "quota.megabyte": "Méga-octet(s)", 
-        "quota.terabyte": "Tera-octet(s)", 
+        "quota.terabyte": "Téra-octet(s)", 
         "quota.usedSpace": "utilisés.", 
         "reports": "Signalements", 
         "restore": "Restaurer", 

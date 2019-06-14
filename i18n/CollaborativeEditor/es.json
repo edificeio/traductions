@@ -5,7 +5,7 @@
         "collaborativeeditor.manager": "Gestor", 
         "collaborativeeditor.name": "Nombre", 
         "collaborativeeditor.new": "Crear un Pad", 
-        "collaborativeeditor.or.page.notfound.or.unauthorized": "El Pad o la página solicitados no existen, se han eliminado o o usted no tiene permiso para acceder a ellos.", 
+        "collaborativeeditor.or.page.notfound.or.unauthorized": "El Pad o la página solicitados no existen, se han eliminado o usted no tiene permiso para acceder a ellos.", 
         "collaborativeeditor.push-notif.share.body": "{0} ha compartido con usted un Pad", 
         "collaborativeeditor.read": "Lector", 
         "collaborativeeditor.save": "Guardar", 

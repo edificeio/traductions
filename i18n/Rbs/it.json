@@ -29,7 +29,7 @@
         "rbs.booking.automatically.declined.reason": "Approvazione della richiesta conflittuale n.", 
         "rbs.booking.automatically.refused.reason": "Approvazione della richiesta di conflittuale n.", 
         "rbs.booking.bad.request.deletion.booking.with.true": "Impossibile impostare un parametro true ad una prenotazione non ricorrente", 
-        "rbs.booking.bad.request.deletion.periodical.booking.already.terminated": "Non è possibile eliminare una ricorrrenza passata", 
+        "rbs.booking.bad.request.deletion.periodical.booking.already.terminated": "Non è possibile eliminare una ricorrenza passata", 
         "rbs.booking.bad.request.deletion.periodical.booking.without.boolean": "Non è possibile eliminare una prenotazione periodica senza operatori boleani", 
         "rbs.booking.bad.request.enddate.or.occurrences": "E' necessario inserire la data di fine della prenotazione ricorrente o delle relative ripetizioni", 
         "rbs.booking.bad.request.first.day.not.selected": "Il primo orario della prenotazione deve rimandare ad un giorno della settimana selezionato", 

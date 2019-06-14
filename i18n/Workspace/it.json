@@ -179,7 +179,7 @@
         "workspace.import.cancel.content": "Se non condividi questi file, <b> non puoi lasciarli come radice dei documenti condivisi.</b> Vuoi importarli nella tua area personale?", 
         "workspace.import.cancel.delete": "Cancella importazione", 
         "workspace.import.cancel.own": "Importa nei miei documenti personali", 
-        "workspace.import.share.warning": "Attenzione! E'obbligatorio condividere i file importati. In alternativa,", 
+        "workspace.import.share.warning": "Attenzione! E' obbligatorio condividere i file importati. In alternativa,", 
         "workspace.import.share.warning2": "importali nella tua area personale.", 
         "workspace.import.shared.title": "Condividi i file importati", 
         "workspace.import.solution": "Si prega di importare uno o più <b> file </b>", 

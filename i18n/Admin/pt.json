@@ -407,7 +407,7 @@
         "user.communication.groups-that-user-can-communicate-with": "Grupos que o usuário pode visualizar", 
         "user.communication.help": "Um direito de comunicação é adquirido ao ser membro de um grupo. A plataforma permite visualizar a lista dos grupos do usuário e os grupos que são visíveis. Clique em um grupo para ver os direitos a ele associados.", 
         "user.communication.remove-communication.confirm.content": "A supressão de direito para o grupo {{groupName}} será aplicada a <b>todos</b> os membros do grupo.", 
-        "user.communication.remove-communication.error.content": "Um erro ocorreu durante a supressão do direito de comunicação para o grupo  <b>{{groupName}}</b>.", 
+        "user.communication.remove-communication.error.content": "Um erro ocorreu durante a supressão do direito de comunicação para o grupo <b>{{groupName}}</b>.", 
         "user.communication.remove-communication.error.title": "Ocorreu um erro.", 
         "user.communication.remove-communication.success": "O direito de comunicação foi apagado com sucesso.", 
         "user.communication.section.title.receiving-rules": "Quem pode ser comunicar com o usuário?", 

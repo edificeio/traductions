@@ -152,7 +152,7 @@
         "warning.close": "Ho capito", 
         "warning.inactive": "I seguenti destinatari non hanno ricevuto il messaggio in quanto il loro account è inattivo. Essi potranno visionarlo quando il loro account verrà attivato.", 
         "warning.title": "Attenzione!", 
-        "warning.undelivered": "I seguenti destinatari non hanno ricevuto il messaggio. Motivi frequenti: account inattivo, casella piena, messagistica bloccata...", 
+        "warning.undelivered": "I seguenti destinatari non hanno ricevuto il messaggio. Motivi frequenti: account inattivo, casella piena, messaggistica bloccata...", 
         "widget.empty": "Non ci sono nuovi messaggi", 
         "widget.title": "messaggi", 
         "yesterday": "Ieri", 

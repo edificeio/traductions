@@ -180,7 +180,7 @@
         "imagecompression.pngwarning": "La modificación de calidad de imagen solo está disponible para archivos JPEG.", 
         "imageeditor.restore": "Restaurar la imagen original", 
         "imageeditor.restore.mobile": "Anular todo", 
-        "imageeditor.scale": "La imagen original es [[scale()]]x más grande que que esta vista previa", 
+        "imageeditor.scale": "La imagen original es [[scale()]]x más grande que esta vista previa", 
         "imageeditor.title": "Retocar imagen", 
         "import": "Importar", 
         "info.video.embed": "En primer lugar, el video debe registrarse en una plataforma de intercambio (Youtube, Vimeo, etc.). Para insertarlo, copie el vínculo de intercambio \"insertar\" y péguelo aquí abajo.", 

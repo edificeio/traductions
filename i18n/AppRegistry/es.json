@@ -218,7 +218,7 @@
         "support.ticket.list": "Ayuda y soporte: listar solicitudes", 
         "support.view": "Ayuda y soporte: acceder al módulo", 
         "tooltip.cas.pattern": "Expresión regular que valida la dirección URL del cliente CAS (el que llama al servidor CAS de ONE/NEO). <br> Este campo es opcional, por defecto, se usa el dominio de la URL más alto que se haya introducido.", 
-        "tooltip.cas.server.type": "Especifica la respuesta así como los campos enviados de nuevo al cliente CAS al solicitar la ruta/servicio Validate.", 
+        "tooltip.cas.server.type": "Especifica la respuesta así como los campos enviados de nuevo al cliente CAS al solicitar la ruta/servicioValidate.", 
         "tooltip.displayName": "La clave que se utiliza en los archivos de traducción para el nombre de la aplicación", 
         "tooltip.icon": "Puede usar una imagen de un sitio web (en el formato http(s)://[enlace-a-imagen]).<br>Esta imagen puede provenir de su espacio documental si está en \"documento agregado en mis aplicaciones\".<br>Haga clic con el botón derecho del ratón y luego \"copie la dirección de la imagen\".", 
         "tooltip.inherits": "Definido en caso de que la aplicación sea visible; asignable y modificable por parte de los administradores subyacentes. ", 
