@@ -92,7 +92,7 @@
         "classAdmin.globalParams": "Paramétrages généraux", 
         "classAdmin.import": "Importer", 
         "classAdmin.import.message": "Le fichier CSV doit être un export ONDE-classe. Le fichier choisi doit être du même type de profil que l'onglet actuellement sélectionné (Élèves, parents, enseignants ou personnels).", 
-        "classAdmin.importFile": "importez un fichier d'utilisateurs", 
+        "classAdmin.importFile": "Importez un fichier d'utilisateurs", 
         "classAdmin.importType": "Le fichier CSV doit être un export ONDE.", 
         "classAdmin.mail.failed": "L'envoi de mail a échoué", 
         "classAdmin.manageUsers": "Gestion des utilisateurs", 
