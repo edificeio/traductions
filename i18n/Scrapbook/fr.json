@@ -80,5 +80,5 @@
         "unsetImage": "Supprimer l'image", 
         "video": "Ajouter une vidéo", 
         "video.embed": "Au préalable, votre vidéo doit être enregistrée sur une plateforme de partage (Youtube, Vimeo, ScolaWebTV, etc.). Pour l'insérer ici, copiez le lien de partage \"embed\" et collez-le ci-dessous.", 
-        "warning.no.mobile": "L'édition du cahier multimédia n'est pas optimisée sur support mobile. Pour toute modification, nous vous recommandons d'utiliser un ordinateur."
+        "warning.no.mobile": "L'édition du cahier multimédia n'est pas optimisée pour les téléphones mobiles. Pour toute modification, nous vous recommandons d'utiliser un ordinateur ou une tablette en format paysage"
 }
