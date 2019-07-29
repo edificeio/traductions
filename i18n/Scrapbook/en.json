@@ -80,5 +80,6 @@
         "unsetImage": "Delete image", 
         "video": "Add a video", 
         "video.embed": "First, your video must be saved on a video hosting website (YouTube, Vimeo, ScolaWebTV, etc.). To insert it here, copy the 'embed' link and paste it below.", 
-        "warning.no.mobile": "Editing the multimedia notebook is not optimized for mobile devices. We recommend using a computer if you'd like to make any changes."
+        "warning.no.mobile": ""
 }
+

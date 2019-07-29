@@ -80,5 +80,5 @@
         "unsetImage": "Eliminar imagen", 
         "video": "Agregar video", 
         "video.embed": "En primer lugar, el video debe registrarse en una plataforma de intercambio (Youtube, Vimeo, etc.). Para insertarlo, copie el vínculo de intercambio \"insertar\" y péguelo aquí abajo.", 
-        "warning.no.mobile": "La edición del cuaderno multimedia no está optimizada en medios móviles. Para realizar cualquier modificación, recomendamos usar una computadora."
+        "warning.no.mobile": ""
 }

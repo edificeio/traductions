@@ -80,5 +80,5 @@
         "unsetImage": "Elimina immagine", 
         "video": "Aggiungi un video", 
         "video.embed": "Prima di tutto salva il tuo video su una piattaforma di condivisione (Youtube, Vimeo, ScolaWebTV,ecc.). Per inserirlo qui, copia il link \"embed\" e incollalo qui sotto.", 
-        "warning.no.mobile": "La modifica del quaderno multimediale non è compatibile con supporti mobili. Per procedere si raccomanda di usare un computer."
+        "warning.no.mobile": ""
 }

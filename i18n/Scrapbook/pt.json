@@ -80,5 +80,5 @@
         "unsetImage": "Apagar imagem", 
         "video": "Adicionar vídeo", 
         "video.embed": "O vídeo deve ser previamente gravado em uma plataforma de compartilhamento (YouTube , Vimeo , ScolaWebTV, etc. ). Em seguida, copie e cole o link \"embed\" da plataforma aqui.", 
-        "warning.no.mobile": "A edição do caderno multimídia não está otimizada para dispositivos móveis. Para realizar modificações, recomendamos a utilização de um computador."
+        "warning.no.mobile": ""
 }

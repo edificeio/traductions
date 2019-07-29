@@ -80,5 +80,5 @@
         "unsetImage": "Bild löschen", 
         "video": "Video hinzufügen", 
         "video.embed": "Ihr Video muss zuvor in einem Videoportal (Youtube, Vimeo, ScolaWebTV usw.) eingestellt worden sein. Um es hier einzusetzen, kopieren Sie den \"Embed\"-Link und fügen Sie ihn unten ein.", 
-        "warning.no.mobile": "Die Bearbeitung des Multimediahefts auf mobilen Endgeräten ist nicht optimal. Wir empfehlen Ihnen, für Änderungen einen Computer zu verwenden."
+        "warning.no.mobile": ""
 }
