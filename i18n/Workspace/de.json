@@ -22,6 +22,7 @@
         "e408": "Wartezeit überschritten, bitte versuchen Sie es erneut", 
         "e500": "In der Anwendung ist ein Fehler aufgetreten. Falls dieses Problem wiederholt auftritt, wenden Sie sich bitte an den Support.", 
         "e504": "Die Anforderung hat das Zeitlimit überschritten.", 
+        "externalDocs": "Meine interaktiven Ressourcen", 
         "file.too.large": "Nicht genügend Platz zum Speichern der Datei", 
         "file.too.large.limit": "Zu umfangreiche Datei(en). Maximal zulässige Größe: ", 
         "file.too.large.max": "Nicht genügend Platz zum Speichern der Datei(en).Verbleibender Speicherplatz: ", 

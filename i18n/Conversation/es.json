@@ -150,6 +150,7 @@
         "user.folders": "Carpetas", 
         "wait.attachments.completion": "El mensaje se enviará cuando se haya cargado el documento adjunto.", 
         "warning.close": "He entendido", 
+        "warning.excluded": "Los destinatarios de su favorito para compartir se han modificado debido a que no puede comunicarse con algunos de ellos. Le invitamos a actualizar su favorito para compartir en <a href='/userbook/annuaire#/search' target='_blank'>el directorio</a>.<br/><br/>A continuación, encontrará a todos los destinatarios excluidos de su mensaje:<br/><br/>", 
         "warning.inactive": "Los siguientes destinatarios no han podido recibir el mensaje porque su cuenta no está activa. Los usuarios podrán consultarla una vez activada.", 
         "warning.title": "¡Atención!", 
         "warning.undelivered": "Los siguientes destinatarios no han podido recibir el mensaje. Motivos frecuentes: cuenta inactiva, espacio de almacenamiento insuficiente, correo bloqueado, etc.", 

@@ -55,7 +55,6 @@
         "auth.welcome": "Benvenuto!", 
         "auth.welcome.disable": "Disabilita il messaggio di benvenuto", 
         "auth.welcome.p1": "Benvenuto su VLE-Core, il motore VLE versatile di tipo JVM!", 
-        "auth.welcome.p2": "", 
         "auth.welcome.p3": "Al primo accesso, è necessario inserire il nome utente e il codice di attivazione forniti dall'istituto. Poi clicca su \"Attiva account\" sotto il tasto \"Login\". Per le connessioni successive, inserisci direttamente il tuo nome utente e la password scelta.", 
         "browser.not.supported.download": "Per ottimizzare le prestazioni, si consiglia di scaricare uno dei browser supportati qui sotto: ", 
         "browser.not.supported.title": "Il tuo browser non è supportato", 

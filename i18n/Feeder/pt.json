@@ -48,7 +48,6 @@
         "null.object": "O objeto não está definido.", 
         "out.columns": "Linha {0}: colunas demais", 
         "preDelete.error": "Erro durante a pré-supressão.", 
-        "relative.error.line": "", 
         "report.Personnel.ignored": "Funcionários ignorados", 
         "report.Relative.ignored": "Pais ignorados", 
         "report.Student.ignored": "Alunos ignorados", 

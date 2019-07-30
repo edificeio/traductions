@@ -150,6 +150,7 @@
         "user.folders": "Ordner", 
         "wait.attachments.completion": "Die Nachricht wird gesendet, wenn der Anhang vollständig geladen ist.", 
         "warning.close": "Ich habe verstanden", 
+        "warning.excluded": "Die Empfänger Ihres freigegebenen Favoriten wurden geändert, da Sie mit einigen von ihnen nicht mehr kommunizieren können. Bitte aktualisieren Sie Ihren freigegebenen Favoriten unter <a href='/userbook/annuaire#/search' target='_blank'>l'annuaire</a>.<br/><br/>Nachfolgend sehen Sie alle vom Senden der Nachricht ausgeschlossenen Empfänger:<br/><br/>", 
         "warning.inactive": "Die folgenden Empfänger konnten die Nachricht nicht empfangen, da ihr Konto nicht aktiviert ist. Die Benutzer können sie abrufen, wenn ihr jeweiliges Konto aktiviert ist.", 
         "warning.title": "Achtung!", 
         "warning.undelivered": "Die folgenden Empfänger konnten die Nachricht nicht empfangen. Häufige Gründe: Konto inaktiv, Kontingent erschöpft, E-Mail gesperrt ...", 

@@ -150,6 +150,7 @@
         "user.folders": "Cartelle", 
         "wait.attachments.completion": "Caricamento di un allegato in corso, il messaggio verrà inviato dopo il completamento.", 
         "warning.close": "Ho capito", 
+        "warning.excluded": "I destinatari del tuo condividi preferiti sono stati modificati poichè non è più possibile comunicare con alcuni di essi. Ti invitiamo ad aggiornare il tuo condividi preferiti in  <a href='/userbook/annuaire#/search' target='_blank'>l'annuaire</a>.<br/><br/>Qui sotto troverai tutti i destinatari esclusi dall'invio del messaggio :<br/><br/>", 
         "warning.inactive": "I seguenti destinatari non hanno ricevuto il messaggio in quanto il loro account è inattivo. Essi potranno visionarlo quando il loro account verrà attivato.", 
         "warning.title": "Attenzione!", 
         "warning.undelivered": "I seguenti destinatari non hanno ricevuto il messaggio. Motivi frequenti: account inattivo, casella piena, messaggistica bloccata...", 

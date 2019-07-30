@@ -48,7 +48,6 @@
         "null.object": "Gegenstand fehlt.", 
         "out.columns": "Zeile {0}: zu viele Spalten.", 
         "preDelete.error": "Fehler beim Vorlöschen.", 
-        "relative.error.line": "", 
         "report.Personnel.ignored": "Ignorierte Personalmitglieder", 
         "report.Relative.ignored": "Ignorierte Eltern", 
         "report.Student.ignored": "Ignorierte Schüler", 

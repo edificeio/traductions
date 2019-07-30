@@ -22,6 +22,7 @@
         "e408": "Request timed out, please try again.", 
         "e500": "An error has occurred. If this problem persists, please contact support.", 
         "e504": "The request has timed out.", 
+        "externalDocs": "My interactive resources", 
         "file.too.large": "Not enough space to store the file.", 
         "file.too.large.limit": "File(s) too large. Maximum size: ", 
         "file.too.large.max": "Not enough space to store the file(s). Space left: ", 

@@ -55,7 +55,6 @@
         "auth.welcome": "Welcome!", 
         "auth.welcome.disable": "Deactivate the welcome message", 
         "auth.welcome.p1": "Welcome to Core VLE, the versatile, JVM-based VLE engine.", 
-        "auth.welcome.p2": "", 
         "auth.welcome.p3": "When you log in for the first time, make sure you have the username and activation code provided by your school. Then click \"Activate My Account\" under the \"Login\" button. The next time you log in, simply enter your username and chosen password.", 
         "browser.not.supported.download": "For an optimal user experience, we recommend using one of the following supported browsers: ", 
         "browser.not.supported.title": "Your browser is not supported", 

@@ -48,7 +48,6 @@
         "null.object": "El objeto no se ha definido.", 
         "out.columns": "Línea {0}: demasiadas columnas.", 
         "preDelete.error": "Se ha producido un error durante la eliminación previa.", 
-        "relative.error.line": "", 
         "report.Personnel.ignored": "Personal ignorado", 
         "report.Relative.ignored": "Padres ignorados", 
         "report.Student.ignored": "Alumnos ignorados", 

@@ -150,6 +150,7 @@
         "user.folders": "Folders", 
         "wait.attachments.completion": "Your message will be sent once the attachment has finished uploading.", 
         "warning.close": "I understand", 
+        "warning.excluded": "The recipients of your share favorites were modified because you can no longer communicate with some of them. Please update your share favorites in <a href='/userbook/annuaire#/search' target='_blank'>l'annuaire</a>.<br/><br/>All recipients excluded from your message are listed below:<br/><br/>", 
         "warning.inactive": "The following recipients did not receive the message because their account has not been activated. These users will be able to view the message once their accounts become active.", 
         "warning.title": "Careful!", 
         "warning.undelivered": "The following recipients did not receive the message. Common reasons include an inactive account, insufficient storage space, a blocked inbox, etc.", 

@@ -4,7 +4,12 @@
         "xiti.id.etab": "Identifiant de l'établissement", 
         "xiti.id.plateforme": "Identifiant de la plateforme", 
         "xiti.id.projet": "Identifiant du projet", 
+        "xiti.mass.capture": "Saisie en masse", 
+        "xiti.masscapture.code": "Département (075, 971, ...)", 
         "xiti.plateforme.parameters": "Variables de plateforme", 
+        "xiti.project.variables": "Variables projets", 
+        "xiti.structure.name": "Nom de la structure", 
         "xiti.structure.parameters": "Variables de structure", 
-        "xiti.title": "Xiti"
+        "xiti.title": "Xiti", 
+        "xiti.validate": "Valider"
 }

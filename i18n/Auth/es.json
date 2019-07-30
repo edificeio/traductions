@@ -55,7 +55,6 @@
         "auth.welcome": "Bienvenido", 
         "auth.welcome.disable": "Desactivar mensaje de bienvenida", 
         "auth.welcome.p1": "¡Bienvenido a Ent-Core, el versátil motor de EAV (Entorno de aprendizaje virtual) basado en la JVM!", 
-        "auth.welcome.p2": "", 
         "auth.welcome.p3": "La primera vez que inicie sesión, utilice el nombre de usuario y el código de activación suministrado por su establecimiento. A continuación, haga clic en \"Activar mi cuenta\" en el botón \"Iniciar sesión\". En conexiones posteriores, introduzca directamente su nombre de usuario y la contraseña elegidos.", 
         "browser.not.supported.download": "Con el fin de disfrutar de una experiencia de usuario óptima, le aconsejamos que descargue uno de los navegadores compatibles siguientes: ", 
         "browser.not.supported.title": "Su navegador no es compatible", 

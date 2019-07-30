@@ -4,7 +4,12 @@
         "xiti.id.etab": "ID scuola", 
         "xiti.id.plateforme": "ID piattaforma", 
         "xiti.id.projet": "ID progetto", 
+        "xiti.mass.capture": "Selezione in blocco", 
+        "xiti.masscapture.code": "Provincia (075, 971, etc.)", 
         "xiti.plateforme.parameters": "Parametri piattaforma", 
+        "xiti.project.variables": "Variabili progetto", 
+        "xiti.structure.name": "Nome della struttura", 
         "xiti.structure.parameters": "Parametri struttura", 
-        "xiti.title": "Xiti"
+        "xiti.title": "Xiti", 
+        "xiti.validate": "Conferma"
 }

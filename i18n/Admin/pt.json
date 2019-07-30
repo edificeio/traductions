@@ -130,7 +130,7 @@
         "import.fields.checking": "Verificação dos campos", 
         "import.files.deposit": "Repositório de arquivos", 
         "import.parameters": "Configurações da importação", 
-        "import.report": "Relatórios intermediários", 
+        "import.report": "Relatório intermediário", 
         "import.step1.deleteAccountOption": "Pré-apagar as contas dos usuários que não aparecem nos arquivos", 
         "import.step1.transitionOption": "Modificação do ano escolar", 
         "import.users": "Importar usuários", 

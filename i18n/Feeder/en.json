@@ -48,7 +48,6 @@
         "null.object": "The subject is null.", 
         "out.columns": "Line {0}: too many columns.", 
         "preDelete.error": "Pre-delete error.", 
-        "relative.error.line": "", 
         "report.Personnel.ignored": "Personnel ignored", 
         "report.Relative.ignored": "Parents ignored", 
         "report.Student.ignored": "Students ignored", 

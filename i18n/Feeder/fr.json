@@ -48,7 +48,6 @@
         "null.object": "L'objet n'est pas défini.", 
         "out.columns": "Ligne {0} : trop de colonnes.", 
         "preDelete.error": "Erreur lors de la pré-suppression.", 
-        "relative.error.line": "", 
         "report.Personnel.ignored": "Personnels ignorés", 
         "report.Relative.ignored": "Parents ignorés", 
         "report.Student.ignored": "Élèves ignorés", 

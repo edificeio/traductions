@@ -22,6 +22,7 @@
         "e408": "Tempo scaduto, si prega di riprovare", 
         "e500": "L'applicazione ha rilevato un errore. Se il problema persiste, contattare il supporto.", 
         "e504": "La richiesta è scaduta.", 
+        "externalDocs": "Le mie risorse interattive", 
         "file.too.large": "Spazio di archiviazione pieno", 
         "file.too.large.limit": "File(s) troppo grande(i). Dimensione massima consentita: ", 
         "file.too.large.max": "Spazio di archiviazione pieno. Spazio rimanente: ", 

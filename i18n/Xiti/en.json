@@ -4,7 +4,12 @@
         "xiti.id.etab": "School ID", 
         "xiti.id.plateforme": "Platform ID", 
         "xiti.id.projet": "Project ID", 
+        "xiti.mass.capture": "Mass capture", 
+        "xiti.masscapture.code": "Department (075, 971, etc.)", 
         "xiti.plateforme.parameters": "Platform parameters", 
+        "xiti.project.variables": "Project variables", 
+        "xiti.structure.name": "Structure name", 
         "xiti.structure.parameters": "Structure parameters", 
-        "xiti.title": "Xiti"
+        "xiti.title": "Xiti", 
+        "xiti.validate": "Confirm"
 }

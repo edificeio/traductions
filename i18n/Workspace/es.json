@@ -22,6 +22,7 @@
         "e408": "Tiempo de espera superado, inténtelo de nuevo", 
         "e500": "La aplicación ha detectado un error. Si el problema persiste, póngase en contacto con el departamento de soporte.", 
         "e504": "La solicitud superó el límite de tiempo.", 
+        "externalDocs": "Mis recursos interactivos", 
         "file.too.large": "No hay suficiente espacio para almacenar el archivo.", 
         "file.too.large.limit": "Archivo(s) demasiado grande(s). El tamaño máximo permitido: ", 
         "file.too.large.max": "No hay suficiente espacio para almacenar el/los archivo(s). Espacio restante: ", 
