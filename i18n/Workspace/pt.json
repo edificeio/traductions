@@ -22,6 +22,7 @@
         "e408": "Tempo limite de solicitação esgotado. Tente novamente.", 
         "e500": "O aplicativou encontrou um erro. Se o problema se reproduzir, entre em contato com o suporte.", 
         "e504": "Tempo limite de solicitação esgotado.", 
+        "externalDocs": "Meus recursos interativos", 
         "file.too.large": "Espaço insuficiente para armazenar arquivo.", 
         "file.too.large.limit": "Arquivo(s) grande(s) demais. Tamanho máximo autorizado: ", 
         "file.too.large.max": "Espaço insuficiente para armazenar arquivo. Espaço restante: ", 

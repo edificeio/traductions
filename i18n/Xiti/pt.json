@@ -4,7 +4,12 @@
         "xiti.id.etab": "Login do estabelecimento", 
         "xiti.id.plateforme": "Login da plataforma", 
         "xiti.id.projet": "Login do projeto", 
+        "xiti.mass.capture": "Entrada em massa", 
+        "xiti.masscapture.code": "Departamento (075, 971, etc.)", 
         "xiti.plateforme.parameters": "Variáveis da plataforma", 
+        "xiti.project.variables": "Variáveis de projeto", 
+        "xiti.structure.name": "Nome da estrutura", 
         "xiti.structure.parameters": "Variáveis da estrutura", 
-        "xiti.title": "Xiti"
+        "xiti.title": "Xiti", 
+        "xiti.validate": "Confirmar"
 }

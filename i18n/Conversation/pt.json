@@ -150,6 +150,7 @@
         "user.folders": "Pastas", 
         "wait.attachments.completion": "Sua mensagem será enviada assim que o anexo for carregado.", 
         "warning.close": "Estou ciente", 
+        "warning.excluded": "Os destinatários do seu grupo favorito de compartilhamento foram modificados, pois já não é possível se comunicar com alguns dentre eles. Por favor, atualize as informações em <a href='/userbook/annuaire#/search' target='_blank'>l'annuaire</a>.<br/><br/>Abaixo, veja quais destinatários não receberam a mensagem:<br/><br/>", 
         "warning.inactive": "Os seguintes destinatários não puderam receber a mensagem por suas contas não estarem ativadas. Os usuários poderão consultar a mensagem assim que ativarem suas contas.", 
         "warning.title": "Atenção!", 
         "warning.undelivered": "Os seguintes destinatários não receberam a mensagem. Os motivos mais comuns são: conta inativa, espaço de armazenamento insuficiente, inbox bloqueado, etc.", 
