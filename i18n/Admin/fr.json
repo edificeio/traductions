@@ -267,7 +267,6 @@
         "import.step1.transitionOption": "Changement d'année scolaire", 
         "import.transitionOption" : "Changement d'année scolaire",
         "import.users": "Importer des utilisateurs", 
-        "import.warning.":"",
         "importClassesChecking.generic.warning" : "Les classes suivantes n'ont été retrouvées ni dans votre établissement ni dans votre fichier élèves. Vous pouvez faire correspondre celles-ci avec des classes existantes ou les laisser être créées en base de données",
         "importClassesChecking.student.warning" : "Les classes suivantes n'ont pas été retrouvées dans votre établissement. Vous pouvez faire correspondre celles-ci avec des classes existantes ou les laisser être créées en base de données",
         "importId":"Identifiant d'import",
