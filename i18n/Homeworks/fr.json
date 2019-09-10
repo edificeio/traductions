@@ -77,6 +77,7 @@
         "share.users": "Utilisateurs", 
         "share.varyingrights": "Attention, vous allez modifier des droits de partage sur ce dossier : tous les documents et répertoires de ce dossier seront affectés", 
         "template.title": "Assignment notebooks", 
+        "timeline.homeworks.shared": "a partagé avec vous le cahier de textes", 
         "title": "Titre", 
         "unsetImage": "Supprimer l'image"
 }
