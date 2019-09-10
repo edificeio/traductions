@@ -53,6 +53,7 @@
         "scrapbook.addVideo": "Aggiungi un video", 
         "scrapbook.contrib": "Lascia un contributo", 
         "scrapbook.copy": "Copia nei miei diari", 
+        "scrapbook.create": "Crea un quaderno", 
         "scrapbook.display.fullscreen": "Mostra a schermo intero", 
         "scrapbook.duplicate": "Duplica", 
         "scrapbook.edit.chooseColor": "Scegli un colore", 
@@ -95,5 +96,6 @@
         "tuto.title": "Naviga nelle anteprime dei tuoi Diari Multimediali:", 
         "unsetImage": "Elimina immagine", 
         "video": "Aggiungi un video", 
-        "video.embed": "Prima di tutto salva il tuo video su una piattaforma di condivisione (Youtube, Vimeo, ScolaWebTV,ecc.). Per inserirlo qui, copia il link \"embed\" e incollalo qui sotto."
+        "video.embed": "Prima di tutto salva il tuo video su una piattaforma di condivisione (Youtube, Vimeo, ScolaWebTV,ecc.). Per inserirlo qui, copia il link \"embed\" e incollalo qui sotto.", 
+        "warning.no.mobile": "La modifica del quaderno multimediale non è ottimizzata per gli smartphone. Per procedere con la modifica, si consiglia di utilizzare un computer oppure un tablet con visualizzazione orizzontale."
 }
