@@ -53,6 +53,7 @@
         "scrapbook.addVideo": "Video hinzufügen", 
         "scrapbook.contrib": "Beitragen", 
         "scrapbook.copy": "In Meine Hefte kopieren", 
+        "scrapbook.create": "Heft erstellen", 
         "scrapbook.display.fullscreen": "Im Vollbildmodus anzeigen", 
         "scrapbook.duplicate": "Duplizieren", 
         "scrapbook.edit.chooseColor": "Wählen Sie eine Farbe aus", 
@@ -95,5 +96,6 @@
         "tuto.title": "Navigieren Sie in Ihren Multimediaheften in der Miniaturansicht:", 
         "unsetImage": "Bild löschen", 
         "video": "Video hinzufügen", 
-        "video.embed": "Ihr Video muss zuvor in einem Videoportal (Youtube, Vimeo, ScolaWebTV usw.) eingestellt worden sein. Um es hier einzusetzen, kopieren Sie den \"Embed\"-Link und fügen Sie ihn unten ein."
+        "video.embed": "Ihr Video muss zuvor in einem Videoportal (Youtube, Vimeo, ScolaWebTV usw.) eingestellt worden sein. Um es hier einzusetzen, kopieren Sie den \"Embed\"-Link und fügen Sie ihn unten ein.", 
+        "warning.no.mobile": "Die Bearbeitung des Multimediahefts ist nicht für Mobiltelefone optimiert. Wir empfehlen Ihnen, für Änderungen einen Computer oder ein Tablet im Querformat zu verwenden"
 }

@@ -77,6 +77,7 @@
         "share.users": "Benutzer", 
         "share.varyingrights": "Achtung, Sie sind dabei, Sharing-Rechte für diesen Ordner zu ändern: Alle Dokumente und Unterordner dieses Ordners sind davon betroffen", 
         "template.title": "Hausaufgabenhefte", 
+        "timeline.homeworks.shared": "teilte mit Ihnen das Hausaufgabenheft", 
         "title": "Titel", 
         "unsetImage": "Bild löschen"
 }

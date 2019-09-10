@@ -77,6 +77,7 @@
         "share.users": "Utenti", 
         "share.varyingrights": "Attenzione, stai per modificare i criteri di condivisione di questa cartella: la modifica verrà applicata a tutti i documenti e a tutte le sottocartelle di questa cartella", 
         "template.title": "Diari dei compiti", 
+        "timeline.homeworks.shared": "ha condiviso con te il diario dei compiti", 
         "title": "Titolo", 
         "unsetImage": "Elimina immagine"
 }
