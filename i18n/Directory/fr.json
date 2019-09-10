@@ -573,6 +573,7 @@
         "error.Relative": "Erreurs dans le fichier parents", 
         "error.Student": "Erreurs dans le fichier élèves", 
         "error.Teacher": "Erreurs dans le fichier enseignants", 
+        "error.commit.timetable.transaction": "L'enregistrement des données n'a pu aboutir, veuillez essayer ultérieurement. Si le problème persiste, veuillez contacter l'assistance.", 
         "error.global": "Erreurs globales", 
         "error.missing.mail": "Veuillez renseigner votre adresse courriel", 
         "fill.manual": "Remplissez manuellement le tableau ci-dessous (onglet élèves et onglet parents) ou", 

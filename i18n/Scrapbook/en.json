@@ -53,7 +53,6 @@
         "scrapbook.addVideo": "Add a video", 
         "scrapbook.contrib": "Contribute", 
         "scrapbook.copy": "Copy in my notebooks", 
-        "scrapbook.create": "New notebook", 
         "scrapbook.display.fullscreen": "Enable fullscreen", 
         "scrapbook.duplicate": "Duplicate", 
         "scrapbook.edit.chooseColor": "Choose a color", 
@@ -96,6 +95,5 @@
         "tuto.title": "Browse within your notebooks using the thumbnail view:", 
         "unsetImage": "Delete image", 
         "video": "Add a video", 
-        "video.embed": "First, your video must be saved on a video hosting website (YouTube, Vimeo, ScolaWebTV, etc.). To insert it here, copy the 'embed' link and paste it below.", 
-        "warning.no.mobile": "Editing a multimedia notebook is not optimized for mobile phones. If you’d like to edit a notebook, we recommend using a computer or a tablet in landscape mode."
+        "video.embed": "First, your video must be saved on a video hosting website (YouTube, Vimeo, ScolaWebTV, etc.). To insert it here, copy the 'embed' link and paste it below."
 }

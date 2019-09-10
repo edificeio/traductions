@@ -1,7 +1,7 @@
 {
-        "AcademicSuffixRegisteredService.description": "Service CAS spécifique pour Ogil et Césame", 
+        "AcademicSuffixRegisteredService.description": "CAS service specific to Ogil and Césame", 
         "AcademicSuffixRegisteredService.name": "OGIL/Césame", 
-        "CIDJRegisteredService.description": "Service CAS spécifique pour CIDJ", 
+        "CIDJRegisteredService.description": "CAS service specific to CIDJ", 
         "CIDJRegisteredService.name": "CIDJ", 
         "DefaultRegisteredService.description": "Service CAS par défaut, renvoie l'intégralité des informations utilisateur au client CAS (exhaustif).", 
         "DefaultRegisteredService.name": "Default", 
@@ -11,9 +11,9 @@
         "EducagriRegisteredService.name": "Educagri", 
         "EliotRegisteredService.description": "Service CAS spécifique <a href='http://www.omt-viescolaire.fr/' target='_blank'>Eliot</a>, suite de vie scolaire.", 
         "EliotRegisteredService.name": "Eliot", 
-        "EnglishAttackRegisteredService.description": "Service CAS spécifique pour English Attack", 
+        "EnglishAttackRegisteredService.description": "CAS service specific to English Attack", 
         "EnglishAttackRegisteredService.name": "English Attack", 
-        "GRRRegisteredService.description": "Service CAS spécifique <a href='http://grr.devome.com/' target='_blank'>GRR</a>, logiciel de réservation de ressource.", 
+        "GRRRegisteredService.description": "CAS service specific <a href='http://grr.devome.com/' target='_blank'>GRR</a>, resource reservation software", 
         "GRRRegisteredService.name": "GRR", 
         "GepiRegisteredService.description": "Service CAS spécifique <a href='http://gepi.mutualibre.org/' target='_blank'>GEPI</a>, logiciel de notes, absences et cahiers de texte.", 
         "GepiRegisteredService.name": "Gepi", 
@@ -33,8 +33,6 @@
         "UidRegisteredService.name": "Uid", 
         "UniversalisRegisteredService.description": "Service CAS spécifique pour Universalis, l'encyplopédie en ligne.", 
         "UniversalisRegisteredService.name": "Universalis", 
-        "UuidRegisteredService.description": "Sends only the internal username to the CAS client.", 
-        "UuidRegisteredService.name": "Moodle", 
         "WebclasseursRegisteredService.description": "Service CAS spécifique <a href='http://www.onisep.fr/Mes-infos-regionales/Ile-de-France/Espace-pedagogique/Le-Webclasseur-Orientation' target='_blank'>Webclasseur</a>, outil pédagogique national dédié à l'orientation.", 
         "WebclasseursRegisteredService.name": "Webclasseur"
 }
