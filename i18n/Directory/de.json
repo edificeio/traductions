@@ -573,6 +573,7 @@
         "error.Relative": "Fehler in der Datei Eltern", 
         "error.Student": "Fehler in der Datei Schüler", 
         "error.Teacher": "Fehler in der Datei Lehrpersonen", 
+        "error.commit.timetable.transaction": "Die Datenspeicherung konnte nicht beendet werden, bitte versuchen Sie es später noch einmal. Wenn das Problem weiterhin besteht, kontaktieren Sie bitte den Support.", 
         "error.global": "Allgemeine Fehler", 
         "error.missing.mail": "Bitte geben Sie Ihre E-Mail-Adresse ein", 
         "fill.manual": "Füllen Sie von Hand die nachstehende Tabelle aus (Tab Schüler und Tab Eltern) oder", 

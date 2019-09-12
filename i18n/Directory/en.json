@@ -573,6 +573,7 @@
         "error.Relative": "Errors in the parent file", 
         "error.Student": "Errors in the student file", 
         "error.Teacher": "Errors in the teacher file", 
+        "error.commit.timetable.transaction": "The data could not be saved. Please try again later. If the problem persists, please contact customer assistance.", 
         "error.global": "Overall errors", 
         "error.missing.mail": "Please enter your email address", 
         "fill.manual": "Fill in the table below manually (students tab and parents tab) or", 
