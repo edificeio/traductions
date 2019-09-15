@@ -53,6 +53,7 @@
         "scrapbook.addVideo": "Agregar video", 
         "scrapbook.contrib": "Contribuir", 
         "scrapbook.copy": "Copiar en mis cuadernos", 
+        "scrapbook.create": "Crear un cuaderno", 
         "scrapbook.display.fullscreen": "Mostrar pantalla completa", 
         "scrapbook.duplicate": "Duplicar", 
         "scrapbook.edit.chooseColor": "Seleccionar un color", 
@@ -95,5 +96,6 @@
         "tuto.title": "Navegue por sus Cuadernos Multimedia en la vista de viñetas:", 
         "unsetImage": "Eliminar imagen", 
         "video": "Agregar video", 
-        "video.embed": "En primer lugar, el video debe registrarse en una plataforma de intercambio (Youtube, Vimeo, etc.). Para insertarlo, copie el vínculo de intercambio \"insertar\" y péguelo aquí abajo."
+        "video.embed": "En primer lugar, el video debe registrarse en una plataforma de intercambio (Youtube, Vimeo, etc.). Para insertarlo, copie el vínculo de intercambio \"insertar\" y péguelo aquí abajo.", 
+        "warning.no.mobile": "La edición del cuaderno multimedia no está optimizada para teléfonos móviles. Para cualquier cambio, recomendamos usar una computadora o tableta en formato horizontal."
 }
