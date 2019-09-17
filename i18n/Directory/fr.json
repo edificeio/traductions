@@ -485,7 +485,7 @@
         "directory.relatives": "Parents", 
         "directory.remove.confirm": "Si vous demandez la suppression de ces utilisateurs, ils pourront exporter leurs données, puis perdront leur accès à l'ENT. Voulez-vous vraiment les supprimer ?", 
         "directory.resetPassword": "Réinitialiser le mot de passe", 
-        "directory.resetted.label": "Code temporaire: [[resetCode]] (jusqu'au [[resetCodeDate]])", 
+        "directory.resetted.label": "Code temporaire: [[resetCode]]",
         "directory.save": "Enregistrer", 
         "directory.school": "École", 
         "directory.search": "Rechercher", 
