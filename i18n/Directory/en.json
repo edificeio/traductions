@@ -494,7 +494,7 @@
         "directory.relatives": "Parents", 
         "directory.remove.confirm": "If you request that these users be deleted, they will lose access to the VLE. They will be able to export their data first. Are you sure you want to delete them?", 
         "directory.resetPassword": "Reset password", 
-        "directory.resetted.label": "Temporary code: [[resetCode]] (until [[resetCodeDate]])", 
+        "directory.resetted.label": "Temporary code: [[resetCode]]",
         "directory.save": "Save", 
         "directory.school": "School", 
         "directory.search": "Search", 

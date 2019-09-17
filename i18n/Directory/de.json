@@ -494,7 +494,7 @@
         "directory.relatives": "Eltern", 
         "directory.remove.confirm": "Wenn Sie das Löschen dieser Benutzer anfordern, können diese ihre Daten exportieren und verlieren dann ihren Zugang zur ENT. Möchten Sie sie wirklich löschen?", 
         "directory.resetPassword": "Passwort zurücksetzen", 
-        "directory.resetted.label": "Temporärer Code: [[resetCode]] (bis zum [[resetCodeDate]])", 
+        "directory.resetted.label": "Temporärer Code: [[resetCode]]",
         "directory.save": "Speichern", 
         "directory.school": "Schule", 
         "directory.search": "Suchen", 
