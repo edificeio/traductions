@@ -485,7 +485,7 @@
         "directory.relatives": "Genitori", 
         "directory.remove.confirm": "Se richiedi l'eliminazione di questi utenti, essi potranno esportare i propri dati prima di non poter più accedere al VLE. Sei sicuro di volerli eliminare?", 
         "directory.resetPassword": "Reimposta la password", 
-        "directory.resetted.label": "Codice provvisorio: [[resetCode]]",
+        "directory.resetted.label": "Codice provvisorio: [[resetCode]] (fino al [[resetCodeDate]])", 
         "directory.save": "Salva", 
         "directory.school": "Scuola", 
         "directory.search": "Cerca", 

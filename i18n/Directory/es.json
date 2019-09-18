@@ -485,7 +485,7 @@
         "directory.relatives": "Padres", 
         "directory.remove.confirm": "Si solicita la eliminación de estos usuarios, podrán exportar sus datos y, a continuación, perderán el acceso a la plataforma. ¿Está seguro de que desea eliminarlos?", 
         "directory.resetPassword": "Restablecer contraseña", 
-        "directory.resetted.label": "Código temporal: [[resetCode]]",
+        "directory.resetted.label": "Código temporal: [[resetCode]] (hasta [[resetCodeDate]])", 
         "directory.save": "Guardar", 
         "directory.school": "Escuela", 
         "directory.search": "Buscar", 

@@ -485,7 +485,7 @@
         "directory.relatives": "Pais", 
         "directory.remove.confirm": "Se apagar os usuários, eles poderão exportar seus dados e em seguida perderão o acesso ao ENT. Confirma supressão?", 
         "directory.resetPassword": "Reinicializar a senha", 
-        "directory.resetted.label": "Senha temporária: [[resetCode]]",
+        "directory.resetted.label": "Senha temporária: [[resetCode]] (até [[resetCodeDate]])", 
         "directory.save": "Salvar", 
         "directory.school": "Escola", 
         "directory.search": "Buscar", 
