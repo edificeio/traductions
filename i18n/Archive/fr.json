@@ -4,7 +4,7 @@
         "archive.download.docs": "Vos documents de l'espace documentaire et du casier seront exportés.", 
         "archive.error": "L'export de vos données n'a pas pu être réalisé. Vous allez être redirigé.", 
         "archive.info": "Sélectionnez les applications dont vous voulez exporter les données et les documents.<br/>Note : l'export des applications autres que Espace Documentaire ou Casier sera au format brut json.", 
-        "archive.title": "Export", 
+        "archive.title": "Mes données", 
         "archive.waiting": "Le téléchargement va démarrer automatiquement dans quelques instants. L'attente peut prendre plusieurs minutes pour les fichiers volumineux. Si vous quittez cette page avant le début du téléchargement, un lien sera envoyé sur votre fil de nouveautés.", 
         "e400": "L'application a rencontré une erreur. Si ce problème se reproduit, veuillez vous adresser au support.", 
         "e401": "Vous n'avez pas les droits d'accès pour ce contenu", 
