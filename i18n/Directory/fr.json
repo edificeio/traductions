@@ -54,7 +54,7 @@
         "classAdmin.delete": "Supprimer", 
         "classAdmin.delete.error": "Les utilisateurs n'ont pas pu être supprimés.", 
         "classAdmin.delete.success": "Les utilisateurs ont été supprimés.", 
-        "classAdmin.delete.text": "Attention, vous allez supprimer [[selectionCount]] utilisateurs de la classe [[currentClass]], si vous confirmer cette action, les utilisateurs pourront exporter leurs données, puis perdront leur accès.&nbsp;<b>Ils ne pourront donc pas changer de classe.&nbsp;</b><br/><br/>Voulez-vous vraiment supprimer les comptes ou simplement les retirer de votre classe ?", 
+        "classAdmin.delete.text": "Attention, vous allez supprimer [[selectionCount]] utilisateurs de la classe [[currentClass]], si vous confirmer cette action, les utilisateurs pourront exporter leurs données, puis perdront leur accès. Les utilisateurs non activés seront eux définitivement supprimés.&nbsp;<b>Ils ne pourront donc pas changer de classe.&nbsp;</b><br/><br/>Voulez-vous vraiment supprimer les comptes ou simplement les retirer de votre classe ?", 
         "classAdmin.delete.title": "Supprimer les utilisateurs", 
         "classAdmin.download.failed": "Le téléchargement a échoué", 
         "classAdmin.download.info": "Le téléchargement est en cours", 
