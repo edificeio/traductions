@@ -188,7 +188,7 @@
         "workspace.invalid.folder.name": "Nom de dossier invalide", 
         "workspace.invalid.user": "Utilisateur invalide", 
         "workspace.leave.comment": "Laisser un commentaire", 
-        "workspace.lool.open": "Éditer en ligne", 
+        "workspace.lool.open": "Éditer", 
         "workspace.manager": "Gérer", 
         "workspace.move": "Déplacer", 
         "workspace.move.path": "Destination", 
