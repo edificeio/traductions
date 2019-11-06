@@ -42,6 +42,8 @@
         "auth.notify.no.match.mail": "Dirección de correo electrónico desconocida. Póngase en contacto con el administrador.", 
         "auth.notify.no.match.mail.laststep": "El nombre no coincide con la dirección. Póngase en contacto con su administrador del EAV.", 
         "auth.notify.non.unique.result.mail": "La dirección de correo electrónico corresponde a varios usuarios. Póngase en contacto con el administrador.", 
+        "auth.notify.not.activated.login": "Su cuenta no está activada, contacte con el administrador del EAV de su establecimiento.", 
+        "auth.notify.not.activated.mail": "Su cuenta no está activada, contacte con el administrador del EAV de su establecimiento.", 
         "auth.old.password": "Antigua contraseña", 
         "auth.password": "Contraseña", 
         "auth.phone": "Teléfono móvil", 

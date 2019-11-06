@@ -42,6 +42,8 @@
         "auth.notify.no.match.mail": "Indirizzo email sconosciuto. Si prega di contattare il proprio amministratore VLE.", 
         "auth.notify.no.match.mail.laststep": "Il nome non corrisponde ad un indirizzo. Si prega di contattare l'amministratore VLE.", 
         "auth.notify.non.unique.result.mail": "L'indirizzo email corrisponde a più utenti contemporaneamente. Si prega di contattare il proprio amministratore VLE.", 
+        "auth.notify.not.activated.login": "Il tuo account non è attivo. Contatta l'amministrazione VLE della tua scuola.", 
+        "auth.notify.not.activated.mail": "Il tuo account non è attivo. Contatta l'amministrazione VLE della tua scuola.", 
         "auth.old.password": "Vecchia password", 
         "auth.password": "Password", 
         "auth.phone": "Telefono cellulare", 

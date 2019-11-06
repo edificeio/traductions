@@ -94,5 +94,6 @@
         "group.school.Relative": "Padres de {0}.", 
         "group.school.Student": "Alumnos de {0}.", 
         "group.school.Teacher": "Profesores de {0}.", 
+        "print": "Imprimir", 
         "sniplet.add.forum": "Agregar foro"
 }

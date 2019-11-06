@@ -42,6 +42,8 @@
         "auth.notify.no.match.mail": "E-Mail-Adresse unbekannt. Bitte wenden Sie sich an Ihren ENT-Administrator.", 
         "auth.notify.no.match.mail.laststep": "Der Vorname entspricht nicht der bekannten Adresse. Bitte wenden Sie sich an Ihren ENT-Administrator.", 
         "auth.notify.non.unique.result.mail": "Die E-Mail-Adresse gehört zu mehreren Benutzern gleichzeitig. Bitte wenden Sie sich an Ihren ENT-Administrator.", 
+        "auth.notify.not.activated.login": "Ihr Konto ist nicht aktiviert, bitte wenden Sie sich an den ENT-Administrator Ihrer Einrichtung.", 
+        "auth.notify.not.activated.mail": "Ihr Konto ist nicht aktiviert, bitte wenden Sie sich an den ENT-Administrator Ihrer Einrichtung.", 
         "auth.old.password": "Altes Passwort", 
         "auth.password": "Passwort", 
         "auth.phone": "Mobiltelefon", 

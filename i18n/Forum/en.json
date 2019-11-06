@@ -94,5 +94,6 @@
         "group.school.Relative": "{0} parents.", 
         "group.school.Student": "{0} students.", 
         "group.school.Teacher": "{0} teachers.", 
+        "print": "Print", 
         "sniplet.add.forum": "Add a forum"
 }

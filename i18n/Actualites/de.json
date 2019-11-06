@@ -1,8 +1,10 @@
 {
+        "actualites.at.headline": "Newsbeitrag „on the top“", 
         "actualites.create.date.expire": "Ablaufdatum", 
         "actualites.create.date.publish": "Veröffentlichungsdatum", 
         "actualites.create.thread": "Newsfeed", 
         "actualites.create.title": "Titel", 
+        "actualites.draft": "Entwurf", 
         "actualites.edit.date.expire": "Ablaufdatum", 
         "actualites.edit.date.publish": "Veröffentlichungsdatum", 
         "actualites.edit.title": "Titel", 
@@ -127,9 +129,14 @@
         "info.comment": "Kommentieren", 
         "info.error.create.need.thread": "Sie müssen den Newsfeed auswählen", 
         "info.error.create.need.title": "Sie müssen einen Titel angeben", 
+        "info.print.include.comments": "Dieser Newsbeitrag enthält Kommentare. Möchten Sie sie mitdrucken?\n", 
         "info.read": "Lesen", 
         "journal": "Aktivitätsprotokoll", 
         "last-infos-widget": "News", 
+        "no": "Nein", 
+        "print": "Drucken", 
+        "print.include.comments": "Ein oder mehrere Newsbeiträge dieses Newsfeeds enthalten Kommentare. Möchten Sie sie mitdrucken?", 
+        "print.option": "Druckoption", 
         "this.week": "News der Woche", 
         "this.week.empty": "Keine neuen News in dieser Woche vorhanden", 
         "thread.contrib": "Beitragen", 
@@ -153,5 +160,6 @@
         "version.by": "von", 
         "version.from": "Version vom", 
         "version.restore": "Version wiederherstellen", 
-        "versions": "Versionen"
+        "versions": "Versionen", 
+        "yes": "Ja"
 }

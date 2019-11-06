@@ -1,8 +1,10 @@
 {
+        "actualites.at.headline": "Noticias en portada", 
         "actualites.create.date.expire": "Fecha de caducidad", 
         "actualites.create.date.publish": "Fecha de publicación", 
         "actualites.create.thread": "Suministro de noticias", 
         "actualites.create.title": "Título", 
+        "actualites.draft": "Borrador", 
         "actualites.edit.date.expire": "Fecha de caducidad", 
         "actualites.edit.date.publish": "Fecha de publicación", 
         "actualites.edit.title": "Título", 
@@ -127,9 +129,14 @@
         "info.comment": "Comentar", 
         "info.error.create.need.thread": "Debe seleccionar el suministro de noticias", 
         "info.error.create.need.title": "Debe indicar un título", 
+        "info.print.include.comments": "Esta noticia contiene comentarios. ¿Quiere incluirlos en la impresión?", 
         "info.read": "Leer", 
         "journal": "Diario de actividades", 
         "last-infos-widget": "Noticias", 
+        "no": "No", 
+        "print": "Imprimir", 
+        "print.include.comments": "Una o más noticias en este suministro de noticias contiene comentarios. ¿Quiere incluirlos en la impresión?", 
+        "print.option": "Opciones de impresión", 
         "this.week": "Esta semana", 
         "this.week.empty": "No hay noticias nuevas esta semana", 
         "thread.contrib": "Contribuir", 
@@ -153,5 +160,6 @@
         "version.by": "por", 
         "version.from": "Versión de", 
         "version.restore": "Restaurar versión", 
-        "versions": "Versiones"
+        "versions": "Versiones", 
+        "yes": "Sí"
 }

@@ -26,6 +26,7 @@
         "schoolbook.contrib": "Contribute", 
         "schoolbook.create.empty.users": "The selected group(s) do not contain any students.", 
         "schoolbook.createWord": "Write a message", 
+        "schoolbook.deletedUser": "User deleted", 
         "schoolbook.manager": "Manage", 
         "schoolbook.notify.deleted": "Content deleted", 
         "schoolbook.notify.error": "Unexpected technical error.", 

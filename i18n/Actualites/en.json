@@ -1,8 +1,10 @@
 {
+        "actualites.at.headline": "Latest news", 
         "actualites.create.date.expire": "Expiry date", 
         "actualites.create.date.publish": "Publication date", 
         "actualites.create.thread": "Newsfeed", 
         "actualites.create.title": "Title", 
+        "actualites.draft": "Draft", 
         "actualites.edit.date.expire": "Expiry date", 
         "actualites.edit.date.publish": "Publication date", 
         "actualites.edit.title": "Title", 
@@ -127,9 +129,14 @@
         "info.comment": "Comment", 
         "info.error.create.need.thread": "You must select the newsfeed", 
         "info.error.create.need.title": "You must enter a title", 
+        "info.print.include.comments": "This news item contains comments. Would you like to print them as well?", 
         "info.read": "Read", 
         "journal": "Activity log", 
         "last-infos-widget": "News", 
+        "no": "No", 
+        "print": "Print", 
+        "print.include.comments": "One or several news items in this newsfeed contains comments. Would you like to print them as well?", 
+        "print.option": "Print options", 
         "this.week": "This week", 
         "this.week.empty": "There are no new news items this week", 
         "thread.contrib": "Contribute", 
@@ -153,5 +160,6 @@
         "version.by": "by", 
         "version.from": "Version from", 
         "version.restore": "Restore version", 
-        "versions": "Versions"
+        "versions": "Versions", 
+        "yes": "Yes"
 }

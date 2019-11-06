@@ -26,6 +26,7 @@
         "schoolbook.contrib": "Contribución", 
         "schoolbook.create.empty.users": "El (los) grupo(s) seleccionado(s) no contiene(n) ningún alumno.", 
         "schoolbook.createWord": "Crear mensaje", 
+        "schoolbook.deletedUser": "Usuario eliminado", 
         "schoolbook.manager": "Gestión", 
         "schoolbook.notify.deleted": "El contenido se ha eliminado", 
         "schoolbook.notify.error": "Error técnico imprevisto.", 
