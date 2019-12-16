@@ -778,7 +778,7 @@
         "users.details.section.classes": "Class(es)", 
         "users.details.section.duplicates": "Duplicate(s)", 
         "users.details.section.functional.groups": "Teaching group(s)", 
-        "users.details.section.infos": "VLE connection and information", 
+        "users.details.section.infos": "Connection and information", 
         "users.details.section.manual.groups": "Manual group(s)", 
         "users.details.section.quota": "Storage quota", 
         "users.details.section.relatives": "Relative(s)", 

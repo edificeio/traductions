@@ -33,7 +33,7 @@
         "auth.mail": "Correo electrónico", 
         "auth.message.header": "Contraseña olvidada", 
         "auth.message.title": "Contraseña olvidada", 
-        "auth.notify.invalid.mail.login": "No se ha introducido ninguna dirección de correo electrónico para este usuario. Póngase en contacto con el administrador del EAV de su establecimiento.", 
+        "auth.notify.invalid.mail.login": "No se ha introducido ninguna dirección de correo electrónico para este usuario. Póngase en contacto con el administrador de su establecimiento.", 
         "auth.notify.invalid.receivers.all.login": "Error de envío, el número de teléfono registrado no es válido.", 
         "auth.notify.invalid.receivers.all.mail": "Error de envío, el número de teléfono registrado no es válido.", 
         "auth.notify.mail.sent": "Correo electrónico enviado.", 
@@ -43,7 +43,7 @@
         "auth.notify.no.match.mail.laststep": "El nombre no coincide con la dirección. Póngase en contacto con su administrador del EAV.", 
         "auth.notify.non.unique.result.mail": "La dirección de correo electrónico corresponde a varios usuarios. Póngase en contacto con el administrador.", 
         "auth.notify.not.activated.login": "Su cuenta no está activada, contacte con el administrador del EAV de su establecimiento.", 
-        "auth.notify.not.activated.mail": "Su cuenta no está activada, contacte con el administrador del EAV de su establecimiento.", 
+        "auth.notify.not.activated.mail": "Su cuenta no está activada, contacte con el administrador de su establecimiento.", 
         "auth.old.password": "Antigua contraseña", 
         "auth.password": "Contraseña", 
         "auth.phone": "Teléfono móvil", 
@@ -115,6 +115,6 @@
         "validate": "Validar", 
         "wayf.label.cgu": "Para consultar la política de uso, haga clic aquí", 
         "wayf.select.profile": "Desea iniciar sesión como...", 
-        "wayf.title": "¡Bienvenido a su EAV!", 
+        "wayf.title": "¡Bienvenido!", 
         "weak": "Débil"
 }
