@@ -133,7 +133,7 @@
         "exercizer.grain.manswer.default1": "Réponse 1", 
         "exercizer.grain.manswer.default2": "Réponse 2", 
         "exercizer.grain.mode": "Mode de correction", 
-        "exercizer.grain.mode.option": "erreur non autorisée", 
+        "exercizer.grain.mode.option": "Aucun point s'il y a une ou plusieurs erreurs dans les réponses.", 
         "exercizer.grain.no.error.allowed": "Attention : une seule erreur et toutes les réponses sont considérées comme fausses !", 
         "exercizer.grain.noanswer": "Aucune réponse renseignée", 
         "exercizer.grain.oanswer.info": "Réponse - champ réservé à l'élève", 
