@@ -775,7 +775,7 @@
         "userBook.profile.children": "Niño(s)", 
         "userBook.profile.classes": "Clases", 
         "userBook.profile.displayName": "Nombre mostrado", 
-        "userBook.profile.email": "Dirección de correo electrónico no válida", 
+        "userBook.profile.email": "Dirección de correo electrónico", 
         "userBook.profile.family": "Familia", 
         "userBook.profile.firstName": "Nombre", 
         "userBook.profile.generate.mergeKey": "Generar una clave de fusión", 
