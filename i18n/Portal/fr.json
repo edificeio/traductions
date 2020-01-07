@@ -64,7 +64,7 @@
         "bpr.form.publication.keywords.placeholder": "Entrez des mots clés séparés par des virgules. Ex: CM2, français, théatre", 
         "bpr.form.publication.language": "Langue", 
         "bpr.form.publication.licence.image.alt": "Logo Creative Commons BY", 
-        "bpr.form.publication.licence.text": "En cliquant sur \"Publier\", j'accepte que mon activité soit publiée sous licence Creative Commons", 
+        "bpr.form.publication.licence.text": "En cliquant sur \"Publier\" :", 
         "bpr.form.publication.response.error.content": "Veuillez réessayer et contacter l'équipe Support si le problème persiste.", 
         "bpr.form.publication.response.error.title": "Oups, quelque chose s'est mal passé !", 
         "bpr.form.publication.response.success.button": "Voir dans la bibliothèque", 
