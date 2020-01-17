@@ -129,7 +129,7 @@
         "support.ticket.validation.error.duplicate.in.new.attachments": "Hay duplicados en los archivos adjuntos que desea agregar.", 
         "support.ticket.validation.error.subject.is.empty": "El campo \"Asunto\" es obligatorio", 
         "support.ticket.validation.error.subject.too.long": "El campo \"Asunto\" no debe tener más de 255 caracteres", 
-        "support.title": "Ayuda", 
+        "support.title": "Asistencia", 
         "support.toggle.change.to": "Pasar al estado&nbsp;", 
         "support.view.histo": "Ver histórico", 
         "timelinegenerator": "Barra cronológica", 

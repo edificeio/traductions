@@ -18,6 +18,8 @@
         "collaborativewall.not.exists.error": "Questo appunto non esiste più: l'operazione è impossibile.", 
         "collaborativewall.note.create": "Nuovo appunto", 
         "collaborativewall.note.delete.confirm": "Vuoi davvero eliminare questo appunto?", 
+        "collaborativewall.note.problem.saving": "Si è verificato un problema di salvataggio dell'appunto, si prega di riprovare", 
+        "collaborativewall.note.saving": "Appunto salvato", 
         "collaborativewall.notfound.or.unauthorized": "La lavagna che hai richiesto non esiste, è stata rimossa, o non disponi delle autorizzazioni di accesso.", 
         "collaborativewall.print": "Stampa lavagna", 
         "collaborativewall.printNotes": "Stampa i post-it", 

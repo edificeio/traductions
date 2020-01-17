@@ -29,7 +29,7 @@
         "blog.post.content-helper": "Geben Sie den Inhalt Ihres Posts ein", 
         "blog.post.title-helper": "Geben Sie den Titel Ihres Posts ein", 
         "blog.posts.list": "Liste der Blogposts", 
-        "blog.print": "Blog drucken", 
+        "blog.print": "Drucken", 
         "blog.public.warning": "Privater Inhalt hinzugefügt!", 
         "blog.public.warning.body": "<strong>Achtung!</strong> Sie haben soeben einen Link zu einem Inhalt hinzugefügt, der nicht öffentlich ist. <br/>Personen, mit denen dieser Inhalt nicht geteilt wurde, können ihn nicht sehen!", 
         "blog.publish": "Veröffentlichen", 

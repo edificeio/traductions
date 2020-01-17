@@ -29,7 +29,7 @@
         "blog.post.content-helper": "Enter the content of your post", 
         "blog.post.title-helper": "Enter the title of your post", 
         "blog.posts.list": "List of blog posts", 
-        "blog.print": "Print the blog", 
+        "blog.print": "Print", 
         "blog.public.warning": "Private content added!", 
         "blog.public.warning.body": "<strong>Warning!</strong> You just added a link to content that is not public. <br/>The people who do not have access rights will not be able to see it!", 
         "blog.publish": "Publish", 

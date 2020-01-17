@@ -29,7 +29,7 @@
         "blog.post.content-helper": "Introduzca el contenido de la entrada de blog", 
         "blog.post.title-helper": "Introduzca el título de la entrada de blog", 
         "blog.posts.list": "Lista de entradas de blog", 
-        "blog.print": "Imprimir el blog", 
+        "blog.print": "Imprimir", 
         "blog.public.warning": "Contenido privado agregado", 
         "blog.public.warning.body": "<strong>¡Atención!</strong> Ha agregado un vínculo a un contenido que no es público. <br/>Las personas que no tengan derechos de acceso no podrán verlo.", 
         "blog.publish": "Publicar", 

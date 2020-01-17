@@ -226,7 +226,7 @@
         "tooltip.name": "Nombre de la aplicación", 
         "tooltip.password": "Código secreto OAuth para comunicarse con ENTCore", 
         "tooltip.scope": "Conjunto de funciones que se pueden solicitar. La autenticación OAuth da derecho al cliente a solicitar las funciones contenidas en el ámbito", 
-        "tooltip.target": "Modo en que se mostrará el enlace en el EAV: <br>\"Página\" abre la aplicación en la misma página. <br>\"Nueva página\" abre la aplicación en una pestaña separada.<br>\"Iframe\" incluye la aplicación en un iframe.", 
+        "tooltip.target": "Modo en que se mostrará el enlace en la plataforma: <br>\"Página\" abre la aplicación en la misma página. <br>\"Nueva página\" abre la aplicación en una pestaña separada.<br>\"Iframe\" incluye la aplicación en un iframe.", 
         "tooltip.transferSession": "Transmitir la sesión del usuario actual a la aplicación", 
         "tooltip.unlocked": "Autoriza las modificaciones y asignaciones.", 
         "tooltip.url": "URL de la aplicación", 

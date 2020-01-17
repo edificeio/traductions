@@ -73,7 +73,7 @@
         "timelinegenerator.no.event.created.in.timeline": "Pas d'événement créé dans la frise chronologique", 
         "timelinegenerator.read": "Lire", 
         "timelinegenerator.select.media.type": "Sélectionner une vignette", 
-        "timelinegenerator.share.varyingrights": "Attention, vous allez modifier des droits de partage sur plusieurs frises : toutes les frises sélectionnées seront affectées", 
+        "timelinegenerator.share.varyingrights": "Attention, vous allez modifier des droits de partage sur plusieurs frises : toutes les frises sélectionnées seront affectées, leurs partages respectifs actuels seront écrasés.", 
         "timelinegenerator.sniplet.desc": "Permet d'ajouter des frises chronologiques sur votre page", 
         "timelinegenerator.sniplet.list.empty": "Vous n'avez pas encore créé de frise chronologique. Allez dans l'application <a href=\"/timelinegenerator\" target=\"_blank\">Frise chronologique</a> pour ajouter une frise.", 
         "timelinegenerator.sniplet.title": "Frise chronologique", 

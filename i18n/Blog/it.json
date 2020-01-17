@@ -29,7 +29,7 @@
         "blog.post.content-helper": "Inserisci il contenuto del post", 
         "blog.post.title-helper": "Inserisci il titolo del post", 
         "blog.posts.list": "Elenco dei post sul blog", 
-        "blog.print": "Stampa il blog", 
+        "blog.print": "Stampa", 
         "blog.public.warning": "Contenuto privato aggiunto!", 
         "blog.public.warning.body": "<strong>Attenzione!</strong> Hai appena aggiunto un link ad un contenuto non pubblico. <br/>Gli utenti con i quali questo contenuto non è stato condiviso non potranno vederlo !", 
         "blog.publish": "Pubblica", 

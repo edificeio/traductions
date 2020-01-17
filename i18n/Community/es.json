@@ -58,7 +58,7 @@
         "community.step.properties": "Configuración", 
         "community.step.services": "Servicios", 
         "community.step.start": "Crear su comunidad", 
-        "community.step.start.message": "Bienvenido(a) al asistente de creación de su comunidad. Le permitirá introducir la información sobre tu comunidad. Puede en cualquier momento modificar la información.", 
+        "community.step.start.message": "Bienvenido(a) al asistente de creación de su comunidad. Le permitirá introducir la información sobre su comunidad. Puede en cualquier momento modificar la información.", 
         "community.title": "Comunidades", 
         "community.user.role.contrib": "Contribuidor", 
         "community.user.role.end": " de esta comunidad", 

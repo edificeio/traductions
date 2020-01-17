@@ -123,7 +123,7 @@
         "rbs.booking.headers.end_date": "Data de fim", 
         "rbs.booking.headers.moderator": "Analisado por", 
         "rbs.booking.headers.nb": "Horário", 
-        "rbs.booking.headers.owner": "Solicitado por:", 
+        "rbs.booking.headers.owner": "Solicitado por", 
         "rbs.booking.headers.periodic": "Reserva periódica", 
         "rbs.booking.headers.reason": "Motivo da reserva", 
         "rbs.booking.headers.resource": "Recurso", 

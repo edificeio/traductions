@@ -1,7 +1,7 @@
 {
         "add.attachment": "Add Attachment", 
         "add.signature": "Add a signature", 
-        "at": "to", 
+        "at": "at", 
         "attachments": "Attachments", 
         "attachments.loading": "Now loading", 
         "cancel": "Cancel", 
@@ -116,7 +116,7 @@
         "reply": "reply", 
         "reply.fw": "Fwd:", 
         "reply.re": "Re:", 
-        "replyall": "reply to all", 
+        "replyall": "Reply to all", 
         "restore": "Restore", 
         "save": "Save", 
         "search.condition": "To search, enter at least three letters", 

@@ -18,6 +18,8 @@
         "collaborativewall.not.exists.error": "This note no longer exists. This action is not possible. ", 
         "collaborativewall.note.create": "New note", 
         "collaborativewall.note.delete.confirm": "Are you sure you want to delete this note?", 
+        "collaborativewall.note.problem.saving": "An error occurred while saving the note. Please try again.", 
+        "collaborativewall.note.saving": "Note saved", 
         "collaborativewall.notfound.or.unauthorized": "The wall you requested either does not exist, has been deleted or you do not have permission to access it.", 
         "collaborativewall.print": "Print the wall", 
         "collaborativewall.printNotes": "Print the Post-its", 

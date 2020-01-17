@@ -18,6 +18,8 @@
         "collaborativewall.not.exists.error": "Esta nota ya no existe: no es posible realizar esta operación.", 
         "collaborativewall.note.create": "Nueva nota", 
         "collaborativewall.note.delete.confirm": "¿Está seguro de que desea eliminar esta nota?", 
+        "collaborativewall.note.problem.saving": "Error al guardar la nota. Vuelva a intentarlo.", 
+        "collaborativewall.note.saving": "Nota guardada", 
         "collaborativewall.notfound.or.unauthorized": "El muro solicitado no existe, se ha eliminado o usted no tiene permiso para acceder a él.", 
         "collaborativewall.print": "Imprimir muro", 
         "collaborativewall.printNotes": "Imprimir los post-it", 

@@ -28,7 +28,7 @@
         "blog.post.content-helper": "Escreva o conteúdo do seu post", 
         "blog.post.title-helper": "Escreva o título do seu post", 
         "blog.posts.list": "Lista de posts do blog", 
-        "blog.print": "Imprimir o blog", 
+        "blog.print": "Imprimir", 
         "blog.public.warning": "Conteúdo privado adicionado!", 
         "blog.public.warning.body": "<strong>Atenção!</strong> Você acaba de adicionar um link para um conteúdo que não é público. <br/>As pessoas que não têm acesso ao conteúdo não poderão visualizá-lo!", 
         "blog.publish": "Publicar", 

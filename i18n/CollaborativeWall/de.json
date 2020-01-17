@@ -18,6 +18,8 @@
         "collaborativewall.not.exists.error": "Diese Notiz existiert nicht mehr: Vorgang nicht möglich.", 
         "collaborativewall.note.create": "Neue Notiz", 
         "collaborativewall.note.delete.confirm": "Möchten Sie diese Notiz wirklich löschen?", 
+        "collaborativewall.note.problem.saving": "Problem beim Speichern der Notiz, bitte versuchen Sie es erneut", 
+        "collaborativewall.note.saving": "Notiz gespeichert", 
         "collaborativewall.notfound.or.unauthorized": "Die gewünschte Wand existiert nicht, wurde gelöscht oder Sie haben nicht die nötigen Zugriffsrechte.", 
         "collaborativewall.print": "Wand drucken", 
         "collaborativewall.printNotes": "Post-Its drucken", 

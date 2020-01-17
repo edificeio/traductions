@@ -1,7 +1,7 @@
 {
         "add.attachment": "Anexar arquivo", 
         "add.signature": "Acrescentar uma assinatura", 
-        "at": "para", 
+        "at": "às", 
         "attachments": "Anexos", 
         "attachments.loading": "Carregando...", 
         "cancel": "Cancelar", 
@@ -116,7 +116,7 @@
         "reply": "responder", 
         "reply.fw": "Enc:", 
         "reply.re": "Re:", 
-        "replyall": "responder a todos", 
+        "replyall": "Responder a todos", 
         "restore": "Restaurar", 
         "save": "Salvar", 
         "search.condition": "Para buscar, digite pelo menos 3 letras.", 

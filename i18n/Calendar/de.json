@@ -38,6 +38,7 @@
         "calendar.import": "Importieren", 
         "calendar.manager": "Verwalten", 
         "calendar.my.calendars": "Meine Terminplaner", 
+        "calendar.navigation.guard": "Die von Ihnen vorgenommenen Änderungen werden vielleicht nicht gespeichert. Möchten Sie diese Seite verlassen?", 
         "calendar.new": "Terminplaner erstellen", 
         "calendar.new.event": "Ereignis erstellen", 
         "calendar.notify.icsImportError": "Fehler beim Import der ICS-Datei", 

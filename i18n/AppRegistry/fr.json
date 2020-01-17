@@ -88,7 +88,7 @@
         "appregistry.mass.link": "Attribuer en masse", 
         "appregistry.mass.link.notify.ko": "Erreur lors de l'attribution", 
         "appregistry.mass.link.notify.ok": "Attribution effectuée", 
-        "appregistry.mass.remove.mandatory": "Rendre optionnel (dés-épingle le widget)", 
+        "appregistry.mass.remove.mandatory": "Rendre optionnel (désépingle le widget)", 
         "appregistry.mass.set.mandatory": "Rendre obligatoire (épingler le widget)", 
         "appregistry.mass.unlink": "Retrait de droits en masse", 
         "appregistry.mass.unlink.notify.ko": "Erreur lors du retrait des droits", 

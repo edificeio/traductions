@@ -38,6 +38,7 @@
         "calendar.import": "Import", 
         "calendar.manager": "Manage", 
         "calendar.my.calendars": "My calendars", 
+        "calendar.navigation.guard": "The changes that you’ve made might not be saved. Are you sure you want to leave this page?", 
         "calendar.new": "Create a calendar", 
         "calendar.new.event": "Create an event", 
         "calendar.notify.icsImportError": "ICS file import error", 

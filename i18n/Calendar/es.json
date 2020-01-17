@@ -38,6 +38,7 @@
         "calendar.import": "Importar", 
         "calendar.manager": "Gestionar", 
         "calendar.my.calendars": "Mis agendas", 
+        "calendar.navigation.guard": "Es posible que los cambios que ha realizado no se puedan guardar. ¿Desea salir de esta página?", 
         "calendar.new": "Crear una agenda", 
         "calendar.new.event": "Crear un evento", 
         "calendar.notify.icsImportError": "Error de importación del archivo ICS", 
