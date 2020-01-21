@@ -68,6 +68,7 @@
         "bpr.form.publication.licence.text": "Al hacer clic en \"Publicar\" :", 
         "bpr.form.publication.licence.text.1": "acepto que mi actividad se publique bajo la licencia Creative Commons", 
         "bpr.form.publication.licence.text.2": "Acepto ser citado como el autor, que se muestre el nombre de mi establecimiento escolar, así como una vista previa de mi perfil. De este modo será más fácil para los profesores de la comunidad conectar con usted.", 
+        "bpr.form.publication.licence.text.3": "Si su recurso incluye comentarios, no se publicarán en la biblioteca.", 
         "bpr.form.publication.response.error.content": "Vuelva a intentarlo y póngase en contacto con el equipo de soporte si el problema persiste.", 
         "bpr.form.publication.response.error.title": "¡Vaya, algo salió mal!", 
         "bpr.form.publication.response.success.button": "Ver en la Biblioteca", 
