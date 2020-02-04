@@ -300,8 +300,12 @@
         "empty.workspace.title": "Vous n’avez pas encore de documents. Changeons ça !", 
         "en_EN": "Anglais", 
         "encoding.file.error": "Votre enregistrement audio n'a pas pu être sauvegardé", 
+<<<<<<< HEAD
         "es_ES": "Espagnol", 
         "exercizer": "Exercices et évaluations", 
+=======
+        "exercizer": "Exercices", 
+>>>>>>> feat: #30017 Update exercizer app name
         "file.heavy": "Fichier lourd", 
         "file.light": "Fichier léger", 
         "file.too.large": "Espace insuffisant pour stocker le fichier.", 
