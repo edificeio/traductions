@@ -63,6 +63,7 @@
         "scrapbook.exit.fullscreen": "Salir de pantalla completa", 
         "scrapbook.folder.placeholder": "Nombre de la carpeta", 
         "scrapbook.infos": "Cuaderno de <a ng-href=\"/directory/annuaire#/user-view/[[scrapbook.owner.userId]]\">[[scrapbook.owner.displayName]]</a>. Publicado el [[$root.longDate(scrapbook.modified.$date)]].", 
+        "scrapbook.library.prompt.title": "Cuadernos multimedia", 
         "scrapbook.manager": "Gestionar", 
         "scrapbook.myScrapbooks": "Mis cuadernos", 
         "scrapbook.pages.add": "Agregar una página", 

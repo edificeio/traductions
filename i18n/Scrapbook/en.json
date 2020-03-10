@@ -63,6 +63,7 @@
         "scrapbook.exit.fullscreen": "Leave fullscreen mode", 
         "scrapbook.folder.placeholder": "Folder name", 
         "scrapbook.infos": "<a ng-href=\"/directory/annuaire#/user-view/[[scrapbook.owner.userId]]\">[[scrapbook.owner.displayName]]</a>'s notebook. Published on [[$root.longDate(scrapbook.modified.$date)]].", 
+        "scrapbook.library.prompt.title": "Multimedia notebooks", 
         "scrapbook.manager": "Manage", 
         "scrapbook.myScrapbooks": "My notebooks", 
         "scrapbook.pages.add": "Add page", 

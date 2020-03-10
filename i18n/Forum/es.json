@@ -71,6 +71,7 @@
         "forum.title": "Foro", 
         "forum.user.answer": "Mi respuesta", 
         "forum.view.error.404": "Este contenido ya no existe o no dispone de los derechos de acceso necesarios.", 
+        "forum.you.can.add.subject": "Para iniciar una discusión, marque la casilla de la categoría de foro y haga clic en \"Nueva discusión\".", 
         "forum.you.can.share.this.category": "Puede dar el acceso a esta categoría a otros usuarios.", 
         "group.AdminLocal": "Administradores locales de {0}.", 
         "group.Discipline": "Profesores de disciplina {0}.", 

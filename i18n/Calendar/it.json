@@ -7,6 +7,7 @@
         "calendar.contrib": "Lascia un contributo", 
         "calendar.edit": "Modifica agenda", 
         "calendar.edit.event": "Modifica un evento", 
+        "calendar.error.date.saving": "Si è verificato un problema di registrazione dell'evento: le date di inizio e di fine non sono le stesse, si prega di contattare l'assistenza", 
         "calendar.event.allday": "Tutto il giorno", 
         "calendar.event.calendar": "Agenda", 
         "calendar.event.created.push.notif.body": "ha condiviso con te l'evento", 

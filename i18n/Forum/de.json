@@ -71,6 +71,7 @@
         "forum.title": "Forum", 
         "forum.user.answer": "Meine Antwort", 
         "forum.view.error.404": "Dieser Inhalt existiert nicht mehr oder Sie haben nicht die nötigen Zugriffsrechte.", 
+        "forum.you.can.add.subject": "Zum Starten einer Diskussion kreuzen Sie nun die Forumskategorie an und klicken Sie auf \"Neue Diskussion\".", 
         "forum.you.can.share.this.category": "Sie können den anderen Benutzern Zugang zu dieser Kategorie gewähren.", 
         "group.AdminLocal": "Lokale Administratoren von {0}.", 
         "group.Discipline": "Fachlehrer {0}.", 

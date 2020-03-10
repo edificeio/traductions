@@ -29,6 +29,8 @@
         "ProEPSRegisteredService.name": "ProEPS", 
         "PronoteRegisteredService.description": "Service CAS spécifique <a href='https://www.index-education.com/fr/presentation-pronote.php' target='_blank'>Pronote</a>, logiciel de gestion de vie scolaire.", 
         "PronoteRegisteredService.name": "Pronote", 
+        "UaiRegisteredService.description": "Enviar solo la lista de UAI al cliente CAS", 
+        "UaiRegisteredService.name": "UAI", 
         "UidRegisteredService.description": "Enviar solo el nombre de usuario externo al cliente CAS", 
         "UidRegisteredService.name": "Uid", 
         "UniversalisRegisteredService.description": "Service CAS spécifique pour Universalis, l'encyplopédie en ligne.", 

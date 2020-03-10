@@ -7,6 +7,7 @@
         "calendar.contrib": "Contribuir", 
         "calendar.edit": "Editar una agenda", 
         "calendar.edit.event": "Editar un evento", 
+        "calendar.error.date.saving": "Problema al guardar el evento: Las fechas de inicio y finalización no son las mismas, contacte con el equipo de asistencia.", 
         "calendar.event.allday": "Todo el día", 
         "calendar.event.calendar": "Agenda", 
         "calendar.event.created.push.notif.body": "ha compartido con usted el evento", 

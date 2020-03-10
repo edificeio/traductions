@@ -18,6 +18,8 @@
         "collaborativewall.not.exists.error": "Esta nota não existe mais. Não é possível realizar a ação.", 
         "collaborativewall.note.create": "Nova nota", 
         "collaborativewall.note.delete.confirm": "Confirma a supressão da nota?", 
+        "collaborativewall.note.problem.saving": "Erro ao salvar a nota. Tente novamente.", 
+        "collaborativewall.note.saving": "Nota salva com sucesso", 
         "collaborativewall.notfound.or.unauthorized": "O mural não existe, foi apagado ou você não possui autorização para acessá-lo.", 
         "collaborativewall.print": "Imprimir o mural", 
         "collaborativewall.printNotes": "Imprimirs os posts", 

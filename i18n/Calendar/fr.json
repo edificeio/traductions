@@ -7,6 +7,7 @@
         "calendar.contrib": "Contribuer", 
         "calendar.edit": "Éditer un agenda", 
         "calendar.edit.event": "Éditer un événement", 
+        "calendar.error.date.saving": "Problème d'enregistrement de l'évènement : Les dates de début et fin ne sont pas les mêmes, veuillez contacter le service support", 
         "calendar.event.allday": "Toute la journée", 
         "calendar.event.calendar": "Agenda", 
         "calendar.event.created.push.notif.body": "a partagé avec vous l'événement", 

@@ -118,6 +118,7 @@
         "pages.add.video": "Aggiungi un video", 
         "pages.app.title": "Pagine", 
         "pages.browse": "Sfoglia siti", 
+        "pages.copy": "Copia", 
         "pages.default.column": "<h2>Questa colonna</h2><p>consente di inserire un contenuto nel tuo progetto. È possibile modificare la larghezza trascinando il bordo a destra o a sinistra. È inoltre possibile trascinarla dove si desidera.<p>", 
         "pages.default.content": "<h1>Costruisci la tua pagina</h1><ul><li>E' possibile immettere le informazioni desiderate qui cliccando su una porzione di testo come questa per modificarne il contenuto.</li><li>Utilizza il menu a destra dell'applicazione per trascinare un contenuto sulla tua pagina.</li></ul><hr><div class=\"row\"><video style=\"max-width: 70%; display: block; margin: auto\" controls src=\"/pages/public/tutorial.mp4\" > <hr><h1>Naviga sulla tua pagina </h1><ul><li>Il riquadro di navigazione a sinistra verrà completato automaticamente man mano che si aggiungono pagine.</li><li>E' possibile pubblicare o sospendere la pubblicazione dalla tua pagina in qualsiasi momento mentre la modifichi per controllarne la visibilità.</li></ul>", 
         "pages.dynamiccontent": "Scegli contenuto dinamico", 

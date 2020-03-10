@@ -118,6 +118,7 @@
         "pages.add.video": "Add a video", 
         "pages.app.title": "Pages", 
         "pages.browse": "Browse sites", 
+        "pages.copy": "Copy", 
         "pages.default.column": "<h2>A column</h2><p>This text column lets you add content to your project. You can change its width by moving the border to the right or left. You can also drag and drop it to a new location.</p>", 
         "pages.default.content": "<h1>Build your page</h1><ul><li>You can enter whatever information you like here: click inside a textbox like this one to edit content.​</li><li>Use the menu to the right of the application to drag and drop content onto your page.</li></ul><hr /><div class=\"row\"><video style=\"max-width: 70%; display: block; margin: auto\" controls src=\"/pages/public/tutorial.mp4\"></video></div><hr /><h1>Navigate on your page</h1><ul><li>The navigation bar on the left will update automatically as you add new pages.​</li><li>You can publish or unpublish your page at any time during the editing process to control who sees it.</li></ul>", 
         "pages.dynamiccontent": "Choose dynamic content", 

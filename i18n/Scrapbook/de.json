@@ -63,6 +63,7 @@
         "scrapbook.exit.fullscreen": "Vollbildmodus verlassen", 
         "scrapbook.folder.placeholder": "Name des Ordners", 
         "scrapbook.infos": "Heft von <a ng-href=\"/directory/annuaire#/user-view/[[scrapbook.owner.userId]]\">[[scrapbook.owner.displayName]]</a>. Veröffentlicht am [[$root.longDate(scrapbook.modified.$date)]].", 
+        "scrapbook.library.prompt.title": "Multimediahefte", 
         "scrapbook.manager": "Verwalten", 
         "scrapbook.myScrapbooks": "Meine Hefte", 
         "scrapbook.pages.add": "Seite hinzufügen", 

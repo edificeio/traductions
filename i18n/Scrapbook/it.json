@@ -63,6 +63,7 @@
         "scrapbook.exit.fullscreen": "Esci dallo schermo intero", 
         "scrapbook.folder.placeholder": "Nome della cartella", 
         "scrapbook.infos": "Diario di <a ng-href=\"/directory/annuaire#/user-view/[[scrapbook.owner.userId]]\">[[scrapbook.owner.displayName]]</a>. Pubblicato il [[l$root.longDate(scrapbook.modified.$date)]].", 
+        "scrapbook.library.prompt.title": "Quaderni multimediali", 
         "scrapbook.manager": "Gestisci", 
         "scrapbook.myScrapbooks": "I miei diari", 
         "scrapbook.pages.add": "Aggiungi una pagina", 

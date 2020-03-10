@@ -71,6 +71,7 @@
         "forum.title": "Forum", 
         "forum.user.answer": "Mia risposta", 
         "forum.view.error.404": "Questo contenuto non esiste più o non possiedi i diritti di accesso necessari.", 
+        "forum.you.can.add.subject": "Inizia subito una discussione selezionando la casella corrispondente alla categoria di forum e cliccando su \"Nuova discussione\" .", 
         "forum.you.can.share.this.category": "Puoi dare accesso a questa categoria ad altri utenti.", 
         "group.AdminLocal": "Amministratori locali di {0}.", 
         "group.Discipline": "Insegnanti della materia {0}.", 

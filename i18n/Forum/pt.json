@@ -71,6 +71,7 @@
         "forum.title": "Fórum", 
         "forum.user.answer": "Minha resposta", 
         "forum.view.error.404": "Esse conteúdo não existe mais ou você não possui permissão de acesso", 
+        "forum.you.can.add.subject": "Para iniciar uma discussão, marque a categoria de fórum e clique em \"Nova discussão\".", 
         "forum.you.can.share.this.category": "Você pode autorizar o acesso a essa categoria aos outros usuários", 
         "group.AdminLocal": "Administradores locais de {0}.", 
         "group.Discipline": "Professores da matéria {0}.", 
@@ -94,5 +95,6 @@
         "group.school.Relative": "Pais de {0}.", 
         "group.school.Student": "Alunos de {0}.", 
         "group.school.Teacher": "Professores de {0}.", 
+        "print": "Imprimir", 
         "sniplet.add.forum": "Adicionar fórum"
 }

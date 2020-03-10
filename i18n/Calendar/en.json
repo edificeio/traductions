@@ -7,6 +7,7 @@
         "calendar.contrib": "Contribute", 
         "calendar.edit": "Edit a calendar", 
         "calendar.edit.event": "Edit an event", 
+        "calendar.error.date.saving": "An error occurred when saving the event: The start and end dates are not the same. Please contact Assistance.", 
         "calendar.event.allday": "All day long", 
         "calendar.event.calendar": "Calendar", 
         "calendar.event.created.push.notif.body": "shared with you the event", 

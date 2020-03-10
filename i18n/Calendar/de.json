@@ -7,6 +7,7 @@
         "calendar.contrib": "Beitragen", 
         "calendar.edit": "Terminplaner bearbeiten", 
         "calendar.edit.event": "Ereignis bearbeiten", 
+        "calendar.error.date.saving": "Problem beim Speichern des Ereignisses: Anfangs- und Enddatum sind nicht gleich, bitte wenden Sie sich an den Support", 
         "calendar.event.allday": "Ganztägig", 
         "calendar.event.calendar": "Terminplaner", 
         "calendar.event.created.push.notif.body": "teilte mit Ihnen das Ereignis", 

@@ -22,7 +22,7 @@
         "group.school.Student": "Élèves de l'{0}.", 
         "group.school.Teacher": "Enseignants de l'{0}.", 
         "website.app.title": "Sites web", 
-        "website.connect.button": "Le bouton \"se connecter\" sera affiché sur la page d'accueil du site pour se connecter à réseau", 
+        "website.connect.button": "Le bouton \"se connecter\" sera affiché sur la page d'accueil du site pour se connecter à réseau.", 
         "website.contrib": "Contribuer", 
         "website.create.success": "Le site a bien été enregistré. Il va être créé dans quelques secondes.", 
         "website.delete": "Suppression d'un site web", 
