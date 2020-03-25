@@ -222,6 +222,7 @@
         "missing.color": "Couleur du bandeau non choisie", 
         "missing.or.empty.required.field": "Champ requis non rempli ou vide", 
         "missing.profiles": "Aucun profil(s) attribué(s) pour le message", 
+		"monthly": "Thème du mois",
         "mood": "Humeur", 
         "my-apps": "Mes applis", 
         "navbar.myapps.more": "Cliquez sur \"plus\" pour sélectionner vos applications favorites.", 

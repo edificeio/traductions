@@ -223,6 +223,7 @@
         "missing.or.empty.required.field": "Campo obligatorio sin rellenar o vacío", 
         "missing.profiles": "No hay ningún perfil atribuido al mensaje", 
         "mood": "Humor", 
+		"monthly": "Tema del mes",
         "my-apps": "Mis aplicaciones", 
         "navbar.myapps.more": "Haga clic en \"más\" para seleccionar sus aplicaciones favoritas.", 
         "neutre": "Neutral", 

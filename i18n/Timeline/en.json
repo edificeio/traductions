@@ -223,6 +223,7 @@
         "missing.or.empty.required.field": "Required field is missing or empty", 
         "missing.profiles": "Message is missing profile(s)", 
         "mood": "Mood", 
+		"monthly": "Monthly theme",
         "my-apps": "My apps", 
         "navbar.myapps.more": "Click on \"more\" to select your favorite applications.", 
         "neutre": "Neutral", 
