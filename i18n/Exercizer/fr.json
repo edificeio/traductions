@@ -73,6 +73,8 @@
         "exercizer.domino.notcorrected": "Non corrigé", 
         "exercizer.domino.todelivered": "À rendre pour le", 
         "exercizer.downloads": "Télécharger la sélection", 
+        "exercizer.drop.help": "Glissez-déposez un fichier depuis votre appareil ou cliquez sur parcourir", 
+        "exercizer.drop.help2": "Déposez le fichier", 
         "exercizer.duplicate": "Dupliquer", 
         "exercizer.edit": "Éditer", 
         "exercizer.empty.corrections": "Vous n'avez aucune correction en cours.", 

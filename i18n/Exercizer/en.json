@@ -73,6 +73,8 @@
         "exercizer.domino.notcorrected": "Not corrected", 
         "exercizer.domino.todelivered": "Due the", 
         "exercizer.downloads": "Download the selected item(s)", 
+        "exercizer.drop.help": "Drag and drop a file from your device or click on Browse", 
+        "exercizer.drop.help2": "Drop the file", 
         "exercizer.duplicate": "Duplicate", 
         "exercizer.edit": "Edit", 
         "exercizer.empty.corrections": "There are no pending corrections.", 

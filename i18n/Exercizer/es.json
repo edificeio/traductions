@@ -73,6 +73,8 @@
         "exercizer.domino.notcorrected": "No corregido", 
         "exercizer.domino.todelivered": "A entregar el", 
         "exercizer.downloads": "Descargar la selección", 
+        "exercizer.drop.help": "Arrastre y suelte archivo desde su dispositivo o haga clic en Examinar", 
+        "exercizer.drop.help2": "Soltar el archivo", 
         "exercizer.duplicate": "Duplicar", 
         "exercizer.edit": "Editar", 
         "exercizer.empty.corrections": "No hay ninguna corrección en curso.", 
