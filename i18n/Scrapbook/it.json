@@ -74,6 +74,7 @@
         "scrapbook.read": "Sfoglia", 
         "scrapbook.remove.confirm": "Vuoi davvero eliminare questo(i) quaderno(i) multimediale(i)?", 
         "scrapbook.removeBackgroundImage": "Elimina l'immagine di sfondo", 
+        "scrapbook.save.error": "E' sopraggiunto un errore. Si prega di riprovare", 
         "scrapbook.saved": "Il diario è stato salvato", 
         "scrapbook.selection.removed": "Gli elementi selezionati sono stati cancellati", 
         "scrapbook.selection.trashed": "Gli elementi selezionati sono stati spostati nel cestino", 

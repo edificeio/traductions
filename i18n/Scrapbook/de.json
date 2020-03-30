@@ -74,6 +74,7 @@
         "scrapbook.read": "Anschauen", 
         "scrapbook.remove.confirm": "Möchten Sie diese(s) Multimediaheft(e) wirklich löschen?", 
         "scrapbook.removeBackgroundImage": "Hintergrundbild löschen", 
+        "scrapbook.save.error": "Es ist ein Fehler aufgetreten, bitte versuchen Sie es später noch einmal", 
         "scrapbook.saved": "Das Heft wurde gespeichert", 
         "scrapbook.selection.removed": "Die Elemente wurden gelöscht", 
         "scrapbook.selection.trashed": "Die Elemente wurden in den Papierkorb verschoben", 

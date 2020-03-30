@@ -74,6 +74,7 @@
         "scrapbook.read": "View", 
         "scrapbook.remove.confirm": "Are you sure you want to delete the multimedia notebook(s)?", 
         "scrapbook.removeBackgroundImage": "Delete background image", 
+        "scrapbook.save.error": "An error has occurred. Please try again later", 
         "scrapbook.saved": "The notebook has been saved", 
         "scrapbook.selection.removed": "The selected items have been deleted", 
         "scrapbook.selection.trashed": "The selected items were moved to the trash", 

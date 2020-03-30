@@ -74,6 +74,7 @@
         "scrapbook.read": "Ler", 
         "scrapbook.remove.confirm": "Confirma supressão do(s) caderno(s) multimídia?", 
         "scrapbook.removeBackgroundImage": "Apagar imagem de fundo", 
+        "scrapbook.save.error": "Um erro ocorreu. Por favor, tente novamente mais tarde", 
         "scrapbook.saved": "O caderno foi salvo", 
         "scrapbook.selection.removed": "O item selecionado foi apagado", 
         "scrapbook.selection.trashed": "Os itens selecionados foram movidos para a lixeira", 

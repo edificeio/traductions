@@ -74,6 +74,7 @@
         "scrapbook.read": "Consulter", 
         "scrapbook.remove.confirm": "Voulez-vous vraiment supprimer ce(s) cahier(s) multimédia(s) ?", 
         "scrapbook.removeBackgroundImage": "Supprimer l'image de fond", 
+        "scrapbook.save.error": "Une erreur est survenue, veuillez réessayer ultérieurement.", 
         "scrapbook.saved": "Le cahier a été enregistré", 
         "scrapbook.selection.removed": "Les élements ont été supprimés", 
         "scrapbook.selection.trashed": "Les élements ont été déplacés vers la corbeille", 

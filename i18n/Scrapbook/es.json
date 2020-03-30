@@ -74,6 +74,7 @@
         "scrapbook.read": "Leer", 
         "scrapbook.remove.confirm": "¿Está seguro de que desea eliminar este (estos) cuaderno(s) multimedia?", 
         "scrapbook.removeBackgroundImage": "Eliminar imagen de fondo", 
+        "scrapbook.save.error": "Ha ocurrido un error. Vuelva a intentarlo más tarde", 
         "scrapbook.saved": "El cuaderno se ha guardado", 
         "scrapbook.selection.removed": "Los elementos se han eliminado", 
         "scrapbook.selection.trashed": "Los elementos se han movido a la papelera", 
