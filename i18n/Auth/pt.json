@@ -17,6 +17,8 @@
         "auth.close": "Fechar", 
         "auth.email": "Login", 
         "auth.error.authenticationFailed": "Login inválido ou senha incorreta", 
+        "auth.error.blockedUser": "O administrador da sua instituição desativo o seu acesso. Entre em contato com ele(a).", 
+        "auth.error.blockedProfileType": "Restringimos temporariamente o acesso a determinados perfis. Favor tente novamente mais tarde.", 
         "auth.force.change.pw.header": "Você precisa redefinir a sua senha", 
         "auth.forgot.header": "Esqueceu sua senha?", 
         "auth.forgot.send": "Enviar", 
