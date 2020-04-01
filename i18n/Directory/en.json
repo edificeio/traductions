@@ -223,6 +223,7 @@
         "directory.admin.homePhone": "Home phone", 
         "directory.admin.id": "ID", 
         "directory.admin.importTitle": "Import", 
+        "directory.admin.last.login": "Last connection", 
         "directory.admin.lastname": "Name", 
         "directory.admin.launch.massmail": "Start mail merge", 
         "directory.admin.link.class": "Link to a class", 

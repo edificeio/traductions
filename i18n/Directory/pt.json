@@ -213,6 +213,7 @@
         "directory.admin.homePhone": "Telefone fixo", 
         "directory.admin.id": "Login", 
         "directory.admin.importTitle": "Importar", 
+        "directory.admin.last.login": "Última conexão", 
         "directory.admin.lastname": "Nome", 
         "directory.admin.launch.massmail": "Iniciar mala direta", 
         "directory.admin.link.class": "Gerar link para turma", 

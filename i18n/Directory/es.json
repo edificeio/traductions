@@ -223,6 +223,7 @@
         "directory.admin.homePhone": "Teléfono fijo", 
         "directory.admin.id": "Id.", 
         "directory.admin.importTitle": "Importar", 
+        "directory.admin.last.login": "Última conexión", 
         "directory.admin.lastname": "Apellido", 
         "directory.admin.launch.massmail": "Iniciar envío masivo de correo electrónico", 
         "directory.admin.link.class": "Vincular a una clase", 

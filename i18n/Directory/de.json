@@ -223,6 +223,7 @@
         "directory.admin.homePhone": "Telefon Festnetz", 
         "directory.admin.id": "ID", 
         "directory.admin.importTitle": "Import", 
+        "directory.admin.last.login": "Letzte Anmeldung", 
         "directory.admin.lastname": "Name", 
         "directory.admin.launch.massmail": "Mailing starten", 
         "directory.admin.link.class": "Mit einer Klasse verlinken", 
