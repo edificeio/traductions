@@ -10,9 +10,9 @@
   "webconference.room.start": "Abre la sala",
   "webconference.room.join": "Únete a la sala",
   "webconference.room.end": "Cierra la sala.",
-  "webconference.rooms.empty": "¡Uy! ¿No hay sitio? Para empezar a usar el módulo, hay que crear una sala.",
+  "webconference.rooms.empty": "¡Uy! ¿No existe la sala? Para empezar a usar el módulo, hay que crear una sala.",
   "webconferences.room.create": "Crear una sala",
-  "webconference.waiting.message": "¡Uy! La sala a la que intentas llegar no está abierta todavía.",
+  "webconference.waiting.message": "¡Uy! La sala a la que intentas entrar no está abierta todavía.",
   "webconference.waiting.refresh": "Actualización",
   "copy.link": "Copia el enlace"
 }
