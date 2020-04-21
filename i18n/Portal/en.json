@@ -609,6 +609,7 @@
         "video.start.record": "Start recording", 
         "video.stop.record": "Pause/play", 
         "video.upload": "Upload a file", 
+        "webconference": "Videoconference",
         "wednesday": "Wednesday", 
         "welcome": "Hello [[username]], welcome!", 
         "widget.notes.placeholder": "Enter your personal notes here", 
