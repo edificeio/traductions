@@ -460,6 +460,7 @@
         "timeline.delete.invalid.email": "La tua email non è valida. È stata eliminata.", 
         "timeline.delete.virus": "E' stato rimosso un virus presente nel tuo file", 
         "timeline.empty": "Nessun membro della tua rete ha ancora condiviso informazioni con te!", 
+        "timeline.empty.cache": "La cronologia delle notifiche è nascosta per impostazione predefinita. Puoi caricare la cronologia facendo clic di seguito.", 
         "timeline.flashmsg.duplicate.append.title": " - Copia", 
         "timeline.forum.category.shared": "ti ha dato accesso alla categoria ", 
         "timeline.forum.message.created": "ha scritto un messaggio nella discussione ", 

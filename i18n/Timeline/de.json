@@ -460,6 +460,7 @@
         "timeline.delete.invalid.email": "Ihre E-Mail war ungültig. Sie wurde gelöscht.", 
         "timeline.delete.virus": "Löschung eines Virus in Ihrer Datei", 
         "timeline.empty": "Ihr unmittelbares Netzwerk hat momentan keine Information mit Ihnen geteilt!", 
+        "timeline.empty.cache": "Der Verlauf Ihrer Benachrichtigungen ist standardmäßig ausgeblendet. Sie können Ihren Verlauf laden, indem Sie unten klicken.",
         "timeline.flashmsg.duplicate.append.title": " - Kopie", 
         "timeline.forum.category.shared": "gewährte Ihnen Zugang zu der Kategorie ", 
         "timeline.forum.message.created": "hat eine Nachricht geschrieben in der Diskussion ", 

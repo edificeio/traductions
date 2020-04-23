@@ -460,6 +460,7 @@
         "timeline.delete.invalid.email": "Votre email était invalide. Il a été supprimé.", 
         "timeline.delete.virus": "Suppression d'un virus contenu dans votre fichier", 
         "timeline.empty": "Votre réseau proche n'a partagé aucune information avec vous pour le moment !", 
+        "timeline.empty.cache": "L'historique de vos notifications est masqué par défaut. Vous pouvez charger votre historique en cliquant ci-dessous.",
         "timeline.flashmsg.duplicate.append.title": " - Copie", 
         "timeline.forum.category.shared": "vous a donné accès à la catégorie ", 
         "timeline.forum.message.created": "a écrit un message dans la discussion ", 

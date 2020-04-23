@@ -460,6 +460,7 @@
         "timeline.delete.invalid.email": "Seu e-mail era inválido e foi apagado.", 
         "timeline.delete.virus": "Um vírus presente nos seus arquivos foi apagado", 
         "timeline.empty": "Sua rede próxima não compartilhou nenhuma informação com você até agora.", 
+        "timeline.empty.cache": "O histórico das suas notificações está oculto por padrão. Você pode carregar o seu histórico clicando abaixo.",
         "timeline.flashmsg.duplicate.append.title": " - Cópia", 
         "timeline.forum.category.shared": "lhe deu permissão para acessar a categoria ", 
         "timeline.forum.message.created": "postou na discussão ", 

@@ -461,6 +461,7 @@
         "timeline.delete.invalid.email": "Your email was invalid and has been deleted.", 
         "timeline.delete.virus": "A virus present in your file has been deleted", 
         "timeline.empty": "Your immediate network hasn't shared anything with you yet!", 
+        "timeline.empty.cache": "The history of your notifications is hidden by default. You can load your history by clicking below.",
         "timeline.flashmsg.duplicate.append.title": " - Copy", 
         "timeline.forum.category.shared": "gave you access to the category ", 
         "timeline.forum.message.created": "wrote a message in the thread ", 
