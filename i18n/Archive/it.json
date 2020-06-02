@@ -4,6 +4,7 @@
         "archive.download.all": "Tutti i tuoi dati verranno esportati ma alcuni di essi non saranno in formato leggibile.", 
         "archive.download.docs": "I documenti contenuti nella tua area documentale e nel tuo schedario saranno esportati.", 
         "archive.error": "Non è stato possibile esportare i tuoi dati. A breve verrai reindirizzato.", 
+        "archive.error.404": "Impossibile trovare i dati esportati. Essi sono stati cancellati o scaricati.", 
         "archive.export": "Esporta", 
         "archive.import": "Importa", 
         "archive.import.already": "Vi è già un'importazione dei tuoi dati in corso", 

@@ -4,6 +4,7 @@
         "archive.download.all": "Se exportarán todos sus datos pero no todos estarán en un formato legible.", 
         "archive.download.docs": "Se exportarán sus documentos del espacio documental y del casillero .", 
         "archive.error": "No fue posible exportar sus datos. Se le va a redirigir.", 
+        "archive.error.404": "La exportación de sus datos ya no existe porque ha expirado o ya se ha descargado.", 
         "archive.export": "Exportar", 
         "archive.import": "Importar", 
         "archive.import.already": "Sus datos se están importando actualmente.", 

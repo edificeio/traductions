@@ -19,5 +19,7 @@
         "embed.name.tooltip": "Technical provider name", 
         "embed.url": "Variabilized URL", 
         "embed.url.tooltip": "Variabilized video URL", 
+        "embed.video.incompatible": "Your browser is not compatible", 
+        "embed.video.incompatible.details": "To use the video, please download a compatible browser:", 
         "load.image": "Upload an image"
 }

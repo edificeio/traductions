@@ -4,6 +4,7 @@
         "archive.download.all": "All your data will be exported, but not everything will be in a readable format.", 
         "archive.download.docs": "The documents in your Filespace and Rack will be exported.", 
         "archive.error": "Your data could not be exported. You will be redirected.", 
+        "archive.error.404": "Your data export no longer exists. It has either expired or been downloaded already.", 
         "archive.export": "Export", 
         "archive.import": "Import", 
         "archive.import.already": "Your data is already being imported.", 

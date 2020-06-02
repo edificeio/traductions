@@ -4,6 +4,7 @@
         "archive.download.all": "Ihre gesamten Daten werden exportiert, werden aber nicht alle in lesbarem Format vorliegen.", 
         "archive.download.docs": "Ihre Dokumente aus dem Dokumentenbereich und dem Ablagefach werden exportiert.", 
         "archive.error": "Ihre Daten konnten nicht exportiert werden. Sie werden weitergeleitet.", 
+        "archive.error.404": "Ihr Datenexport existiert nicht mehr – entweder abgelaufen oder Daten bereits heruntergeladen.", 
         "archive.export": "Exportieren", 
         "archive.import": "Importieren", 
         "archive.import.already": "Ein Import Ihrer Daten läuft bereits.", 

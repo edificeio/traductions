@@ -175,7 +175,7 @@
         "group.internal-communication-rule.change.conflict.content": "Le droit de communication que vous souhaitez changer pour le groupe {{groupName}} implique des suppressions de droits en cascade. Pour effectuer cette modification vous devez contacter le service d'assistance.", 
         "group.internal-communication-rule.change.conflict.title": "Impossible de modifier le droit de communication.", 
         "group.internal-communication-rule.change.error.content": "Une erreur est survenue pendant la modification du droit de communication pour le groupe {{groupName}}.", 
-        "group.internal-communication-rule.change.error.title": "Une erreur est survenue.", 
+        "group.internal-communication-rule.change.error.title": "Ha ocurrido un error al modificar el derecho de comunicación para el grupo {{groupName}}.", 
         "group.internal-communication-rule.change.success": "Le droit de communication a bien été changé.", 
         "group.internal-communication-rule.remove.confirm.content": "Le droit de communication que vous allez appliquer au groupe {{groupName}} <b>empêchera tous les membres de ce groupe</b> de communiquer entre eux.", 
         "group.manage.users": "Ajouter/Retirer des utilisateurs", 
