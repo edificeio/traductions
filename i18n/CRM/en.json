@@ -51,7 +51,7 @@
      "crm.subscription.payer.field.manager.name": "Last name", 
      "crm.subscription.payer.field.manager.phone": "Telephone number", 
      "crm.subscription.payer.field.manager.teacher": "Teacher", 
-     "crm.subscription.payer.field.manager.title": "Nationality", 
+     "crm.subscription.payer.field.manager.title": "Title", 
      "crm.subscription.payer.field.orgname": "Organization name", 
      "crm.subscription.payer.field.otherinfos": "Other information", 
      "crm.subscription.payer.field.siret": "SIRET", 
