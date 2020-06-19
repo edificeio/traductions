@@ -13,6 +13,7 @@
      "crm.subscription.discover.license.agrement": "J'ai pris connaissance du <u><a href=\"/crm/public/assets/License_Agrement_fr.pdf\" target=\"_blank\">Contrat de licence</a></u>", 
      "crm.subscription.discover.teacher.check": "Je certifie que je suis enseignant(e)", 
      "crm.subscription.email.decouverte.success.title": "ONE - Votre demande de création de classe a été validée", 
+     "crm.subscription.email.decouverte.refusal.title": "ONE - Votre demande de création de classe", 
      "crm.subscription.email.decouverte.reorder.first": "Votre abonnement ONE Découverte arrive à échéance", 
      "crm.subscription.header.catchphrase": "C'est parti, je m'inscris !", 
      "crm.subscription.header.payer": "Infos payeur", 
