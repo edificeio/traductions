@@ -52,6 +52,7 @@
         "null.object": "Oggetto indefinito.", 
         "out.columns": "Riga {0}: troppe colonne", 
         "preDelete.error": "Errore durante la pre-cancellazione.", 
+        "remote.user.update.login.mail": "Aggiornamento del tuo ID nel VLE", 
         "report.Personnel.ignored": "Personale ignorato", 
         "report.Relative.ignored": "Genitori ignorati", 
         "report.Student.ignored": "Studenti ignorati", 

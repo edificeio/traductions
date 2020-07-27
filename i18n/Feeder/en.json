@@ -52,6 +52,7 @@
         "null.object": "The subject is null.", 
         "out.columns": "Line {0}: too many columns.", 
         "preDelete.error": "Pre-delete error.", 
+        "remote.user.update.login.mail": "Update your VLE login", 
         "report.Personnel.ignored": "Personnel ignored", 
         "report.Relative.ignored": "Parents ignored", 
         "report.Student.ignored": "Students ignored", 

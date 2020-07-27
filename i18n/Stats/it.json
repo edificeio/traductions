@@ -18,6 +18,8 @@
         "stats.def.contents": "I contenuti si riferiscono a tutti gli elementi che gli utenti possono creare in ONE (blog, quaderno multimediale, documenti, messaggi, ecc).", 
         "stats.def.uniqueVisitor": "Si tratta del numero di singoli utenti che si connettono a ONE in un dato periodo.", 
         "stats.definitions": "*Definizioni", 
+        "stats.export.access": "Esporta le statistiche sugli accessi alle applicazioni", 
+        "stats.export.accounts": "Esporta le statistiche sugli account utenti", 
         "stats.firstDayOfMonth": "dall'inizio del mese", 
         "stats.friday": "Venerdì", 
         "stats.groupBy": "Raggruppa per", 

@@ -33,6 +33,7 @@
         "blog.public.warning": "Contenu privé ajouté !", 
         "blog.public.warning.body": "<strong>Attention!</strong> Vous venez d'ajouter un lien vers un contenu qui n'est pas public. <br/>Les personnes non partagés avec ce contenu ne pourront pas le voir !", 
         "blog.publish": "Publier", 
+        "blog.publish.warning": "Attention, les billets actuellement en brouillon et les billets ajoutés après la publication du Blog dans la Bibliothèque ne seront pas visibles.", 
         "blog.read": "Consulter", 
         "blog.save": "Enregistrer", 
         "blog.search.description.none": "Billet intitulé : {0}.", 

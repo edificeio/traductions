@@ -52,6 +52,7 @@
         "null.object": "Gegenstand fehlt.", 
         "out.columns": "Zeile {0}: zu viele Spalten.", 
         "preDelete.error": "Fehler beim Vorlöschen.", 
+        "remote.user.update.login.mail": "Aktualisierung Ihrer ID in der ENT", 
         "report.Personnel.ignored": "Ignorierte Personalmitglieder", 
         "report.Relative.ignored": "Ignorierte Eltern", 
         "report.Student.ignored": "Ignorierte Schüler", 

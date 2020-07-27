@@ -33,6 +33,7 @@
         "blog.public.warning": "Privater Inhalt hinzugefügt!", 
         "blog.public.warning.body": "<strong>Achtung!</strong> Sie haben soeben einen Link zu einem Inhalt hinzugefügt, der nicht öffentlich ist. <br/>Personen, mit denen dieser Inhalt nicht geteilt wurde, können ihn nicht sehen!", 
         "blog.publish": "Veröffentlichen", 
+        "blog.publish.warning": "Achtung: Posts, die noch als Entwürfe gespeichert sind, und Posts, die nach der Veröffentlichung des Blogs in der Bibliothek hinzugefügt wurden, sind nicht sichtbar.", 
         "blog.read": "Anschauen", 
         "blog.save": "Speichern", 
         "blog.search.description.none": "Post mit dem Titel: {0}.", 

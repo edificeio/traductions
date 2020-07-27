@@ -25,6 +25,8 @@
         "LeSiteTvRegisteredService.name": "LeSite.tv", 
         "MSELRegisteredService.description": "Service CAS spécifique <a href='https://www.monstageenligne.fr/' target='_blank'>Mon Stage en Ligne</a>, portail national des stages en entreprise.", 
         "MSELRegisteredService.name": "MSEL", 
+        "PearltreesRegisteredService.description": "Service CAS spécifique <a href='https://www.pearltrees.com/' target='_blank'>Pearltrees</a>, service web de partage de contenu numérique.", 
+        "PearltreesRegisteredService.name": "Pearltrees", 
         "ProEPSRegisteredService.description": "Service CAS spécifique <a href='http://www.pro-eps.fr/' target='_blank'>Pro-EPS</a>, un espace spécifiquement dédié à l'éducation physique et sportive.", 
         "ProEPSRegisteredService.name": "ProEPS", 
         "PronoteRegisteredService.description": "Service CAS spécifique <a href='https://www.index-education.com/fr/presentation-pronote.php' target='_blank'>Pronote</a>, logiciel de gestion de vie scolaire.", 

@@ -18,6 +18,8 @@
         "stats.def.contents": "Os conteúdos fazem referência a tudo que pode ser criado pelos usuários em ONE (blog, caderno multimídia, documento, mensagem, etc.)", 
         "stats.def.uniqueVisitor": "É um usuário que se conecta ao ONE e que é identificado como único num dado período.", 
         "stats.definitions": "*Definições", 
+        "stats.export.access": "Exportar as estatísticas sobre o acesso aos aplicativos", 
+        "stats.export.accounts": "Exportar as estatísticas sobre as contas de usuários", 
         "stats.firstDayOfMonth": "desde o início do mês", 
         "stats.friday": "Sexta", 
         "stats.groupBy": "Agrupado por", 

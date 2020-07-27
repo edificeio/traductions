@@ -18,6 +18,8 @@
         "stats.def.contents": "Die Inhalte beziehen sich auf alle Elemente, die Benutzer in ONE erstellen können (Blog, Multimediaheft, Dokument, Nachricht usw.).", 
         "stats.def.uniqueVisitor": "Dies ist ein Besucher, der sich bei ONE anmeldet und über einen gegebenen Zeitraum als Einzelbesucher erfasst wird.", 
         "stats.definitions": "*Definitionen", 
+        "stats.export.access": "Anwendungszugriffsstatistiken exportieren", 
+        "stats.export.accounts": "Benutzerkonto-Statistiken exportieren", 
         "stats.firstDayOfMonth": "seit Anfang des Monats", 
         "stats.friday": "Freitag", 
         "stats.groupBy": "Gruppieren nach", 

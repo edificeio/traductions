@@ -20,6 +20,7 @@
         "conversation.copy.processing": "Copying...", 
         "conversation.copy.title": "Copy file(s) and/or folder(s)", 
         "conversation.copy.toworkspace": "Copy the attached document to Filespace", 
+        "conversation.error.duplicate.folder": "A folder with the same name already exists", 
         "conversation.error.send.visible": "Your message was not sent because it doesn't comply with your communication rights", 
         "conversation.notify.copyToWorkspace": "The document was copied to Filespace", 
         "conversation.notify.copyToWorkspace.plural": "The documents were copied to Filespace", 

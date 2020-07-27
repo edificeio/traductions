@@ -52,6 +52,7 @@
         "wiki.editform.change.picture": "Bild ändern", 
         "wiki.editform.save": "Speichern", 
         "wiki.editform.titlealreadyexist.error": "Sie haben bereits ein Wiki mit diesem Titel erstellt", 
+        "wiki.error.save.page": "Beim Speichern der Seite ist ein Fehler aufgetreten. Bitte versuchen Sie es später noch einmal.", 
         "wiki.form.title.is.empty": "Sie müssen den Titel angeben", 
         "wiki.head.title": "Wiki", 
         "wiki.homepage.label": "Startseite", 

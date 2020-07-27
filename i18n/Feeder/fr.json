@@ -52,6 +52,7 @@
         "null.object": "L'objet n'est pas défini.", 
         "out.columns": "Ligne {0} : trop de colonnes.", 
         "preDelete.error": "Erreur lors de la pré-suppression.", 
+        "remote.user.update.login.mail": "Mise à jour de votre identifiant sur l'ENT", 
         "report.Personnel.ignored": "Personnels ignorés", 
         "report.Relative.ignored": "Parents ignorés", 
         "report.Student.ignored": "Élèves ignorés", 

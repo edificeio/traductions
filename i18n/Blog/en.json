@@ -33,6 +33,7 @@
         "blog.public.warning": "Private content added!", 
         "blog.public.warning.body": "<strong>Warning!</strong> You just added a link to content that is not public. <br/>The people who do not have access rights will not be able to see it!", 
         "blog.publish": "Publish", 
+        "blog.publish.warning": "Warning: posts that are still saved as “drafts” and any posts added after the Blog was published in the Library will not be visible.", 
         "blog.read": "View", 
         "blog.save": "Save", 
         "blog.search.description.none": "Blog post entitled: {0}.", 

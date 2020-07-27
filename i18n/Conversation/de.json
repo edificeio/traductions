@@ -20,6 +20,7 @@
         "conversation.copy.processing": "Kopieren...", 
         "conversation.copy.title": "Datei(en) und/oder Ordner kopieren", 
         "conversation.copy.toworkspace": "Anhang in den Dokumentenbereich kopieren", 
+        "conversation.error.duplicate.folder": "Ein Ordner mit demselben Namen existiert bereits", 
         "conversation.error.send.visible": "Ihre Nachricht wurde nicht gesendet, da sie nicht Ihren Kommunikationsrechten entspricht", 
         "conversation.notify.copyToWorkspace": "Das Dokument wurde in den Dokumentenbereich kopiert", 
         "conversation.notify.copyToWorkspace.plural": "Die Dokumente wurden in den Dokumentenbereich kopiert", 

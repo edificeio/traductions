@@ -20,6 +20,7 @@
         "conversation.copy.processing": "Copia in corso...", 
         "conversation.copy.title": "Copia file e/o cartelle", 
         "conversation.copy.toworkspace": "Copia l'allegato nell'area documentale", 
+        "conversation.error.duplicate.folder": "Esiste già una cartella con lo stesso nome", 
         "conversation.error.send.visible": "Il messaggio non è stato inviato perchè non conforme ai tuoi diritti di comunicazione", 
         "conversation.notify.copyToWorkspace": "Il documento è stato copiato nell'area documentale", 
         "conversation.notify.copyToWorkspace.plural": "I documenti sono stati copiati nell'area documentale", 

@@ -18,6 +18,8 @@
         "stats.def.contents": "Content refers to all the objects that users can create in ONE (blogs, multimedia notebooks, documents, messages, etc.).", 
         "stats.def.uniqueVisitor": "This is the number of individual users who have logged in to ONE over a given period.", 
         "stats.definitions": "*Definitions", 
+        "stats.export.access": "Export application access stats", 
+        "stats.export.accounts": "Export user account stats", 
         "stats.firstDayOfMonth": "since the start of the month", 
         "stats.friday": "Friday", 
         "stats.groupBy": "Group by", 

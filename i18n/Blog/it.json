@@ -33,6 +33,7 @@
         "blog.public.warning": "Contenuto privato aggiunto!", 
         "blog.public.warning.body": "<strong>Attenzione!</strong> Hai appena aggiunto un link ad un contenuto non pubblico. <br/>Gli utenti con i quali questo contenuto non è stato condiviso non potranno vederlo !", 
         "blog.publish": "Pubblica", 
+        "blog.publish.warning": "Attenzione, i post attualmente in bozza e i post aggiunti successivamente alla pubblicazione del Blog nella libreria non saranno visibili. ", 
         "blog.read": "Sfoglia", 
         "blog.save": "Salva", 
         "blog.search.description.none": "Post intitolato: {0}.", 

@@ -20,6 +20,7 @@
         "conversation.copy.processing": "Copiando...", 
         "conversation.copy.title": "Copiar arquivos e/ou pastas", 
         "conversation.copy.toworkspace": "Copiar o anexo na área de documentos", 
+        "conversation.error.duplicate.folder": "Já existe uma pasta com o mesmo nome", 
         "conversation.error.send.visible": "Sua mensagem não foi enviada porque ela não respeita os direitos de comunicação", 
         "conversation.notify.copyToWorkspace": "O documento foi copiado na área de documentos", 
         "conversation.notify.copyToWorkspace.plural": "Os documentos foram copiadas na área de documentos", 
