@@ -26,6 +26,7 @@
         "admin.timeline.intro": "Auf dieser Seite können Sie pro Anwendung verschiedene Optionen für jede Mitteilung konfigurieren.<br><ul><li><strong>Auswahl der Mitteilungen:</strong><br>Möglichkeit, die Mitteilungen so zu beschränken, dass sie nur auf einem Weg, d.h. nur in den Neuigkeiten oder nur per Mail, veröffentlicht werden.</li><li><strong>Defaulteinstellung für die Häufigkeit der Mailabrufe:</strong><br>Defaultkonfiguration der Häufigkeit bei Benutzern, die ihre Voreinstellungen noch nicht geändert haben.</li></ul>", 
         "archive.archives_error": "Fehler beim Anlegen des Archivs", 
         "archive.archives_ok": "Anlegen des Archivs abgeschlossen", 
+        "assistant.1d.student.video": "<img skin-src=\"/img/assistant/student-app.png\" alt=\"\">", 
         "assistant.goodbye": "Viel Vergnügen beim Navigieren in Ihrer ENT!", 
         "assistant.personnel.ensure": "Die Kommunikation der Einrichtung gewährleisten über die Dienste...", 
         "assistant.personnel.strenght": "Die Beziehungen zu den Familien stärken über die Dienste...", 

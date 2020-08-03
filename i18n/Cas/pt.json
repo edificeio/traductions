@@ -13,6 +13,8 @@
         "EliotRegisteredService.name": "Eliot", 
         "EnglishAttackRegisteredService.description": "Service CAS spécifique pour English Attack", 
         "EnglishAttackRegisteredService.name": "English Attack", 
+        "ExplorateurDeMetiersRegisteredService.description": "Service CAS spécifique <a href='https://www.explorateurdemetiers.tv/' target='_blank'>Explorateur de Métiers</a>, site d'information sur les métiers.", 
+        "ExplorateurDeMetiersRegisteredService.name": "Explorador de Profissões", 
         "GRRRegisteredService.description": "Service CAS spécifique <a href='http://grr.devome.com/' target='_blank'>GRR</a>, logiciel de réservation de ressource.", 
         "GRRRegisteredService.name": "GRR", 
         "GepiRegisteredService.description": "Service CAS spécifique <a href='http://gepi.mutualibre.org/' target='_blank'>GEPI</a>, logiciel de notes, absences et cahiers de texte.", 
