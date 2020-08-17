@@ -55,6 +55,7 @@
         "homeworks.reccurent.consultation.month.one": "Tutti i mesi", 
         "homeworks.reccurent.consultation.week.multiple": "ogni {{number}} settimane", 
         "homeworks.reccurent.consultation.week.one": "Tutte le settimane", 
+        "homeworks.recurrent.date.error": "Seleziona una data successiva a quella odierna", 
         "homeworks.recurrent.activity.modify": "Modifica del contenuto della tua attività ricorrente ", 
         "homeworks.recurrent.activity.modify.all": "Questa attività e tutte le attività passate e future ", 
         "homeworks.recurrent.activity.modify.content": "Hai modificato il contenuto di una attività ricorrente, vuoi applicare la modifica a:", 
