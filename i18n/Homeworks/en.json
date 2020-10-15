@@ -35,7 +35,7 @@
         "homeworks.empty.trash.title": "Lesson 1: an empty wastebasket can always be used for a quick game of basketball.", 
         "homeworks.empty.week": "No homework planned for this week...", 
         "homeworks.friday": "Friday", 
-        "homeworks.infos": "<a ng-href=\"/directory/annuaire#/user-view/[[notebook.current.owner.userId]]\">[[notebook.current.owner.displayName]]</a>'s notebook.Last modified on [[formatInfos($root.notebook.modified)]].", 
+        "homeworks.infos": "<a ng-href=\"/directory/annuaire#/user-view/[[notebook.current.owner.userId]]\">[[notebook.current.owner.displayName]]</a>'s notebook.Last modified on [[formatInfos(notebook.current.modified.$date)]].", 
         "homeworks.manager": "Manage", 
         "homeworks.mine": "My homework notebooks", 
         "homeworks.monday": "Monday", 

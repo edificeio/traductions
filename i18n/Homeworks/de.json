@@ -35,7 +35,7 @@
         "homeworks.empty.trash.title": "Lektion Nr. 1: Ein leerer Papierkorb kann immer noch zum Basketballspielen benutzt werden.", 
         "homeworks.empty.week": "Keine Aktivität zu sehen für diese Woche...", 
         "homeworks.friday": "Freitag", 
-        "homeworks.infos": "Heft von <a ng-href=\"/directory/annuaire#/user-view/[[notebook.current.owner.userId]]\">[[notebook.current.owner.displayName]]</a>. Letzte Änderung am [[formatInfos($root.notebook.modified)]].", 
+        "homeworks.infos": "Heft von <a ng-href=\"/directory/annuaire#/user-view/[[notebook.current.owner.userId]]\">[[notebook.current.owner.displayName]]</a>. Letzte Änderung am [[formatInfos(notebook.current.modified.$date)]].", 
         "homeworks.manager": "Verwalten", 
         "homeworks.mine": "Meine Hausaufgabenhefte", 
         "homeworks.monday": "Montag", 

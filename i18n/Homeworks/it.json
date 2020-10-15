@@ -35,7 +35,7 @@
         "homeworks.empty.trash.title": "Lezione n.1: un cestino vuoto può tornar e utile per giocare a basket.", 
         "homeworks.empty.week": "Niente compiti in previsione per questa settimana ", 
         "homeworks.friday": "Venerdì", 
-        "homeworks.infos": "Diario di <a ng-href=\"/directory/annuaire#/user-view/[[notebook.current.owner.userId]]\">[[notebook.current.owner.displayName]]</a>. Ultima modifica il [[formatInfos($root.notebook.modified)]].", 
+        "homeworks.infos": "Diario di <a ng-href=\"/directory/annuaire#/user-view/[[notebook.current.owner.userId]]\">[[notebook.current.owner.displayName]]</a>. Ultima modifica il [[formatInfos(notebook.current.modified.$date)]].", 
         "homeworks.manager": "Gestisci", 
         "homeworks.mine": "I miei diari scolastici", 
         "homeworks.monday": "Lunedì", 
