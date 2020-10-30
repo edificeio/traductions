@@ -24,7 +24,7 @@
         "website.app.title": "Sito Web", 
         "website.connect.button": "Il tasto \"connetti\" sarà visualizzato nella homepage del sito per l'accesso al network", 
         "website.contrib": "Lascia un contributo", 
-        "website.create.success": "Il sito è stato registrato e verrà creato fra pochi secondi.", 
+        "website.create.success": "Il sito è stato salvato correttamente. Sarà creato entro un'ora.", 
         "website.delete": "Cancella sito web", 
         "website.delete.confirm": "Vuoi davvero cancellare questo sito?", 
         "website.delete.confirm.info": "Attenzione, cancellando il sito lo renderai invisibile a tutti gli utenti che sono soliti visitarlo,<strong>tale processo sarà irreversibile<strong>.", 
@@ -39,7 +39,7 @@
         "website.read": "Vai", 
         "website.seo": "Voglio che il mio sito sia indicizzato (Google, Bing, Qwant etc.)", 
         "website.subdomain": "Nome del sottodominio", 
-        "website.template.choice": "Template del sito", 
+        "website.template.choice": "Modello da usare per il sito: ", 
         "website.title": "Sito Web", 
         "website.uai": "UAI istituto", 
         "website.url": "URL del sito"

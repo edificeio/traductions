@@ -33,6 +33,8 @@
         "ProEPSRegisteredService.name": "ProEPS", 
         "PronoteRegisteredService.description": "Service CAS spécifique <a href='https://www.index-education.com/fr/presentation-pronote.php' target='_blank'>Pronote</a>, logiciel de gestion de vie scolaire.", 
         "PronoteRegisteredService.name": "Pronote", 
+        "SalvumRegisteredService.description": "Service CAS spécifique <a href='https://www.salvum.org/' target='_blank'>Salvum</a>, site de formation au secourisme.", 
+        "SalvumRegisteredService.name": "Salvum", 
         "UaiRegisteredService.description": "Sends only the list of UAIs to the client CAS.", 
         "UaiRegisteredService.name": "UAI", 
         "UidRegisteredService.description": "Only send the external username to the CAS client.", 

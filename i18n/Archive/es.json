@@ -1,7 +1,7 @@
 {
         "archive.all": "Todos", 
         "archive.cancel": "Cancelar", 
-        "archive.download.all": "Se exportarán todos sus datos pero no todos estarán en un formato legible.", 
+        "archive.download.all": "Todos sus datos se exportarán.", 
         "archive.download.docs": "Se exportarán sus documentos del espacio documental y del casillero .", 
         "archive.error": "No fue posible exportar sus datos. Se le va a redirigir.", 
         "archive.error.404": "La exportación de sus datos ya no existe porque ha expirado o ya se ha descargado.", 

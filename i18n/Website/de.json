@@ -24,7 +24,7 @@
         "website.app.title": "Website", 
         "website.connect.button": "Zur Anmeldung im Netzwerk wird die Schaltfläche \"Login\" auf der Startseite der Website angezeigt", 
         "website.contrib": "Beitragen", 
-        "website.create.success": "Die Website wurde erfolgreich gespeichert. Sie wird in wenigen Sekunden erstellt.", 
+        "website.create.success": "Die Website wurde erfolgreich gespeichert. Sie wird innerhalb einer Stunde erstellt.", 
         "website.delete": "Löschen einer Website", 
         "website.delete.confirm": "Möchten Sie diese Website wirklich löschen?", 
         "website.delete.confirm.info": "Achtung: Durch das Löschen wird die Website unsichtbar für alle Benutzer, die sie üblicherweise besuchen. <strong>Diese Aktion ist nicht mehr rückgängig zu machen<strong>.", 
@@ -39,7 +39,7 @@
         "website.read": "Anschauen", 
         "website.seo": "Ich möchte, dass meine Website referenziert wird (Google, Bing, Qwant usw.)", 
         "website.subdomain": "Name der Subdomain", 
-        "website.template.choice": "Website-Template:", 
+        "website.template.choice": "Template für die Website:", 
         "website.title": "Website", 
         "website.uai": "UAI der Einrichtung", 
         "website.url": "URL der Website"

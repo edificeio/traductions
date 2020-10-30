@@ -1,4 +1,5 @@
 {
+        "Manual": "", 
         "add.attachment": "Anhang hinzufügen", 
         "add.signature": "Signatur hinzufügen", 
         "at": "zu", 
@@ -28,6 +29,7 @@
         "conversation.show.copy": "Kopie, Blindkopie", 
         "conversation.title": "E-Mail", 
         "conversation.to.info": "Sie müssen mindestens einen Empfänger eingeben.", 
+        "conversation.warn.message.grouped": "Sie erstellen Ihre erste gruppierte Nachricht! Achtung: Die Empfänger können den anderen Empfängern antworten. Wenn Sie keinen Gruppenchat eröffnen möchten, fügen Sie die Benutzer in Blindkopie hinzu.", 
         "copy": "Kopie", 
         "create": "Erstellen", 
         "create.folder": "Ordner erstellen", 

@@ -24,7 +24,7 @@
         "website.app.title": "Sitio web", 
         "website.connect.button": "El botón \"Conectar\" se mostrará en la página de inicio del sitio para conectarse a la red", 
         "website.contrib": "Contribuir", 
-        "website.create.success": "El sitio se ha guardado correctamente. Se creará en unos segundos.", 
+        "website.create.success": "El sitio se ha guardado. Se creará en una hora.", 
         "website.delete": "Eliminar sitio web", 
         "website.delete.confirm": "¿Está seguro de que desea eliminar este sitio web?", 
         "website.delete.confirm.info": "Atención, eliminar el sitio lo hará invisible para todos los usuarios que lo visitan. <strong>Esta acción es irreversible<strong>.", 
@@ -39,7 +39,7 @@
         "website.read": "Consultar", 
         "website.seo": "Quiero que se haga referencia a mi sitio web (Google, Bing, Qwant, etc.)", 
         "website.subdomain": "Nombre de subdominio", 
-        "website.template.choice": "Plantilla del sitio:", 
+        "website.template.choice": "Plantilla para el sitio web:", 
         "website.title": "Sitio web", 
         "website.uai": "UAI del establecimiento", 
         "website.url": "URL del sitio"

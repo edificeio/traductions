@@ -1,7 +1,7 @@
 {
         "archive.all": "Tutti", 
         "archive.cancel": "Annulla", 
-        "archive.download.all": "Tutti i tuoi dati verranno esportati ma alcuni di essi non saranno in formato leggibile.", 
+        "archive.download.all": "Tutti i tuoi dati saranno esportati.", 
         "archive.download.docs": "I documenti contenuti nella tua area documentale e nel tuo schedario saranno esportati.", 
         "archive.error": "Non è stato possibile esportare i tuoi dati. A breve verrai reindirizzato.", 
         "archive.error.404": "Impossibile trovare i dati esportati. Essi sono stati cancellati o scaricati.", 

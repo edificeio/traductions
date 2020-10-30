@@ -77,7 +77,7 @@
         "support.ticket.creation.date": "creation date", 
         "support.ticket.description": "Description", 
         "support.ticket.edit": "Update request", 
-        "support.ticket.empty": "No requests", 
+        "support.ticket.empty": "No requests remaining", 
         "support.ticket.escalate": "Send request to support department", 
         "support.ticket.escalation.failed": "Server error: unable to submit request", 
         "support.ticket.escalation.not.allowed.for.given.status": "The request must have 'new' and 'open' status to be submitted", 

@@ -1,4 +1,5 @@
 {
+        "Manual": "", 
         "add.attachment": "Ajouter une pièce jointe", 
         "add.signature": "Ajouter une signature", 
         "at": "à", 
@@ -28,6 +29,7 @@
         "conversation.show.copy": "Copie, copie cachée", 
         "conversation.title": "Messagerie", 
         "conversation.to.info": "Vous devez saisir au moins un destinataire", 
+        "conversation.warn.message.grouped": "Vous créez votre premier message groupé ! Attention, les destinataires pourront répondre aux autres destinataires. Si vous ne souhaitez pas ouvrir une conversation de groupe, ajoutez les utilisateurs en copie cachée.", 
         "copy": "Copie", 
         "create": "Créer", 
         "create.folder": "Créer un dossier", 

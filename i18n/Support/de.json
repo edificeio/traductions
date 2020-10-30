@@ -77,7 +77,7 @@
         "support.ticket.creation.date": "Erstellungsdatum", 
         "support.ticket.description": "Beschreibung", 
         "support.ticket.edit": "Ticket aktualisieren", 
-        "support.ticket.empty": "Kein Ticket", 
+        "support.ticket.empty": "Keine Tickets zur Anzeige", 
         "support.ticket.escalate": "Ticket an den Support übertragen", 
         "support.ticket.escalation.failed": "Serverfehler: Das Ticket konnte nicht übertragen werden", 
         "support.ticket.escalation.not.allowed.for.given.status": "Das Ticket muss zur Übermittlung den Status 'Neu' oder 'Geöffnet' haben", 

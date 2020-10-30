@@ -1,4 +1,5 @@
 {
+        "Manual": "", 
         "add.attachment": "Add Attachment", 
         "add.signature": "Add a signature", 
         "at": "at", 
@@ -28,6 +29,7 @@
         "conversation.show.copy": "Copy, blind copy", 
         "conversation.title": "Mailbox", 
         "conversation.to.info": "You must enter at least one recipient", 
+        "conversation.warn.message.grouped": "You are writing your first group message! Please note: the message recipients will be able to respond to the other recipients. If you do not want to start a group conversation, add users in the BCC field.", 
         "copy": "Copy", 
         "create": "Create new", 
         "create.folder": "New folder", 

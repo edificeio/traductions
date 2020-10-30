@@ -1,5 +1,5 @@
 {
-        "xiti.admin.header": "Paramétrage de l'application Xiti", 
+        "xiti.admin.header": "Paramétrage de l'application XiTi", 
         "xiti.id.collectivite": "Identifiant de la collectivité", 
         "xiti.id.etab": "Identifiant de l'établissement", 
         "xiti.id.plateforme": "Identifiant de la plateforme", 
@@ -10,6 +10,6 @@
         "xiti.project.variables": "Variables projets", 
         "xiti.structure.name": "Nom de la structure", 
         "xiti.structure.parameters": "Variables de structure", 
-        "xiti.title": "Xiti", 
+        "xiti.title": "XiTi", 
         "xiti.validate": "Valider"
 }

@@ -1,4 +1,5 @@
 {
+        "Manual": "", 
         "add.attachment": "Anexar arquivo", 
         "add.signature": "Acrescentar uma assinatura", 
         "at": "às", 
@@ -28,6 +29,7 @@
         "conversation.show.copy": "Cópia, cópia oculta", 
         "conversation.title": "Mensagens", 
         "conversation.to.info": "Escolha pelo menos um destinatário", 
+        "conversation.warn.message.grouped": "Você está criando a primeira mensagem grupada! Atenção: os destinatários poderão responder aos outros destinatários. Se não desejar criar uma conversa de grupo, inclua os usuários em cópia oculta.", 
         "copy": "Cópia", 
         "create": "criar", 
         "create.folder": "Criar pasta", 

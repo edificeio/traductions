@@ -1,7 +1,7 @@
 {
         "archive.all": "All", 
         "archive.cancel": "Cancel", 
-        "archive.download.all": "All your data will be exported, but not everything will be in a readable format.", 
+        "archive.download.all": "All of your data will be exported.", 
         "archive.download.docs": "The documents in your Filespace and Rack will be exported.", 
         "archive.error": "Your data could not be exported. You will be redirected.", 
         "archive.error.404": "Your data export no longer exists. It has either expired or been downloaded already.", 
@@ -16,7 +16,7 @@
         "archive.import.select": "Select the applications from which you want to import data:", 
         "archive.info": "Select the applications from which you would like to export data and documents.<br/>Please note: exports from all applications except Filespace and Rack will be in raw JSON format.", 
         "archive.quota.available": "Available quota", 
-        "archive.quota.explanation": "The size of each application corresponds to the documents associated with the app’s resources (images, attachments, etc.).", 
+        "archive.quota.explanation": "The size of each application corresponds to the documents associated with the app's resources (images, attachments, etc.).", 
         "archive.quota.selected": "Size of imported data", 
         "archive.quota.warning": "Your quota is insufficient to import data from the selected applications.", 
         "archive.report.application": "Application", 
