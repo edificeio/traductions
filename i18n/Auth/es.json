@@ -72,7 +72,7 @@
         "cgu.title": "Condiciones generales de uso", 
         "complexity": "Seguridad", 
         "connect.federated.user": "Conectarse", 
-        "cookies.missing.text": "", 
+        "cookies.missing.text": "Las cookies del navegador están desactivadas. Debe <a href=\"http://www.accepterlescookies.com\" target=\"_blank\">activar las cookies</a> para poder conectarse al EAV.", 
         "cookies.missing.title": "Cookies desactivadas", 
         "email": "Correo electrónico no válido", 
         "email.click.to.reset": "Para poder llevar a cabo el restablecimiento, haga clic en el siguiente vínculo:", 

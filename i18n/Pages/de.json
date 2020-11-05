@@ -120,7 +120,7 @@
         "pages.browse": "Websites durchsuchen", 
         "pages.copy": "Kopie", 
         "pages.default.column": "<h2>Eine Spalte</h2><p>In dieser Textspalte können Sie Inhalt in Ihr Projekt eingeben. Sie können ihre Breite ändern, indem Sie ihren Rand nach rechts oder nach links verschieben. Sie können sie auch durch Ziehen und Ablegen verschieben.</p>", 
-        "pages.default.content": "", 
+        "pages.default.content": "<h1>Erstellen Sie Ihre Seite</h1><ul><li>Hier können Sie die von Ihnen gewünschten Informationen eingeben: Klicken Sie auf ein solches Textfeld, um dessen Inhalt zu ändern.</li><li>Verwenden Sie das Menü auf der rechten Seite der Anwendung, um Inhalt auf Ihre Seite ziehen.</li></ul><hr /><div class=\"row\"><video style=\"max-width: 70%; display: block; margin: auto\" controls src=\"/pages/public/tutorial.mp4\"></video></div><hr /><h1>Navigieren Sie auf Ihrer Seite</h1><ul><li>Der Navigationsbereich links wird automatisch entsprechend ergänzt, wenn Sie Seiten hinzufügen.</li><li>Zur Kontrolle der Sichtbarkeit können Sie während des Bearbeitungsprozesses Ihre Seite jederzeit veröffentlichen oder die Veröffentlichung rückgängig machen..</li></ul>", 
         "pages.dynamiccontent": "Dynamischen Inhalt auswählen", 
         "pages.filters.mine": "Meine Projekte", 
         "pages.filters.publicSites": "Öffentliche Projekte", 
