@@ -313,7 +313,7 @@
         "directory.calendarOps": "Operações de calendário", 
         "directory.centralAdmin": "Administrador central", 
         "directory.children": "Filhos", 
-        "directory.choose.existingFavorite": "", 
+        "directory.choose.existingFavorite": "Escolha um favorito existente ", 
         "directory.classById": "Turma (por login)", 
         "directory.classOps": "Configuração de turma", 
         "directory.classUsers": "Mostrar pessoas atribuídas a essa turma", 

@@ -169,7 +169,7 @@
         "group.communication.title": "Comunicação do grupo {{name}}", 
         "group.delete.button": "Apagar", 
         "group.delete.button.lock": "Grupo trancado", 
-        "group.delete.confirm.content": "Confirme a eliminação definitiva do grupo <strong>{{groupName}}</strong>", 
+        "group.delete.confirm.content": "Confirme a eliminação do grupo <strong>{{groupName}}</strong>", 
         "group.delete.confirm.title": "É necessário confirmação", 
         "group.delete.notify.error.content": "O grupo {{groupName}} não pôde ser eliminado", 
         "group.delete.notify.error.title": "Erro durante a eliminação do grupo", 
