@@ -129,6 +129,7 @@
         "classAdmin.template.relative": "Responsable de", 
         "classAdmin.template.reset": "Code de renouvellement", 
         "classAdmin.template.url": "Adresse de connexion", 
+				"classAdmin.template.class": "en classe de",
         "classAdmin.title": "Paramétrage de la classe", 
         "classAdmin.unblock.error": "Les utilisateurs n'ont pas pu être débloqués.", 
         "classAdmin.unblock.success": "Les utilisateurs ont été débloqués.", 
