@@ -1,5 +1,8 @@
 {
-        "Guest": "Guest", 
+        "support.ticket.search.number": "Search by ticket number",
+        "support.ticket.search.warning": "You can only enter numbers when searching for a ticket number",
+        "support.ticket.search.button": "Search",
+         "Guest": "Guest", 
         "Personnel": "Staff", 
         "Relative": "Parent", 
         "Student": "Student", 

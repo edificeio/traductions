@@ -1,5 +1,8 @@
 {
-        "Guest": "Ospite", 
+        "support.ticket.search.number": "Cerca per numero di ticket",
+        "support.ticket.search.warning": "È possibile inserire solo numeri per la ricerca in base al numero di ticket",
+        "support.ticket.search.button": "Cerca",
+          "Guest": "Ospite", 
         "Personnel": "Personale", 
         "Relative": "Genitore", 
         "Student": "Studente", 

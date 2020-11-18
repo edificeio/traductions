@@ -1,5 +1,8 @@
 {
-        "Guest": "Gast", 
+        "support.ticket.search.number": "Suchen über die Ticketnummer",
+        "support.ticket.search.warning": "Für die Suche über die Ticketnummer dürfen Sie nur Zahlen eingeben",
+        "support.ticket.search.button": "Suchen",
+          "Guest": "Gast", 
         "Personnel": "Personal", 
         "Relative": "Elternteil", 
         "Student": "Schüler", 
