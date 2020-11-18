@@ -1,5 +1,7 @@
 {
-        "Class": "Classe", 
+        "apps.authenticatedConnector.lightbox.title": "Attention",
+        "apps.authenticatedConnector.lightbox.content": "Vous allez accéder pour la première fois à un connecteur nécessitant une authentification. Les données d'authentification vont être transmises. Souhaitez-vous continuer ?",
+          "Class": "Classe", 
         "Guest": "Invité", 
         "HeadTeacher": "Professeurs principaux", 
         "Personnel": "Personnel", 

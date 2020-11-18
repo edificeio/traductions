@@ -1,6 +1,8 @@
 {
         "rgpd.cookies.banner.text1": "Esse site utiliza cookies que possibilitam a coleta de informações anonimizadas para aprimorar a experiência do usuário. Ao dar continuidade à navegação, você estará aceitando a utilização de cookies. Você pode modificar suas preferências a qualquer momento.",
-        "rgpd.cookies.banner.link": "Configurações de privacidade",  
+        "rgpd.cookies.banner.link": "Configurações de privacidade",
+        "apps.authenticatedConnector.lightbox.title": "Atenção",
+        "apps.authenticatedConnector.lightbox.content": "Você irá acessar pela primeira vez um conector que necessita de uma autenticação. Os dados de autenticação serão transmitidos. Deseja continuar?",    
         "Class": "Turma", 
         "Guest": "Convidado", 
         "HeadTeacher": "Professores principais", 

@@ -656,5 +656,7 @@
         "write.file.error": "No se ha podido guardar su grabación de audio", 
         "zh_CN": "Mandarín (Chino)",
         "rgpd.cookies.banner.text1": "Este sitio web utiliza cookies que se utilizan para recopilar información anónima destinada a mejorar la experiencia del usuario. Al continuar navegando en este sitio web, acepta el uso de cookies. Puede cambiar sus preferencias en cualquier momento. Consulte la",
-        "rgpd.cookies.banner.link": "configuración de privacidad"  
+        "rgpd.cookies.banner.link": "configuración de privacidad",
+        "apps.authenticatedConnector.lightbox.title": "Atención",
+        "apps.authenticatedConnector.lightbox.content": "Está a punto de acceder a un conector que requiere autenticación por primera vez. Recibirá los datos de autenticación. ¿Desea continuar?"    
 }
