@@ -1,5 +1,6 @@
 {
-        "rgpd.cookies.banner.text1": "Questo sito utilizza i cookie per raccogliere informazioni anonime volte a migliorare l'esperienza dell'utente. Proseguendo la navigazione acconsenti all'uso dei cookie. Puoi modificare le tue preferenze in qualsiasi momento. Vai a",
+  "confirm": "Conferma",
+  "rgpd.cookies.banner.text1": "Questo sito utilizza i cookie per raccogliere informazioni anonime volte a migliorare l'esperienza dell'utente. Proseguendo la navigazione acconsenti all'uso dei cookie. Puoi modificare le tue preferenze in qualsiasi momento. Vai a",
         "rgpd.cookies.banner.link": "impostazioni della privacy",  
         "apps.authenticatedConnector.lightbox.title": "Attenzione!",
         "apps.authenticatedConnector.lightbox.content": "Questa è la prima volta che accedi a un connettore che richiede l'autenticazione. Verranno trasmessi i dati di autenticazione. Vuoi continuare?",

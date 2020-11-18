@@ -658,5 +658,7 @@
         "rgpd.cookies.banner.text1": "This website uses cookies that are used to collect anonymized information aimed at improving the user experience. By continuing to browse this website, you accept the use of cookies. You can change your preferences at any time. See",
         "rgpd.cookies.banner.link": "privacy settings",
         "apps.authenticatedConnector.lightbox.title": "Warning",
-        "apps.authenticatedConnector.lightbox.content": "You are about to access a connector that requires authentication for the first time. You will receive the authentication data. Would you like to continue?"  
+        "apps.authenticatedConnector.lightbox.content": "You are about to access a connector that requires authentication for the first time. You will receive the authentication data. Would you like to continue?",
+        "confirm": "Confirm"
+  
 }

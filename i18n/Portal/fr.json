@@ -658,5 +658,6 @@
         "write.file.error": "Votre enregistrement audio n'a pas pu être sauvegardé", 
         "zh_CN": "Mandarin (Chinois)",
         "rgpd.cookies.banner.text1": "Ce site utilise des cookies permettant de collecter des informations anonymisées visant à améliorer l'expérience utilisateur. En poursuivant votre navigation, vous acceptez l'utilisation de cookies. Vous pouvez modifier vos préférences à tout moment. Voir les",
-        "rgpd.cookies.banner.link": "paramètres de vie privée"  
+        "rgpd.cookies.banner.link": "paramètres de vie privée",
+        "confirm": "Confirmer"  
 }
