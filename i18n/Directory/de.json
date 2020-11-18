@@ -908,5 +908,8 @@
         "wizard.type": "Geben Sie die Quelle der Dateien an, die Sie importieren möchten", 
         "wizard.type.BE1D": "Datenbank Schüler Grundschule (ONDE)", 
         "wizard.type.CSV": "CSV", 
-        "wizard.type.subtitle": "Quelle der Dateien"
+        "wizard.type.subtitle": "Quelle der Dateien",
+        "rgpd.cookies.text": "Wir verwenden und speichern anonymisierte personenbezogene Informationen (aufgerufene Seiten, benutztes Endgerät,...), die es uns ermöglichen, die Nutzung der Plattform zu analysieren und Ihnen und den anderen Benutzern ein besseres Erlebnis zu verschaffen. Diese Daten werden unter keinen Umständen an Dritte weitergegeben. Sie können Ihre Einstellungen jederzeit ändern.",
+        "rgpd.cookies.title": "Privatsphäre",
+        "rgpd.cookies.checkbox": "Ich stimme der Datenerfassung zur Verbesserung des Benutzererlebnisses zu."  
 }

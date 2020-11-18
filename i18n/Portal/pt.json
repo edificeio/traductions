@@ -1,4 +1,6 @@
 {
+        "rgpd.cookies.banner.text1": "Esse site utiliza cookies que possibilitam a coleta de informações anonimizadas para aprimorar a experiência do usuário. Ao dar continuidade à navegação, você estará aceitando a utilização de cookies. Você pode modificar suas preferências a qualquer momento.",
+        "rgpd.cookies.banner.link": "Configurações de privacidade",  
         "Class": "Turma", 
         "Guest": "Convidado", 
         "HeadTeacher": "Professores principais", 

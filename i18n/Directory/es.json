@@ -908,5 +908,8 @@
         "wizard.type": "Indique el origen de los archivos que va a importar", 
         "wizard.type.BE1D": "Base de alumnos de 1er grado (ONDE)", 
         "wizard.type.CSV": "CSV", 
-        "wizard.type.subtitle": "Origen de los archivos"
+        "wizard.type.subtitle": "Origen de los archivos",
+        "rgpd.cookies.text": "Usamos y almacenamos información personal anónima (páginas visitadas, dispositivo utilizado, etc.), lo que nos permite analizar los usos de la plataforma y crear una mejor experiencia para usted y otros usuarios. Estos datos no se transmiten en ningún caso a un tercero. Puede cambiar sus preferencias en cualquier momento.",
+        "rgpd.cookies.title": "Privacidad",
+        "rgpd.cookies.checkbox": "Acepto la recopilación de información que permita mejorar la experiencia del usuario."  
 }

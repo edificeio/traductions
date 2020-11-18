@@ -654,5 +654,7 @@
         "workspace.publicDocuments": "Public documents", 
         "workspace.sharedDocuments": "Shared documents", 
         "write.file.error": "Your audio recording was not saved", 
-        "zh_CN": "Mandarin (Chinese)"
+        "zh_CN": "Mandarin (Chinese)",
+        "rgpd.cookies.banner.text1": "This website uses cookies that are used to collect anonymized information aimed at improving the user experience. By continuing to browse this website, you accept the use of cookies. You can change your preferences at any time. See",
+        "rgpd.cookies.banner.link": "privacy settings"
 }

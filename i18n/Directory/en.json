@@ -908,5 +908,8 @@
         "wizard.type": "Indicate the source of the files you are going to import", 
         "wizard.type.BE1D": "Database for primary school students (ONDE)", 
         "wizard.type.CSV": "CSV", 
-        "wizard.type.subtitle": "File source"
+        "wizard.type.subtitle": "File source",
+        "rgpd.cookies.text": "We use and store anonymized personal data (visited webpages, terminal use, etc.) in order to analyze how the platform is being used and create a better experience for you and other users. Under no circumstances will these data ever be shared with a third party. You can edit your preferences at any time.",
+        "rgpd.cookies.title": "Privacy",
+        "rgpd.cookies.checkbox": "I agree to data collection aimed at improving my user experience."  
 }
