@@ -1,4 +1,12 @@
 {
+        "folder.zip.upload.notfound": "Download des ZIP-Ordners fehlgeschlagen. Bitte versuchen Sie es erneut.",
+        "folder.zip.upload.partial": "Einige Elemente des ZIP-Ordners konnten nicht importiert werden",
+        "workspace.import.zip.content": "Sie versuchen ein Archiv im ZIP-Format abzulegen.<br/>Soll es vor dem Import entpackt werden ?<br/>Wenn Ihr Archiv eine Verzeichnisstruktur enthält, bleibt diese Struktur erhalten.",
+        "workspace.import.zip.title": "Dateien importieren",
+        "workspace.import.zip.error.encoding": "Ihr Archiv enthält Dateien oder Ordner, deren Name Akzente oder Sonderzeichen enthält, die für den Import nicht zulässig sind",
+        "workspace.import.zip.cancel": "Abbrechen",
+        "workspace.import.zip.upload": "Importieren ohne Entpacken",
+        "workspace.import.zip.uncompress": "Importieren und entpacken",
         "appDocuments": "In den Anwendungen hinzugefügte Dokumente", 
         "bit": "Bit(s)", 
         "blocked.extension": "Fehler: Die Dateierweiterung ist nicht erlaubt.", 

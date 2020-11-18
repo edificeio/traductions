@@ -1,4 +1,12 @@
 {
+        "folder.zip.upload.notfound": "Download del file zip non riuscito Si prega di riprovare.",
+        "folder.zip.upload.partial": "Alcuni elementi del file ZIP non possono essere importati",
+        "workspace.import.zip.content": "Stai tentando di caricare un archivio in formato zip.<br/> Desideri che venga decompresso prima di essere importato?<br/> Se il tuo archivio ha una struttura ad albero, essa verrà mantenuta.",
+        "workspace.import.zip.title": "Importa file",
+        "workspace.import.zip.error.encoding": "Il tuo archivio contiene file o cartelle il cui nome contiene caratteri accentati o speciali incompatibili con l'importazione",
+        "workspace.import.zip.cancel": "Annulla",
+        "workspace.import.zip.upload": "Importa senza decomprimere",
+        "workspace.import.zip.uncompress": "Importa senza decomprimere",
         "appDocuments": "Documenti aggiunti alle applicazioni", 
         "bit": "Bit(s)", 
         "blocked.extension": "Errore estensione del file non consentita", 

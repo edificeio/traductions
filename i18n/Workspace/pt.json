@@ -1,4 +1,12 @@
 {
+        "folder.zip.upload.notfound": "Não foi possível baixar o arquivo zip. Tente novamente.",
+        "folder.zip.upload.partial": "Alguns elementos do arquivo zip não puderam ser importados.",
+        "workspace.import.zip.content": "Você está tentando enviar um arquivo no formato zip.<br/>Deseja descompactar antes de importar? <br/>Se seu arquivo é composto de uma arborescência de pastas, ela será conservada.",
+        "workspace.import.zip.title": "Importar arquivos",
+        "workspace.import.zip.error.encoding": "Seu arquivo possui pastas ou arquivos que contêm caracteres acentuados ou especiais incompatíveis com a importação",
+        "workspace.import.zip.cancel": "Cancelar",
+        "workspace.import.zip.upload": "Importar sem descompactar",
+        "workspace.import.zip.uncompress": "Importar e descompactar",
         "appDocuments": "Documentos adicionados nos meus aplicativos", 
         "bit": "Bit(s)", 
         "blocked.extension": "Erro: extensão de arquivo não autorizada", 

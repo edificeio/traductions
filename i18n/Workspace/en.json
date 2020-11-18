@@ -1,4 +1,12 @@
 {
+        "folder.zip.upload.notfound": "The zip file could not be downloaded. Please try again.",
+        "folder.zip.upload.partial": "Some elements of the zip files could not be imported",
+        "workspace.import.zip.content": "You are trying to submit an archive in zip file format.<br/>Would you like to decompress it before importing?<br/>If your archive contains a folder tree, the folder tree will remain the same.",
+        "workspace.import.zip.title": "Import files",
+        "workspace.import.zip.error.encoding": "Your archive includes files or folders whose names contain accented or special characters that cannot be imported",
+        "workspace.import.zip.cancel": "Cancel",
+        "workspace.import.zip.upload": "Import without decompressing",
+        "workspace.import.zip.uncompress": "Import and decompress",
         "appDocuments": "Files added in my apps", 
         "bit": "Bit(s)", 
         "blocked.extension": "Error: blocked file extension", 
