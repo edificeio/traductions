@@ -631,7 +631,7 @@
         "video.header.integration": "Agregar un vínculo", 
         "video.header.record": "Grabar un video", 
         "video.header.upload": "Cargar un archivo", 
-        "video.msg": "¡Sonría, le están filmando! Puede grabar hasta 5 minutos de video.", 
+        "video.msg": "¡Sonría, le están filmando! Puede grabar hasta 3 minutos de video.", 
         "video.play": "Reproducir", 
         "video.redo": "Rehacer", 
         "video.start.camera": "Activar la cámara", 

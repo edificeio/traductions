@@ -636,7 +636,7 @@
         "video.header.integration": "Aggiungi un link", 
         "video.header.record": "Registra un video", 
         "video.header.upload": "Carica un file", 
-        "video.msg": "Sorridi, sei filmato(a)! Puoi registrare fino a 5 minuti di video.", 
+        "video.msg": "Sorridi, sei filmato(a)! Puoi registrare fino a 3 minuti di video.", 
         "video.play": "Esegui", 
         "video.redo": "Riprova", 
         "video.start.camera": "Attiva la fotocamera", 
