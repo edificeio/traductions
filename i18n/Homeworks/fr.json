@@ -63,7 +63,7 @@
         "homeworks.recurrent.create": "Rendre l'activité récurrente", 
         "homeworks.recurrent.date.error": "Veuillez sélectionner une date ultérieure à la date du jour", 
         "homeworks.recurrent.modify": "Modifier la récurrence d'une activité", 
-        "homeworks.recurrent.occurence": "occurrence(s)", 
+        "homeworks.recurrent.occurence": "occurrences", 
         "homeworks.recurrent.repeat": "Répeter l'activité", 
         "homeworks.recurrent.repeat.all": "Toutes les", 
         "homeworks.recurrent.repeat.day": "jour(s)", 
