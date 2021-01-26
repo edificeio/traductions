@@ -1,8 +1,13 @@
 {
+        "admin": "Admin", 
+        "annuaire": "Directory", 
         "archive": "Esporta", 
         "blog": "Blog", 
+        "classparam": "Impostazioni della classe", 
         "conversation": "Posta elettronica", 
         "homeworks": "Diario dei compiti", 
+        "myaccount": "Il mio account", 
+        "presences": "Presenze", 
         "rack": "Schedario", 
         "scrapbook": "Quaderno multimediale", 
         "stats": "Statistiche", 
@@ -63,5 +68,6 @@
         "stats.week": "Settimana", 
         "stats.weekOf": "Settimana dal ", 
         "stats.weeklyPeak": "Picco di connessioni settimanali", 
-        "workspace": "Area documentale"
+        "workspace": "Area documentale", 
+        "zimbra": "Casella di posta"
 }

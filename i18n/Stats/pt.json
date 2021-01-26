@@ -1,8 +1,13 @@
 {
+        "admin": "Admin", 
+        "annuaire": "Diretório", 
         "archive": "Arquivo", 
         "blog": "Blog", 
+        "classparam": "Configuração da turma", 
         "conversation": "Mensagens", 
         "homeworks": "Caderno de deveres", 
+        "myaccount": "Minha conta", 
+        "presences": "Presença", 
         "rack": "Escaninho", 
         "scrapbook": "Caderno multimídia", 
         "stats": "Estatísticas", 
@@ -63,5 +68,6 @@
         "stats.week": "Semana", 
         "stats.weekOf": "Semana do dia ", 
         "stats.weeklyPeak": "Pico de conexões semanais", 
-        "workspace": "Espaço de documentos"
+        "workspace": "Espaço de documentos", 
+        "zimbra": "Caixa de mensagens"
 }

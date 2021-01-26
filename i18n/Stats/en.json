@@ -1,8 +1,13 @@
 {
+        "admin": "Admin", 
+        "annuaire": "Directory", 
         "archive": "Export", 
         "blog": "Blog", 
+        "classparam": "Class settings", 
         "conversation": "Mailbox", 
         "homeworks": "Homework notebook", 
+        "myaccount": "My account", 
+        "presences": "Attendance", 
         "rack": "Rack", 
         "scrapbook": "Multimedia notebook", 
         "stats": "Statistics", 
@@ -63,5 +68,6 @@
         "stats.week": "Week", 
         "stats.weekOf": "Week from ", 
         "stats.weeklyPeak": "Weekly peak", 
-        "workspace": "Filespace"
+        "workspace": "Filespace", 
+        "zimbra": "Mailbox"
 }

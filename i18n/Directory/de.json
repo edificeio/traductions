@@ -1,5 +1,4 @@
 {
-        "classAdmin.template.class": "in der Klasse",
         "ADMIN_LOCAL": "Lokaler Administrator", 
         "AdminLocal": "Lokaler Administrator", 
         "CLASS_PARAM": "Einstellungen der Klasse", 
@@ -125,6 +124,7 @@
         "classAdmin.select.classroom": "Klasse auswählen", 
         "classAdmin.simplePdf": "Anmeldedatenblätter - vereinfacht - [[date]].pdf", 
         "classAdmin.template.activated": "Aktiviertes Konto", 
+        "classAdmin.template.class": "in der Klasse", 
         "classAdmin.template.code": "Aktivierungscode", 
         "classAdmin.template.id": "ID", 
         "classAdmin.template.relative": "Verantwortlich für", 
@@ -693,6 +693,9 @@
         "properties": "Eigenschaften", 
         "public": "Diese Information ist für alle sichtbar", 
         "required": "Pflichtfeld", 
+        "rgpd.cookies.checkbox": "Ich stimme der Datenerfassung zur Verbesserung des Benutzererlebnisses zu.", 
+        "rgpd.cookies.text": "Wir verwenden und speichern anonymisierte personenbezogene Informationen (aufgerufene Seiten, benutztes Endgerät,...), die es uns ermöglichen, die Nutzung der Plattform zu analysieren und Ihnen und den anderen Benutzern ein besseres Erlebnis zu verschaffen. Diese Daten werden unter keinen Umständen an Dritte weitergegeben. Sie können Ihre Einstellungen jederzeit ändern.", 
+        "rgpd.cookies.title": "Privatsphäre", 
         "search": "Suchen", 
         "search.in.directory": "Im gesamten Stammverzeichnis suchen", 
         "search.run": "Suchen", 
@@ -909,8 +912,5 @@
         "wizard.type": "Geben Sie die Quelle der Dateien an, die Sie importieren möchten", 
         "wizard.type.BE1D": "Datenbank Schüler Grundschule (ONDE)", 
         "wizard.type.CSV": "CSV", 
-        "wizard.type.subtitle": "Quelle der Dateien",
-        "rgpd.cookies.text": "Wir verwenden und speichern anonymisierte personenbezogene Informationen (aufgerufene Seiten, benutztes Endgerät,...), die es uns ermöglichen, die Nutzung der Plattform zu analysieren und Ihnen und den anderen Benutzern ein besseres Erlebnis zu verschaffen. Diese Daten werden unter keinen Umständen an Dritte weitergegeben. Sie können Ihre Einstellungen jederzeit ändern.",
-        "rgpd.cookies.title": "Privatsphäre",
-        "rgpd.cookies.checkbox": "Ich stimme der Datenerfassung zur Verbesserung des Benutzererlebnisses zu."  
+        "wizard.type.subtitle": "Quelle der Dateien"
 }

@@ -2,6 +2,7 @@
         "Manual": "", 
         "add.attachment": "Añadir archivo adjunto", 
         "add.signature": "Agregar firma", 
+        "aria.message.content": "Contenido del mensaje", 
         "at": "a", 
         "attachments": "Archivos adjuntos", 
         "attachments.loading": "Cargando...", 

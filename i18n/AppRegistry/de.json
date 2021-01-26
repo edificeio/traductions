@@ -211,6 +211,7 @@
         "rbs.view": "Reservierung von Ressourcen: Dienst aufrufen", 
         "search": "Suchen", 
         "select.all": "Alles auswählen", 
+        "services.connector.cas.mapping": "Art", 
         "show.linked.groups": "Nur Gruppen mit Zugriffsrecht für die Anwendung anzeigen", 
         "sort": "Sortieren", 
         "support.ticket.create": "Hilfe und Support: Anfragen erstellen", 

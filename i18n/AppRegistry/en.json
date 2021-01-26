@@ -211,6 +211,7 @@
         "rbs.view": "Reserve resources: open application", 
         "search": "Search", 
         "select.all": "Select all", 
+        "services.connector.cas.mapping": "Type", 
         "show.linked.groups": "Only show the groups that have access to the application", 
         "sort": "Sort", 
         "support.ticket.create": "Help and support: make a request", 

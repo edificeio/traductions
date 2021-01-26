@@ -1,5 +1,4 @@
 {
-        "classAdmin.template.class": "na turma de",
         "ADMIN_LOCAL": "Administrador local", 
         "AdminLocal": "Administrador local", 
         "CLASS_PARAM": "Parâmetros da turma", 
@@ -125,6 +124,7 @@
         "classAdmin.select.classroom": "Selecionar turma", 
         "classAdmin.simplePdf": "Fichas de conexão - simplificadas - [[date]].pdf", 
         "classAdmin.template.activated": "Conta ativada", 
+        "classAdmin.template.class": "na turma de", 
         "classAdmin.template.code": "Código de ativação", 
         "classAdmin.template.id": "Login", 
         "classAdmin.template.relative": "Responsável por", 
@@ -693,6 +693,9 @@
         "properties": "Propriedades", 
         "public": "Está informação é visível a todos", 
         "required": "Campo obrigatório", 
+        "rgpd.cookies.checkbox": "Aceito a coleta de informações com o objetivo de aprimorar a experiência do usuário.", 
+        "rgpd.cookies.text": "Nós utilizamos e armazenamos informações pessoais anonimizadas (páginas consultadas, terminal utilizado,..), para analisar as utilizações da plataforma e criar uma experiência aprimorada para cada usuário. Esses dados não são em nenhum caso transmitidos a terceiros. Você pode modificar suas preferências a qualquer momento.", 
+        "rgpd.cookies.title": "Privacidade", 
         "search": "Buscar", 
         "search.in.directory": "Buscar na lista de usuários", 
         "search.run": "Buscar", 
@@ -909,8 +912,5 @@
         "wizard.type": "Indique a fonte dos arquivos que deseja importar", 
         "wizard.type.BE1D": "Base de alunos 1o grau (ONDE)", 
         "wizard.type.CSV": "CSV", 
-        "wizard.type.subtitle": "Fonte dos arquivos",
-        "rgpd.cookies.text": "Nós utilizamos e armazenamos informações pessoais anonimizadas (páginas consultadas, terminal utilizado,..), para analisar as utilizações da plataforma e criar uma experiência aprimorada para cada usuário. Esses dados não são em nenhum caso transmitidos a terceiros. Você pode modificar suas preferências a qualquer momento.",
-        "rgpd.cookies.title": "Privacidade",
-        "rgpd.cookies.checkbox": "Aceito a coleta de informações com o objetivo de aprimorar a experiência do usuário."  
+        "wizard.type.subtitle": "Fonte dos arquivos"
 }

@@ -211,6 +211,7 @@
         "rbs.view": "Prenotazione risorse: accedi al servizio", 
         "search": "Cerca", 
         "select.all": "Seleziona tutto", 
+        "services.connector.cas.mapping": "Tipo", 
         "show.linked.groups": "Mostra solo i gruppi che hanno accesso all'applicazione", 
         "sort": "Selezione", 
         "support.ticket.create": "Guida e supporto tecnico: crea una richiesta", 

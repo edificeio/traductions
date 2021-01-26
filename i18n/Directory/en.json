@@ -1,5 +1,4 @@
 {
-        "classAdmin.template.class": "in the class",
         "ADMIN_LOCAL": "Local administrator", 
         "AdminLocal": "Local administrator", 
         "CLASS_PARAM": "Class settings", 
@@ -125,6 +124,7 @@
         "classAdmin.select.classroom": "Select a class", 
         "classAdmin.simplePdf": "Login files - simplified - [[date]].pdf", 
         "classAdmin.template.activated": "Activated account", 
+        "classAdmin.template.class": "in the class", 
         "classAdmin.template.code": "Activation code", 
         "classAdmin.template.id": "Username", 
         "classAdmin.template.relative": "Relative of", 
@@ -693,6 +693,9 @@
         "properties": "Properties", 
         "public": "Everyone can see this information", 
         "required": "Required field", 
+        "rgpd.cookies.checkbox": "I agree to data collection aimed at improving my user experience.", 
+        "rgpd.cookies.text": "We use and store anonymized personal data (visited webpages, terminal use, etc.) in order to analyze how the platform is being used and create a better experience for you and other users. Under no circumstances will these data ever be shared with a third party. You can edit your preferences at any time.", 
+        "rgpd.cookies.title": "Privacy", 
         "search": "Search", 
         "search.in.directory": "Search the entire directory", 
         "search.run": "Search", 
@@ -909,8 +912,5 @@
         "wizard.type": "Indicate the source of the files you are going to import", 
         "wizard.type.BE1D": "Database for primary school students (ONDE)", 
         "wizard.type.CSV": "CSV", 
-        "wizard.type.subtitle": "File source",
-        "rgpd.cookies.text": "We use and store anonymized personal data (visited webpages, terminal use, etc.) in order to analyze how the platform is being used and create a better experience for you and other users. Under no circumstances will these data ever be shared with a third party. You can edit your preferences at any time.",
-        "rgpd.cookies.title": "Privacy",
-        "rgpd.cookies.checkbox": "I agree to data collection aimed at improving my user experience."  
+        "wizard.type.subtitle": "File source"
 }
