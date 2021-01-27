@@ -82,7 +82,7 @@
         "homeworks.recurrent.create": "Eine wiederkehrende Aktivität erstellen", 
         "homeworks.recurrent.date.error": "Bitte wählen Sie ein späteres Datum als das heutige", 
         "homeworks.recurrent.modify": "Die Häufigkeit einer wiederkehrenden Aktivität ändern", 
-        "homeworks.recurrent.occurence": "Häufigkeit", 
+        "homeworks.recurrent.occurence": "Häufigkeiten", 
         "homeworks.recurrent.repeat": "Aktivität wiederholen", 
         "homeworks.recurrent.repeat.all": "Jede(n)/alle", 
         "homeworks.recurrent.repeat.day": "Tag(e)", 
