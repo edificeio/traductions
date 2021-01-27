@@ -82,7 +82,7 @@
         "homeworks.recurrent.create": "Create a recurring activity", 
         "homeworks.recurrent.date.error": "Select a date later than today's date", 
         "homeworks.recurrent.modify": "Edit an recurring activity's frequency", 
-        "homeworks.recurrent.occurence": "occurrence", 
+        "homeworks.recurrent.occurence": "occurrences", 
         "homeworks.recurrent.repeat": "Repeat activity", 
         "homeworks.recurrent.repeat.all": "Every", 
         "homeworks.recurrent.repeat.day": "day(s)", 
