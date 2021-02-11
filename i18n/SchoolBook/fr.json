@@ -47,7 +47,7 @@
         "schoolbook.words.shared": "Les mots partagés", 
         "send": "Envoyer", 
         "tuto.correct.word": "Les destinataires ne seront pas notifiés des corrections apportées au mot", 
-        "tuto.recipient": "Le message sera transmis aux responsables des élèves choisis en destinataires. <br/> Ces élèves auront un droit de lecture sur le mot. <br/> Lors de l'ajout d'un groupe manuel, seuls les élèves sont sélectionnés.", 
+        "tuto.recipient": "Les destinataires seront les élèves ou les groupes d’élèves uniquement. Le mot sera automatiquement envoyé aux responsables des élèves sélectionnés. <br/> Les élèves auront un droit de lecture sur le mot.", 
         "word.acknowledge": "Confirmer la lecture", 
         "word.acknowledgment.need": "Un parent doit lire ce mot !", 
         "word.acknowledgment.users": "Lu par", 
