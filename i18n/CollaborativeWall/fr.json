@@ -31,6 +31,7 @@
         "collaborativewall.wall.display.note": "note", 
         "collaborativewall.wall.display.notes": "notes", 
         "group.AdminLocal": "Administrateurs locaux de {0}.", 
+        "group.Direction": "Directeurs de {0}.", 
         "group.Discipline": "Enseignants de discipline {0}.", 
         "group.Func": "Personnels de fonction {0}.", 
         "group.Guest": "Invités du groupe {0}.", 

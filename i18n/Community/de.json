@@ -69,6 +69,7 @@
         "edit.message": "Nachricht ändern", 
         "forum": "Forum", 
         "group.AdminLocal": "Lokale Administratoren von {0}.", 
+        "group.Direction": "Direktoren von {0}.", 
         "group.Discipline": "Fachlehrer {0}.", 
         "group.Func": "Mitglieder Funktionspersonal {0}.", 
         "group.Guest": "Gäste der Gruppe {0}.", 

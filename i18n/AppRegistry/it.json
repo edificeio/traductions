@@ -168,6 +168,7 @@
         "forum.view": "Forum: accedi al servizio", 
         "forum.view.admin": "Forum: gestisci categorie", 
         "group.AdminLocal": "Amministratori locali di {0}.", 
+        "group.Direction": "Direttori di {0}.", 
         "group.Discipline": "Insegnanti della materia {0}.", 
         "group.Func": "Personale di servizio {0}.", 
         "group.Guest": "Ospiti del gruppo {0}.", 

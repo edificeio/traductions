@@ -61,6 +61,7 @@
         "from": "De", 
         "from.to": "De/Para", 
         "group.AdminLocal": "Administradores locales de {0}.", 
+        "group.Direction": "Directores de {0}.", 
         "group.Discipline": "Profesores de disciplina {0}.", 
         "group.Func": "Personal de función {0}.", 
         "group.Guest": "Invitados del grupo {0}.", 

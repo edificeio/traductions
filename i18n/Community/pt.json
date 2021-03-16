@@ -69,6 +69,7 @@
         "edit.message": "Modificar mensagem", 
         "forum": "Fórum", 
         "group.AdminLocal": "Administradores locais de {0}.", 
+        "group.Direction": "Diretores de {0}", 
         "group.Discipline": "Professores da matéria {0}.", 
         "group.Func": "Funcionários da função {0}.", 
         "group.Guest": "Convidados do grupo {0}.", 
