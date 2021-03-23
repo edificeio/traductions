@@ -22,6 +22,7 @@ archive () {
     done
     tar cfz $LANGUAGE-${VERSION}.tar.gz -C $LANGUAGE .
   done
+  tar cfz all-${VERSION}.tar.gz ./i18n
 }
 
 publish () {
@@ -32,7 +33,7 @@ publish () {
 #  for i in "${!LANGUAGES[@]}"
 #  do
 #    LANGUAGE=${LANGUAGES[$i]}
-    mvn deploy:deploy-file -DgroupId=com.opendigitaleducation -DartifactId=ong-i18n -Dversion=$VERSION -Dpackaging=tar.gz -Dclassifier=fr -Dfile=fr-${VERSION}.tar.gz -Dfiles=en-${VERSION}.tar.gz,pt-${VERSION}.tar.gz,es-${VERSION}.tar.gz,de-${VERSION}.tar.gz,it-${VERSION}.tar.gz -Dclassifiers=en,pt,es,de,it -Dtypes=tar.gz,tar.gz,tar.gz,tar.gz,tar.gz -DrepositoryId=ode-$nexusRepository -Durl=https://maven.opendigitaleducation.com/nexus/content/repositories/ode-$nexusRepository/
+    mvn deploy:deploy-file -DgroupId=com.opendigitaleducation -DartifactId=ong-i18n -Dversion=$VERSION -Dpackaging=tar.gz -Dclassifier=fr -Dfile=fr-${VERSION}.tar.gz -Dfiles=en-${VERSION}.tar.gz,pt-${VERSION}.tar.gz,es-${VERSION}.tar.gz,de-${VERSION}.tar.gz,it-${VERSION}.tar.gz,all-${VERSION}.tar.gz -Dclassifiers=en,pt,es,de,it,all -Dtypes=tar.gz,tar.gz,tar.gz,tar.gz,tar.gz,tar.gz -DrepositoryId=ode-$nexusRepository -Durl=https://maven.opendigitaleducation.com/nexus/content/repositories/ode-$nexusRepository/
 #  done
 }
 
