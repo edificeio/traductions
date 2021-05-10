@@ -83,7 +83,7 @@
         "stats.onboarding.adml.bottomlevelstructure": "You can export your school's data with or without class details.", 
         "stats.onboarding.adml.toplevelstructure": "You can export the data of your different structures, in a consolidated or detailed way. <br/>At school level, you can also choose to export statistics by class.", 
         "stats.onboarding.content": "Explore your different indicators: connections, unique visitors, connections per unique visitor, access to applications, access to connectors, most used media, account activation, daily and hourly traffic peaks.", 
-        "stats.onboarding.title": "Discover your Statistics application", 
+        "stats.onboarding.title": "Discover your new Statistics application",
         "stats.others": "Others", 
         "stats.personnel": "Staff", 
         "stats.profile": "Profile", 
