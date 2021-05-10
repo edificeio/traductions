@@ -13,6 +13,8 @@
         "calendar.event.calendar": "Agenda", 
         "calendar.event.created.push.notif.body": "ha compartido con usted el evento", 
         "calendar.event.description": "Descripción", 
+        "calendar.event.edit.reccurrence.is": "La recurrencia es:", 
+        "calendar.event.edit.select.one": "Seleccionar una agenda", 
         "calendar.event.end.date": "Fecha de finalización", 
         "calendar.event.end.time": "Hora de finalización", 
         "calendar.event.error.cause": "Causa del error", 

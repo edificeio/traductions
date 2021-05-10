@@ -132,6 +132,8 @@
         "exercizer.folderedit.title.edit": "edit a folder", 
         "exercizer.folderedit.update": "Save", 
         "exercizer.future.info": "You can submit your exercise after", 
+        "exercizer.grain.accent.warning": "AutoCorrect will ignore capitals, spaces, and accents.", 
+        "exercizer.grain.accent.warning.option1": "In free text fields, AutoCorrect will ignore capitals, spaces, and accents.", 
         "exercizer.grain.action": "Action", 
         "exercizer.grain.add.answer": "Add a response", 
         "exercizer.grain.answer.info": "Select a response", 

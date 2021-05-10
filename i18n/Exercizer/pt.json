@@ -132,6 +132,8 @@
         "exercizer.folderedit.title.edit": "editar uma pasta", 
         "exercizer.folderedit.update": "Salvar", 
         "exercizer.future.info": "Você poderá entregar o seu dever a partir de", 
+        "exercizer.grain.accent.warning": "Na correção automática, os espaços e os acentos serão ignorados.", 
+        "exercizer.grain.accent.warning.option1": "Em modo digitação livre, durante a correção automática, os espaços e acentos serão ignorados.", 
         "exercizer.grain.action": "Ação", 
         "exercizer.grain.add.answer": "Adicionar resposta", 
         "exercizer.grain.answer.info": "Selecionar resposta", 

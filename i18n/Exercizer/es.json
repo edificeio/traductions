@@ -132,6 +132,8 @@
         "exercizer.folderedit.title.edit": "editar una carpeta", 
         "exercizer.folderedit.update": "Guardar", 
         "exercizer.future.info": "Se podrán entregar las tareas a partir de", 
+        "exercizer.grain.accent.warning": "Durante la corrección automática, se ignorarán las letras mayúsculas, los espacios y los acentos.", 
+        "exercizer.grain.accent.warning.option1": "En el modo de introducción de texto libre, durante la corrección automática, se ignorarán las letras mayúsculas, los espacios y los acentos.", 
         "exercizer.grain.action": "Acción", 
         "exercizer.grain.add.answer": "Agregar respuesta", 
         "exercizer.grain.answer.info": "Seleccionar respuesta", 

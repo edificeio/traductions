@@ -13,6 +13,8 @@
         "calendar.event.calendar": "Terminplaner", 
         "calendar.event.created.push.notif.body": "teilte mit Ihnen das Ereignis", 
         "calendar.event.description": "Beschreibung", 
+        "calendar.event.edit.reccurrence.is": "Die Periodizität beträgt:", 
+        "calendar.event.edit.select.one": "Terminplaner auswählen", 
         "calendar.event.end.date": "Enddatum", 
         "calendar.event.end.time": "Ende (Uhrzeit)", 
         "calendar.event.error.cause": "Fehlerursache", 

@@ -13,6 +13,8 @@
         "calendar.event.calendar": "Calendar", 
         "calendar.event.created.push.notif.body": "shared with you the event", 
         "calendar.event.description": "Description", 
+        "calendar.event.edit.reccurrence.is": "Reoccuring:", 
+        "calendar.event.edit.select.one": "Select a calendar", 
         "calendar.event.end.date": "End date", 
         "calendar.event.end.time": "End time", 
         "calendar.event.error.cause": "Error cause", 

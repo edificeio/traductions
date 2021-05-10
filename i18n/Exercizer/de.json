@@ -132,6 +132,8 @@
         "exercizer.folderedit.title.edit": "Ordner bearbeiten", 
         "exercizer.folderedit.update": "Speichern", 
         "exercizer.future.info": "Die Abgabe des Themas ist möglich ab dem", 
+        "exercizer.grain.accent.warning": "Bei der automatischen Korrektur werden keine Großbuchstaben, Leerzeichen und Akzente berücksichtigt.", 
+        "exercizer.grain.accent.warning.option1": "Im Modus \"Freie Eingabe\" werden bei der automatischen Korrektur keine Großbuchstaben, Leerzeichen und Akzente berücksichtigt.", 
         "exercizer.grain.action": "Aktion", 
         "exercizer.grain.add.answer": "Antwort hinzufügen", 
         "exercizer.grain.answer.info": "Geben Sie eine Antwort an", 
