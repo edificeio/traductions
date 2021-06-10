@@ -656,7 +656,7 @@
         "video.header.record": "Record a video", 
         "video.header.record.mobile": "Camera", 
         "video.header.upload": "Upload a file", 
-        "video.msg": "Smile, you're being recorded! You can save up to 3 minutes of video.", 
+        "video.msg": "Smile, you're being recorded! You can save up to [[recordMaxTime]] minutes of video.",
         "video.play": "Play", 
         "video.redo": "Redo", 
         "video.start.camera": "Start camera", 

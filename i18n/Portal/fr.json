@@ -657,7 +657,7 @@
         "video.header.record.mobile": "Caméra", 
         "video.header.upload": "Charger une vidéo",
         "video.header.upload.mobile": "Charger",
-        "video.msg": "Souriez, vous êtes filmé(e) ! Vous pouvez enregistrer jusqu'à 3 minutes de vidéo.", 
+        "video.msg": "Souriez, vous êtes filmé(e) ! Vous pouvez enregistrer jusqu'à [[recordMaxTime]] minutes de vidéo.",
         "video.play": "Lire", 
         "video.redo": "Refaire", 
         "video.start.camera": "Activer la caméra", 
