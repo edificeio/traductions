@@ -13,7 +13,7 @@
         "auth.admin.welcome.title": "Willkommensnachricht der ENT", 
         "auth.back.to.login": "Zurück zum Startbildschirm", 
         "auth.cancel": "Zurück", 
-        "auth.charter": "/assets/cgu/ODE_User_Charter_20210414.pdf", 
+        "auth.charter": "/assets/cgu/ODE_DE_Benutzungsrichtlinien_20210414.pdf", 
         "auth.close": "Schließen", 
         "auth.email": "Benutzername", 
         "auth.error.authenticationFailed": "Der Benutzername oder das Passwort ist nicht korrekt.", 
