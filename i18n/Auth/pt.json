@@ -13,7 +13,7 @@
         "auth.admin.welcome.title": "Mensagem de boas-vindas do AVA", 
         "auth.back.to.login": "Voltar à pagina de entrada", 
         "auth.cancel": "Voltar", 
-        "auth.charter": "/assets/cgu/Charte_d_utilisation_de_l_ENT.pdf", 
+        "auth.charter": "/assets/cgu/ODE_User_Charter_20210414.pdf", 
         "auth.close": "Fechar", 
         "auth.email": "Login", 
         "auth.error.authenticationFailed": "Login inválido ou senha incorreta", 

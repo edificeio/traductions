@@ -13,7 +13,7 @@
         "auth.admin.welcome.title": "Mensaje de bienvenida", 
         "auth.back.to.login": "Volver a la pantalla de inicio", 
         "auth.cancel": "Atrás", 
-        "auth.charter": "/assets/cgu/Charte_d_utilisation_de_l_ENT.pdf", 
+        "auth.charter": "/assets/cgu/ODE_User_Charter_20210414.pdf", 
         "auth.close": "Cerrar", 
         "auth.email": "Nombre de usuario", 
         "auth.error.authenticationFailed": "El nombre de usuario o la contraseña son incorrectos", 

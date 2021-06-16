@@ -13,7 +13,7 @@
         "auth.admin.welcome.title": "VLE welcome message", 
         "auth.back.to.login": "Return to the home screen", 
         "auth.cancel": "Cancel", 
-        "auth.charter": "/assets/cgu/Charte_d_utilisation_de_l_ENT.pdf", 
+        "auth.charter": "/assets/cgu/ODE_User_Charter_20210414.pdf", 
         "auth.close": "Close", 
         "auth.email": "Username", 
         "auth.error.authenticationFailed": "Invalid username or password.", 
