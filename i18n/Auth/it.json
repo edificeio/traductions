@@ -13,7 +13,7 @@
         "auth.admin.welcome.title": "Messaggio di benvenuto del VLE", 
         "auth.back.to.login": "Torna alla pagina iniziale", 
         "auth.cancel": "Indietro", 
-        "auth.charter": "/assets/cgu/ODE_IT_Regole_di_utilizzo_20210414.pdf", 
+        "auth.charter": "/assets/cgu/ODE_IT_Regole_di_utilizzo.pdf", 
         "auth.close": "Chiudi", 
         "auth.email": "Nome utente", 
         "auth.error.authenticationFailed": "Il nome utente o la password sono errati.", 
