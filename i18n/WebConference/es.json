@@ -8,7 +8,7 @@
         "webconference.opened.rooms": "Sala(s) abierta(s)", 
         "webconference.room.create": "Crear una sala", 
         "webconference.room.end": "Cerrar la sala.", 
-        "webconference.room.end.error": "Se ha producido un error un error al cerrar la sala. Actualice la página y vuelva a intentarlo.", 
+        "webconference.room.end.error": "Se ha producido un error al cerrar la sala. Actualice la página y vuelva a intentarlo.", 
         "webconference.room.join": "Unirse a la sala", 
         "webconference.room.name": "Nombre de la sala", 
         "webconference.room.start": "Abrir la sala", 

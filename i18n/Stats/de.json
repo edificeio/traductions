@@ -81,7 +81,7 @@
         "stats.mostUsedTool": "Meistverwendete App", 
         "stats.none": "Keine", 
         "stats.onboarding.adml.bottomlevelstructure": "Sie können die Daten Ihrer Einrichtung mit oder ohne Detailangaben nach Klassen exportieren.", 
-        "stats.onboarding.adml.toplevelstructure": "Sie können die Daten Ihrer verschiedenen Strukturen konsolidiert oder detailliert exportieren. <br/>Auf der Ebene Ihrer Einrichtungen können Sie auch entscheiden, ob Sie die Statistiken nach Klassen exportieren möchten.",
+        "stats.onboarding.adml.toplevelstructure": "Sie können die Daten Ihrer verschiedenen Strukturen konsolidiert oder detailliert exportieren. <br/>Auf der Ebene Ihrer Einrichtungen können Sie auch entscheiden, ob Sie die Statistiken nach Klassen exportieren möchten.", 
         "stats.onboarding.content": "Werfen Sie einen Blick auf Ihre verschiedenen Indikatoren: Anmeldungen, Einzelbesucher, Anmeldungen je Einzelbesucher, Zugriffe auf die Anwendungen, Zugriffe auf die Connectors, meistgenutztes Zugangsmedium, Aktivierung der Konten, tägliche und stündliche Verkehrsspitzen.", 
         "stats.onboarding.title": "Entdecken Sie Ihre neue Anwendung Statistiken", 
         "stats.others": "Sonstige", 

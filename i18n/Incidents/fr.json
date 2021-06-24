@@ -17,7 +17,7 @@
         "incident.processed.done": "L'incident a été traité", 
         "incident.processed.undone": "L'incident n'a pas été traité", 
         "incident.punishment.form.input.edit": "Modifier le type de punition ou sanction", 
-        "incident.punishment.form.input.edit.warning": "Attention, la modification d'un type de punition ou sanction entraînera une modification sur ? I don't know", 
+        "incident.punishment.form.input.edit.warning": "Attention, la modification d'un type de punition ou sanction entraînera une modification sur", 
         "incidents.calendar.create": "Incident", 
         "incidents.choice.time.slot": "Choix horaires libres", 
         "incidents.create": "Saisir un incident", 

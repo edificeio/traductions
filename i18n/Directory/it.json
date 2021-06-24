@@ -410,7 +410,7 @@
         "directory.manualgroup.autolink.structs.title": "Strutture sorgente", 
         "directory.manualgroup.autolink.title": "Autoalimentazione", 
         "directory.massmail.export.csv": "Esporta utenti in formato CSV", 
-        "directory.massmail.filename": "stampa unione_pdf", 
+        "directory.massmail.filename": "stampa_unione_pdf",
         "directory.massmail.launch.preroutine": "Inizia preparazione", 
         "directory.massmail.loading": "Stampa unione in corso", 
         "directory.massmail.mail": "Email", 
