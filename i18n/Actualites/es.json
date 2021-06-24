@@ -103,7 +103,7 @@
         "filters.published": "Publicadas", 
         "filters.submitted": "Enviadas", 
         "filters.submitted.waiting": "Esperando la validación", 
-        "go.back": "Volver", 
+        "go.back": "Atrás", 
         "group.AdminLocal": "Administradores locales de {0}.", 
         "group.Direction": "Directores de {0}.", 
         "group.Discipline": "Profesores de disciplina {0}.", 
