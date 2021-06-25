@@ -919,7 +919,7 @@
         "status": "Status", 
         "structure": "Escola", 
         "structure.home.title": "Página da escola", 
-        "structure.or.more": "{{ rest ? $head et $rest escola(s) : $head }}", 
+        "structure.or.more": "{{ rest ? $head e $rest escola(s) : $head }}",
         "structures": "Escola(s)", 
         "subject.delete.button": "Apagar", 
         "subject.delete.confirm.content": "Confirmar supressão definitiva da matéria", 
