@@ -37,7 +37,7 @@
         "stats.error.noclassesfound": "Vous devez être rattachés à au moins une classe pour voir vos statistiques", 
         "stats.error.nodata": "Données indisponibles", 
         "stats.error.nonadmlofstructure": "Vous n'avez pas accès aux statistiques de l'établissement, merci de sélectionner une classe", 
-        "stats.etabs": "Établissement ", 
+        "stats.etabs": "Établissement",
         "stats.export": "Exporter les statistiques", 
         "stats.export.access": "Exporter les statistiques d'accès aux applications", 
         "stats.export.accounts": "Exporter les statistiques de fréquentation", 
