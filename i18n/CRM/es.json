@@ -50,6 +50,10 @@
         "crm.subscription.header.payer": "Información del pagador", 
         "crm.subscription.header.structure": "Escuela(s)", 
         "crm.subscription.header.summary": "Resumen", 
+        "crm.subscription.i18.date.pattern": "DD/MM/YYYY", 
+        "crm.subscription.i18.lang.locale": "es", 
+        "crm.subscription.i18.title.m": "Sr.", 
+        "crm.subscription.i18.title.mme": "Sra.", 
         "crm.subscription.item.duration.custom": "Personalizado", 
         "crm.subscription.item.duration.one": "1 año", 
         "crm.subscription.item.duration.three": "3 años", 
@@ -166,9 +170,5 @@
         "crm.subscription.summary.warning": "Este formulario actúa como una orden de compra y compromete financieramente al pagador especificado.", 
         "crm.subscription.unrecognized.field.email": "Formato del correo electrónico no válido", 
         "crm.subscription.unrecognized.field.uai": "Formato del n.º UAI no válido", 
-        "crm.subscription.unrecognized.field.zipcode": "Formato del código postal no válido",
-        "crm.subscription.i18.date.pattern": "DD/MM/YYYY",
-        "crm.subscription.i18.lang.locale": "es",
-        "crm.subscription.i18.title.m": "Sr.",
-        "crm.subscription.i18.title.mme": "Sra."
+        "crm.subscription.unrecognized.field.zipcode": "Formato del código postal no válido"
 }

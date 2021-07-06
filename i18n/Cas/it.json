@@ -19,6 +19,8 @@
         "GRRRegisteredService.name": "GRR", 
         "GepiRegisteredService.description": "Service CAS spécifique <a href='http://gepi.mutualibre.org/' target='_blank'>GEPI</a>, logiciel de notes, absences et cahiers de texte.", 
         "GepiRegisteredService.name": "Gepi", 
+        "IjboxRegisteredService.description": "Service CAS 3.0 retournant le principalAttributeName et l'UAI de l'établissement auquel appartient l'utilisateur.", 
+        "IjboxRegisteredService.name": "IJBOX", 
         "KneRegisteredService.description": "Connecteur universel CAS utilisé notamment pour <a href='http://www.cns-edu.com/' target='_blank'>CNS</a> ou <a href='https://www.kiosque-edu.com/accueil'>KNE</a>, catalogues de ressources numériques.", 
         "KneRegisteredService.name": "KNE/CNS", 
         "LabomepRegisteredService.description": "Service CAS spécifique <a href='http://www.labomep.net/' target='_blank'>LaboMEP</a>, préparation de séances de mathématiques", 

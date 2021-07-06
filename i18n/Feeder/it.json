@@ -14,6 +14,7 @@
         "email.signature": "Cordiali saluti,", 
         "empty.attribute": "L'attributo {0} è vuoto.", 
         "empty.required.user.attribute": "Utente senza cognome o nome: {0}.", 
+        "error.file.separator": "Si è verificato un errore durante il recupero del file", 
         "error.find.externalIds": "I file contengono errori. Verifica che il formato sia CSV separatore punto e virgola, le colonne corrispondano esattamente ai templates proposti al link \"Ulteriori informazioni...\", che le classi abbiano esattamente la stessa denominazione in tutti i file ed i riferimenti agli studenti nel file genitori corrispondano a studenti esistenti.", 
         "error.find.ids": "Errore di ricerca delle credenziali.", 
         "error.find.preDelete": "Errore di ricerca degli utenti da pre-cancellare.", 

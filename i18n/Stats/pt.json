@@ -25,8 +25,8 @@
         "stats.dailyPeak": "Pico de conexões diárias", 
         "stats.date": "Data", 
         "stats.day": "Dia", 
-        "stats.def.connectionsByUniqueVisitor": "Este indicador mede a frequência de utilização da plataforma por um único utilizador durante um determinado período.", 
-        "stats.def.uniqueVisitor": "Este é um utilizador identificado como único independentemente do número de ligações à plataforma num determinado período.", 
+        "stats.def.connectionsByUniqueVisitor": "Este indicador permite avaliar a frequência de utilização da plataforma por usuário único durante um período específico.", 
+        "stats.def.uniqueVisitor": "É um usuário identificado como único, independentemente do número de conexões na plataforma durante um período específico.", 
         "stats.definitions": "*Definições", 
         "stats.device.desktop": "Computador", 
         "stats.device.mobile_app": "App móvel", 
@@ -79,6 +79,8 @@
         "stats.mostUsedConnector": "Conector mais utilizado", 
         "stats.mostUsedConnector.allConnectors": "Todos os conectores", 
         "stats.mostUsedTool": "Aplicativo mais utilizado", 
+        "stats.mostusedapps.allapps": "Todos os aplicativos", 
+        "stats.mostusedconnector.allconnectors": "Todos os conectores", 
         "stats.none": "Nenhum", 
         "stats.onboarding.adml.bottomlevelstructure": "É possível exportar os dados do estabelecimento com ou sem os detalhes por  turma.", 
         "stats.onboarding.adml.toplevelstructure": "É possível exportar os dados de diferentes estruturas, de forma consolidada ou detalhada. <br /> Para os estabelecimentos escolares, também é possível exportar as estatísticas por turma.", 
@@ -108,6 +110,7 @@
         "stats.week": "Semana", 
         "stats.weekOf": "Semana do dia ", 
         "stats.weeklyPeak": "Pico de conexões semanais", 
+        "webconference": "Acesso a uma sala virtual", 
         "workspace": "Espaço de documentos", 
         "zimbra": "Caixa de mensagens"
 }

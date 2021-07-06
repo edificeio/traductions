@@ -14,6 +14,7 @@
         "email.signature": "Mit herzlichen Grüßen", 
         "empty.attribute": "Das Attribut {0} ist leer.", 
         "empty.required.user.attribute": "Benutzer ohne Name oder Vorname: {0}.", 
+        "error.file.separator": "Fehler bei der Wiederherstellung der Datei",
         "error.find.externalIds": "Ihre Dateien enthalten Fehler. Bitte stellen Sie sicher, dass folgende Voraussetzungen tatsächlich erfüllt sind: CSV-Format mit Semikolon als Trennzeichen, die Spalten stimmen mit den Mustern im Link \"Weitere Informationen...\" überein, die Klassen haben in allen Dateien genau dieselbe Benennung und die Verweise auf die Schüler in der Datei der Eltern entsprechen vorhandenen Schülern.", 
         "error.find.ids": "Fehler bei der Suche der Benutzerdaten.", 
         "error.find.preDelete": "Fehler bei der Suche der vorzulöschenden Benutzer.", 

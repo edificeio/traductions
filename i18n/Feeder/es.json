@@ -14,6 +14,7 @@
         "email.signature": "Atentamente,", 
         "empty.attribute": "El atributo {0} está vacío.", 
         "empty.required.user.attribute": "Usuario sin nombre o apellido: {0}.", 
+        "error.file.separator": "Error al recuperar el archivo", 
         "error.find.externalIds": "Los archivos contienen errores. Compruebe que el formato sea CSV con separador de punto y coma, que las columnas se correspondan con los modelos propuestos en el vínculo \"Más información...\", que las clases tengan exactamente la misma descripción en todos los archivos y que las referencias a los alumnos en el archivo de los padres correspondan a los alumnos existentes.", 
         "error.find.ids": "Se ha producido un error durante la búsqueda de nombres de usuario.", 
         "error.find.preDelete": "Se ha producido un error durante la búsqueda de usuarios que se deben eliminar previamente.", 

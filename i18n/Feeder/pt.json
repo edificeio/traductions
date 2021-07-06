@@ -14,6 +14,7 @@
         "email.signature": "Atenciosamente,", 
         "empty.attribute": "O atributo {0} está vazio.", 
         "empty.required.user.attribute": "Usuário sem nome ou sobrenome: {0}", 
+        "error.file.separator": "Ocorreu um erro durante a recuperação do arquivo",
         "error.find.externalIds": "Seus arquivos contêm erros. Verifique que o formato é CSV, que os separadores são pontos-vírgulas, que as colunas correspondem com os modelos propostos no link \"Mais informações...\", que as turmas possuem exatamente o mesmo nome em todos os arquivos e que as referências dos alunos no arquivo dos pais correspondem a alunos que existam.", 
         "error.find.ids": "Erro durante a busca por nomes de usuários", 
         "error.find.preDelete": "Erro durante a busca por usuários a pré-apagar", 

@@ -25,8 +25,8 @@
         "stats.dailyPeak": "Tagesspitze Logins", 
         "stats.date": "Date", 
         "stats.day": "Tag", 
-        "stats.def.connectionsByUniqueVisitor": "Dieser Indikator misst die Häufigkeit der Nutzung der Plattform durch einen einzelnen Benutzer über einen bestimmten Zeitraum.", 
-        "stats.def.uniqueVisitor": "Dies ist ein Benutzer, der unabhängig von der Anzahl der Verbindungen zur Plattform in einem bestimmten Zeitraum als einzigartig identifiziert wird.", 
+        "stats.def.connectionsByUniqueVisitor": "Mit diesem Indikator lässt sich die Häufigkeit der Nutzung der Plattform durch einen einmaligen Benutzer über einen gegebenen Zeitraum messen.", 
+        "stats.def.uniqueVisitor": "Dies ist ein Benutzer, der unabhängig von der Anzahl der Anmeldungen auf der Plattform während eines gegebenen Zeitraums als einmaliger Benutzer erfasst wird.", 
         "stats.definitions": "*Definitionen", 
         "stats.device.desktop": "Computer", 
         "stats.device.mobile_app": "Mobile App", 
@@ -79,6 +79,8 @@
         "stats.mostUsedConnector": "Meistverwendeter Connector", 
         "stats.mostUsedConnector.allConnectors": "Alle Connectors", 
         "stats.mostUsedTool": "Meistverwendete App", 
+        "stats.mostusedapps.allapps": "Alle Anwendungen", 
+        "stats.mostusedconnector.allconnectors": "Alle Connectors", 
         "stats.none": "Keine", 
         "stats.onboarding.adml.bottomlevelstructure": "Sie können die Daten Ihrer Einrichtung mit oder ohne Detailangaben nach Klassen exportieren.", 
         "stats.onboarding.adml.toplevelstructure": "Sie können die Daten Ihrer verschiedenen Strukturen konsolidiert oder detailliert exportieren. <br/>Auf der Ebene Ihrer Einrichtungen können Sie auch entscheiden, ob Sie die Statistiken nach Klassen exportieren möchten.", 
@@ -108,6 +110,7 @@
         "stats.week": "Woche", 
         "stats.weekOf": "Woche vom ", 
         "stats.weeklyPeak": "Wochenspitze Logins", 
+        "webconference": "Zugang zu einem virtuellen Raum", 
         "workspace": "Dokumentenbereich", 
         "zimbra": "E-Mail"
 }

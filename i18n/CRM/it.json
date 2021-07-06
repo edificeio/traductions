@@ -50,6 +50,10 @@
         "crm.subscription.header.payer": "Payer information", 
         "crm.subscription.header.structure": "Schools", 
         "crm.subscription.header.summary": "Summary", 
+        "crm.subscription.i18.date.pattern": "YYYY/DD/MM", 
+        "crm.subscription.i18.lang.locale": "en", 
+        "crm.subscription.i18.title.m": "Mr.", 
+        "crm.subscription.i18.title.mme": "Mrs.", 
         "crm.subscription.item.duration.custom": "Custom", 
         "crm.subscription.item.duration.one": "1 year", 
         "crm.subscription.item.duration.three": "3 years", 
@@ -166,9 +170,5 @@
         "crm.subscription.summary.warning": "This form serves as a purchase order and represents a financial commitment on the part of the specified payer.", 
         "crm.subscription.unrecognized.field.email": "Invalid email format", 
         "crm.subscription.unrecognized.field.uai": "Invalid UAI format", 
-        "crm.subscription.unrecognized.field.zipcode": "Invalid zip code format", 
-        "crm.subscription.i18.date.pattern": "YYYY/DD/MM", 
-        "crm.subscription.i18.lang.locale": "en", 
-        "crm.subscription.i18.title.m": "Mr.", 
-        "crm.subscription.i18.title.mme": "Mrs."
+        "crm.subscription.unrecognized.field.zipcode": "Invalid zip code format"
 }
