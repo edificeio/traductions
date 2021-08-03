@@ -26,7 +26,7 @@
         "stats.date": "Data", 
         "stats.day": "Dia", 
         "stats.def.connectionsByUniqueVisitor": "Questo indicatore consente di valutare la frequenza di utilizzo della piattaforma per singolo utente nell'arco di un dato periodo.", 
-        "stats.def.uniqueVisitor": "Si tratta di un utente identificato come singolo senza considerare il numero di connessioni alla piattaforma nell'arco di un dato periodo.",
+        "stats.def.uniqueVisitor": "Si tratta di un utente identificato come singolo senza considerare il numero di connessioni alla piattaforma nell'arco di un dato periodo.", 
         "stats.definitions": "*Definições", 
         "stats.device.desktop": "Dispositivo", 
         "stats.device.mobile_app": "App mobile", 
