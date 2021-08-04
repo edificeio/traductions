@@ -523,7 +523,7 @@
         "management.structure.informations.sourceType.automatic": "Automatic (academic directory)", 
         "management.structure.informations.sourceType.automatic.help": "Opting for automatic account importing means that the data are transmitted from your school district. User accounts should primarily be verified (adding/updating accounts) using academic software (SCONET, SIECLE, STSweb, etc.).", 
         "management.structure.informations.sourceType.manual": "Manual", 
-        "management.structure.informations.sourceType.manual.help": "Opting for manual account importing means the school must upload data to its user accounts itself. To do so, you must create accounts one by one or import your accounts from a CSV file in the import/export section.", 
+        "management.structure.informations.sourceType.manual.help": "A manual information source means that the school must enter data into user accounts itself. To do so, you must create accounts one by one or import accounts via a CSV file in the Import/export section of the Admin Console.",
         "management.structure.informations.stats": "Statistics", 
         "management.structure.informations.stats.personnels.active": "activated personnel", 
         "management.structure.informations.stats.personnels.inactive": "non-activated personnel", 

@@ -523,7 +523,7 @@
         "management.structure.informations.sourceType.automatic": "Automatico (registro accademico)", 
         "management.structure.informations.sourceType.automatic.help": "Alimentazione automatica significa che i dati sono trasmessi attraverso il ministero. La verifica degli account utenti (creazione/ aggiornamento) deve pertanto avvenire, di preferenza, con programmi ministeriali  (SCONET / SIECLE / STSweb, ...).", 
         "management.structure.informations.sourceType.manual": "Manuale", 
-        "management.structure.informations.sourceType.manual.help": "Per sorgente di alimentazione manuale si intende che è l'istituto stesso ad alimentare gli account utenti. Per questo, puoi creare gli account uno ad uno oppure realizzare un'esportazione CSV dalla sezione  Importazione/esportazione.", 
+        "management.structure.informations.sourceType.manual.help": "Fonte di alimentazione manuale vuol dire che è la scuola stessa ad inserire i dati relativi agli account. Se si sceglie questa opzione, è necessario creare gli account uno ad uno oppure importarli tramite file csv dalla sezione Importazione/esportazione della console di amministrazione.",
         "management.structure.informations.stats": "Statistiche", 
         "management.structure.informations.stats.personnels.active": "personale attivato", 
         "management.structure.informations.stats.personnels.inactive": "personale non attivato", 

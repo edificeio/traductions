@@ -523,7 +523,7 @@
         "management.structure.informations.sourceType.automatic": "Automática (directorio académico)", 
         "management.structure.informations.sourceType.automatic.help": "Una fuente de información automática significa que la academia transmite los datos. Las cuentas de usuario deben verificarse principalmente (agregar/actualizar) utilizando software académico (SCONET, SIECLE, STSweb, etc.).", 
         "management.structure.informations.sourceType.manual": "Manual", 
-        "management.structure.informations.sourceType.manual.help": "Una fuente de información manual significa que la escuela debe cargar los datos en las cuentas de usuario. Para hacerlo, debe crear las cuentas una por una o importar las cuentas desde un archivo CSV en la sección de importación/exportación.", 
+        "management.structure.informations.sourceType.manual.help": "Una fuente de información manual significa que la escuela debe cargar los datos en las cuentas de usuario. Para hacerlo, debe crear las cuentas una por una o importar las cuentas desde un archivo CSV en la sección de importación/exportación de la consola de administración.",
         "management.structure.informations.stats": "Estadísticas", 
         "management.structure.informations.stats.personnels.active": "personal activado", 
         "management.structure.informations.stats.personnels.inactive": "personal no activado", 
