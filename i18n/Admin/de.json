@@ -223,6 +223,7 @@
         "import.classFromFile": "Klassen Ihrer Datei", 
         "import.classToMap": "Zugeordnete Klassen", 
         "import.classesChecking": "Überprüfung der Klassen", 
+        "import.classesChecking.info.0": "Assoziation und Erstellung von Klassen",
         "import.classesChecking.info.1": "Beim Import werden die Klassen – wenn möglich – automatisch zugeordnet.", 
         "import.classesChecking.info.2": "Wird für eine Klasse keine Zuordnung gefunden, erscheint eine Meldung <strong>\"die Klasse 'Name_Klasse' wird angelegt\"</strong>", 
         "import.classesChecking.info.3": "Sie können die Klassen dann von Hand zuordnen. Dadurch können Benennungsfehler behoben werden, die zur Erstellung von doppelten Klasseneinträgen führen", 

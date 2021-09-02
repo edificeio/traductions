@@ -223,6 +223,7 @@
         "import.classFromFile": "File classes", 
         "import.classToMap": "Associated classes", 
         "import.classesChecking": "Class verification", 
+        "import.classesChecking.info.0": "Association and class creation",
         "import.classesChecking.info.1": "The import will associate classes automatically when possible.", 
         "import.classesChecking.info.2": "If no associations are found for a class, the message <strong>\"the class “class_name” will be created” </strong> will appear", 
         "import.classesChecking.info.3": "You can then manually associate classes. This will resolve naming errors that result in duplicate classes", 

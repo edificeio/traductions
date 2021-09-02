@@ -223,6 +223,7 @@
         "import.classFromFile": "Clases del archivo", 
         "import.classToMap": "Clases asociadas", 
         "import.classesChecking": "Comprobación de las clases", 
+        "import.classesChecking.info.0": "Asociación y creación de clases",
         "import.classesChecking.info.1": "La importación asocia automáticamente las clases siempre que sea posible.", 
         "import.classesChecking.info.2": "Si no se encuentra ninguna asociación para una clase, aparece el mensaje <strong>\"se creará la clase 'nom_classe'\"</strong>", 
         "import.classesChecking.info.3": "Por lo tanto, puede asociar manualmente las clases. De este modo se resuelven los errores de nomenclatura que conducen a la creación de clases duplicadas", 

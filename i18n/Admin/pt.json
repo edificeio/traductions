@@ -223,6 +223,7 @@
         "import.classFromFile": "Turmas dos arquivo", 
         "import.classToMap": "Turmas associadas", 
         "import.classesChecking": "Verificação das turmas", 
+        "import.classesChecking.info.0": "Associação e criação de classes",
         "import.classesChecking.info.1": "Sempre que possível, a importação associa automaticamente as turmas.", 
         "import.classesChecking.info.2": "Se nenhuma associação for encontrada para uma turma, aparecerá a mensagem <strong>\"a turma 'nome_turma' será criada\"</strong> ", 
         "import.classesChecking.info.3": "Você poderá então associar manualmente a turma. Isso possibilita solucionar os erros de nomeação que levam à criação de turmas repetidas.", 
