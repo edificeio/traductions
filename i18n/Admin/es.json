@@ -520,7 +520,7 @@
         "management.structure.informations.parents.detach": "Desvincular de la estructura primaria", 
         "management.structure.informations.reset.name.success.content": "El nombre predeterminado se restablecerá durante la próxima importación.", 
         "management.structure.informations.reset.name.success.title": "Nombre restablecido", 
-        "management.structure.informations.sourceType": "Fuente de información de las cuentas", 
+        "management.structure.informations.sourceType": "Modo de alimentación de la cuentas", 
         "management.structure.informations.sourceType.automatic": "Automática (directorio académico)", 
         "management.structure.informations.sourceType.automatic.help": "Una fuente de información automática significa que la academia transmite los datos. Las cuentas de usuario deben verificarse principalmente (agregar/actualizar) utilizando software académico (SCONET, SIECLE, STSweb, etc.).", 
         "management.structure.informations.sourceType.manual": "Manual", 

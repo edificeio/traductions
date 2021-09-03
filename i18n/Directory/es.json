@@ -129,7 +129,7 @@
         "classAdmin.searchStudent": "Buscar alumno", 
         "classAdmin.select.classroom": "Clase para cambiar", 
         "classAdmin.simplePdf": "Archivos de inicio de sesión - Simplificados - [[date]].pdf", 
-        "classAdmin.structure.informations.sourceType": "Fuente de información de las cuentas:", 
+        "classAdmin.structure.informations.sourceType": "Modo de alimentación de la cuentas:", 
         "classAdmin.structure.informations.sourceType.automatic": "Automática (directorio académico)", 
         "classAdmin.structure.informations.sourceType.automatic.help": "Una fuente de información automática significa que la academia transmite los datos. Las cuentas de usuario deben verificarse principalmente (agregar/actualizar) utilizando software académico (SCONET, SIECLE, STSweb, etc.).", 
         "classAdmin.structure.informations.sourceType.manual": "Manual", 
