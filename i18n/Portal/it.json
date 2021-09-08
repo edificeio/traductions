@@ -383,6 +383,7 @@
         "folders.errors.duplicate": "Aggiornamento non riuscito. Esiste già un elemento con lo stesso nome.", 
         "folders.errors.duplicate.file": "Non è stato possibile importare il file. Esiste già un elemento con lo stesso nome.", 
         "folders.errors.duplicate.folder": "Non è stato possibile creare la cartella. Esiste già un elemento con lo stesso nome.", 
+        "form": "Modulo",
         "forum": "Forum", 
         "fr_FR": "Francese", 
         "friday": "venerdì", 

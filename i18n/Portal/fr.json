@@ -383,6 +383,7 @@
         "folders.errors.duplicate": "La mise à jour a échoué car un élément du même nom existe déjà", 
         "folders.errors.duplicate.file": "Le fichier n'a pas été importé car un élement du même nom existe déjà", 
         "folders.errors.duplicate.folder": "Le dossier n'a pas été crée car un élement du même nom existe déjà", 
+        "form": "Formulaire", 
         "forum": "Forum", 
         "fr_FR": "Français", 
         "friday": "vendredi", 

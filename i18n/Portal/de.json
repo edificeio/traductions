@@ -383,6 +383,7 @@
         "folders.errors.duplicate": "Die Aktualisierung ist fehlgeschlagen, da ein Element mit demselben Namen bereits existiert", 
         "folders.errors.duplicate.file": "Die Datei wurde nicht importiert, da ein Element mit demselben Namen bereits existiert", 
         "folders.errors.duplicate.folder": "Der Ordner wurde nicht erstellt, da ein Element mit demselben Namen bereits existiert", 
+        "form": "Formular",
         "forum": "Forum", 
         "fr_FR": "Französisch", 
         "friday": "Freitag", 

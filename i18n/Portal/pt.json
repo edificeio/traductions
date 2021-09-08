@@ -383,6 +383,7 @@
         "folders.errors.duplicate": "Ocorreu um erro durante a atualização porque um item com o mesmo nome já existe.", 
         "folders.errors.duplicate.file": "O arquivo não foi importado porque um item com o mesmo nome já existe", 
         "folders.errors.duplicate.folder": "A pasta não foi criada porque um item com o mesmo nome já existe", 
+        "form": "Formulário",
         "forum": "Fórum", 
         "fr_FR": "Francês", 
         "friday": "sexta", 

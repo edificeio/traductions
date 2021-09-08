@@ -383,6 +383,7 @@
         "folders.errors.duplicate": "The update failed because an item with the same name already exists", 
         "folders.errors.duplicate.file": "The file was not imported because an item with the same name already exists", 
         "folders.errors.duplicate.folder": "The folder was not created because an item with the same name already exists", 
+        "form": "Form",
         "forum": "Forum", 
         "fr_FR": "French", 
         "friday": "Friday", 
