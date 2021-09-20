@@ -668,6 +668,8 @@
         "timeline.workspace.shared.infolder": "in the folder", 
         "timeline.workspace.shared.scrapbook": "shared the multimedia notebook with you", 
         "timeline.workspace.storage.size.alert": "Your storage space is almost full.", 
+        "timeline.zimbra.sent.message": "sent you a message", 
+        "timeline.zimbra.storage.size.alert": "Your storage space is almost full.", 
         "timelinegenerator": "Timeline", 
         "timelinegenerator.share": "Timeline shared", 
         "timelinegenerator.timeline.shared": "shared with you the timeline ", 

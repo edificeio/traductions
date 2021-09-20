@@ -680,6 +680,8 @@
         "timeline.workspace.shared.infolder": "dans le dossier", 
         "timeline.workspace.shared.scrapbook": "a partagé avec vous le cahier multimédia", 
         "timeline.workspace.storage.size.alert": "Votre espace de stockage est bientôt plein.", 
+        "timeline.zimbra.sent.message": "vous a envoyé un message ", 
+        "timeline.zimbra.storage.size.alert": "Votre espace de stockage est bientôt plein.", 
         "timelinegenerator": "Frise chronologique", 
         "timelinegenerator.share": "Partage d'une frise chronologique", 
         "timelinegenerator.timeline.shared": "vous a partagé la frise chronologique ", 
