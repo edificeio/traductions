@@ -191,7 +191,7 @@
         "crm.orders.create.customer.comments.title": "Commentaire pour traitement", 
         "crm.orders.create.disable_vat": "Commande exonérée de T.V.A.", 
         "crm.orders.create.infos": "Zone de saisie libre", 
-        "crm.orders.create.infos.placeholder": "Bon de commande\n\nNuméro de marché\n\nNuméro de dossier\n\nNuméro engagement\n\n...", 
+        "crm.orders.create.infos.placeholder": "Bon de commande / Numéro de marché / Numéro de dossier / Numéro engagement...",
         "crm.orders.create.payers.placeholder": "Rechercher un payeur", 
         "crm.orders.create.payers.title": "Infos client / payeur", 
         "crm.orders.create.references.title": "Références à rappeler", 
