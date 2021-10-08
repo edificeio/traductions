@@ -808,7 +808,7 @@
         "services": "Services", 
         "services.application.list.empty": "No applications", 
         "services.application.message.targetWarning": "This application's interface is designed for {{target == 1D? Elementary school: Secondary school}} only", 
-        "services.application.roles.list.empty": "You do not have access to role configuration for this applicationt", 
+        "services.application.roles.list.empty": "You do not have access to role configuration for this application", 
         "services.application.search": "Look for an application", 
         "services.card.applications": "Manage applications", 
         "services.card.connectors": "Manage connectors", 
