@@ -81,7 +81,7 @@
         "crm.invoices.filters.date": "Date de facturation", 
         "crm.invoices.filters.invoicenum": "N° de facture", 
         "crm.invoices.filters.kind": "Type de document", 
-        "crm.invoices.filters.ordernum": "N° de commande", 
+        "crm.invoices.filters.ordernum": "Réf. de commande", 
         "crm.invoices.filters.search": "Recherche par N° ou payeur", 
         "crm.invoices.filters.state": "Status de facturation", 
         "crm.invoices.import.credit.number": "Votre numéro d'avoir est le", 
