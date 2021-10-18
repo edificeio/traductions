@@ -24,7 +24,7 @@
         "calendar.event.header.details": "Détails", 
         "calendar.event.header.recurrence": "Récurrence", 
         "calendar.event.location": "Lieu", 
-        "calendar.event.not.all.calendar.rights": "Vous ne pouvez pas modifier cet événement car vous n'avez pas les droits nécessaire sur l'un des agendas.", 
+        "calendar.event.not.all.calendar.rights": "Vous n'avez pas les droits de modification sur cet évènement.", 
         "calendar.event.owner": "Créateur de l'événement", 
         "calendar.event.recurrence": "Récurrence", 
         "calendar.event.recurrent": "Événement récurrent", 

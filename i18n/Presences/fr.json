@@ -49,7 +49,7 @@
         "presences.absence.reason.notebook.into.account": "Pris en compte bulletin", 
         "presences.absence.reason.regularisation.necessary": "Régularisation nécessaire", 
         "presences.absence.reason.this": "Motif de l'absence", 
-        "presences.absence.reason.title": "Motifs d'absences individuelles", 
+        "presences.absence.reason.title": "Motifs d'absences", 
         "presences.absence.regularise": "Régul.", 
         "presences.absence.select.empty": "Sans motif", 
         "presences.absence.select.multiple": "Motifs multiples", 
