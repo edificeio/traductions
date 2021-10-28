@@ -388,6 +388,7 @@
         "directory.isolatedUsers": "Pessoas sem atribuição", 
         "directory.isolatedUsersInStructure": "Pessoas sem turma", 
         "directory.kilobyte": "KiloByte(s)", 
+        "directory.lastLogin": "Última conexão", 
         "directory.lastName": "Sobrenome", 
         "directory.launchImport": "Iniciar importação de pessoas", 
         "directory.launchUserExport": "Iniciar exportação de pessoas", 

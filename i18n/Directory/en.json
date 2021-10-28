@@ -388,6 +388,7 @@
         "directory.isolatedUsers": "Users with no attachments", 
         "directory.isolatedUsersInStructure": "Users with no class", 
         "directory.kilobyte": "Kilobyte(s)", 
+        "directory.lastLogin": "Last connection",
         "directory.lastName": "Name", 
         "directory.launchImport": "Start user import", 
         "directory.launchUserExport": "Start user export", 

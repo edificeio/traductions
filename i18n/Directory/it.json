@@ -388,6 +388,7 @@
         "directory.isolatedUsers": "Utenti non collegati", 
         "directory.isolatedUsersInStructure": "Utenti senza classe", 
         "directory.kilobyte": "Kilobyte(s)", 
+        "directory.lastLogin": "Ultima connessione", 
         "directory.lastName": "Cognome", 
         "directory.launchImport": "Avviare l'importazione di utenti.", 
         "directory.launchUserExport": "Avvia l'esportazione", 
