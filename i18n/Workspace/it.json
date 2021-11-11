@@ -162,6 +162,7 @@
         "workspace.element.uri.notfound": "I file o le cartelle sono stati spostati in una cartella a cui non accesso, effettua una ricerca nell'area documentale per trovarli.", 
         "workspace.empty.trash": "Svuota il cestino", 
         "workspace.empty.trash.confirm": "Il cestino è stato svuotato", 
+        "workspace.external.open": "Digita", 
         "workspace.files.warning.content": "<p>La condivisione di un file ne comporta <b>lo spostamento all'interno dell'area documentale condivisa.</b> Per mantenere il file nei documenti personali fanne una copia prima di condividerlo.</p>", 
         "workspace.files.warning.title": "Condividi file", 
         "workspace.folder.already.exists": "La cartella esiste già.", 

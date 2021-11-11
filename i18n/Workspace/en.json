@@ -162,6 +162,7 @@
         "workspace.element.uri.notfound": "The files or folders have been moved to a folder that you cannot access. You can find them by searching the entire Filespace.", 
         "workspace.empty.trash": "Empty trash", 
         "workspace.empty.trash.confirm": "The trash has been emptied.", 
+        "workspace.external.open": "Edit", 
         "workspace.files.warning.content": "<p>Sharing a file will<b>move it to the shared Filespace.b> To keep the file in your personal document folder, copy it before sharing it.</p>", 
         "workspace.files.warning.title": "Share file", 
         "workspace.folder.already.exists": "The folder already exists", 

@@ -162,6 +162,7 @@
         "workspace.element.uri.notfound": "Los archivos o carpetas se han movido a una carpeta a la que no tiene acceso, puede encontrarlos buscando en todo el espacio documental", 
         "workspace.empty.trash": "Vaciar papelera", 
         "workspace.empty.trash.confirm": "La papelera se ha vaciado", 
+        "workspace.external.open": "Editar", 
         "workspace.files.warning.content": "<p>Al compartir un archivo, este <b>se mueve al espacio Documentos compartidos.<b> Para mantener el archivo en sus documentos personales, haga una copia antes de compartirlo.</p>", 
         "workspace.files.warning.title": "Compartir archivo", 
         "workspace.folder.already.exists": "La carpeta ya existe.", 

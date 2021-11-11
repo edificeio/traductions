@@ -57,6 +57,7 @@
         "scrapbook.create": "Heft erstellen", 
         "scrapbook.display.fullscreen": "Im Vollbildmodus anzeigen", 
         "scrapbook.duplicate": "Duplizieren", 
+        "scrapbook.edit.btn": "Edit", 
         "scrapbook.edit.chooseColor": "Wählen Sie eine Farbe aus", 
         "scrapbook.edit.coverColor": "Umschlagfarbe wählen", 
         "scrapbook.edit.properties": "Eigenschaften ändern", 

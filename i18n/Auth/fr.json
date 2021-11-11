@@ -37,7 +37,7 @@
         "auth.mail": "Courriel", 
         "auth.message.header": "Mot de passe oublié", 
         "auth.message.title": "Mot de passe oublié", 
-        "auth.notify.invalid.mail.login": "Aucune adresse courriel renseignée pour cet utilisateur. Veuillez contacter l'administrateur ENT de votre établissement.",
+        "auth.notify.invalid.mail.login": "Aucune adresse courriel renseignée pour cet utilisateur. Veuillez contacter l'administrateur ENT de votre établissement.", 
         "auth.notify.invalid.receivers.all.login": "Échec de l'envoi, le numéro de téléphone enregistré n'est pas valide.", 
         "auth.notify.invalid.receivers.all.mail": "Échec de l'envoi, le numéro de téléphone enregistré n'est pas valide.", 
         "auth.notify.mail.sent": "Courriel envoyé.", 

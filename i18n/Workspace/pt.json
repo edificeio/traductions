@@ -162,6 +162,7 @@
         "workspace.element.uri.notfound": "Os arquivos ou pastas foram tranferidos para uma pasta à qual você não tem acesso. Efetue uma busca no espaço de documentos para encontrá-los.", 
         "workspace.empty.trash": "Esvaziar lixeira", 
         "workspace.empty.trash.confirm": "A lixeira foi esvaziada.", 
+        "workspace.external.open": "Editar", 
         "workspace.files.warning.content": "<p>Quando um arquivo for compartilhado ele <b>será tranferido ao espaço de documentos compartilhados</b> Para manter os arquivos em seus documentos pessoais, faça uma cópia antes de compartilhá-lo.</p>", 
         "workspace.files.warning.title": "Compartilhar arquivo", 
         "workspace.folder.already.exists": "A pasta já existe", 

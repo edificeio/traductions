@@ -57,6 +57,7 @@
         "scrapbook.create": "Criar um caderno", 
         "scrapbook.display.fullscreen": "Visualizar na tela inteira", 
         "scrapbook.duplicate": "Duplicar", 
+        "scrapbook.edit.btn": "Edit", 
         "scrapbook.edit.chooseColor": "Escolher cor", 
         "scrapbook.edit.coverColor": "Escolher cor da capa", 
         "scrapbook.edit.properties": "Modificar as propriedades", 

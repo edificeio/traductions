@@ -57,6 +57,7 @@
         "scrapbook.create": "New notebook", 
         "scrapbook.display.fullscreen": "Enable fullscreen", 
         "scrapbook.duplicate": "Duplicate", 
+        "scrapbook.edit.btn": "Edit", 
         "scrapbook.edit.chooseColor": "Choose a color", 
         "scrapbook.edit.coverColor": "Choose the cover color", 
         "scrapbook.edit.properties": "Edit properties", 

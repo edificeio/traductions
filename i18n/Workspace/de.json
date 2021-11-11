@@ -162,6 +162,7 @@
         "workspace.element.uri.notfound": "Die Dateien oder Ordner wurden in einen Ordner verschoben, zu dem Sie keinen Zugang haben; Sie können sie wiederfinden, indem Sie den gesamten Dokumentenbereich durchsuchen", 
         "workspace.empty.trash": "Papierkorb leeren", 
         "workspace.empty.trash.confirm": "Der Papierkorb wurde geleert.", 
+        "workspace.external.open": "Bearbeiten", 
         "workspace.files.warning.content": "<p>Die Freigabe einer Datei bewirkt <b>ihre Verschiebung in den Bereich Freigegebene Dokumente.</b> Um die Datei in Ihren persönlichen Dokumenten zu behalten, erstellen Sie eine Kopie, bevor Sie sie freigeben.</p>", 
         "workspace.files.warning.title": "Teilen einer Datei", 
         "workspace.folder.already.exists": "Der Ordner existiert bereits.", 
