@@ -27,7 +27,7 @@
         "calendar.event.header.recurrence": "Periodizität", 
         "calendar.event.location": "Ort", 
         "calendar.event.not.all.calendar.rights": "Sie haben keine Bearbeitungsrechte für dieses Ereignis.", 
-        "calendar.event.owner": "Ersteller des Ereignisses", 
+        "calendar.event.owner": "Ersteller des Ereignisses:", 
         "calendar.event.recurrence": "Periodizität", 
         "calendar.event.recurrent": "Wiederkehrendes Ereignis", 
         "calendar.event.remove.all.from.recurrence": "Alle Ereignisse aus den wiederkehrenden Veranstaltungen entfernen", 

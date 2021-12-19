@@ -27,7 +27,7 @@
         "calendar.event.header.recurrence": "Recurrence", 
         "calendar.event.location": "Place", 
         "calendar.event.not.all.calendar.rights": "You do not have editing rights for this event.", 
-        "calendar.event.owner": "Event creator", 
+        "calendar.event.owner": "Event creator:", 
         "calendar.event.recurrence": "Recurrence", 
         "calendar.event.recurrent": "Recurring event", 
         "calendar.event.remove.all.from.recurrence": "Stop all recurring events", 

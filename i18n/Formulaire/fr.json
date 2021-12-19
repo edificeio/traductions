@@ -41,7 +41,7 @@
         "formulaire.error.formService.restore": "Une erreur est survenue lors de la restauration du formulaire", 
         "formulaire.error.formService.unshare": "Une erreur est survenue lors de la suppression du partage du formulaire", 
         "formulaire.error.formService.update": "Une erreur est survenue lors de la sauvegarde du formulaire", 
-        "formulaire.error.question.reorganization": "Wrong reorganization direction, should be : UP or DOWN", 
+        "formulaire.error.question.reorganization": "Direction de réorganisation inconnue.", 
         "formulaire.error.question.sync": "Une erreur est survenue lors de la synchronisation des questions", 
         "formulaire.error.questionChoice.sync": "Une erreur est survenue lors de la synchronisation des choix de question", 
         "formulaire.error.questionChoiceService.create": "Une erreur est survenue lors de la création du nouveau choix de question", 
