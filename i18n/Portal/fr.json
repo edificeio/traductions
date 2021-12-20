@@ -670,7 +670,7 @@
         "video.header.upload.mobile": "Charger", 
         "video.msg": "Souriez, vous êtes filmé(e) ! Vous pouvez enregistrer jusqu'à [[recordMaxTime]] minutes de vidéo.", 
         "video.onboarding.headline": "Nouveau", 
-        "video.onboarding.text": "Vous pouvez désormais vous enregistrer en vidéo et charger vos propres fichiers vidéos directement depuis l’éditeur !", 
+        "video.onboarding.text": "Vous pouvez désormais vous enregistrer en vidéo et charger vos propres fichiers vidéo directement depuis l’éditeur !", 
         "video.play": "Lire", 
         "video.redo": "Refaire", 
         "video.start.camera": "Activer la caméra", 
