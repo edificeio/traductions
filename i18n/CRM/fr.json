@@ -464,7 +464,7 @@
         "crm.subscription.item.field.totalprice": "Prix total HT (€)", 
         "crm.subscription.item.field.vat": "Mon établissement se situe (à renseigner pour le calcul de la TVA) :", 
         "crm.subscription.item.field.vat.option.domtom": "Dans les DOM-TOM", 
-        "crm.subscription.item.field.vat.option.france": "En France", 
+        "crm.subscription.item.field.vat.option.france": "En France métropolitaine", 
         "crm.subscription.item.field.vat.option.international": "A l'international", 
         "crm.subscription.item.mandatory.fields": "Les champs suivis d'un * sont obligatoires.", 
         "crm.subscription.item.title": "Abonnement", 

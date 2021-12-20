@@ -78,7 +78,7 @@
         "crm.subscription.item.field.totalprice": "Total price, excluding tax (€)", 
         "crm.subscription.item.field.vat": "My school is located in (information needed to calculate VAT):", 
         "crm.subscription.item.field.vat.option.domtom": "In France's Overseas Departments and Territories", 
-        "crm.subscription.item.field.vat.option.france": "In France", 
+        "crm.subscription.item.field.vat.option.france": "In metropolitan France", 
         "crm.subscription.item.field.vat.option.international": "Abroad", 
         "crm.subscription.item.mandatory.fields": "Fields marked by an * are mandatory.", 
         "crm.subscription.item.title": "Subscription", 

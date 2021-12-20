@@ -78,7 +78,7 @@
         "crm.subscription.item.field.totalprice": "Precio total sin IVA (€)", 
         "crm.subscription.item.field.vat": "Mi establecimiento se encuentra en (a completar para el cálculo del IVA):", 
         "crm.subscription.item.field.vat.option.domtom": "En los departamentos y territorios de ultramar", 
-        "crm.subscription.item.field.vat.option.france": "En Francia", 
+        "crm.subscription.item.field.vat.option.france": "En Francia metropolitana", 
         "crm.subscription.item.field.vat.option.international": "En el extranjero", 
         "crm.subscription.item.mandatory.fields": "Los campos marcados con un asterisco (*) son obligatorios.", 
         "crm.subscription.item.title": "Suscripción", 
