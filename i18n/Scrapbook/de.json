@@ -62,6 +62,7 @@
         "scrapbook.edit.coverColor": "Umschlagfarbe wählen", 
         "scrapbook.edit.properties": "Eigenschaften ändern", 
         "scrapbook.editLandscapeOnly": "Richten Sie Ihren Bildschirm zur Änderung des Multimediahefts im Querformat aus", 
+        "scrapbook.error.right": "Sie haben nicht die Rechte, dieses Bild zu bearbeiten.", 
         "scrapbook.exit.fullscreen": "Vollbildmodus verlassen", 
         "scrapbook.folder.placeholder": "Name des Ordners", 
         "scrapbook.infos": "Heft von <a ng-href=\"/directory/annuaire#/user-view/[[scrapbook.owner.userId]]\">[[scrapbook.owner.displayName]]</a>. Veröffentlicht am [[$root.longDate(scrapbook.modified.$date)]].", 

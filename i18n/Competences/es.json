@@ -178,6 +178,7 @@
         "evaluation.eleve.header.bulletins": "BOLETINES", 
         "evaluation.eleve.header.followItems": "SEGUIMIENTO DE ELEMENTOS", 
         "evaluation.eleve.header.followNotes": "SEGUIMIENTO DE NOTAS", 
+        "evaluation.export.eleves.in.several.classes.err": "La exportación en pdf no es posible porque uno o varios alumnos de la clase solicitada están también en otra clase", 
         "evaluation.last.child": "Las últimas evaluaciones de", 
         "evaluation.list.empty": "No se ha creado ninguna evaluación.", 
         "evaluation.lsu.confirm.save.sts.file": "El archivo se ha guardado correctamente.", 

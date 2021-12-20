@@ -264,6 +264,7 @@
         "presences.home": "Home", 
         "presences.hour": "Hour", 
         "presences.id": "Id", 
+        "presences.in.structure": "Presence in the school", 
         "presences.incident.place.form.input.placeholder": "Playground, classroom, etc.", 
         "presences.incidents": "Incidents", 
         "presences.init.button": "Reset", 
@@ -557,6 +558,7 @@
         "presences.widgets.register": "Current roll call", 
         "presences.widgets.remarks": "Remarks", 
         "presences.widgets.statements": "Unprocessed parent reports", 
+        "presences.year": "Year", 
         "sniplet.navigation.description": "Attendance module navigation bar", 
         "sniplet.navigation.title": "Navigation"
 }

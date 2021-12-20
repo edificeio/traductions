@@ -825,6 +825,8 @@
         "services.connector.cas.removeMapping.warning": "Una asignación CAS solo se puede eliminar si no está siendo utilizada por otro conector. Se eliminará de forma permanente.", 
         "services.connector.cas.title": "Campo específico de CAS", 
         "services.connector.cas.type": "Objetivo", 
+        "services.connector.cas.xiti.outil": "Tipo de herramienta Xiti", 
+        "services.connector.cas.xiti.service": "Tipo de servicio Xiti", 
         "services.connector.create.button": "Crear conector", 
         "services.connector.create.button.cancel": "Cancelar", 
         "services.connector.create.button.submit": "Crear", 

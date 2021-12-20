@@ -825,6 +825,8 @@
         "services.connector.cas.removeMapping.warning": "A CAS mapping can only be deleted if it isn’t being used by another connector. It will be permanently deleted.", 
         "services.connector.cas.title": "CAS-specific field", 
         "services.connector.cas.type": "Target", 
+        "services.connector.cas.xiti.outil": "Type of tool Xiti", 
+        "services.connector.cas.xiti.service": "Type of service Xiti", 
         "services.connector.create.button": "Create a connector", 
         "services.connector.create.button.cancel": "Cancel", 
         "services.connector.create.button.submit": "Create", 

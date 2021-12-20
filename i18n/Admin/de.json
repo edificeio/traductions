@@ -825,6 +825,8 @@
         "services.connector.cas.removeMapping.warning": "Ein CAS-Typ kann nur gelöscht werden, wenn er von keinem Connector verwendet wird. Diese Löschung ist endgültig.", 
         "services.connector.cas.title": "CAS-spezifische Felder", 
         "services.connector.cas.type": "Ziel", 
+        "services.connector.cas.xiti.outil": "Art des Werkzeugs Xiti", 
+        "services.connector.cas.xiti.service": "Art des Dienstes Xiti", 
         "services.connector.create.button": "Connector erstellen", 
         "services.connector.create.button.cancel": "Abbrechen", 
         "services.connector.create.button.submit": "Erstellen", 

@@ -62,6 +62,7 @@
         "scrapbook.edit.coverColor": "Escolher cor da capa", 
         "scrapbook.edit.properties": "Modificar as propriedades", 
         "scrapbook.editLandscapeOnly": "Oriente a tela em modo paisagem para editar o caderno multimídia ", 
+        "scrapbook.error.right": "Não tem os direitos de editar esta imagem.", 
         "scrapbook.exit.fullscreen": "Sair da tela inteira", 
         "scrapbook.folder.placeholder": "Nome da pasta", 
         "scrapbook.infos": "Caderno de <a ng-href=\"/directory/annuaire#/user-view/[[scrapbook.owner.userId]]\">[[scrapbook.owner.displayName]]</a>. Publié le [[$root.longDate(scrapbook.modified.$date)]].", 

@@ -53,6 +53,7 @@
         "devoir.errDateDevoir": "Vous devez saisir une date de devoir comprise dans la période.", 
         "devoir.errDatePubli": "Vous ne pouvez pas saisir une date de publication antérieure à la date du devoir.", 
         "edit": "Modifier", 
+        "edt.admin.course.tags": "Labels de cours", 
         "edt.admin.import.edt": "Import emploi du temps", 
         "edt.data.information": "Si des données sont déjà existantes, l'initialisation n'aura pas d'impact et les données ne seront pas remplacées.", 
         "edt.data.init": "Initialisation des données", 

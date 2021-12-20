@@ -53,6 +53,7 @@
         "devoir.errDateDevoir": "You must enter an assignment date that falls within the period.", 
         "devoir.errDatePubli": "You cannot enter a publication date that is after the assignment date.", 
         "edit": "Edit", 
+        "edt.admin.course.tags": "Course labels", 
         "edt.admin.import.edt": "Import schedule", 
         "edt.data.information": "If the data exist already, the initialization will not impact them, and the data will not be replaced.", 
         "edt.data.init": "Data initialization", 

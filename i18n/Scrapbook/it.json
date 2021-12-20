@@ -62,6 +62,7 @@
         "scrapbook.edit.coverColor": "Scegli il colore della copertina", 
         "scrapbook.edit.properties": "Modifica le proprietà", 
         "scrapbook.editLandscapeOnly": "Ruota lo schermo in posizione orizzontale per modificare il diario multimediale ", 
+        "scrapbook.error.right": "Non hai i diritti per modificare questa immagine.", 
         "scrapbook.exit.fullscreen": "Esci dallo schermo intero", 
         "scrapbook.folder.placeholder": "Nome della cartella", 
         "scrapbook.infos": "Diario di <a ng-href=\"/directory/annuaire#/user-view/[[scrapbook.owner.userId]]\">[[scrapbook.owner.displayName]]</a>. Pubblicato il [[$root.longDate(scrapbook.modified.$date)]].", 

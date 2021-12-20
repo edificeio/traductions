@@ -178,6 +178,7 @@
         "evaluation.eleve.header.bulletins": "REPORT CARDS", 
         "evaluation.eleve.header.followItems": "ITEM TRACKING", 
         "evaluation.eleve.header.followNotes": "GRADE TRACKING", 
+        "evaluation.export.eleves.in.several.classes.err": "The pdf export is not possible because one or more students of the requested class are also in another class", 
         "evaluation.last.child": "The latest evaluations of", 
         "evaluation.list.empty": "No evaluations have been made.", 
         "evaluation.lsu.confirm.save.sts.file": "The file has been saved.", 

@@ -62,6 +62,7 @@
         "scrapbook.edit.coverColor": "Choose the cover color", 
         "scrapbook.edit.properties": "Edit properties", 
         "scrapbook.editLandscapeOnly": "Rotate your screen to landscape format to edit the multimedia notebook", 
+        "scrapbook.error.right": "You do not have the rights to edit this image.", 
         "scrapbook.exit.fullscreen": "Leave fullscreen mode", 
         "scrapbook.folder.placeholder": "Folder name", 
         "scrapbook.infos": "<a ng-href=\"/directory/annuaire#/user-view/[[scrapbook.owner.userId]]\">[[scrapbook.owner.displayName]]</a>'s notebook. Published on [[$root.longDate(scrapbook.modified.$date)]].", 

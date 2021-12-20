@@ -163,5 +163,6 @@
         "massmailing.types.UNREGULARIZED": "Non-approved absences", 
         "massmailing.unnecessary": "Not necessary", 
         "massmailing.update": "Edit", 
-        "massmailing.validate": "Confirm"
+        "massmailing.validate": "Confirm", 
+        "presences.in.structure": "Presence in the school"
 }

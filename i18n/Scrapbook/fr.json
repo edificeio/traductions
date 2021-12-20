@@ -62,6 +62,7 @@
         "scrapbook.edit.coverColor": "Choisir la couleur de la couverture", 
         "scrapbook.edit.properties": "Modifier les propriétés", 
         "scrapbook.editLandscapeOnly": "Orientez votre écran en mode paysage pour modifier le cahier multimédia", 
+        "scrapbook.error.right": "Vous n'avez pas les droits pour retoucher cette image.", 
         "scrapbook.exit.fullscreen": "Quitter le plein écran", 
         "scrapbook.folder.placeholder": "Nom du dossier", 
         "scrapbook.infos": "Cahier de <a ng-href=\"/directory/annuaire#/user-view/[[scrapbook.owner.userId]]\">[[scrapbook.owner.displayName]]</a>. Publié le [[$root.longDate(scrapbook.modified.$date)]].", 

@@ -264,6 +264,7 @@
         "presences.home": "Inicio", 
         "presences.hour": "Hora", 
         "presences.id": "Id", 
+        "presences.in.structure": "Presencia en la institución", 
         "presences.incident.place.form.input.placeholder": "Patio, clase...", 
         "presences.incidents": "Incidentes", 
         "presences.init.button": "Inicializar", 
@@ -557,6 +558,7 @@
         "presences.widgets.register": "Llamadas en curso", 
         "presences.widgets.remarks": "Observaciones", 
         "presences.widgets.statements": "Declaraciones de padres sin procesar", 
+        "presences.year": "Año", 
         "sniplet.navigation.description": "Barra de navegación del módulo Asistencias", 
         "sniplet.navigation.title": "Navegación"
 }

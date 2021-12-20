@@ -163,5 +163,6 @@
         "massmailing.types.UNREGULARIZED": "Ausencias no aprobadas", 
         "massmailing.unnecessary": "No necesario", 
         "massmailing.update": "Modificar", 
-        "massmailing.validate": "Validar"
+        "massmailing.validate": "Validar", 
+        "presences.in.structure": "Presencia en la institución"
 }

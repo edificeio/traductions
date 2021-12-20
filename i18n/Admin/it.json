@@ -825,6 +825,8 @@
         "services.connector.cas.removeMapping.warning": "È possibile eliminare un mapping CAS solo se non è utilizzata da alcun connettore. Questa cancellazione è definitiva.", 
         "services.connector.cas.title": "Campo specifico CAS", 
         "services.connector.cas.type": "Obiettivo", 
+        "services.connector.cas.xiti.outil": "Tipo di strumento Xiti", 
+        "services.connector.cas.xiti.service": "Tipo di servizio Xiti", 
         "services.connector.create.button": "Crea connettore", 
         "services.connector.create.button.cancel": "Cancella", 
         "services.connector.create.button.submit": "Crea", 

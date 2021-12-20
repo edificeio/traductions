@@ -264,6 +264,7 @@
         "presences.home": "Accueil", 
         "presences.hour": "Heure", 
         "presences.id": "Id", 
+        "presences.in.structure": "Présence dans l'établissement", 
         "presences.incident.place.form.input.placeholder": "Cour de récréation, classe...", 
         "presences.incidents": "Incidents", 
         "presences.init.button": "Initialiser", 
@@ -557,6 +558,7 @@
         "presences.widgets.register": "Appel en cours", 
         "presences.widgets.remarks": "Observations", 
         "presences.widgets.statements": "Déclarations des parents à traiter", 
+        "presences.year": "Année", 
         "sniplet.navigation.description": "Barre de navigation du module Présences", 
         "sniplet.navigation.title": "Navigation"
 }

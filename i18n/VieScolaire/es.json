@@ -53,6 +53,7 @@
         "devoir.errDateDevoir": "Debe ingresar una fecha para los deberes que esté dentro del período.", 
         "devoir.errDatePubli": "No puede ingresar una fecha de publicación anterior a la fecha de los deberes.", 
         "edit": "Modificar", 
+        "edt.admin.course.tags": "Etiquetas del curso", 
         "edt.admin.import.edt": "Ya no es posible ingresar una observación para este período", 
         "edt.data.information": "Si los datos ya existen, la inicialización no tendrá ningún efecto y los datos no cambiarán.", 
         "edt.data.init": "Inicialización de datos", 

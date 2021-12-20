@@ -825,6 +825,8 @@
         "services.connector.cas.removeMapping.warning": "Apenas é possível apagar um mapping CAS quando ele não for utilizado por nenhum conector. A supressão é definitiva.", 
         "services.connector.cas.title": "Campos específicos CAS", 
         "services.connector.cas.type": "Alvo", 
+        "services.connector.cas.xiti.outil": "Tipo de ferramenta Xiti", 
+        "services.connector.cas.xiti.service": "Tipo de serviço Xiti", 
         "services.connector.create.button": "Criar conector", 
         "services.connector.create.button.cancel": "Cancelar", 
         "services.connector.create.button.submit": "Criar", 
