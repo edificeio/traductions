@@ -686,7 +686,7 @@
         "timeline.empty.cache": "L'historique de vos notifications est masqué par défaut. Vous pouvez charger votre historique en cliquant ci-dessous.", 
         "timeline.enrol.no.username": "Vous avez été inscrit sur un cours Moodle.", 
         "timeline.enrol.username": " vous a inscrit sur son cours Moodle.", 
-        "timeline.event.shared": "vous a donné accès à l'évènement", 
+        "timeline.event.shared": "a partagé avec vous l'évènement", 
         "timeline.flash.message.seeless": "Replier le message", 
         "timeline.flash.message.seemore": "Afficher le message complet", 
         "timeline.flashmsg.duplicate.append.title": " - Copie", 
