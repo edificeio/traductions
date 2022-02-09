@@ -1,7 +1,7 @@
 {
         "xiti.admin.header": "Parámetros de la aplicación Xiti", 
         "xiti.id.collectivite": "Identificación del colectivo", 
-        "xiti.id.etab": "Identificación del establecimiento", 
+        "xiti.id.etab": "Identificación de la escuela", 
         "xiti.id.plateforme": "Identificación de la plataforma", 
         "xiti.id.projet": "Identificación del proyecto", 
         "xiti.mass.capture": "Entrada masiva", 

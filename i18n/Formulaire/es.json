@@ -1,6 +1,6 @@
 {
         "formulaire.add.element": "Agregar un elemento", 
-        "formulaire.anonymous.description": "Los nombres de usuario, apellidos, nombres y establecimientos de los encuestados no se guardarán.", 
+        "formulaire.anonymous.description": "Los nombres de usuario, apellidos, nombres y escuelas de los encuestados no se guardarán.", 
         "formulaire.anonymous.label": "Anonimizar las respuestas", 
         "formulaire.archive": "Eliminar", 
         "formulaire.at": " a ", 
@@ -164,7 +164,7 @@
         "formulaire.responses": "respuestas", 
         "formulaire.responses.count": "Respuestas", 
         "formulaire.responses.send.continue": "¿Desea continuar?", 
-        "formulaire.responses.send.selectStructure": "Seleccione su establecimiento: ", 
+        "formulaire.responses.send.selectStructure": "Seleccione su escuela: ", 
         "formulaire.responses.send.text": "Una vez que se haya enviado el formulario, ya no podrá modificar las respuestas.", 
         "formulaire.responses.send.title": "Validar envío", 
         "formulaire.restore": "Restaurar", 

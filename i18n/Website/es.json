@@ -41,6 +41,6 @@
         "website.subdomain": "Nombre de subdominio", 
         "website.template.choice": "Plantilla para el sitio web:", 
         "website.title": "Sitio web", 
-        "website.uai": "UAI del establecimiento", 
+        "website.uai": "UAI de la escuela", 
         "website.url": "URL del sitio"
 }

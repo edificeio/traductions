@@ -39,7 +39,7 @@
         "appregistry.advancedParams": "Configuraciones avanzadas", 
         "appregistry.app.is.applocked": "Esta aplicación es responsabilidad del servicio de páginas, póngase en contacto con el autor para cualquier modificación.", 
         "appregistry.app.is.locked": "La aplicación está bloqueada", 
-        "appregistry.app.is.not.scopeable": "No dispone de los derechos para modificar los parámetros de este conector ya que está compartido con otros establecimientos.", 
+        "appregistry.app.is.not.scopeable": "No dispone de los derechos para modificar los parámetros de este conector ya que está compartido con otras escuelas.", 
         "appregistry.app.properties": "Propiedades", 
         "appregistry.appParam": "Configuración de aplicaciones", 
         "appregistry.appRoles": "Roles de aplicación", 

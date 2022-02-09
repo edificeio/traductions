@@ -21,7 +21,7 @@
         "community.mine": "Mis comunidades", 
         "community.name.label": "Título", 
         "community.name.placeholder": "Introduzca un nombre para la comunidad", 
-        "community.name.unique.error": "Debe introducirse el nombre exclusivo de la comunidad dentro del establecimiento", 
+        "community.name.unique.error": "Debe introducirse el nombre exclusivo de la comunidad dentro de la escuela", 
         "community.norights": "No tiene suficientes derechos para editar esta comunidad", 
         "community.notfound": "La comunidad solicitada no es accesible o ha sido eliminada", 
         "community.rights.notsynced": "No ha sido posible sincronizar el uso compartido para los servicios. Los miembros de la comunidad no podrán acceder a los contenidos de ciertos servicios", 
