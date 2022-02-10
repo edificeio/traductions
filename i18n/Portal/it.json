@@ -671,6 +671,8 @@
         "video.msg": "Sorridi, sei filmato(a)! Puoi registrare fino a [[recordMaxTime]] minuti di video.", 
         "video.onboarding.headline": "Nuovo", 
         "video.onboarding.text": "Ora puoi registrarti in video e caricare i tuoi file video direttamente dall'editor!", 
+        "video.onboarding.cancel": "Chiudi",
+        "video.onboarding.confirm": "Conferma",
         "video.play": "Esegui", 
         "video.redo": "Riprova", 
         "video.start.camera": "Attiva la fotocamera", 

@@ -671,6 +671,8 @@
         "video.msg": "Sorria, você está sendo gravado! Você pode gravar um vídeo de até [[recordMaxTime]] minutos.", 
         "video.onboarding.headline": "Novo", 
         "video.onboarding.text": "Pode agora gravar-se a si próprio em vídeo e carregar os seus próprios ficheiros de vídeo directamente do editor!", 
+        "video.onboarding.cancel": "Fechar",
+        "video.onboarding.confirm": "Confirmar",
         "video.play": "Executar", 
         "video.redo": "Refazer", 
         "video.start.camera": "Iniciar câmera", 
