@@ -81,8 +81,6 @@
         "rbs.booking.details.resource.label": "Risorsa", 
         "rbs.booking.details.resource.unavailable": "La risorsa non è disponibile. Riceverai una notifica quando sarà nuovamente disponibile.", 
         "rbs.booking.details.start.label": "Data e ora di inizio", 
-        "rbs.booking.details.suspended.booking": "La tua richiesta di prenotazione rimarrà in sospeso finché la risorsa rimarrà non disponibile Riceverai una notifica quando la risorsa sarà nuovamente disponibile e la richiesta sarà nuovamente sottoposta ad approvazione", 
-        "rbs.booking.details.suspended.slots": "Gli orari rimarranno in sospeso finché la risorsa sarà nuovamente disponibile. Riceverai una notifica quando sarà nuovamente disponibile e gli orari saranno sottoposti ad approvazione", 
         "rbs.booking.details.type.label": "Tipologia di risorsa", 
         "rbs.booking.details.validated.date.label": "Data di approvazione", 
         "rbs.booking.details.validated.moderator.label": "Approvato da", 

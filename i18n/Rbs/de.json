@@ -81,8 +81,6 @@
         "rbs.booking.details.resource.label": "Ressource", 
         "rbs.booking.details.resource.unavailable": "Die Ressource ist nicht verfügbar. Sie werden benachrichtigt, wenn sie wieder verfügbar ist.", 
         "rbs.booking.details.start.label": "Anfangsdatum und -uhrzeit", 
-        "rbs.booking.details.suspended.booking": "Ihre Reservierungsanfrage bleibt offen, solange die Ressource nicht verfügbar ist. Wenn diese wieder verfügbar ist, werden Sie benachrichtigt, und Ihre Anfrage wird erneut zur Bestätigung vorgelegt", 
-        "rbs.booking.details.suspended.slots": "Die Zeitfenster bleiben offen, solange die Ressource nicht verfügbar ist. Wenn diese wieder verfügbar ist, werden Sie benachrichtigt, und die Zeitfenster werden erneut zur Bestätigung vorgelegt", 
         "rbs.booking.details.type.label": "Ressourcentyp", 
         "rbs.booking.details.validated.date.label": "Bestätigungsdatum", 
         "rbs.booking.details.validated.moderator.label": "Bestätigt von", 

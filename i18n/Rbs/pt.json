@@ -81,8 +81,6 @@
         "rbs.booking.details.resource.label": "Recurso", 
         "rbs.booking.details.resource.unavailable": "O recurso está indisponível. Você será notificado quando ele for disponibilizado.", 
         "rbs.booking.details.start.label": "Data e hora de início", 
-        "rbs.booking.details.suspended.booking": "Seu pedido de reserva ficará suspenso enquanto o recurso permanecer indisponível. Assim que ele for disponibilizado, você receberá uma notificação e seu pedido será reenviado para validação.", 
-        "rbs.booking.details.suspended.slots": "Os horários continuarão suspensos enquanto o recurso permanecer indisponível. Assim que ele for disponibilizado, você receberá uma notificação e os horários serão reenviados para validação.", 
         "rbs.booking.details.type.label": "Tipo de recurso", 
         "rbs.booking.details.validated.date.label": "Data e validação", 
         "rbs.booking.details.validated.moderator.label": "Validado por", 

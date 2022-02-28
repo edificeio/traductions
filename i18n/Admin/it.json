@@ -195,7 +195,6 @@
         "group.internal-communication-rule.change.success": "Il diritto di comunicazione è stato modificato.", 
         "group.internal-communication-rule.remove.confirm.content": "Il diritto di comunicazione che stai per applicare al gruppo {{groupName}} <b>impedirà a tutti i suoi membri</b> di comunicare fra di loro.", 
         "group.manage.users": "Aggiungi/rimuovi utenti", 
-        "group.manage.users.added": "Utente/i del gruppo", 
         "group.manage.users.button.add": "Aggiungi al gruppo gli utenti evidenziati in arancione", 
         "group.manage.users.button.remove": "Rimuovi dal gruppo gli utenti evidenziati in blue", 
         "group.manage.users.search": "Trova utenti", 

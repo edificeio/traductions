@@ -26,7 +26,7 @@
         "mindmap.cancel": "Annuler", 
         "mindmap.contrib": "Contributeur", 
         "mindmap.create": "Créer", 
-        "mindmap.delete.confirm": "Voulez-vous vraiment supprimer cette carte mentale ?", 
+        "mindmap.delete.confirm": "Voulez-vous supprimer définitivement cette carte mentale ?", 
         "mindmap.description": "Description", 
         "mindmap.edit": "Éditer", 
         "mindmap.export": "Exporter", 

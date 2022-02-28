@@ -105,7 +105,6 @@
         "crm.subscription.payer.field.otherinfos": "Other information", 
         "crm.subscription.payer.field.siret": "SIRET", 
         "crm.subscription.payer.field.zip_code": "Zip code", 
-        "crm.subscription.payer.is.payer": "I am the payer for the subscription", 
         "crm.subscription.payer.organism": "Payer organization", 
         "crm.subscription.payer.organism2": "Please add the contact information for the institution receiving the invoice (city hall, school, etc.)", 
         "crm.subscription.payer.title": "Payer information", 

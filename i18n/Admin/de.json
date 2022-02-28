@@ -195,7 +195,6 @@
         "group.internal-communication-rule.change.success": "Das Kommunikationsrecht wurde erfolgreich geändert.", 
         "group.internal-communication-rule.remove.confirm.content": "Das Kommunikationsrecht, das Sie für die Gruppe {{groupName}} <b>anwenden wollen, hindert alle Mitglieder dieser Gruppe</b> daran, miteinander zu kommunizieren.", 
         "group.manage.users": "Benutzer hinzufügen/entfernen", 
-        "group.manage.users.added": "Benutzer der Gruppe", 
         "group.manage.users.button.add": "Die orange markierten Benutzer der Gruppe hinzufügen", 
         "group.manage.users.button.remove": "Die blau markierten Benutzer aus der Gruppe entfernen", 
         "group.manage.users.search": "Benutzer suchen", 

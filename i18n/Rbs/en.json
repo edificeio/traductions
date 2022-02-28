@@ -81,8 +81,6 @@
         "rbs.booking.details.resource.label": "Resource", 
         "rbs.booking.details.resource.unavailable": "The resource is unavailable. You will be notified when it becomes available again.", 
         "rbs.booking.details.start.label": "Start date and time", 
-        "rbs.booking.details.suspended.booking": "Your reservation request will remain suspended while the resource is unavailable. When it becomes available again, you will be notified and your request will be resubmitted for confirmation.", 
-        "rbs.booking.details.suspended.slots": "The time slots will be suspended while the resource is unavailable. When it becomes available again, you will be notified and the time slots will be resubmitted for confirmation", 
         "rbs.booking.details.type.label": "Type of resource", 
         "rbs.booking.details.validated.date.label": "Date of confirmation", 
         "rbs.booking.details.validated.moderator.label": "Confirmed by", 

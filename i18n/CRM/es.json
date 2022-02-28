@@ -105,7 +105,6 @@
         "crm.subscription.payer.field.otherinfos": "Otra información", 
         "crm.subscription.payer.field.siret": "N.º SIRET", 
         "crm.subscription.payer.field.zip_code": "Código postal", 
-        "crm.subscription.payer.is.payer": "Soy el pagador de la suscripción", 
         "crm.subscription.payer.organism": "Organismo pagador", 
         "crm.subscription.payer.organism2": "Ingrese aquí los datos de contacto de la organización a la que se le enviará la factura (ayuntamiento, escuela, etc.)", 
         "crm.subscription.payer.title": "Información del pagador", 
