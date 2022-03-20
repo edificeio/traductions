@@ -12,7 +12,7 @@
         "crop": "Taglia", 
         "document.error.missing.fileid": "Il file che stai cercando non esiste più", 
         "document.error.preview.kind.unknown": "Anteprima non disponibile.  Tipo di documento non riconosciuto.", 
-        "document.preview.save.failed": "E' sopraggiunto un errore nella generazione anteprima", 
+        "document.preview.save.failed": "Si è verificato un errore nella generazione anteprima", 
         "documents": "Documenti personali", 
         "dropzone.overlay.action": "Ho capito", 
         "dropzone.overlay.label": "Invia files", 

@@ -62,7 +62,7 @@
         "scrapbook.edit.coverColor": "Seleccionar el color de la cubierta", 
         "scrapbook.edit.properties": "Modificar propriedades", 
         "scrapbook.editLandscapeOnly": "Oriente la pantalla en modo horizontal para editar el cuaderno multimedia", 
-        "scrapbook.error.right": "Usted no tiene los derechos para editar esta imagen.", 
+        "scrapbook.error.right": "No dispobe de derechos para retocar esta imagen.", 
         "scrapbook.exit.fullscreen": "Salir de pantalla completa", 
         "scrapbook.folder.placeholder": "Nombre de la carpeta", 
         "scrapbook.infos": "Cuaderno de <a ng-href=\"/directory/annuaire#/user-view/[[scrapbook.owner.userId]]\">[[scrapbook.owner.displayName]]</a>. Publicado el [[$root.longDate(scrapbook.modified.$date)]].", 

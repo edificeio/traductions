@@ -2,7 +2,7 @@
         "statistics-presences.cancel": "Cancel", 
         "statistics-presences.classes": "Classes", 
         "statistics-presences.csv.export": "Export CSV", 
-        "statistics-presences.display.absences.rate": "Convert table to percentage", 
+        "statistics-presences.display.absences.rate": "Convert the table into percentages", 
         "statistics-presences.display.from": "Show from", 
         "statistics-presences.display.hour_detail": "Show timeslot details", 
         "statistics-presences.display.to": "And before", 

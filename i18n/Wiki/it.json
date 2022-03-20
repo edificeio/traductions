@@ -53,7 +53,7 @@
         "wiki.editform.change.picture": "Cambia immagine", 
         "wiki.editform.save": "Salva", 
         "wiki.editform.titlealreadyexist.error": "È già stato creato un wiki con questo titolo", 
-        "wiki.error.save.page": "E' sopraggiunto un errore di salvataggio della pagina. Si prega di riprovare", 
+        "wiki.error.save.page": "Si è verificato un errore di salvataggio della pagina. Si prega di riprovare", 
         "wiki.form.title.is.empty": "È necessario inserire un titolo", 
         "wiki.head.title": "Wiki", 
         "wiki.homepage.label": "Home page", 

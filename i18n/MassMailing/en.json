@@ -136,6 +136,10 @@
         "massmailing.template.deletion.message.1": "The model", 
         "massmailing.template.deletion.message.2": "will be deleted", 
         "massmailing.template.form": "Mass email texts", 
+        "massmailing.template.form.category.ABSENCES": "Absences", 
+        "massmailing.template.form.category.ALL": "All", 
+        "massmailing.template.form.category.LATENESS": "Tardies", 
+        "massmailing.template.form.category.PUNISHMENT_SANCTION": "Punishments/Disciplinary actions", 
         "massmailing.template.form.mail.description": "The Mass Email application automatically includes the list of events selected for mass emailing in the form of a table at the end of your message. \n\nYou can use codes, which will be automatically replaced by the name of the student and his or her class. You can find the list of available codes in the text editor.\n\n", 
         "massmailing.template.form.mail.name.placeholder": "Model 1", 
         "massmailing.template.form.mail.title": "Mass email", 
@@ -164,5 +168,5 @@
         "massmailing.unnecessary": "Not necessary", 
         "massmailing.update": "Edit", 
         "massmailing.validate": "Confirm", 
-        "presences.in.structure": "Presence in the school"
+        "presences.in.structure": "Presence in school"
 }

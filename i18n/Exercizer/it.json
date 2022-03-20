@@ -286,7 +286,7 @@
         "exercizer.move": "Sposta", 
         "exercizer.move.confirm": "Confermi lo spostamento della selezione?", 
         "exercizer.move.title": "Sposta la selezione", 
-        "exercizer.navigation.error": "E' sopraggiunto un errore tecnico", 
+        "exercizer.navigation.error": "Si è verificato un errore tecnico", 
         "exercizer.navigation.success": "Salvataggio eseguito", 
         "exercizer.new.folder": "Crea nuova cartella", 
         "exercizer.new.subject": "Nuovo soggetto", 

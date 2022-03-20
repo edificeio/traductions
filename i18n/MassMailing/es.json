@@ -136,6 +136,10 @@
         "massmailing.template.deletion.message.1": "El modelo", 
         "massmailing.template.deletion.message.2": "se eliminará", 
         "massmailing.template.form": "Textos para el envío de correo masivo", 
+        "massmailing.template.form.category.ABSENCES": "Ausencias", 
+        "massmailing.template.form.category.ALL": "Todos", 
+        "massmailing.template.form.category.LATENESS": "Retraso", 
+        "massmailing.template.form.category.PUNISHMENT_SANCTION": "Castigo/sanción", 
         "massmailing.template.form.mail.description": "La aplicación Envío de correo masivo incluye automáticamente la lista de eventos seleccionados para el envío de correo masivo en forma de tabla al final de su mensaje.\n\nPuede usar códigos, que serán reemplazados automáticamente por el nombre del alumno o su clase. Puede encontrar la lista de códigos disponibles en el editor de texto.", 
         "massmailing.template.form.mail.name.placeholder": "Modelo 1", 
         "massmailing.template.form.mail.title": "Envío de correo masivo", 
@@ -164,5 +168,5 @@
         "massmailing.unnecessary": "No necesario", 
         "massmailing.update": "Modificar", 
         "massmailing.validate": "Validar", 
-        "presences.in.structure": "Presencia en la institución"
+        "presences.in.structure": "Asistencia en el establecimiento escolar"
 }

@@ -216,7 +216,7 @@
         "show.linked.groups": "Mostrar apenas os grupos com acesso ao aplicativo", 
         "sort": "Seleção", 
         "support.ticket.create": "Ajuda e suporte: criar pedido", 
-        "support.ticket.escalate": "Ajuda e suporte: enviar um ticket", 
+        "support.ticket.escalate": "Ajuda e suporte: escalar um ticket", 
         "support.ticket.list": "Ajuda e suporte: listar pedidos", 
         "support.view": "Ajuda e suporte: acessar módulo", 
         "tooltip.cas.pattern": "Expressão regular que valida a URL do cliente CAS (aquele que se conecta ao servidor CAS do AVA). <br>Esse campo é facultativo. Quando não preenchido, o URL digitado acima será utilizado.", 
