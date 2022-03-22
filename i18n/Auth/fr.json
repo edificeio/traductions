@@ -40,7 +40,7 @@
         "auth.notify.invalid.mail.login": "Aucune adresse courriel renseignée pour cet utilisateur. Veuillez contacter l'administrateur ENT de votre établissement.", 
         "auth.notify.invalid.receivers.all.login": "Échec de l'envoi, le numéro de téléphone enregistré n'est pas valide.", 
         "auth.notify.invalid.receivers.all.mail": "Échec de l'envoi, le numéro de téléphone enregistré n'est pas valide.", 
-        "auth.notify.mail.sent": "Courriel envoyé.", 
+        "auth.notify.mail.sent": "Si un compte est associé à cette adresse email, un email contenant un lien pour mettre à jour votre mot de passe vous a été envoyé. Pensez à vérifier vos spams. Si vous n’avez rien reçu, contatez votre administrateur..",
         "auth.notify.mobile.sent": "Texto envoyé.", 
         "auth.notify.no.match.login": "Utilisateur inconnu, veuillez vérifier la saisie de votre identifiant.", 
         "auth.notify.no.match.mail": "Si un compte est associé à cette adresse email, un email contenant un lien pour mettre à jour votre mot de passe vous a été envoyé. Pensez à vérifier vos spams. Si vous n’avez rien reçu, contatez votre administrateur.", 

@@ -40,7 +40,7 @@
         "auth.notify.invalid.mail.login": "Non è stato fornito alcun indirizzo email per questo utente. Si prega di contattare l'amministratore VLE del proprio istituto.", 
         "auth.notify.invalid.receivers.all.login": "Invio non riuscito, il numero di telefono inserito in fase di registrazione non è valido.", 
         "auth.notify.invalid.receivers.all.mail": "Invio non riuscito, il numero di telefono inserito in fase di registrazione non è valido.", 
-        "auth.notify.mail.sent": "Email inviata.", 
+        "auth.notify.mail.sent": "Se a questo indirizzo e-mail è associato un account, ti è stata inviata un'e-mail contenente un link per aggiornare la tua password. Ricordati di controllare lo spam. Se non hai ricevuto nulla, contatta il tuo amministratore.", 
         "auth.notify.mobile.sent": "Messaggio di testo inviato.", 
         "auth.notify.no.match.login": "Utente sconosciuto, controlla che lo username sia corretto.", 
         "auth.notify.no.match.mail": "Se a questo indirizzo e-mail è associato un account, ti è stata inviata un'e-mail contenente un link per aggiornare la tua password. Ricordati di controllare lo spam. Se non hai ricevuto nulla, contatta il tuo amministratore.", 

@@ -40,7 +40,7 @@
         "auth.notify.invalid.mail.login": "An email address has not been entered for this user. Please contact your school's VLE administrator.", 
         "auth.notify.invalid.receivers.all.login": "Send failed, the telephone number is invalid.", 
         "auth.notify.invalid.receivers.all.mail": "Send failed, the telephone number is invalid.", 
-        "auth.notify.mail.sent": "Email sent.", 
+        "auth.notify.mail.sent": "If an account is associated with this email address, an email containing a link to update your password has been sent to you. Remember to check your spam. If you have not received anything, contact your administrator.", 
         "auth.notify.mobile.sent": "SMS sent.", 
         "auth.notify.no.match.login": "Unknown user. Please check that you have entered your username correctly.", 
         "auth.notify.no.match.mail": "If an account is associated with this email address, an email containing a link to update your password has been sent to you. Remember to check your spam. If you have not received anything, contact your administrator.", 

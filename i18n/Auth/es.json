@@ -40,7 +40,7 @@
         "auth.notify.invalid.mail.login": "No se ha introducido ninguna dirección de correo electrónico para este usuario. Póngase en contacto con el administrador de su escuela.", 
         "auth.notify.invalid.receivers.all.login": "Error de envío, el número de teléfono registrado no es válido.", 
         "auth.notify.invalid.receivers.all.mail": "Error de envío, el número de teléfono registrado no es válido.", 
-        "auth.notify.mail.sent": "Correo electrónico enviado.", 
+        "auth.notify.mail.sent": "Si una cuenta está asociada a esta dirección de correo electrónico, se le ha enviado un correo electrónico con un enlace para actualizar su contraseña. Recuerde revisar su correo no deseado. Si no ha recibido nada, póngase en contacto con su administrador.", 
         "auth.notify.mobile.sent": "SMS enviado", 
         "auth.notify.no.match.login": "Usuario desconocido, compruebe que haya introducido el nombre de usuario correcto.", 
         "auth.notify.no.match.mail": "Si una cuenta está asociada a esta dirección de correo electrónico, se le ha enviado un correo electrónico con un enlace para actualizar su contraseña. Recuerde revisar su correo no deseado. Si no ha recibido nada, póngase en contacto con su administrador.", 
