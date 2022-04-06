@@ -39,7 +39,7 @@
         "admc.apps.roles": "Rôles applicatifs", 
         "admc.apps.roles.newRoleName": "Nom du nouveau rôle", 
         "admc.communications": "Communications", 
-        "admc.communications.flash-message": "Console di ", 
+        "admc.communications.flash-message": "Message flash ADMC", 
         "admc.communications.notifications": "Notifications (fil, mail, push)", 
         "admc.communications.welcome-message": "Message d'accueil", 
         "admc.home.title": "Console d'administration centrale", 

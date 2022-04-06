@@ -229,7 +229,7 @@
         "conversation": "E-Mail", 
         "cursus-widget": "Cursus", 
         "cursus-widget.widget.cardNb": "Kartennummer", 
-        "cursus-widget.widget.error.text": "Die Kartennummer stimmt nicht mit der Ihrer Génération-#HDF-Karte überein.<br>Bitte geben Sie Ihre Kartennummer erneut ein.", 
+        "cursus-widget.widget.error.text": "Die Kartennummer stimmt nicht mit der Ihrer Génération-#HDF-Karte überein.", 
         "cursus-widget.widget.inactive.text": "Geben Sie bitte die Nummer Ihrer Génération-#HDF-Karte ein, um sich Ihre Kontodaten anzeigen zu lassen.", 
         "cursus-widget.widget.my.wallets": "Meine Geldbörsen", 
         "cursus-widget.widget.sale": "Guthaben", 

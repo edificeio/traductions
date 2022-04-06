@@ -229,7 +229,7 @@
         "conversation": "Posta elettronica", 
         "cursus-widget": "Cursus", 
         "cursus-widget.widget.cardNb": "Numero di carta", 
-        "cursus-widget.widget.error.text": "Il numero di carta non corrisponde alla tua carta Génération #HDF. <br>Immetti nuovamente il numero di carta.", 
+        "cursus-widget.widget.error.text": "Il numero di carta non corrisponde alla tua carta Génération #HDF.", 
         "cursus-widget.widget.inactive.text": "Inserisci il tuo numero di carta Génération #HDF per visualizzare le informazioni relative al tuo account.", 
         "cursus-widget.widget.my.wallets": "I miei portafogli", 
         "cursus-widget.widget.sale": "Saldo", 

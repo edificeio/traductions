@@ -229,7 +229,7 @@
         "conversation": "Mensagens", 
         "cursus-widget": "Ementa", 
         "cursus-widget.widget.cardNb": "Número do cartão", 
-        "cursus-widget.widget.error.text": "O número digitado não corresponde ao número de seu cartão Génération #HDF.<br>Por favor, digite novamente o número de seu cartão.", 
+        "cursus-widget.widget.error.text": "O número digitado não corresponde ao número de seu cartão Génération #HDF.", 
         "cursus-widget.widget.inactive.text": "Digite o número de seu cartão Génération #HDF para ver os detalhes de sua conta.", 
         "cursus-widget.widget.my.wallets": "Minhas carteiras", 
         "cursus-widget.widget.sale": "Saldo", 
