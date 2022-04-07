@@ -229,6 +229,7 @@
         "conversation": "Messagerie", 
         "cursus-widget": "#HDF", 
         "cursus-widget.widget.cardNb": "Numéro de carte", 
+        "cursus-widget.widget.error.retry": "Merci de saisir à nouveau votre numéro de carte :", 
         "cursus-widget.widget.error.text": "Le numéro de carte ne correspond pas à votre carte Génération #HDF.", 
         "cursus-widget.widget.inactive.text": "Veuillez entrer le numéro de votre carte Génération #HDF pour afficher les informations de votre compte.", 
         "cursus-widget.widget.my.wallets": "Mes porte-monnaie", 

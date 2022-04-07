@@ -229,6 +229,7 @@
         "conversation": "Correo electrónico", 
         "cursus-widget": "Cursus", 
         "cursus-widget.widget.cardNb": "Número de tarjeta", 
+        "cursus-widget.widget.error.retry": "Vuelva a escribir el número de tarjeta.", 
         "cursus-widget.widget.error.text": "El número de tarjeta no se corresponde con el de su tarjeta Génération #HDF.", 
         "cursus-widget.widget.inactive.text": "Introduzca el número de la tarjeta Génération #HDF para ver los detalles de su cuenta.", 
         "cursus-widget.widget.my.wallets": "Mis monederos", 

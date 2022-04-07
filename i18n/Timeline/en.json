@@ -229,6 +229,7 @@
         "conversation": "Mailbox", 
         "cursus-widget": "Coursework", 
         "cursus-widget.widget.cardNb": "Card number", 
+        "cursus-widget.widget.error.retry": "Please enter your card number again.", 
         "cursus-widget.widget.error.text": "You have not entered the correct Génération #HDF card number.", 
         "cursus-widget.widget.inactive.text": "Please enter the number of your Génération #HDF card to display your account information.", 
         "cursus-widget.widget.my.wallets": "My wallets", 

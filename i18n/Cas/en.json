@@ -1,6 +1,7 @@
 {
         "AcademicSuffixRegisteredService.description": "CAS service specific to Ogil and Césame", 
         "AcademicSuffixRegisteredService.name": "OGIL/Césame", 
+        "AtNormandieRegisteredService.name": "AtoutNormandie", 
         "CIDJRegisteredService.description": "CAS service specific to CIDJ", 
         "CIDJRegisteredService.name": "CIDJ", 
         "DefaultRegisteredService.description": "Service CAS par défaut, renvoie l'intégralité des informations utilisateur au client CAS (exhaustif).", 
