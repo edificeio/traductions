@@ -1247,6 +1247,7 @@
         "services.tab.parameters": "Spezifische Einstellungen", 
         "services.tab.properties": "Eigenschaften", 
         "services.widget.list.empty": "Kein Widget", 
+        "services.widget.mandatory.icon.title": "Das Widget anheften und auf der Startseite obligatorisch machen", 
         "services.widget.message.targetWarning": "Die Schnittstelle dieses Widgets ist ausschließlich für die Schulstufe {{target == 1D ? Primarstufe : Sekundarstufe}} ausgelegt.", 
         "services.widget.myapps.add.app": "Anwendung hinzufügen", 
         "services.widget.myapps.add.connector": "Connector hinzufügen", 

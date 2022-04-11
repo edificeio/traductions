@@ -1247,6 +1247,7 @@
         "services.tab.parameters": "Configuração específica", 
         "services.tab.properties": "Propriedades", 
         "services.widget.list.empty": "Nenhum widget", 
+        "services.widget.mandatory.icon.title": "Fixar o widget e torná-lo obrigatório na página inicial", 
         "services.widget.message.targetWarning": "A interface desse widget é adaptada apenas para o nível {{target == 1D ? primaire : secondaire }}.", 
         "services.widget.myapps.add.app": "Adicionar um app", 
         "services.widget.myapps.add.connector": "Adicionar um conector", 

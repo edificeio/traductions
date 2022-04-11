@@ -1247,6 +1247,7 @@
         "services.tab.parameters": "Special settings", 
         "services.tab.properties": "Properties", 
         "services.widget.list.empty": "No widgets", 
+        "services.widget.mandatory.icon.title": "Pin the widget and make it mandatory on the homepage",
         "services.widget.message.targetWarning": "This widget’s interface is adapted for the {{target == 1D ? primaire : secondaire }} level only.", 
         "services.widget.myapps.add.app": "Add an app", 
         "services.widget.myapps.add.connector": "Add a connector", 
