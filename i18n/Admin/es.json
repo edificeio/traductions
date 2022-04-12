@@ -1261,6 +1261,7 @@
         "services.widget.myapps.select.profiles": "Seleccionar perfiles", 
         "services.widget.roles.access": "Acceso a la configuración del widget", 
         "services.widget.search": "Buscar un widget", 
+        "show.more.results": "Mostrar más resultados", 
         "sort.alphabetical": "Ordenar por nombre", 
         "sort.profile": "Ordenar por perfil", 
         "source": "Fuente", 
