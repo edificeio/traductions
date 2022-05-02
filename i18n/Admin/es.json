@@ -279,7 +279,7 @@
         "group.internal-communication-rule.change.success": "El derecho de comunicación se ha modificado correctamente.", 
         "group.internal-communication-rule.remove.confirm.content": "El derecho de comunicación que aplicará al grupo {{groupName}} <b>evitará que todos los miembros de este grupo</b> se comuniquen entre sí.", 
         "group.manage.tab.search.allStructures": "Buscar en todas las estructuras", 
-        "group.manage.tab.search.structure": "Búsqueda dentro de una institución", 
+        "group.manage.tab.search.structure": "Buscar dentro de una institución", 
         "group.manage.users": "Agregar/eliminar usuarios", 
         "group.manage.users.added": "Ya en el grupo", 
         "group.manage.users.button.add": "Añadir al grupo los usuarios seleccionados en color naranja", 
