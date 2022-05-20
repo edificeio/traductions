@@ -260,7 +260,7 @@
         "formulaire.responses.count": "Réponses", 
         "formulaire.responses.empty": "Vous n'avez aucun formulaire en attente de réponse.", 
         "formulaire.responses.empty.notif": "Vous recevrez une notification dès qu'un formulaire vous aura été envoyé.", 
-        "formulaire.responses.send.continue": "Voulez-vous continuez ?", 
+        "formulaire.responses.send.continue": "Voulez-vous continuer ?", 
         "formulaire.responses.send.selectStructure": "Veuillez sélectionnez votre établissement : ", 
         "formulaire.responses.send.text": "Une fois votre formulaire envoyé vous ne pourrez plus modifier vos réponses.", 
         "formulaire.responses.send.text.editable.first": "Après validation de l'envoi, vos réponses pourront être consultées par le propriétaire et les gestionnaires de ce formulaire. Vous pourrez toujours modifier vos réponses plus tard.", 
