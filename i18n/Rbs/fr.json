@@ -107,7 +107,7 @@
         "rbs.booking.details.validated.moderator.label": "Validé par", 
         "rbs.booking.edit": "Édition : ", 
         "rbs.booking.edit.availabilities.available": " disponible ", 
-        "rbs.booking.edit.availabilities.resource.is": "La resource est", 
+        "rbs.booking.edit.availabilities.resource.is": "La ressource est", 
         "rbs.booking.edit.availabilities.tab.available": "Quantité disponible", 
         "rbs.booking.edit.availabilities.tab.unavailable": "Quantité indisponible", 
         "rbs.booking.edit.availabilities.timeslots": " sur les créneaux suivants :", 
