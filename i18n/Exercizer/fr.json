@@ -535,7 +535,7 @@
         "exercizer.subject.remove.title": "Supprimer la sélection", 
         "exercizer.subject.search": "Réutiliser des questions", 
         "exercizer.subject.search.info": "Gagner du temps en récupérant des questions déjà créées", 
-        "exercizer.subject.search.placeholder" : "Rechercher dans un autre sujet",
+        "exercizer.subject.search.placeholder": "Rechercher dans un autre sujet", 
         "exercizer.subject.title": "Titre du sujet", 
         "exercizer.subject.title.copySuffix": "_copie", 
         "exercizer.subject.training.already.exists": "Ce sujet est déjà présent dans vos copies d'entraînement", 

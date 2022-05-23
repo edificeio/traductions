@@ -1,6 +1,7 @@
 {
         "AcademicSuffixRegisteredService.description": "CAS service specific to Ogil and Césame", 
         "AcademicSuffixRegisteredService.name": "OGIL/Césame", 
+        "AtNormandieRegisteredService.description": "Service CAS spécifique de la région Normandie pour accompagner tous les 15-25 ans dans leur quotidien avec un dispositif d'aides conçu pour répondre à leurs besoins et à leurs envies.", 
         "AtNormandieRegisteredService.name": "AtoutNormandie", 
         "CIDJRegisteredService.description": "CAS service specific to CIDJ", 
         "CIDJRegisteredService.name": "CIDJ", 

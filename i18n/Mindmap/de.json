@@ -24,6 +24,8 @@
         "group.school.Teacher": "Lehrpersonen der {0}.", 
         "mindmap.back": "Zurück", 
         "mindmap.cancel": "Abbrechen", 
+        "mindmap.checkbox.my": "Meine Mindmaps", 
+        "mindmap.checkbox.share": "Mit mir geteilte Mindmaps", 
         "mindmap.contrib": "Beiträger", 
         "mindmap.create": "Erstellen", 
         "mindmap.create.done": "Mindmap erstellt", 
@@ -71,5 +73,7 @@
         "mindmap.title.rename": "Mindmap umbenennen", 
         "mindmap.update.done": "Mindmap aktualisiert", 
         "mindmap.update.fail": "Die Mindmap hat sich nicht aktualisiert", 
+        "mindmaps.folders.delete.confirm": "Möchten Sie diese Aufzeichnungen und Mindmaps endgültig löschen?", 
+        "mindmaps.folders.title.delete": "Löschen von Ordnern und Mindmaps", 
         "warning.no.mobile": "Die Bearbeitung der Mindmap auf mobilen Endgeräten ist nicht optimal. Wir empfehlen Ihnen, für Änderungen einen Computer zu verwenden."
 }

@@ -535,6 +535,7 @@
         "exercizer.subject.remove.title": "Eliminar la selección", 
         "exercizer.subject.search": "Buscar temas", 
         "exercizer.subject.search.info": "A continuación, arrastre y suelte las preguntas en el tema", 
+        "exercizer.subject.search.placeholder": "Buscar en otro tema", 
         "exercizer.subject.title": "Título del tema", 
         "exercizer.subject.title.copySuffix": "_copia", 
         "exercizer.subject.training.already.exists": "Este tema ya está incluido en sus deberes para practicar", 

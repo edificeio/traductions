@@ -59,6 +59,7 @@
         "help": "aide", 
         "home": "Accueil", 
         "homework": "travail à faire", 
+        "homework.attachedToDate": "Dû pour le ", 
         "homework.attachedToSession": "Séance du ", 
         "homework.consult": "Consulter le travail à faire", 
         "homework.create": "Créer un travail", 

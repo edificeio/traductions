@@ -535,6 +535,7 @@
         "exercizer.subject.remove.title": "Delete the selection", 
         "exercizer.subject.search": "Search for subjects", 
         "exercizer.subject.search.info": "Then drag and drop the questions into the subject", 
+        "exercizer.subject.search.placeholder": "Search in another topic", 
         "exercizer.subject.title": "Subject title", 
         "exercizer.subject.title.copySuffix": "_copy", 
         "exercizer.subject.training.already.exists": "This topic is already in your list of practice topics", 

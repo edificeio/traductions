@@ -535,6 +535,7 @@
         "exercizer.subject.remove.title": "Cancella selezione", 
         "exercizer.subject.search": "Cerca soggetti", 
         "exercizer.subject.search.info": "Trascina le domande nel soggetto", 
+        "exercizer.subject.search.placeholder": "Ricerca in un altro argomento", 
         "exercizer.subject.title": "Titolo del soggetto", 
         "exercizer.subject.title.copySuffix": "_copia", 
         "exercizer.subject.training.already.exists": "Questo soggetto è già presente fra le tue esercitazioni", 

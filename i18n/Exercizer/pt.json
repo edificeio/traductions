@@ -535,6 +535,7 @@
         "exercizer.subject.remove.title": "Apagar a seleção", 
         "exercizer.subject.search": "Buscar deveres", 
         "exercizer.subject.search.info": "Em seguida, arraste e solte as perguntas no dever", 
+        "exercizer.subject.search.placeholder": "Pesquisa noutro tópico", 
         "exercizer.subject.title": "Título do dever", 
         "exercizer.subject.title.copySuffix": "_cópia", 
         "exercizer.subject.training.already.exists": "Este dever já faz parte da sua lista de treino", 

@@ -24,6 +24,8 @@
         "group.school.Teacher": "Professores de {0}.", 
         "mindmap.back": "Voltar", 
         "mindmap.cancel": "Cancelar", 
+        "mindmap.checkbox.my": "Meus mapas mentais", 
+        "mindmap.checkbox.share": "Mapas mentais partilhados comigo", 
         "mindmap.contrib": "Contribuidor", 
         "mindmap.create": "Criar", 
         "mindmap.create.done": "Mapa mental criado", 
@@ -71,5 +73,7 @@
         "mindmap.title.rename": "Renomear o mapa mental", 
         "mindmap.update.done": "Atualizar o mapa mental", 
         "mindmap.update.fail": "O mapa mental não está atualizado", 
+        "mindmaps.folders.delete.confirm": "Quer apagar estes ficheiros e mapas mentais permanentemente?", 
+        "mindmaps.folders.title.delete": "Apagar pastas e mapas mentais", 
         "warning.no.mobile": "A edição do mapa mental não foi otimizada para ser realizada em smartfones ou tablets. Para modificar, recomendamos a utilização de um computador."
 }
