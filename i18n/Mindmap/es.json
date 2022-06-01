@@ -42,7 +42,7 @@
         "mindmap.folder.create": "Crear carpeta", 
         "mindmap.folder.create.done": "Carpeta creada", 
         "mindmap.folder.create.fail": "No se ha podido crear la carpeta", 
-        "mindmap.folder.delete.confirm": "¿Desea eliminar permanentemente las carpetas?", 
+        "mindmap.folder.delete.confirm": "¿Desea eliminar permanentemente estas carpetas?", 
         "mindmap.folder.delete.done": "Carpeta eliminada", 
         "mindmap.folder.delete.fail": "No se ha podido eliminar la carpeta", 
         "mindmap.folder.manage.delete": "Eliminar", 
@@ -73,7 +73,7 @@
         "mindmap.title.rename": "Cambiar el nombre de un mapa mental", 
         "mindmap.update.done": "Mapa mental actualizado", 
         "mindmap.update.fail": "El mapa mental no se ha actualizado", 
-        "mindmaps.folders.delete.confirm": "¿Quieres eliminar estos archivos y mapas mentales de forma permanente?", 
+        "mindmaps.folders.delete.confirm": "¿Desea eliminar permanentemente estas carpetas y los mapas mentales?", 
         "mindmaps.folders.title.delete": "Eliminar carpetas y mapas mentales", 
         "warning.no.mobile": "La edición del mapa mental no está disponible en el teléfono móvil. Para realizar cualquier modificación, recomendamos utilizar una computadora."
 }

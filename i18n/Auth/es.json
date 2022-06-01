@@ -43,7 +43,7 @@
         "auth.notify.mail.sent": "Si una cuenta está asociada a esta dirección de correo electrónico, se le ha enviado un correo electrónico con un enlace para actualizar su contraseña. Recuerde revisar su correo no deseado. Si no ha recibido nada, póngase en contacto con su administrador.", 
         "auth.notify.mobile.sent": "SMS enviado", 
         "auth.notify.no.match.login": "Usuario desconocido, compruebe que haya introducido el nombre de usuario correcto.", 
-        "auth.notify.no.match.mail": "Si una cuenta está asociada a esta dirección de correo electrónico, se le ha enviado un correo electrónico con un enlace para actualizar su contraseña. Recuerde revisar su correo no deseado. Si no ha recibido nada, póngase en contacto con su administrador.", 
+        "auth.notify.no.match.mail": "Si una cuenta está asociada con esta dirección de correo electrónico, recibirá un correo electrónico que contiene un vínculo para actualizar la contraseña. Revise la carpeta de correo no deseado. Si no ha recibido nada, póngase en contacto con su administrador.", 
         "auth.notify.no.match.mail.laststep": "El nombre no coincide con la dirección. Póngase en contacto con su administrador.", 
         "auth.notify.non.unique.result.mail": "La dirección de correo electrónico corresponde a varios usuarios. Póngase en contacto con el administrador.", 
         "auth.notify.not.activated.login": "Su cuenta no está activada, contacte con el administrador de su escuela.", 

@@ -42,7 +42,7 @@
         "mindmap.folder.create": "Crea una cartella", 
         "mindmap.folder.create.done": "Cartella creata", 
         "mindmap.folder.create.fail": "Creazione cartella non riuscita", 
-        "mindmap.folder.delete.confirm": "Vuoi cancellare definitivamente la cartella?", 
+        "mindmap.folder.delete.confirm": "Vuoi cancellare definitivamente queste cartelle?", 
         "mindmap.folder.delete.done": "Cartella cancellata", 
         "mindmap.folder.delete.fail": "Cancellazione cartella non riuscita", 
         "mindmap.folder.manage.delete": "Cancella", 
@@ -73,7 +73,7 @@
         "mindmap.title.rename": "Rinominare una mappa mentale", 
         "mindmap.update.done": "Mappa mentale aggiornata", 
         "mindmap.update.fail": "La mappa mentale non è stata aggiornata", 
-        "mindmaps.folders.delete.confirm": "Volete eliminare definitivamente questi file e mappe mentali?", 
-        "mindmaps.folders.title.delete": "Cancellare cartelle e mappe mentali", 
+        "mindmaps.folders.delete.confirm": "Vuoi cancellare definitivamente queste cartelle e queste mappe mentali?", 
+        "mindmaps.folders.title.delete": "Cancella cartelle e mappe mentali", 
         "warning.no.mobile": "L'utilizzo della Mappa Mentale non è ottimizzato per i dispositivi mobili. Per apportare modifiche si consiglia di accedere da un computer. "
 }

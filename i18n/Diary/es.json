@@ -59,7 +59,7 @@
         "help": "Ayuda", 
         "home": "Inicio", 
         "homework": "deberes", 
-        "homework.attachedToDate": "Debido a la ", 
+        "homework.attachedToDate": "A entregar el", 
         "homework.attachedToSession": "Sesión del", 
         "homework.consult": "Ver deberes", 
         "homework.create": "Crear deberes", 

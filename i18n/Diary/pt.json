@@ -59,7 +59,7 @@
         "help": "Help", 
         "home": "Home", 
         "homework": "homework", 
-        "homework.attachedToDate": "Devido ao ", 
+        "homework.attachedToDate": "Due on", 
         "homework.attachedToSession": "Session from ", 
         "homework.consult": "View homework", 
         "homework.create": "Create homework", 

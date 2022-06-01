@@ -24,7 +24,7 @@
         "group.school.Teacher": "{0} teachers.", 
         "mindmap.back": "Back", 
         "mindmap.cancel": "Cancel", 
-        "mindmap.checkbox.my": "My mindmaps", 
+        "mindmap.checkbox.my": "My Mindmaps", 
         "mindmap.checkbox.share": "Mindmaps shared with me", 
         "mindmap.contrib": "Contributor", 
         "mindmap.create": "Create", 
@@ -73,7 +73,7 @@
         "mindmap.title.rename": "Rename a mindmap", 
         "mindmap.update.done": "Mindmap updated", 
         "mindmap.update.fail": "The mindmap was not updated", 
-        "mindmaps.folders.delete.confirm": "Do you want to delete these files and mindmaps permanently?", 
-        "mindmaps.folders.title.delete": "Delete folders and mindmaps", 
+        "mindmaps.folders.delete.confirm": "Would you like to permanently delete these folders and Mindmaps?", 
+        "mindmaps.folders.title.delete": "Delete these folders and Mindmaps", 
         "warning.no.mobile": "Mindmap editing is not optimized for mobile platforms. If you would like to edit a mindmap, we recommend using a computer."
 }

@@ -43,7 +43,7 @@
         "auth.notify.mail.sent": "If an account is associated with this email address, an email containing a link to update your password has been sent to you. Remember to check your spam. If you have not received anything, contact your administrator.", 
         "auth.notify.mobile.sent": "SMS sent.", 
         "auth.notify.no.match.login": "Unknown user. Please check that you have entered your username correctly.", 
-        "auth.notify.no.match.mail": "If an account is associated with this email address, an email containing a link to update your password has been sent to you. Remember to check your spam. If you have not received anything, contact your administrator.", 
+        "auth.notify.no.match.mail": "If an account is associated with this email address, you will receive an email containing a link to update your password. Please check your spam folder. If you do not receive an email, please contact your administrator.", 
         "auth.notify.no.match.mail.laststep": "Your first name does not match a known address. Please contact your VLE administrator.", 
         "auth.notify.non.unique.result.mail": "Email address corresponds to several users at once. Please contact your VLE administrator.", 
         "auth.notify.not.activated.login": "Your account is not activated. Please contact the VLE administrator for your school.", 

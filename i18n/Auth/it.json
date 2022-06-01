@@ -43,7 +43,7 @@
         "auth.notify.mail.sent": "Se a questo indirizzo e-mail è associato un account, ti è stata inviata un'e-mail contenente un link per aggiornare la tua password. Ricordati di controllare lo spam. Se non hai ricevuto nulla, contatta il tuo amministratore.", 
         "auth.notify.mobile.sent": "Messaggio di testo inviato.", 
         "auth.notify.no.match.login": "Utente sconosciuto, controlla che lo username sia corretto.", 
-        "auth.notify.no.match.mail": "Se a questo indirizzo e-mail è associato un account, ti è stata inviata un'e-mail contenente un link per aggiornare la tua password. Ricordati di controllare lo spam. Se non hai ricevuto nulla, contatta il tuo amministratore.", 
+        "auth.notify.no.match.mail": "Se esiste un account associato al presente indirizzo email, verrà inoltrato un messaggio contenente un link per la modifica password. Si prega di controllare anche la casella spam. In caso di mancato recapito, si prega di contattare un amministratore.", 
         "auth.notify.no.match.mail.laststep": "Il nome non corrisponde ad un indirizzo. Si prega di contattare l'amministratore VLE.", 
         "auth.notify.non.unique.result.mail": "L'indirizzo email corrisponde a più utenti contemporaneamente. Si prega di contattare il proprio amministratore VLE.", 
         "auth.notify.not.activated.login": "Il tuo account non è attivo. Contatta l'amministrazione VLE della tua scuola.", 

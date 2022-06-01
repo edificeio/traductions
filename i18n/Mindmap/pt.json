@@ -25,7 +25,7 @@
         "mindmap.back": "Voltar", 
         "mindmap.cancel": "Cancelar", 
         "mindmap.checkbox.my": "Meus mapas mentais", 
-        "mindmap.checkbox.share": "Mapas mentais partilhados comigo", 
+        "mindmap.checkbox.share": "Mapas mentais compartilhados comigo", 
         "mindmap.contrib": "Contribuidor", 
         "mindmap.create": "Criar", 
         "mindmap.create.done": "Mapa mental criado", 
@@ -42,7 +42,7 @@
         "mindmap.folder.create": "Criar uma pasta", 
         "mindmap.folder.create.done": "Pasta criada", 
         "mindmap.folder.create.fail": "Não foi possível criar a pasta", 
-        "mindmap.folder.delete.confirm": "Gostaria de apagar definitivamente a pasta?", 
+        "mindmap.folder.delete.confirm": "Confirma a supressão definitava das pastas?", 
         "mindmap.folder.delete.done": "Pasta apagada", 
         "mindmap.folder.delete.fail": "Não foi possível apagar a pasta", 
         "mindmap.folder.manage.delete": "Apagar", 
@@ -73,7 +73,7 @@
         "mindmap.title.rename": "Renomear o mapa mental", 
         "mindmap.update.done": "Atualizar o mapa mental", 
         "mindmap.update.fail": "O mapa mental não está atualizado", 
-        "mindmaps.folders.delete.confirm": "Quer apagar estes ficheiros e mapas mentais permanentemente?", 
+        "mindmaps.folders.delete.confirm": "Confirma a supressão definitava das pastas e dos mapas mentais?", 
         "mindmaps.folders.title.delete": "Apagar pastas e mapas mentais", 
         "warning.no.mobile": "A edição do mapa mental não foi otimizada para ser realizada em smartfones ou tablets. Para modificar, recomendamos a utilização de um computador."
 }
