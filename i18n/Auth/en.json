@@ -131,7 +131,7 @@
         "show.password": "Show password", 
         "strong": "Strong", 
         "terms.revalidate.body": "To continue browsing the VLE, you must accept the new Terms of Use.", 
-        "terms.revalidate.chartAndCguLinks": "Read the <a href=\"[[chartUrl]]\" target=\"_blank\" class=\"medium-text\" style=\"display: inline;\">charte d'utilisation</a> et les <a href=\"[[cguUrl]]\" target=\"_blank\" class=\"medium-text\" style=\"display: inline;\">Terms of Use</a>", 
+        "terms.revalidate.chartAndCguLinks": "Read the <a href=\"[[chartUrl]]\" target=\"_blank\" class=\"medium-text\" style=\"display: inline;\">User Agreement</a> and the <a href=\"[[cguUrl]]\" target=\"_blank\" class=\"medium-text\" style=\"display: inline;\">Terms of Use</a>", 
         "terms.revalidate.checkbox": "I have read the User Agreement and the Terms of Use", 
         "terms.revalidate.success": "Update successful", 
         "terms.revalidate.title": "Terms of Use have been updated", 

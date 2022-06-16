@@ -131,7 +131,7 @@
         "show.password": "Mostra password", 
         "strong": "Sicura", 
         "terms.revalidate.body": "Per proseguire con la navigazione nel VLE è necessario accettare le Condizioni Generali di Utilizzo.", 
-        "terms.revalidate.chartAndCguLinks": "Leggi  <a href=\"[[chartUrl]]\" target=\"_blank\" class=\"medium-text\" style=\"display: inline;\">termini di utilizzo</a> et les <a href=\"[[cguUrl]]\" target=\"_blank\" class=\"medium-text\" style=\"display: inline;\">Condizioni Generali di Utilizzo</a>", 
+        "terms.revalidate.chartAndCguLinks": "Leggi  <a href=\"[[chartUrl]]\" target=\"_blank\" class=\"medium-text\" style=\"display: inline;\">termini di utilizzo</a> e le <a href=\"[[cguUrl]]\" target=\"_blank\" class=\"medium-text\" style=\"display: inline;\">Condizioni Generali di Utilizzo</a>", 
         "terms.revalidate.checkbox": "Ho letto i termini di utilizzo e le Condizioni Generali di Utilizzo ", 
         "terms.revalidate.success": "Aggiornamento riuscito", 
         "terms.revalidate.title": "Aggiornamento delle Condizioni Generali di Utilizzo", 
