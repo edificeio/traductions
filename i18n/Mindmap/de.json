@@ -42,7 +42,7 @@
         "mindmap.folder.create": "Ordner erstellen", 
         "mindmap.folder.create.done": "Ordner erstellt", 
         "mindmap.folder.create.fail": "Erstellung des Ordners fehlgeschlagen", 
-        "mindmap.folder.delete.confirm": "Möchten Sie den Ordner endgültig löschen?", 
+        "mindmap.folder.delete.confirm": "Möchten Sie diese Ordner endgültig löschen?", 
         "mindmap.folder.delete.done": "Ordner gelöscht", 
         "mindmap.folder.delete.fail": "Löschen des Ordners fehlgeschlagen", 
         "mindmap.folder.manage.delete": "Löschen", 
@@ -73,7 +73,7 @@
         "mindmap.title.rename": "Mindmap umbenennen", 
         "mindmap.update.done": "Mindmap aktualisiert", 
         "mindmap.update.fail": "Die Mindmap hat sich nicht aktualisiert", 
-        "mindmaps.folders.delete.confirm": "Möchten Sie diese Aufzeichnungen und Mindmaps endgültig löschen?", 
-        "mindmaps.folders.title.delete": "Löschen von Ordnern und Mindmaps", 
+        "mindmaps.folders.delete.confirm": "Möchten Sie diese Ordner und diese Mindmaps endgültig löschen?", 
+        "mindmaps.folders.title.delete": "Ordner und Mindmaps löschen", 
         "warning.no.mobile": "Die Bearbeitung der Mindmap auf mobilen Endgeräten ist nicht optimal. Wir empfehlen Ihnen, für Änderungen einen Computer zu verwenden."
 }

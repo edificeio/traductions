@@ -33,7 +33,7 @@
         "formulaire.dots": "...", 
         "formulaire.duplicate": "Duplicate", 
         "formulaire.edit": "Edit", 
-        "formulaire.element.block.multiple.conditional": "Please note: the section shown below cannot include a conditional question", 
+        "formulaire.element.block.multiple.conditional": "Please note: the section shown above have to only include one conditional question", 
         "formulaire.element.block.sharing.multiple.conditional": "One or several items in your form are not valid. Please correct these itmes before sharing.", 
         "formulaire.element.delete.confirmation": "Are you sure you want to delete this item and everything it contains?", 
         "formulaire.element.delete.empty.warning": "Cannot delete: a form that has already been sent cannot be empty", 

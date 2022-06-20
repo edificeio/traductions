@@ -22,7 +22,7 @@
         "calendar.edit.event": "Ereignis bearbeiten", 
         "calendar.edit.recurrence": "Periodizität bearbeiten", 
         "calendar.edit.recurrent.event": "Wiederkehrende Veranstaltung ändern", 
-        "calendar.error.booking.saving": "Problem bei der Registrierung der Reservierung(en)", 
+        "calendar.error.booking.saving": "Problem beim Speichern der Reservierung(en)", 
         "calendar.error.date": "Das Enddatum muss größer als das Anfangsdatum oder gleich dem Anfangsdatum sein.", 
         "calendar.error.date.saving": "Problem beim Speichern: eine Angabe ist ungültig", 
         "calendar.error.time": "Die Enduhrzeit muss größer als die Anfangsuhrzeit sein.", 

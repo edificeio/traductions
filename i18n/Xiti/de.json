@@ -1,9 +1,9 @@
 {
         "xiti.admin.header": "Einstellungen der Anwendung Xiti", 
-        "xiti.id.active": "Aktivierung der Markierung", 
+        "xiti.id.active": "Aktivierung des Taggings", 
         "xiti.id.collectivite": "ID der Gebietskörperschaft", 
         "xiti.id.etab": "Einrichtungs-ID", 
-        "xiti.id.exploitant": "Identifikator des Betreibers", 
+        "xiti.id.exploitant": "Betreiber-ID", 
         "xiti.id.plateforme": "Plattform-ID", 
         "xiti.id.projet": "Projekt-ID", 
         "xiti.mass.capture": "Massenerfassung", 

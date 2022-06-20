@@ -43,7 +43,7 @@
         "auth.notify.mail.sent": "Wenn mit dieser E-Mail-Adresse ein Konto verknüpft ist, wurde Ihnen eine E-Mail mit einem Link zum Aktualisieren Ihres Passworts zugesandt. Denken Sie daran, Ihre Spam-Mails zu überprüfen. Wenn Sie nichts erhalten haben, wenden Sie sich an Ihren Administrator.", 
         "auth.notify.mobile.sent": "SMS gesendet.", 
         "auth.notify.no.match.login": "Benutzer unbekannt, bitte überprüfen Sie die Eingabe Ihres Benutzernamens.", 
-        "auth.notify.no.match.mail": "Wenn mit dieser E-Mail-Adresse ein Konto verknüpft ist, wurde Ihnen eine E-Mail mit einem Link zum Aktualisieren Ihres Passworts zugesandt. Denken Sie daran, Ihre Spam-Mails zu überprüfen. Wenn Sie nichts erhalten haben, wenden Sie sich an Ihren Administrator.", 
+        "auth.notify.no.match.mail": "Wenn mit dieser E-Mail-Adresse ein Konto verknüpft ist, wurde Ihnen eine E-Mail mit einem Link zum Aktualisieren Ihres Passworts zugesandt. Bitte überprüfen Sie Ihren Spam-Ordner. Wenn Sie keine E-Mail erhalten haben, wenden Sie sich an Ihren Administrator.", 
         "auth.notify.no.match.mail.laststep": "Der Vorname entspricht nicht der bekannten Adresse. Bitte wenden Sie sich an Ihren ENT-Administrator.", 
         "auth.notify.non.unique.result.mail": "Die E-Mail-Adresse gehört zu mehreren Benutzern gleichzeitig. Bitte wenden Sie sich an Ihren ENT-Administrator.", 
         "auth.notify.not.activated.login": "Ihr Konto ist nicht aktiviert, bitte wenden Sie sich an den ENT-Administrator Ihrer Einrichtung.", 
