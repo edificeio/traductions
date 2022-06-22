@@ -694,6 +694,7 @@
         "wizard.finish": "Termina", 
         "worksapce.external.folder.notfound": "Le risorse interattive non sono attive per questo account", 
         "workspace": "Area documentale", 
+        "workspace.add.document.success": "Il file è stato importato ed è disponibile nell'area documenti.", 
         "workspace.add.error": "Non è stato possibile salvare la tua registrazione audio", 
         "workspace.appDocuments": "Documenti aggiunti alle applicazioni", 
         "workspace.externalDocs": "Le mie risorse interattive", 

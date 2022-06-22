@@ -694,6 +694,7 @@
         "wizard.finish": "Finalizar", 
         "worksapce.external.folder.notfound": "Los recursos interactivos están inactivos para esta cuenta.", 
         "workspace": "Espacio documental", 
+        "workspace.add.document.success": "El archivo ha sido importado y está disponible en su área de documentos", 
         "workspace.add.error": "No se ha podido guardar su grabación de audio", 
         "workspace.appDocuments": "Documentos agregados a las aplicaciones", 
         "workspace.externalDocs": "Mis recursos interactivos", 

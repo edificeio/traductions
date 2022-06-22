@@ -694,6 +694,7 @@
         "wizard.finish": "Fertigstellen", 
         "worksapce.external.folder.notfound": "Interaktive Ressourcen für dieses Konto nicht aktiv", 
         "workspace": "Dokumentenbereich", 
+        "workspace.add.document.success": "Die Datei wurde importiert und ist in Ihrem Dokumentationsbereich verfügbar.", 
         "workspace.add.error": "Ihre Tonaufnahme konnte nicht gespeichert werden", 
         "workspace.appDocuments": "In den Anwendungen hinzugefügte Dokumente", 
         "workspace.externalDocs": "Meine interaktiven Ressourcen", 

@@ -694,6 +694,7 @@
         "wizard.finish": "Finish", 
         "worksapce.external.folder.notfound": "Interactive resources are not available on this account", 
         "workspace": "Filespace", 
+        "workspace.add.document.success": "The file has been imported and is available in your document area", 
         "workspace.add.error": "Your audio recording was not saved", 
         "workspace.appDocuments": "Files added in my apps", 
         "workspace.externalDocs": "My interactive resources", 

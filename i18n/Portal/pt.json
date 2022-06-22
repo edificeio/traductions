@@ -694,6 +694,7 @@
         "wizard.finish": "Terminar", 
         "worksapce.external.folder.notfound": "Os recursos interativos estão desativados para esta conta", 
         "workspace": "Documentos", 
+        "workspace.add.document.success": "O ficheiro foi importado e está disponível na sua área de documentos", 
         "workspace.add.error": "Seu áudio não foi gravado", 
         "workspace.appDocuments": "Documentos adicionados nos aplicativos", 
         "workspace.externalDocs": "Meus recursos interativos", 

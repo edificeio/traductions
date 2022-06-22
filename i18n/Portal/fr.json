@@ -694,6 +694,7 @@
         "wizard.finish": "Terminer", 
         "worksapce.external.folder.notfound": "Les ressources intéractives sont inactives pour ce compte", 
         "workspace": "Espace documentaire", 
+        "workspace.add.document.success": "Le fichier a été importé et est disponible dans votre espace documentaire", 
         "workspace.add.error": "Votre enregistrement audio n'a pas pu être sauvegardé", 
         "workspace.appDocuments": "Documents ajoutés dans les applis", 
         "workspace.externalDocs": "Mes ressources interactives", 
