@@ -168,7 +168,7 @@
         "exercizer.grain.help.tooltip": "Os alunos terão acesso à ajuda quando estiverem respondendo o exercício.", 
         "exercizer.grain.manswer.default1": "Resposta 1", 
         "exercizer.grain.manswer.default2": "Resposta 2", 
-        "exercizer.grain.mode": "Modo de correção", 
+        "exercizer.grain.mode": "Modo de correção:", 
         "exercizer.grain.mode.option": "Nenhum ponto se houver um ou vários erros na resposta", 
         "exercizer.grain.no.error.allowed": "Atenção: um único erro cometido invalida todas as respostas.", 
         "exercizer.grain.noanswer": "Nenhuma resposta foi fornecida", 

@@ -168,7 +168,7 @@
         "exercizer.grain.help.tooltip": "Gli alunni potranno accedere ai suggerimenti quando cominceranno a svolgere l'esercizio", 
         "exercizer.grain.manswer.default1": "Risposta 1", 
         "exercizer.grain.manswer.default2": "Risposta 2", 
-        "exercizer.grain.mode": "Modalità di correzione", 
+        "exercizer.grain.mode": "Modalità di correzione:", 
         "exercizer.grain.mode.option": "In caso di uno o più errori nelle risposte il punteggio sarà zero.", 
         "exercizer.grain.no.error.allowed": "Attenzione: in caso di risposta sbagliata, tutte le altre saranno considerate sbagliate!", 
         "exercizer.grain.noanswer": "Nessuna risposta fornita", 

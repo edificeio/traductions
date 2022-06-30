@@ -168,7 +168,7 @@
         "exercizer.grain.help.tooltip": "Students will be able to see a hint as they are completing the exercise", 
         "exercizer.grain.manswer.default1": "Response 1", 
         "exercizer.grain.manswer.default2": "Response 2", 
-        "exercizer.grain.mode": "Correction mode", 
+        "exercizer.grain.mode": "Correction mode:", 
         "exercizer.grain.mode.option": "Zero points if there are one or several errors in the responses.", 
         "exercizer.grain.no.error.allowed": "Warning: if one response is incorrect, all responses will be considered incorrect!", 
         "exercizer.grain.noanswer": "No response given", 

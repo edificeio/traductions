@@ -168,7 +168,7 @@
         "exercizer.grain.help.tooltip": "Die Schüler bekommen Zugang zur Hilfe bei der Antwort, wenn sie die Fragen zur Übung beantworten", 
         "exercizer.grain.manswer.default1": "Antwort 1", 
         "exercizer.grain.manswer.default2": "Antwort 2", 
-        "exercizer.grain.mode": "Korrekturmodus", 
+        "exercizer.grain.mode": "Korrekturmodus:", 
         "exercizer.grain.mode.option": "Kein Punkt bei einem oder mehreren Fehlern in den Antworten.", 
         "exercizer.grain.no.error.allowed": "Achtung: Ein einziger Fehler - und alle Antworten werden als falsch bewertet!", 
         "exercizer.grain.noanswer": "Keine Antwort angegeben", 
