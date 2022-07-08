@@ -500,7 +500,7 @@
         "read": "lector", 
         "record": "Grabar audio", 
         "record-me": "Dictáfono", 
-        "record-me.widget.title": "Dictáfono", 
+        "record-me.widget.title": "El estudio", 
         "record.play": "Reproducir sonido", 
         "record.remove": "Cancelar grabación", 
         "record.save": "Guardar la grabación en el espacio documental", 

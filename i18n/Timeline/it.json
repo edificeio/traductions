@@ -500,7 +500,7 @@
         "read": "lettore", 
         "record": "Registrazione audio", 
         "record-me": "Dittafono", 
-        "record-me.widget.title": "Dittafono", 
+        "record-me.widget.title": "Studio", 
         "record.play": "Riproduci audio", 
         "record.remove": "Annulla la registrazione", 
         "record.save": "Salva la registrazione nell'area documentale", 

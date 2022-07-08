@@ -500,7 +500,7 @@
         "read": "a reader", 
         "record": "Audio recording", 
         "record-me": "Dictaphone", 
-        "record-me.widget.title": "Dictaphone", 
+        "record-me.widget.title": "Studio", 
         "record.play": "Play sound", 
         "record.remove": "Cancel recording", 
         "record.save": "Save recording in Filespace", 
