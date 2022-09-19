@@ -48,6 +48,8 @@
         "auth.notify.non.unique.result.mail": "Die E-Mail-Adresse gehört zu mehreren Benutzern gleichzeitig. Bitte wenden Sie sich an Ihren ENT-Administrator.", 
         "auth.notify.not.activated.login": "Ihr Konto ist nicht aktiviert, bitte wenden Sie sich an den ENT-Administrator Ihrer Einrichtung.", 
         "auth.notify.not.activated.mail": "Ihr Konto ist nicht aktiviert, bitte wenden Sie sich an den ENT-Administrator Ihrer Einrichtung.", 
+        "auth.notify.password.forgotten": "Wenn diesem Konto eine E-Mail-Adresse zugeordnet ist, wurde Ihnen eine Nachricht mit einem Link zur Erneuerung Ihres Passworts zugesandt. Denken Sie daran, Ihre Spam-Mails zu überprüfen.",
+        "auth.notify.id.forgotten": "Wenn diese E-Mail-Adresse gültig ist, wurde eine Nachricht mit Ihrem Benutzernamen an Sie gesendet. Denken Sie daran, Ihre Spam-Mails zu überprüfen.",
         "auth.old.password": "Altes Passwort", 
         "auth.password": "Passwort", 
         "auth.phone": "Mobiltelefon", 
