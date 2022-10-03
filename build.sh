@@ -22,7 +22,7 @@ archive () {
     done
     tar cfz $LANGUAGE-${VERSION}.tar.gz -C $LANGUAGE .
   done
-  tar cfz all-${VERSION}.tar.gz ./i18n
+  tar cfz all-${VERSION}.tar.gz ./i18n conf.j2
 }
 
 publish () {
