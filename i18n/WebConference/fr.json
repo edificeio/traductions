@@ -71,6 +71,7 @@
         "webconference.room.streaming.stop": "Arrêter le stream", 
         "webconference.room.tooltip.streaming": "Streaming activé", 
         "webconference.rooms.empty": "Vous avez besoin d'échanger par vidéo ? De faire une présentation ? <br> Créez une salle, partagez la et discutez !", 
+        "webconference.rooms.empty.no.rights": "Aucune salle ne vous a été partagée pour le moment.", 
         "webconference.rooms.title.empty": "Communiquez facilement même à distance", 
         "webconference.send": "Envoyer", 
         "webconference.sessions": "session(s)", 

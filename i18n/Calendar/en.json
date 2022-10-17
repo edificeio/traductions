@@ -73,6 +73,7 @@
         "calendar.filters.date.from": "from", 
         "calendar.filters.date.to": "to", 
         "calendar.has.been.created": "has been created.", 
+        "calendar.ical.event.no.title": "(Untitled)", 
         "calendar.ical.event.slot.problem": "An error occurred while managing the event time.", 
         "calendar.icon.show.calendar": "View calendar", 
         "calendar.icon.show.events.list": "View list", 

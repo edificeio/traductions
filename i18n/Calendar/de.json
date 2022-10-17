@@ -73,6 +73,7 @@
         "calendar.filters.date.from": "Vom", 
         "calendar.filters.date.to": "bis zum", 
         "calendar.has.been.created": "wurde erstellt.", 
+        "calendar.ical.event.no.title": "(Ohne Titel)", 
         "calendar.ical.event.slot.problem": "Problem bei der Verwaltung der Zeitpläne für das Ereignis.", 
         "calendar.icon.show.calendar": "Terminplaneransicht", 
         "calendar.icon.show.events.list": "Listenansicht", 

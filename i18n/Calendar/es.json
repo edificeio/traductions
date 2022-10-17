@@ -73,6 +73,7 @@
         "calendar.filters.date.from": "Del", 
         "calendar.filters.date.to": "al", 
         "calendar.has.been.created": "se ha creado.", 
+        "calendar.ical.event.no.title": "(Sin título)", 
         "calendar.ical.event.slot.problem": "Problema de gestión de los horarios de los eventos.", 
         "calendar.icon.show.calendar": "Vista de agenda", 
         "calendar.icon.show.events.list": "Vista de lista", 

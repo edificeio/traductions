@@ -59,6 +59,7 @@
         "actualites.info.label.expiration": "on", 
         "actualites.info.label.initialDate": ", from", 
         "actualites.info.label.publication": ", on", 
+        "actualites.info.no.comment": "No comment", 
         "actualites.info.read.more": "Read more", 
         "actualites.journal.CREATE_AND_PENDING": "has created a news item and is waiting for approval", 
         "actualites.journal.CREATE_AND_PUBLISH": "created and published a news item", 

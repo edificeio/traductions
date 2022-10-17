@@ -71,6 +71,7 @@
         "webconference.room.streaming.stop": "Stream anhalten", 
         "webconference.room.tooltip.streaming": "Streaming aktiviert", 
         "webconference.rooms.empty": "Müssen Sie per Video kommunizieren? Eine Präsentation halten? <br> Richten Sie einen Raum ein, teilen Sie ihn und diskutieren Sie!", 
+        "webconference.rooms.empty.no.rights": "Bislang wurde kein Raum mit Ihnen geteilt.", 
         "webconference.rooms.title.empty": "Fernkommunikation leicht gemacht", 
         "webconference.send": "Senden", 
         "webconference.sessions": "Sitzung(en)", 

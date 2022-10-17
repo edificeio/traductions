@@ -556,7 +556,7 @@
         "recorder.encoding": "Criação do arquivo...", 
         "recorder.filename": "Capturar ", 
         "recorder.idle": "Esperando...", 
-        "recorder.not.supported": "Seu navegador não permite gravações de áudio", 
+        "recorder.not.supported": "Seu navegador não permite gravações de áudio ou vídeo", 
         "recorder.paused": "Pausa", 
         "recorder.playing": "Escutar gravação", 
         "recorder.recording": "Gravação", 

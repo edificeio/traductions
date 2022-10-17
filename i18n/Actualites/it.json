@@ -59,6 +59,7 @@
         "actualites.info.label.expiration": "al", 
         "actualites.info.label.initialDate": ", dal", 
         "actualites.info.label.publication": ", il", 
+        "actualites.info.no.comment": "Nessun commento", 
         "actualites.info.read.more": "Approfondisci", 
         "actualites.journal.CREATE_AND_PENDING": "ha creato una notizia e ne ha richiesto l'approvazione", 
         "actualites.journal.CREATE_AND_PUBLISH": "ha creato una notizia e l'ha pubblicata", 

@@ -71,6 +71,7 @@
         "webconference.room.streaming.stop": "Interrompi streaming", 
         "webconference.room.tooltip.streaming": "Streaming attivo", 
         "webconference.rooms.empty": "Hai bisogno di uno scambio in video ? Di una presentazione ? <br> Crea una stanza per condividere e discutere !", 
+        "webconference.rooms.empty.no.rights": "Non è stata ancora condivisa alucuna stanza con te", 
         "webconference.rooms.title.empty": "Comunica facilmente anche a distanza", 
         "webconference.send": "Inviare", 
         "webconference.sessions": "sessione(i)", 

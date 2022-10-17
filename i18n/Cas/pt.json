@@ -45,6 +45,8 @@
         "PronoteRegisteredService.name": "Pronote", 
         "SalvumRegisteredService.description": "Service CAS spécifique <a href='https://www.salvum.org/' target='_blank'>Salvum</a>, site de formation au secourisme.", 
         "SalvumRegisteredService.name": "Salvum", 
+        "SpipRegisteredService.description": "Serviço CAS específico para <a href='https://www.site.ac-aix-marseille.fr/' target='blank'>SPIP de l'Académie Aix-Marseille</a>", 
+        "SpipRegisteredService.name": "SPIP", 
         "UaiRegisteredService.description": "Enviar apenas a lista de UAI ao cliente CAS", 
         "UaiRegisteredService.name": "UAI", 
         "UidRegisteredService.description": "Enviar apenas o nome de usuário externo ao cliente CAS", 

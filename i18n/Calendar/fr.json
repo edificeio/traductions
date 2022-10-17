@@ -73,6 +73,7 @@
         "calendar.filters.date.from": "Du", 
         "calendar.filters.date.to": "au", 
         "calendar.has.been.created": "a été créé.", 
+        "calendar.ical.event.no.title": "(Sans titre)", 
         "calendar.ical.event.slot.problem": "Problème de gestion des horaires de l'évènement.", 
         "calendar.icon.show.calendar": "Vue agenda", 
         "calendar.icon.show.events.list": "Vue liste", 

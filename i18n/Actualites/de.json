@@ -59,6 +59,7 @@
         "actualites.info.label.expiration": "bis zum", 
         "actualites.info.label.initialDate": ", vom", 
         "actualites.info.label.publication": ", am", 
+        "actualites.info.no.comment": "Kein Kommentar", 
         "actualites.info.read.more": "Lesen sie mehr", 
         "actualites.journal.CREATE_AND_PENDING": "hat einen Newsbeitrag erstellt und zur Freigabe vorgelegt", 
         "actualites.journal.CREATE_AND_PUBLISH": "hat einen Newsbeitrag erstellt und veröffentlicht", 
