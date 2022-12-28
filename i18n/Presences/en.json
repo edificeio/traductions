@@ -496,7 +496,7 @@
         "presences.reasons.init.2d.1": "Resource center", 
         "presences.reasons.init.2d.10": "Nurse's office", 
         "presences.reasons.init.2d.11": "Illness with excuse", 
-        "presences.reasons.init.2d.12": "Illness", 
+        "presences.reasons.init.2d.12": "Illness without excuse", 
         "presences.reasons.init.2d.13": "Alarm malfunction", 
         "presences.reasons.init.2d.14": "Transportation problem", 
         "presences.reasons.init.2d.15": "Family care", 
