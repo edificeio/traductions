@@ -50,6 +50,7 @@
         "archive": "Mis datos", 
         "archives": "Exportar", 
         "assessments": "Gestión de notas", 
+        "attachments": "Archivos adjuntos", 
         "attachment.add": "Añadir archivo adjunto", 
         "attendance": "Gestión de ausencias", 
         "auth.admin.welcome.hide": "Ocultar el saludo", 

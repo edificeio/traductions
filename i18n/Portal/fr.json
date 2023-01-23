@@ -50,6 +50,7 @@
         "archive": "Mes données", 
         "archives": "Export", 
         "assessments": "Gestion des notes", 
+        "attachments": "Pièces jointes", 
         "attachment.add": "Ajouter une pièce jointe", 
         "attendance": "Gestion des absences", 
         "auth.admin.welcome.hide": "Masquer le message d'accueil", 
