@@ -139,7 +139,7 @@
         "support.ticket.validation.error.duplicate.in.new.attachments": "There are duplicates in the attachments you want to add", 
         "support.ticket.validation.error.subject.is.empty": "The 'Subject' field is required", 
         "support.ticket.validation.error.subject.too.long": "The 'Subject' field is limited to 255 characters", 
-        "support.title": "VLE support", 
+        "support.title": "Assistance", 
         "support.toggle.change.to": "Toggle to&nbsp;", 
         "support.view.histo": "View history", 
         "timelinegenerator": "Timeline", 

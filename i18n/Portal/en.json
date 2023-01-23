@@ -50,6 +50,7 @@
         "archive": "My Data", 
         "archives": "Export", 
         "assessments": "Assessments", 
+        "attachments": "Attachments", 
         "attachment.add": "Add attachment", 
         "attendance": "Attendance", 
         "auth.admin.welcome.hide": "Hide welcome message", 

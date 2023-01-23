@@ -139,7 +139,7 @@
         "support.ticket.validation.error.duplicate.in.new.attachments": "Há arquivos repetidos entre os anexos que deseja incluir no pedido", 
         "support.ticket.validation.error.subject.is.empty": "O campo \"Assunto\" deve ser preenchido", 
         "support.ticket.validation.error.subject.too.long": "O campo \" Assunto\" não deve ultrapassar 255 caracteres", 
-        "support.title": "Assistência AVA", 
+        "support.title": "Ajuda", 
         "support.toggle.change.to": "Ir para o estado&nbsp;", 
         "support.view.histo": "Ver histórico", 
         "timelinegenerator": "Linha de tempo", 
