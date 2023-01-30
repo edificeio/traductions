@@ -13,6 +13,8 @@
         "EducagriRegisteredService.name": "Educagri", 
         "EliotRegisteredService.description": "Service CAS spécifique <a href='http://www.omt-viescolaire.fr/' target='_blank'>Eliot</a>, suite de vie scolaire.", 
         "EliotRegisteredService.name": "Eliot", 
+        "ElmsRegisteredService.description": "eLMS", 
+        "ElmsRegisteredService.name": "eLMS", 
         "EnglishAttackRegisteredService.description": "Service CAS spécifique pour English Attack", 
         "EnglishAttackRegisteredService.name": "English Attack", 
         "EnseignoRegisteredService.description": "Serviço CAS específico para Enseigno, uma solução única de acompanhamento escolar online para os professores e alunos, cobrindo todas as matérias, do primeiro ano fundamental ao terceiro ano do ensino médio.", 
