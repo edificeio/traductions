@@ -41,6 +41,7 @@
         "group.school.Relative": "{0} parents.", 
         "group.school.Student": "{0} students.", 
         "group.school.Teacher": "{0} teachers.", 
+        "lock.not.owned": "An error occurred when saving the page", 
         "move": "Move", 
         "open": "Open", 
         "print": "Print", 

@@ -713,6 +713,7 @@
         "timeline.formulaire.results": "ergebnisse", 
         "timeline.formulaire.see": ". Anzeigen der", 
         "timeline.formulaire.sent": "hat Ihnen ein Formular geschickt.", 
+        "timeline.formulaire.sent.by.unknow": "Sie haben ein neues Formular erhalten.", 
         "timeline.formulaire.unknown.sender": "UNBEKANNTER Benutzer", 
         "timeline.forum.category.shared": "gewährte Ihnen Zugang zu der Kategorie ", 
         "timeline.forum.message.created": "hat eine Nachricht geschrieben in der Diskussion ", 

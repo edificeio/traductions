@@ -41,6 +41,7 @@
         "group.school.Relative": "Padres de {0}.", 
         "group.school.Student": "Alumnos de {0}.", 
         "group.school.Teacher": "Profesores de {0}.", 
+        "lock.not.owned": "Error al guardar la página", 
         "move": "Mover", 
         "open": "Abrir", 
         "print": "Imprimir", 

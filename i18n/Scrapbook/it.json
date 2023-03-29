@@ -41,6 +41,7 @@
         "group.school.Relative": "Genitori della", 
         "group.school.Student": "Studenti della {0}.", 
         "group.school.Teacher": "Insegnanti della {0}.", 
+        "lock.not.owned": "E' sopraggiunto un errore di salvataggio della pagina", 
         "move": "Sposta", 
         "open": "Apri", 
         "print": "Stampa", 

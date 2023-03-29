@@ -713,6 +713,7 @@
         "timeline.formulaire.results": "results", 
         "timeline.formulaire.see": ". See", 
         "timeline.formulaire.sent": "submitted a form", 
+        "timeline.formulaire.sent.by.unknow": "You have received a new form.", 
         "timeline.formulaire.unknown.sender": "UNKNOWN user", 
         "timeline.forum.category.shared": "gave you access to the category ", 
         "timeline.forum.message.created": "wrote a message in the thread ", 

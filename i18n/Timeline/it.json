@@ -713,6 +713,7 @@
         "timeline.formulaire.results": "risultati", 
         "timeline.formulaire.see": ". Vedi i", 
         "timeline.formulaire.sent": "ti ha inviato un questionario.", 
+        "timeline.formulaire.sent.by.unknow": "Hai ricevuto un nuovo questionario", 
         "timeline.formulaire.unknown.sender": "Utente SCONOSCIUTO", 
         "timeline.forum.category.shared": "ti ha dato accesso alla categoria ", 
         "timeline.forum.message.created": "ha scritto un messaggio nella discussione ", 
