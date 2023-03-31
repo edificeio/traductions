@@ -884,6 +884,7 @@
         "userBook.teachers": "Lehrpersonen", 
         "userBook.title": "Mein Konto", 
         "userBook.unlock": "Entsperren", 
+        "userBook.unlocked": "Entsperrt",
         "userbook.renewpassword.error": "Das Formular enthält Fehler - bitte überprüfen Sie, ob Ihr altes Passwort korrekt ist und ob die beiden Passwörter übereinstimmen und den Sicherheitsanforderungen entsprechen.", 
         "userbook.updated.mood": "aktualisierte seine/ihre Stimmung", 
         "userbook.updated.motto": "aktualisierte seinen/ihren Slogan", 
