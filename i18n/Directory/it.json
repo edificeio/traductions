@@ -884,6 +884,7 @@
         "userBook.teachers": "Insegnanti", 
         "userBook.title": "Il mio account", 
         "userBook.unlock": "Sblocca", 
+        "userBook.unlocked": "Sbloccato", 
         "userbook.renewpassword.error": "Il modulo contiene errori, si prega di verificare che la vecchia password sia corretta e che le due password corrispondano e soddisfino i requisiti di sicurezza.", 
         "userbook.updated.mood": "ha aggiornato il suo umore", 
         "userbook.updated.motto": "ha aggiornato il suo motto", 
