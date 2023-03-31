@@ -884,6 +884,7 @@
         "userBook.teachers": "Profesores", 
         "userBook.title": "Mi cuenta", 
         "userBook.unlock": "Desbloquear", 
+        "userBook.unlocked": "Desbloqueado", 
         "userbook.renewpassword.error": "El formulario contiene errores, compruebe que las dos contraseñas coincidan y cumplan con los requisitos de seguridad.", 
         "userbook.updated.mood": "ha actualizado su humor", 
         "userbook.updated.motto": "ha actualizado su lema", 
