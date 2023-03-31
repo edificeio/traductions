@@ -884,6 +884,7 @@
         "userBook.teachers": "Teachers", 
         "userBook.title": "My account", 
         "userBook.unlock": "Unlock", 
+        "userBook.unlocked": "Unlocked",
         "userbook.renewpassword.error": "The form contains errors. Please check that the two passwords match and meet security requirements.", 
         "userbook.updated.mood": "updated his/her mood", 
         "userbook.updated.motto": "updated his/her motto", 
