@@ -21,6 +21,7 @@
         "auth.error.blockedProfileType": "L' accesso alla tua rete didattica è temporaneamente bloccato per il tuo profilo utente. ", 
         "auth.error.blockedUser": "L'amministratore del tuo istituto ha bloccato il tuo accesso alla rete didattica. Sei pregato di contattarlo. ", 
         "auth.error.global": "La tua rete educativa non è disponibile al momento. Il nostro team sta lavorando per risolvere  l'inconveniente più rapidamente possibile.", 
+        "auth.error.otpDisabled": "Metodo di identificazione non autorizzato", 
         "auth.force.change.pw.header": "E' necessario aggiornare la tua password.", 
         "auth.forgot.header": "Nome utente o password dimenticati", 
         "auth.forgot.send": "Invia", 

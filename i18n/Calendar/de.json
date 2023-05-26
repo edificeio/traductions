@@ -83,6 +83,7 @@
         "calendar.external.has.already.been.updated": "wurde bereits aktualisiert.", 
         "calendar.external.has.been.updated": "wurde aktualisiert.", 
         "calendar.external.in.new.calendar": "Dieser Terminplaner wird in einen neuen externen Terminplaner eingefügt.", 
+        "calendar.external.platform.already.exists": "Ihr {0} Kalender wurde bereits zu den externen Kalendern hinzugefügt.", 
         "calendar.external.platform.not.accepted": "Diese Terminplanerquelle ist nicht zulässig. Wenn Sie glauben, dass ein Irrtum vorliegt, wenden Sie sich bitte an Ihren Administrator.", 
         "calendar.external.select.source": "Terminplanerquelle auswählen", 
         "calendar.external.sync.error": "Fehler beim Aktualisieren der Ereignisse des Terminplaners", 

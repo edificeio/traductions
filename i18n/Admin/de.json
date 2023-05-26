@@ -706,6 +706,7 @@
         "management.zimbra.return.lightbox.remove": "Die Nachrichten werden aus den Mailboxen der Benutzer gelöscht.", 
         "management.zimbra.return.remove.error.content": "Die Liste der zu bestätigenden zurückgeholten E-Mails konnte nicht gelöscht werden", 
         "management.zimbra.return.remove.error.title": "Es ist ein Fehler aufgetreten", 
+        "management.zimbra.return.remove.someFail.content": "Erinnerungen für {{failCount}} E-Mails konnten nicht gesendet werden ({{successCount}} Erinnerungen wurden gesendet). Bitte versuchen Sie es erneut.", 
         "management.zimbra.return.remove.someFail.title": "Fehler beim Rückruf", 
         "management.zimbra.return.remove.success.content": "Die Liste der zurückgeholten E-Mails wurde erfolgreich gelöscht", 
         "management.zimbra.return.remove.success.title": "Löschen erfolgreich durchgeführt", 

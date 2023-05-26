@@ -21,6 +21,7 @@
         "auth.error.blockedProfileType": "Restringimos temporalmente el acceso a ciertos perfiles de usuario. Por favor intente nuevamente más tarde.", 
         "auth.error.blockedUser": "El administrador de su escuela ha bloqueado su acceso.", 
         "auth.error.global": "Su red educativa no está disponible temporalmente, nuestro equipo está haciendo todo lo posible para resolver estos inconvenientes lo más rápido posible.", 
+        "auth.error.otpDisabled": "Modo de autenticación no autorizado", 
         "auth.force.change.pw.header": "Debe restablecer su contraseña", 
         "auth.forgot.header": "Nombre de usuario o contraseña olvidados", 
         "auth.forgot.send": "Enviar", 

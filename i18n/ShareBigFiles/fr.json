@@ -35,6 +35,7 @@
         "sharebigfile.manager": "Gestionnaire", 
         "sharebigfile.push-notif.shared.body": "{0} a partagé un fichier volumineux avec vous", 
         "sharebigfile.read": "Lecteur", 
+        "sharebigfiles.consultBigFiles": "Consultation du fichier", 
         "sharebigfiles.create": "Envoyer un fichier", 
         "sharebigfiles.cron.notify.body": "Votre fichier déposé le {0}, expirant le {1}, a été détruit de l'application. Seul le journal de téléchargement est dorénavant accessible.", 
         "sharebigfiles.days.update": "jour(s), le fichier a été créé le ", 
