@@ -13,7 +13,7 @@
         "EducagriRegisteredService.name": "Educagri", 
         "EliotRegisteredService.description": "Service CAS spécifique <a href='http://www.omt-viescolaire.fr/' target='_blank'>Eliot</a>, suite de vie scolaire.", 
         "EliotRegisteredService.name": "Eliot", 
-        "ElmsRegisteredService.description": "eLMS", 
+        "ElmsRegisteredService.description": "Serviço CAS específico para a livraria eLMS", 
         "ElmsRegisteredService.name": "eLMS", 
         "EnglishAttackRegisteredService.description": "Service CAS spécifique pour English Attack", 
         "EnglishAttackRegisteredService.name": "English Attack", 

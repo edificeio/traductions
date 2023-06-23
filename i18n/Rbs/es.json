@@ -220,7 +220,7 @@
         "rbs.bookings.more": "más", 
         "rbs.bookings.selected.empty": "Ninguna reserva seleccionada", 
         "rbs.boooking.status.awaiting.validation": "Esperando la validación", 
-        "rbs.boooking.status.awaiting.validation.lowercase": "sperando la validacióne", 
+        "rbs.boooking.status.awaiting.validation.lowercase": "esperando la validación", 
         "rbs.by": "Por", 
         "rbs.calendar.sniplet.booking.add.new.recurrence.warning": "Los recursos solo se reservarán para este evento", 
         "rbs.calendar.sniplet.booking.deleted": "La reserva de recursos efectuada para este evento ya no está disponible", 
