@@ -75,7 +75,7 @@
         "mindmap.title.move": "Déplacer une carte mentale", 
         "mindmap.title.rename": "Renommer une carte mentale", 
         "mindmap.update.done": "Carte mentale mise à jour", 
-        "mindmap.update.fail": "La carte mentale ne s'est pas mis à jour", 
+        "mindmap.update.fail": "La carte mentale ne s'est pas mise à jour", 
         "mindmaps.folders.delete.confirm": "Voulez-vous supprimer définitivement ces dossiers et ces cartes mentales ?", 
         "mindmaps.folders.title.delete": "Supprimer des dossiers et des cartes mentales", 
         "warning.no.mobile": "L'édition de la carte mentale n'est pas optimisée sur support mobile. Pour toute modification, nous vous recommandons d'utiliser un ordinateur."

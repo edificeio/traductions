@@ -1205,6 +1205,8 @@
         "search.structure": "Encontrar escola", 
         "search.subject": "Buscar", 
         "search.user": "Encontrar usuário", 
+        "search.user.firstname": "Nome ", 
+        "search.user.lastname": "Sobrenome", 
         "searchengine": "Busca transversa", 
         "sector": "Setor", 
         "select.all": "Selecionar tudo", 

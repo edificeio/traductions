@@ -1205,6 +1205,8 @@
         "search.structure": "Trova istituto", 
         "search.subject": "Cerca", 
         "search.user": "Trova utente", 
+        "search.user.firstname": "Nome", 
+        "search.user.lastname": "Cognome", 
         "searchengine": "Ricerca trasversale", 
         "sector": "Settore", 
         "select.all": "Seleziona tutto", 

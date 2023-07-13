@@ -1205,6 +1205,8 @@
         "search.structure": "Einrichtung suchen", 
         "search.subject": "Suchen", 
         "search.user": "Benutzer suchen", 
+        "search.user.firstname": "Vorname", 
+        "search.user.lastname": "Name", 
         "searchengine": "Quersuche", 
         "sector": "Bereich", 
         "select.all": "Alles auswählen", 

@@ -1205,6 +1205,8 @@
         "search.structure": "Buscar escuela", 
         "search.subject": "Buscar", 
         "search.user": "Buscar usuario", 
+        "search.user.firstname": "Nombre", 
+        "search.user.lastname": "Apellidos", 
         "searchengine": "Búsqueda transversal", 
         "sector": "Sector", 
         "select.all": "Seleccionar todo", 
