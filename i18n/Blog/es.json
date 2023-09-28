@@ -85,7 +85,7 @@
         "explorer.filter.owner": "Mis blogs", 
         "explorer.filter.public": "Blogs públicos", 
         "explorer.filter.shared": "Blogs compartidos conmigo", 
-        "explorer.filters.mine": "Mis blogs", 
+        "explorer.filters.mine": "Todos los blogs", 
         "explorer.immediat.publication": "Publicación inmediata", 
         "explorer.label.search": "Buscar en mis blogs", 
         "explorer.modal.props.title": "Propiedades del blog", 
