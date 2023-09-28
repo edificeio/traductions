@@ -79,7 +79,7 @@
         "explorer.create.title": "Nuevo blog", 
         "explorer.emptyScreen.app.alt": "Ilustración de la aplicación de blog sin recursos.", 
         "explorer.emptyScreen.label": "Esta carpeta está actualmente vacía. ¡Puede empezar a organizar sus blogs aquí desde ya mismo!", 
-        "explorer.emptyScreen.search.text": "Lo sentimos, no hay nada con ese nombre... Ningún [type de ressource] coincide con su búsqueda. Cambie los criterios e inténtelo de nuevo.", 
+        "explorer.emptyScreen.search.text": "Lo sentimos, no hay nada con ese nombre... Ningún blog coincide con su búsqueda. Cambie los criterios e inténtelo de nuevo.", 
         "explorer.emptyScreen.trash.empty": "No hay ningún blog en la papelera en este momento", 
         "explorer.filter.all": "Todos los blogs", 
         "explorer.filter.owner": "Mis blogs", 

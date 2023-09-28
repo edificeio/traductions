@@ -440,6 +440,7 @@
         "explorer.emptyScreen.trash.title": "Niente di nuovo...", 
         "explorer.enable.public.no": "No", 
         "explorer.enable.public.yes": "Si", 
+        "explorer.filters": "Filtro", 
         "explorer.folder.new": "Nuova cartella", 
         "explorer.imagepicker.button.add": "Aggiungi un'immagine", 
         "explorer.imagepicker.button.delete": "Cancella l'immagine", 

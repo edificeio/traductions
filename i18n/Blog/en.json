@@ -79,7 +79,7 @@
         "explorer.create.title": "New Blog", 
         "explorer.emptyScreen.app.alt": "Illustration of the blog app without resources", 
         "explorer.emptyScreen.label": "This folder is empty for now. You can start organizing your blogs here starting now!", 
-        "explorer.emptyScreen.search.text": "Sorry, there's nothing under that name...No [type de ressource] matches your search. Change the criteria and try again!", 
+        "explorer.emptyScreen.search.text": "Sorry, there's nothing under that name...No blog matches your search. Change the criteria and try again!", 
         "explorer.emptyScreen.trash.empty": "There are no blogs in the trash right now.", 
         "explorer.filter.all": "All blogs", 
         "explorer.filter.owner": "My Blogs", 

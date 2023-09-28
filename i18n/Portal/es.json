@@ -440,6 +440,7 @@
         "explorer.emptyScreen.trash.title": "¡No hay nada aquí!", 
         "explorer.enable.public.no": "No", 
         "explorer.enable.public.yes": "Sí", 
+        "explorer.filters": "Filtro", 
         "explorer.folder.new": "Nueva carpeta", 
         "explorer.imagepicker.button.add": "Agregar imagen", 
         "explorer.imagepicker.button.delete": "Eliminar imagen", 
