@@ -1171,7 +1171,7 @@
         "role.support.access": "Aide et support - Accès", 
         "role.support.escalate": "Aide et support - Escalader une demande", 
         "role.supportpivot.admin": "Support pivot - admin", 
-        "role.timeline.delete.own": "Fil de nouveautés - Supprimer ses propres notifications", 
+        "role.timeline.delete.own": "N.º de vistas", 
         "role.timeline.external.notification": "Fil de nouveautés - Notification externe", 
         "role.timeline.hide": "Fil de nouveautés - Ne plus voir", 
         "role.timeline.multilingual": "Fil de nouveautés - Multilingue", 

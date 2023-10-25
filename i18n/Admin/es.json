@@ -603,7 +603,7 @@
         "management.message.flash.startDate": "Fecha de inicio", 
         "management.message.flash.title": "Título", 
         "management.message.flash.upload": "Cargar", 
-        "management.message.flash.viewCount": "Nº. de visualizaciones", 
+        "management.message.flash.viewCount": "N.º de visualizaciones", 
         "management.structure": "Gestionar mi escuela", 
         "management.structure.informations.UAI": "UAI / RNE", 
         "management.structure.informations.attach.parent.error.content": "Esta estructura no se puede vincular como estructura primaria.", 
