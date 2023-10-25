@@ -2,6 +2,7 @@
         "explorer.create.title": "Create a Mindmap", 
         "explorer.emptyScreen.app.alt": "Illustration of the mind map application without resources.", 
         "explorer.emptyScreen.label": "This folder is empty for now. You can organize your Mindmaps in it, starting now!", 
+        "explorer.emptyScreen.search.text": "Sorry, there's nothing under that name... There are no Mindmaps matching your search. Modify the criteria and try again!", 
         "explorer.emptyScreen.title.create": "Create your first Mindmap!", 
         "explorer.emptyScreen.trash.empty": "There aren't any Mindmaps in the trash right now.", 
         "explorer.emptyScreen.txt1d.consultation": "With the Mindmap, ideas turn into structured diagrams. Reading cards, note-taking, oral presentations...everything is memorized more easily.", 

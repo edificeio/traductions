@@ -2,6 +2,7 @@
         "explorer.create.title": "Criar um mapa mental", 
         "explorer.emptyScreen.app.alt": "Ilustração da aplicação de mapas mentais sem recursos.", 
         "explorer.emptyScreen.label": "Esta pasta está vazia por enquanto. Pode organizar os seus mapas mentais nela, a partir de agora!", 
+        "explorer.emptyScreen.search.text": "Desculpe, não há nada com esse nome... Não existem mapas mentais que correspondam à sua pesquisa. Modifique os critérios e tente novamente!", 
         "explorer.emptyScreen.title.create": "Crie o seu primeiro mapa mental!", 
         "explorer.emptyScreen.trash.empty": "Não existem quaisquer mapas mentais no lixo neste momento.", 
         "explorer.emptyScreen.txt1d.consultation": "Com o Mindmap, as ideias transformam-se em diagramas estruturados. Ler fichas, tomar notas, apresentações orais... tudo é memorizado mais facilmente.", 

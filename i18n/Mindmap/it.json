@@ -2,6 +2,7 @@
         "explorer.create.title": "Crea una mappa mentale", 
         "explorer.emptyScreen.app.alt": "Illustrazione dell'applicazione mappa mentale senza risorse", 
         "explorer.emptyScreen.label": "Questa cartella è ancora vuota. A partire da adesso, puoi organizzare  le tue mappe mentali qui dentro!", 
+        "explorer.emptyScreen.search.text": "Spiacente, non c'è nulla con questo nome... Non ci sono mappe mentali corrispondenti alla tua ricerca. Modificare i criteri e riprovare!", 
         "explorer.emptyScreen.title.create": "Crea la tua prima mappa mentale!", 
         "explorer.emptyScreen.trash.empty": "Nessuna mappa mentale presente nel cestino.", 
         "explorer.emptyScreen.txt1d.consultation": "Grazie alla mappa mentale, le idee prendono forma di schemi strutturati. File di lettura, appunti, presentazioni orali… per memorizzare tutto più facilmente. ", 
