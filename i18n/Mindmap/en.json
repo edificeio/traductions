@@ -13,7 +13,7 @@
         "explorer.filter.owner": "My Mindmaps", 
         "explorer.filter.public": "Public Mindmaps", 
         "explorer.filter.shared": "Mindmaps shared with me", 
-        "explorer.filters.mine": "My Mindmaps", 
+        "explorer.filters.mine": "All Mindmaps", 
         "explorer.label.search": "Search in my Mindmaps", 
         "explorer.searchbar.placeholder": "Search a Mindmap", 
         "group.AdminLocal": "{0} local administrators.", 

@@ -929,6 +929,8 @@
         "viescolaire": "Jefatura de estudios", 
         "viescolaire.init.error": "Se ha producido un error al inicializar los datos del establecimiento escolar. Intente inicializar de nuevo.", 
         "viescolaire.init.success": "Los datos del establecimiento escolar se han inicializado correctamente.", 
+        "viescolaire.initialization_done": "Validación de la inicialización de Presencias", 
+        "viescolaire.initialization_error": "Error de inicialización de presencias", 
         "widget.notes.placeholder": "Escriba aquí sus notas personales", 
         "wiki": "Wiki", 
         "wiki.comment-added": "Agregar comentario en el wiki", 

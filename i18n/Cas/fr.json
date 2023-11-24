@@ -13,7 +13,7 @@
         "EducagriRegisteredService.name": "Educagri", 
         "EliotRegisteredService.description": "Service CAS spécifique <a href='http://www.omt-viescolaire.fr/' target='_blank'>Eliot</a>, suite de vie scolaire.", 
         "EliotRegisteredService.name": "Eliot", 
-        "ElmsRegisteredService.description": "Service CAS spécifique pour le libraire eLMS", 
+        "ElmsRegisteredService.description": "Service CAS spécifique pour le libraire eMLS", 
         "ElmsRegisteredService.name": "eLMS", 
         "EnglishAttackRegisteredService.description": "Service CAS spécifique pour English Attack", 
         "EnglishAttackRegisteredService.name": "English Attack", 
@@ -31,6 +31,8 @@
         "GepiRegisteredService.name": "Gepi", 
         "IjboxRegisteredService.description": "Service CAS 3.0 retournant le principalAttributeName et l'UAI de l'établissement auquel appartient l'utilisateur.", 
         "IjboxRegisteredService.name": "IJBOX", 
+        "IkigaiRegisteredService.description": "Service CAS spécifique pour Ikigai, le service Ikigai utilise le login comme attribut principal.", 
+        "IkigaiRegisteredService.name": "Ikigai", 
         "KneRegisteredService.description": "Connecteur universel CAS utilisé notamment pour <a href='http://www.cns-edu.com/' target='_blank'>CNS</a> ou <a href='https://www.kiosque-edu.com/accueil'>KNE</a>, catalogues de ressources numériques.", 
         "KneRegisteredService.name": "KNE/CNS", 
         "LabomepRegisteredService.description": "Service CAS spécifique <a href='http://www.labomep.net/' target='_blank'>LaboMEP</a>, préparation de séances de mathématiques", 
@@ -63,6 +65,8 @@
         "UniversalisRegisteredService.name": "Universalis", 
         "UuidRegisteredService.description": "Renvoie uniquement l'identifiant interne au client CAS.", 
         "UuidRegisteredService.name": "Moodle", 
+        "WebGesrestRegisteredService.description": "Service CAS 3.0 spécifique pour Web Gerest, le service Web Gerest utilise l'identifiant externe sans préfixe académique comme attribut principal.", 
+        "WebGesrestRegisteredService.name": "Web Gerest", 
         "WebclasseursRegisteredService.description": "Service CAS spécifique <a href='http://www.onisep.fr/Mes-infos-regionales/Ile-de-France/Espace-pedagogique/Le-Webclasseur-Orientation' target='_blank'>Webclasseur</a>, outil pédagogique national dédié à l'orientation.", 
         "WebclasseursRegisteredService.name": "Webclasseur"
 }

@@ -929,6 +929,8 @@
         "viescolaire": "Operatività didattica", 
         "viescolaire.init.error": "E' sopraggiunto un errore nell'inizializzazione dei dati dell'istituto. Si prega di riavviare l'inizalizzazione.  ", 
         "viescolaire.init.success": "I dati dell'istituto sono stata inizializzati correttamente.", 
+        "viescolaire.initialization_done": "Convalida dell'inizializzazione delle presenze", 
+        "viescolaire.initialization_error": "Errore di inizializzazione delle presenze", 
         "widget.notes.placeholder": "Inserisci note personali", 
         "wiki": "Wiki", 
         "wiki.comment-added": "Commento in Wiki", 

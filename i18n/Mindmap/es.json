@@ -13,7 +13,7 @@
         "explorer.filter.owner": "Mis mapas mentales", 
         "explorer.filter.public": "Mapas mentales públicos", 
         "explorer.filter.shared": "Mapas mentales compartidos conmigo", 
-        "explorer.filters.mine": "Mis mapas mentales", 
+        "explorer.filters.mine": "Todos los mapas mentales", 
         "explorer.label.search": "Buscar en mis mapas mentales", 
         "explorer.searchbar.placeholder": "Buscar un mapa mental", 
         "group.AdminLocal": "Administradores locales de {0}.", 

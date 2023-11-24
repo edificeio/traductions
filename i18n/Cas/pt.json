@@ -31,6 +31,8 @@
         "GepiRegisteredService.name": "Gepi", 
         "IjboxRegisteredService.description": "Service CAS 3.0 retournant le principalAttributeName et l'UAI de l'établissement auquel appartient l'utilisateur.", 
         "IjboxRegisteredService.name": "IJBOX", 
+        "IkigaiRegisteredService.description": "Serviço CAS específico do Ikigai, o serviço Ikigai utiliza o login como atributo principal.", 
+        "IkigaiRegisteredService.name": "Ikigai", 
         "KneRegisteredService.description": "Connecteur universel CAS utilisé notamment pour <a href='http://www.cns-edu.com/' target='_blank'>CNS</a> ou <a href='https://www.kiosque-edu.com/accueil'>KNE</a>, catalogues de ressources numériques.", 
         "KneRegisteredService.name": "KNE/CNS", 
         "LabomepRegisteredService.description": "Service CAS spécifique <a href='http://www.labomep.net/' target='_blank'>LaboMEP</a>, préparation de séances de mathématiques", 
@@ -63,6 +65,8 @@
         "UniversalisRegisteredService.name": "Universalis", 
         "UuidRegisteredService.description": "Envia unicamente o login interno ao cliente CAS.", 
         "UuidRegisteredService.name": "Moodle", 
+        "WebGesrestRegisteredService.description": "Serviço CAS 3.0 específico do Web Gerest, o serviço Web Gerest utiliza o identificador externo sem prefixo académico como atributo principal.", 
+        "WebGesrestRegisteredService.name": "Web Gerest", 
         "WebclasseursRegisteredService.description": "Service CAS spécifique <a href='http://www.onisep.fr/Mes-infos-regionales/Ile-de-France/Espace-pedagogique/Le-Webclasseur-Orientation' target='_blank'>Webclasseur</a>, outil pédagogique national dédié à l'orientation.", 
         "WebclasseursRegisteredService.name": "Webclasseur"
 }

@@ -929,6 +929,8 @@
         "viescolaire": "Vie scolaire", 
         "viescolaire.init.error": "Une erreur est survenue lors de l'initialisation des données de l'établissement. Veuillez réessayer de lancer l'initialisation.", 
         "viescolaire.init.success": "Les données de l'établissement ont été initialisées avec succès.", 
+        "viescolaire.initialization_done": "Validation de l'initialisation de Présences", 
+        "viescolaire.initialization_error": "Erreur de l'initialisation de Présences", 
         "widget.notes.placeholder": "Entrez ici vos notes personnelles", 
         "wiki": "Wiki", 
         "wiki.comment-added": "Ajout de commentaire dans un Wiki", 

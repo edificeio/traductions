@@ -929,6 +929,8 @@
         "viescolaire": "Vida escolar", 
         "viescolaire.init.error": "Ocorreu um erro durante a inicialização dos dados do estabelecimento. Tente novamente.", 
         "viescolaire.init.success": "Os dados do estabelecimento foram inicializados com sucesso.", 
+        "viescolaire.initialization_done": "Validação da inicialização das presenças", 
+        "viescolaire.initialization_error": "Erro de inicialização das presenças", 
         "widget.notes.placeholder": "Escreva aqui as suas notas pessoais", 
         "wiki": "Wiki", 
         "wiki.comment-added": "Adicionar comentário no Wiki", 

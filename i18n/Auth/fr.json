@@ -194,7 +194,7 @@
         "validate-sms.step1.btn": "Vérifier mon numéro", 
         "validate-sms.step1.form.phone": "Numéro de téléphone mobile", 
         "validate-sms.step1.form.placeholder": "0601020304", 
-        "validate-sms.step1.hint": "Pour améliorer la sécurité de votre compte vous devez vérifier votre numéro de téléphone mobile. Votre numéro de téléphone ne sera utilisé que pour valider votre identité par l'envoi d'un code de vérification par SMS. Cette information ne sera pas visible des autres utilisateurs.", 
+        "validate-sms.step1.hint": "Pour améliorer la sécurité de votre compte vous devez vérifier votre numéro de téléphone mobile. Votre numéro de téléphone ne sera utilisé que pour valider votre identité par l'envoi d'un code de vérification par SMS.  Cette information ne sera pas visible des autres utilisateurs.", 
         "validate-sms.step1.hint.adml": "En tant qu’administrateur de votre établissement, vous avez accès à des informations sensibles.", 
         "validate-sms.step1.hint.force": "La sécurité sur votre plateforme évolue.", 
         "validate-sms.step1.title": "Vérification de votre numéro de téléphone mobile", 

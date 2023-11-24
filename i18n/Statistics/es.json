@@ -114,6 +114,7 @@
         "statistics.form.connector": "Conector", 
         "statistics.form.device": "Dispositivo", 
         "statistics.form.display.chart": "Mostrar diagrama", 
+        "statistics.form.error.requirements": "La duración solicitada debe ser inferior o igual a un año y la fecha de finalización no puede ser anterior a la de inicio.", 
         "statistics.form.export.to.csv": "Exportar en formato CSV", 
         "statistics.form.from": "De", 
         "statistics.form.indicator": "Indicador", 

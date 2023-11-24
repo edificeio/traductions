@@ -13,7 +13,7 @@
         "explorer.filter.owner": "Mes cartes mentales", 
         "explorer.filter.public": "Les cartes mentales publiques", 
         "explorer.filter.shared": "Les cartes mentales partagées avec moi", 
-        "explorer.filters.mine": "Mes cartes mentales", 
+        "explorer.filters.mine": "Toutes les cartes mentales", 
         "explorer.label.search": "Rechercher dans mes cartes mentales", 
         "explorer.searchbar.placeholder": "Rechercher une carte mentale", 
         "group.AdminLocal": "Administrateurs locaux de {0}.", 

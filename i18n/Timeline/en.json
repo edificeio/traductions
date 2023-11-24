@@ -929,6 +929,8 @@
         "viescolaire": "School community", 
         "viescolaire.init.error": "An error occurred during the initialization of the school's data. Please try launching the initialization again.", 
         "viescolaire.init.success": "The school's data has been initialized successfully.", 
+        "viescolaire.initialization_done": "Presences initialization validation", 
+        "viescolaire.initialization_error": "Presences initialization error", 
         "widget.notes.placeholder": "Enter your personal notes here", 
         "wiki": "Wiki", 
         "wiki.comment-added": "Wiki comment added", 
