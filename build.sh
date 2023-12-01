@@ -2,6 +2,8 @@
 
 VERSION=`grep 'version=' VERSION | sed 's/version=//'`
 LANGUAGES=(fr en pt es de it)
+GROUPID=opendigitaleducation
+NAME=ong-i18n
 
 clean () {
   rm -r ${LANGUAGES[@]}
@@ -33,7 +35,7 @@ publish () {
 #  for i in "${!LANGUAGES[@]}"
 #  do
 #    LANGUAGE=${LANGUAGES[$i]}
-    mvn deploy:deploy-file -DgroupId=com.opendigitaleducation -DartifactId=ong-i18n -Dversion=$VERSION -Dpackaging=tar.gz -Dclassifier=fr -Dfile=fr-${VERSION}.tar.gz -Dfiles=en-${VERSION}.tar.gz,pt-${VERSION}.tar.gz,es-${VERSION}.tar.gz,de-${VERSION}.tar.gz,it-${VERSION}.tar.gz,all-${VERSION}.tar.gz,all-${VERSION}.tar.gz -Dclassifiers=en,pt,es,de,it,all, -Dtypes=tar.gz,tar.gz,tar.gz,tar.gz,tar.gz,tar.gz,tar.gz -DrepositoryId=ode-$nexusRepository -Durl=https://maven.opendigitaleducation.com/nexus/content/repositories/ode-$nexusRepository/
+    docker run --rm -v "$(echo ~/.m2)":/root/.m2 -v "$(pwd)":/usr/src/mymaven -w /usr/src/mymaven maven:3.3-jdk-8 mvn deploy:deploy-file -DgroupId=com.opendigitaleducation -DartifactId=ong-i18n -Dversion=$VERSION -Dpackaging=tar.gz -Dclassifier=fr -Dfile=fr-${VERSION}.tar.gz -Dfiles=en-${VERSION}.tar.gz,pt-${VERSION}.tar.gz,es-${VERSION}.tar.gz,de-${VERSION}.tar.gz,it-${VERSION}.tar.gz,all-${VERSION}.tar.gz,all-${VERSION}.tar.gz -Dclassifiers=en,pt,es,de,it,all, -Dtypes=tar.gz,tar.gz,tar.gz,tar.gz,tar.gz,tar.gz,tar.gz -DrepositoryId=ode-$nexusRepository -Durl=https://maven.opendigitaleducation.com/nexus/content/repositories/ode-$nexusRepository/
 #  done
 }
 
