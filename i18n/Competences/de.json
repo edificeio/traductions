@@ -592,6 +592,7 @@
         "evaluations.skills.allskills": "This action will change the grades of all the students' skills to the selected value. Are you sure you want to continue?", 
         "evaluations.skills.evaluation": "Skill testing", 
         "evaluations.skills.nb": "Number of skills", 
+        "evaluations.structure.error.synchronozation": "structure synchronization error", 
         "evaluations.student.is.no.more.evaluable": "Please note: this student is no longer in attendance for this period", 
         "evaluations.suivi.classe.title": "Class tracking", 
         "evaluations.suivi.eleve.niveau.final.end.saisie.warning": "The skill levels can no longer be edited because the data entry end date has been surpassed", 

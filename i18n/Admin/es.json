@@ -271,7 +271,7 @@
         "group.details.broadcast-group.never.communicate": "Los miembros de una lista de distribución de correo <b>no pueden</b> comunicarse entre ellos", 
         "group.details.broadcast.autoLink.adminSection.include.adml": "Incluir a todos los administradores locales", 
         "group.details.broadcast.autoLink.adminSection.title": "Agregar a los administradores", 
-        "group.details.broadcast.autoLink.mainSection.title": "Modificar los parámetros de carga de la lista", 
+        "group.details.broadcast.autoLink.mainSection.title": "Ver parámetros de la lista", 
         "group.details.broadcast.autoLink.profilesSection.include.personnels": "Incluir al personal", 
         "group.details.broadcast.autoLink.profilesSection.include.relatives": "Incluir a los padres", 
         "group.details.broadcast.autoLink.profilesSection.include.students": "Incluir a los alumnos", 

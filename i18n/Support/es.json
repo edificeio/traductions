@@ -44,6 +44,7 @@
         "support.delete": "Eliminar", 
         "support.error.comment.added.to.escalated.ticket.but.synchronization.failed": "Error: el comentario se ha agregado a la solicitud enviada pero no se ha podido sincronizar.", 
         "support.error.comment.has.not.been.added.to.escalated.ticket": "Error: el comentario no se ha podido agregar a la solicitud enviada.", 
+        "support.error.create.ticket": "Error: No se ha podido crear el billete", 
         "support.error.escalation.conflict": "Error: no es posible enviar. Actualice la página y vuelva a enviar.", 
         "support.error.escalation.incomplete": "Error: el envío se ha realizado parcialmente. No se han podido enviar los comentarios.", 
         "support.error.sort.school.by.name": "Error: los establecimientos escolares no se han podido ordenar alfabéticamente", 

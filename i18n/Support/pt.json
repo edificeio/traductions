@@ -44,6 +44,7 @@
         "support.delete": "Apagar", 
         "support.error.comment.added.to.escalated.ticket.but.synchronization.failed": "Erro: o comentário foi adicionado ao pedido transmitido, mas o AVA não pôde ser sincronizado.", 
         "support.error.comment.has.not.been.added.to.escalated.ticket": "Erro: o comentário não foi adicionado ao pedido transmitido.", 
+        "support.error.create.ticket": "Erro: Não foi possível criar um bilhete", 
         "support.error.escalation.conflict": "Erro: transmissão impossível. Atualize a página e reinicie a transmissão", 
         "support.error.escalation.incomplete": "Erro: a transmissão foi realizada parcialmente. Os comentários não puderam ser transmitidos.", 
         "support.error.sort.school.by.name": "Erro: Não foi possível ordenar as escolas por ordem alfabética", 

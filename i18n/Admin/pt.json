@@ -271,7 +271,7 @@
         "group.details.broadcast-group.never.communicate": "Os membros da mala direta <b>não podem</b> se comunicar uns com os outros", 
         "group.details.broadcast.autoLink.adminSection.include.adml": "Incluir todos os administradores locais", 
         "group.details.broadcast.autoLink.adminSection.title": "Adicionar administradores", 
-        "group.details.broadcast.autoLink.mainSection.title": "Editar as configurações da mala direta", 
+        "group.details.broadcast.autoLink.mainSection.title": "Ver parâmetros da lista", 
         "group.details.broadcast.autoLink.profilesSection.include.personnels": "Incluir funcionários", 
         "group.details.broadcast.autoLink.profilesSection.include.relatives": "Incluir pais ou responsáveis", 
         "group.details.broadcast.autoLink.profilesSection.include.students": "Incluir alunos", 

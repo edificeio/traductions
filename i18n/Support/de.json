@@ -44,6 +44,7 @@
         "support.delete": "Löschen", 
         "support.error.comment.added.to.escalated.ticket.but.synchronization.failed": "Fehler: Ihr Kommentar wurde dem eskalierten Ticket hinzugefügt, aber die ENT konnte nicht synchronisiert werden", 
         "support.error.comment.has.not.been.added.to.escalated.ticket": "Fehler: Der Kommentar konnte dem eskalierten Ticket nicht hinzugefügt werden", 
+        "support.error.create.ticket": "Fehler: Das Ticket konnte nicht erstellt werden", 
         "support.error.escalation.conflict": "Fehler: Übertragung nicht möglich. Aktualisieren Sie die Seite und starten Sie die Übertragung erneut", 
         "support.error.escalation.incomplete": "Fehler: Übertragung unvollständig. Die Kommentare konnten nicht übertragen werden", 
         "support.error.sort.school.by.name": "Fehler: die Einrichtungen konnten nicht alphabetisch sortiert werden", 

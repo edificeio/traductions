@@ -592,6 +592,7 @@
         "evaluations.skills.allskills": "Cette action va noter toutes les compétences des élèves à la valeur sélectionnée. Êtes-vous sûr de vouloir continuer?", 
         "evaluations.skills.evaluation": "Évaluation des compétences", 
         "evaluations.skills.nb": "Nb. compétences", 
+        "evaluations.structure.error.synchronozation": "erreur lors de la synchronosation de la structure", 
         "evaluations.student.is.no.more.evaluable": "Attention, cet élève n'est plus présent sur cette période", 
         "evaluations.suivi.classe.title": "Suivi classe", 
         "evaluations.suivi.eleve.niveau.final.end.saisie.warning": "Les niveaux de compétence ne sont plus modifiables car la date de fin de saisie est dépassée", 

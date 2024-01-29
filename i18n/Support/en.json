@@ -44,6 +44,7 @@
         "support.delete": "Delete", 
         "support.error.comment.added.to.escalated.ticket.but.synchronization.failed": "Error: the comment has been added to the ticket, but the VLE has not been synchronized", 
         "support.error.comment.has.not.been.added.to.escalated.ticket": "Error: unable to add comment to the ticket", 
+        "support.error.create.ticket": "Error: Ticket could not be created", 
         "support.error.escalation.conflict": "Error: unable to submit. Refresh the page and submit again", 
         "support.error.escalation.incomplete": "Error: submission partially complete. The comments have not been submitted", 
         "support.error.sort.school.by.name": "Error: The schools could not be sorted in alphabetical order", 

@@ -9,7 +9,7 @@
         "UPDATED": "Modifié", 
         "bad.columns.number": "Mauvais nombre de colonnes à la ligne {0}.", 
         "birthDate": "date de naissance", 
-        "duplicate.externalId.in.file": "Ligne {0} : identifiant {1} dupliqué dans le fichier.", 
+        "duplicate.externalId.in.file": "Ligne {0} : {1} est en double dans le fichier (en doublon avec la ligne {2}).", 
         "email.hi": "Bonjour,", 
         "email.signature": "Cordialement,", 
         "empty.attribute": "L'attribut {0} est vide.", 

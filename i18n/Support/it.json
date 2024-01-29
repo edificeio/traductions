@@ -44,6 +44,7 @@
         "support.delete": "Elimina", 
         "support.error.comment.added.to.escalated.ticket.but.synchronization.failed": "Errore: hai aggiunto un commento alla tua richiesta ma il VLE non è stato aggiornato", 
         "support.error.comment.has.not.been.added.to.escalated.ticket": "Errore: non è stato possibile aggiungere il commento alla tua richiesta", 
+        "support.error.create.ticket": "Errore: non è stato possibile creare un biglietto", 
         "support.error.escalation.conflict": "Errore: trasmissione impossibile. Aggiorna la pagina e avvia la trasmissione", 
         "support.error.escalation.incomplete": "Errore: la trasmissione è andata parzialmente a buon fine. I commenti non sono stati trasmessi", 
         "support.error.sort.school.by.name": "Errore: non è stato possibile filtrare gli istituti per ordine alfabetico", 
