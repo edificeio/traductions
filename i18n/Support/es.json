@@ -165,7 +165,7 @@
         "support.ticket.validation.error.duplicate.in.new.attachments": "Hay duplicados en los archivos adjuntos que desea agregar.", 
         "support.ticket.validation.error.subject.is.empty": "El campo \"Asunto\" es obligatorio", 
         "support.ticket.validation.error.subject.too.long": "El campo \"Asunto\" no debe tener más de 255 caracteres", 
-        "support.title": "Asistencia", 
+        "support.title": "Ayuda", 
         "support.toast.export.worker": "El archivo solicitado es demasiado grande para descargarlo directamente en el navegador. Actualmente se está creando en el espacio documental. Cuando esté disponible, recibirá una notificación en su Suministro de noticias.", 
         "support.toggle.change.to": "Pasar al estado&nbsp;", 
         "support.view.histo": "Ver histórico", 
