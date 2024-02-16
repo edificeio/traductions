@@ -13,7 +13,7 @@
         "auth.admin.welcome.title": "Message d'accueil de l'ENT", 
         "auth.back.to.login": "Retour à l'écran d'accueil", 
         "auth.cancel": "Retour", 
-        "auth.charter": "/assets/cgu/ODE_Charte_d_utilisation.pdf", 
+        "auth.charter": "/assets/cgu/Edifice_Charte_d_utilisation.pdf", 
         "auth.close": "Fermer", 
         "auth.email": "Identifiant", 
         "auth.error.authenticationFailed": "L'identifiant ou le mot de passe est incorrect.", 

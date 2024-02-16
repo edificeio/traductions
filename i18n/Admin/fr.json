@@ -271,7 +271,7 @@
         "group.details.broadcast-group.never.communicate": "Les membres d'une liste de diffusion <b>ne peuvent pas</b> communiquer entre eux", 
         "group.details.broadcast.autoLink.adminSection.include.adml": "Inclure tous les administrateurs locaux", 
         "group.details.broadcast.autoLink.adminSection.title": "Ajouter les administrateurs", 
-        "group.details.broadcast.autoLink.mainSection.title": "Modifier les paramètres de chargement de la liste", 
+        "group.details.broadcast.autoLink.mainSection.title": "Voir les paramètres de la liste", 
         "group.details.broadcast.autoLink.profilesSection.include.personnels": "Inclure les personnels", 
         "group.details.broadcast.autoLink.profilesSection.include.relatives": "Inclure les parents", 
         "group.details.broadcast.autoLink.profilesSection.include.students": "Inclure les élèves", 

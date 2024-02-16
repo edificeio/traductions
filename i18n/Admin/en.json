@@ -271,7 +271,7 @@
         "group.details.broadcast-group.never.communicate": "The members of a mailing list <b>cannot</b> communicate with each other", 
         "group.details.broadcast.autoLink.adminSection.include.adml": "Include all local administrators", 
         "group.details.broadcast.autoLink.adminSection.title": "Add administrators", 
-        "group.details.broadcast.autoLink.mainSection.title": "Edit mailing list upload configuration", 
+        "group.details.broadcast.autoLink.mainSection.title": "View list parameters", 
         "group.details.broadcast.autoLink.profilesSection.include.personnels": "Include staff", 
         "group.details.broadcast.autoLink.profilesSection.include.relatives": "Include parents", 
         "group.details.broadcast.autoLink.profilesSection.include.students": "Include students", 

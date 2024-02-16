@@ -13,7 +13,7 @@
         "auth.admin.welcome.title": "Mensaje de bienvenida", 
         "auth.back.to.login": "Volver a la pantalla de inicio", 
         "auth.cancel": "Atrás", 
-        "auth.charter": "/assets/cgu/ODE_ES_Politica_de_uso.pdf", 
+        "auth.charter": "/assets/cgu/Edifice_Politica_de_uso.pdf", 
         "auth.close": "Cerrar", 
         "auth.email": "Nombre de usuario", 
         "auth.error.authenticationFailed": "El nombre de usuario o la contraseña son incorrectos", 
