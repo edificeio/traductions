@@ -1,0 +1,46 @@
+phrase:
+  project_id: e23c01702ed5ecd6ec64bff3ed98fa36
+  file_format: simple_json
+
+  push:
+    sources:
+      - file: ./i18n/**/fr.json
+        params:
+          locale_id: 65fc8c0c1edb8e62907011432043d654
+      - file: ./i18n/**/en.json
+        params:
+          locale_id: e9edb8f3af0e26abeaa3597e75155686
+      - file: ./i18n/**/es.json
+        params:
+          locale_id: 7f92cf6afae528542fee0ef25e81e0cf
+      - file: ./i18n/**/it.json
+        params:
+          locale_id: 2aed9797bc26c289721be154f2a7a21a
+      - file: ./i18n/**/de.json
+        params:
+          locale_id: 5545db123aca2219191da402e9857e3b
+      - file: ./i18n/**/pt.json
+        params:
+          locale_id: ae687139f64a5e25f79d4d89c34ac74e
+    update_translations: true
+
+  pull:
+    targets:
+      - file: ./i18n/**/fr.json
+        params:
+          locale_id: 65fc8c0c1edb8e62907011432043d654
+      - file: ./i18n/**/en.json
+        params:
+          locale_id: e9edb8f3af0e26abeaa3597e75155686
+      - file: ./i18n/**/es.json
+        params:
+          locale_id: 7f92cf6afae528542fee0ef25e81e0cf
+      - file: ./i18n/**/it.json
+        params:
+          locale_id: 2aed9797bc26c289721be154f2a7a21a
+      - file: ./i18n/**/de.json
+        params:
+          locale_id: 5545db123aca2219191da402e9857e3b
+      - file: ./i18n/**/pt.json
+        params:
+          locale_id: ae687139f64a5e25f79d4d89c34ac74e
