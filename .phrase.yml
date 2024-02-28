@@ -5,6 +5,7 @@ define: &id_it 2aed9797bc26c289721be154f2a7a21a
 define: &id_de 5545db123aca2219191da402e9857e3b
 define: &id_pt ae687139f64a5e25f79d4d89c34ac74e
 define: &tag_schoolbook SchoolBook
+define: &tag_actualites Actualites
 
 define: &schoolbook
   - file: ./i18n/SchoolBook/fr.json
@@ -32,15 +33,43 @@ define: &schoolbook
       locale_id: *id_pt
       tags: *tag_schoolbook
 
+define: &actualites
+  - file: ./i18n/Actualites/fr.json
+    params:
+      locale_id: *id_fr
+      tags: *tag_actualites
+  - file: ./i18n/Actualites/en.json
+    params:
+      locale_id: *id_en
+      tags: *tag_actualites
+  - file: ./i18n/Actualites/es.json
+    params:
+      locale_id: *id_es
+      tags: *tag_actualites
+  - file: ./i18n/Actualites/it.json
+    params:
+      locale_id: *id_it
+      tags: *tag_actualites
+  - file: ./i18n/Actualites/de.json
+    params:
+      locale_id: *id_de
+      tags: *tag_actualites
+  - file: ./i18n/Actualites/pt.json
+    params:
+      locale_id: *id_pt
+      tags: *tag_actualites
+
 phrase:
   project_id: e23c01702ed5ecd6ec64bff3ed98fa36
   file_format: simple_json
 
   push:
     sources:
+      *actualites
       *schoolbook
     update_translations: true
 
   pull:
     targets:
+      *actualites
       *schoolbook
