@@ -38,9 +38,9 @@ phrase:
 
   push:
     sources:
-      <<: *schoolbook
+      *schoolbook
     update_translations: true
 
   pull:
     targets:
-      <<: *schoolbook
+      *schoolbook
