@@ -8,6 +8,7 @@ define: &tag_schoolbook SchoolBook
 define: &tag_actualites Actualites
 
 define: &files
+#  SCHOOLBOOK
   - file: ./i18n/SchoolBook/fr.json
     params:
       locale_id: *id_fr
@@ -33,6 +34,7 @@ define: &files
       locale_id: *id_pt
       tags: *tag_schoolbook
 
+#  ACTUALITIES
   - file: ./i18n/Actualites/fr.json
     params:
       locale_id: *id_fr
