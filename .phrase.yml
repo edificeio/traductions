@@ -19,37 +19,37 @@ phrase:
           locale_id: *id_fr
           tags: *tag_schoolbook
           format_options:
-            - enable_pluralization: false
+            enable_pluralization: false
       - file: ./i18n/SchoolBook/en.json
         params:
           locale_id: *id_en
           tags: *tag_schoolbook
           format_options:
-            - enable_pluralization: false
+            enable_pluralization: false
       - file: ./i18n/SchoolBook/es.json
         params:
           locale_id: *id_es
           tags: *tag_schoolbook
           format_options:
-            - enable_pluralization: false
+            enable_pluralization: false
       - file: ./i18n/SchoolBook/it.json
         params:
           locale_id: *id_it
           tags: *tag_schoolbook
           format_options:
-            - enable_pluralization: false
+            enable_pluralization: false
       - file: ./i18n/SchoolBook/de.json
         params:
           locale_id: *id_de
           tags: *tag_schoolbook
           format_options:
-            - enable_pluralization: false
+            enable_pluralization: false
       - file: ./i18n/SchoolBook/pt.json
         params:
           locale_id: *id_pt
           tags: *tag_schoolbook
           format_options:
-            - enable_pluralization: false
+            enable_pluralization: false
 
       #  ACTUALITIES
       - file: ./i18n/Actualites/fr.json
