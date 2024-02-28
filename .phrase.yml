@@ -65,9 +65,9 @@ phrase:
 
   push:
     sources:
-      [*actualites, *schoolbook]
+      <<: [*actualites, *schoolbook]
     update_translations: true
 
   pull:
     targets:
-      [*actualites, *schoolbook]
+      <<: [*actualites, *schoolbook]
