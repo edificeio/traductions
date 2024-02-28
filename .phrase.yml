@@ -7,7 +7,7 @@ define: &id_pt ae687139f64a5e25f79d4d89c34ac74e
 define: &tag_schoolbook SchoolBook
 define: &tag_actualites Actualites
 
-define: &schoolbook
+define: &files
   - file: ./i18n/SchoolBook/fr.json
     params:
       locale_id: *id_fr
@@ -33,7 +33,6 @@ define: &schoolbook
       locale_id: *id_pt
       tags: *tag_schoolbook
 
-define: &actualites
   - file: ./i18n/Actualites/fr.json
     params:
       locale_id: *id_fr
@@ -65,9 +64,9 @@ phrase:
 
   push:
     sources:
-      *actualites, *schoolbook
+      *files
     update_translations: true
 
   pull:
     targets:
-      *actualites, *schoolbook
+      *files
