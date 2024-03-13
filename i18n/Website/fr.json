@@ -25,6 +25,7 @@
         "website.connect.button": "Le bouton \"se connecter\" sera affiché sur la page d'accueil du site pour se connecter au réseau", 
         "website.contrib": "Contribuer", 
         "website.create.success": "Le site a bien été enregistré. Il va être créé sous une heure.", 
+        "website.created.success": "Le site a été créé avec succès.", 
         "website.delete": "Suppression d'un site web", 
         "website.delete.confirm": "Voulez-vous vraiment supprimer ce site web ?", 
         "website.delete.confirm.info": "Attention, supprimer le site le rendra invisible pour tous les utilisateurs qui ont l'habitude de s'y rendre, <strong>cette action est irréversible<strong>.", 

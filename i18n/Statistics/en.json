@@ -114,7 +114,7 @@
         "statistics.form.connector": "Connector", 
         "statistics.form.device": "Device", 
         "statistics.form.display.chart": "View chart", 
-        "statistics.form.error.requirements": "The requested duration must be less than or equal to one year, and the end date cannot be earlier than the start date.", 
+        "statistics.form.error.requirements": "The requested duration must be one year or less, and the end date cannot be before the start date.", 
         "statistics.form.export.to.csv": "Export in CSV format", 
         "statistics.form.from": "From", 
         "statistics.form.indicator": "Indicator", 

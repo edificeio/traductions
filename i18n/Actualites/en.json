@@ -82,6 +82,7 @@
         "actualites.links.read": "Read news", 
         "actualites.search.return.no.info": "No news items match your search", 
         "actualites.set.as.headline": "Add to front page", 
+        "actualites.thread.delete.error": "Newsfeed cannot be deleted", 
         "actualites.thread.empty": "No news", 
         "actualites.thread.empty.info": "This newsfeed does not contain any news yet", 
         "actualites.thread.thread.counter": " news item(s) in the thread", 

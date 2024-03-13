@@ -82,6 +82,7 @@
         "actualites.links.read": "Leer las noticias", 
         "actualites.search.return.no.info": "No hay noticias que coincidan con su búsqueda", 
         "actualites.set.as.headline": "Publicar en primera página", 
+        "actualites.thread.delete.error": "No se puede eliminar el suministro de noticias", 
         "actualites.thread.empty": "Ninguna noticia", 
         "actualites.thread.empty.info": "Este suministro de noticias no contiene ninguna noticia", 
         "actualites.thread.thread.counter": " noticia(s) en el suministro de noticias", 

@@ -9,7 +9,7 @@
         "UPDATED": "Geändert", 
         "bad.columns.number": "Falsche Anzahl von Spalten in Zeile {0}.", 
         "birthDate": "Geburtsdatum", 
-        "duplicate.externalId.in.file": "Zeile {0}: {1} ist in der Datei doppelt vorhanden (doppelt mit Zeile {2}).", 
+        "duplicate.externalId.in.file": "Zeile {0}: {1} erscheint doppelt in der Datei (Duplikat der Zeile {2}).", 
         "email.hi": "Hallo,", 
         "email.signature": "Mit herzlichen Grüßen", 
         "empty.attribute": "Das Attribut {0} ist leer.", 

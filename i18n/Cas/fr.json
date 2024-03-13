@@ -11,6 +11,8 @@
         "EduMediaRegisteredService.name": "EduMedia", 
         "EducagriRegisteredService.description": "Service CAS spécifique <a href='http://www.educagri.fr/' target='_blank'>Educagri</a>, le site des établissements publics d'enseignement agricole.", 
         "EducagriRegisteredService.name": "Educagri", 
+        "EleaRegisteredService.description": "Service CAS spécifique pour Elea.", 
+        "EleaRegisteredService.name": "Elea", 
         "EliotRegisteredService.description": "Service CAS spécifique <a href='http://www.omt-viescolaire.fr/' target='_blank'>Eliot</a>, suite de vie scolaire.", 
         "EliotRegisteredService.name": "Eliot", 
         "ElmsRegisteredService.description": "Service CAS spécifique pour le libraire eMLS", 

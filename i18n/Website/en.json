@@ -25,6 +25,7 @@
         "website.connect.button": "The \"Connect\" button will be displayed on the website's homepage and will allow users to connect to their network.", 
         "website.contrib": "Contribute", 
         "website.create.success": "Your website has been saved. It will be created within the hour.", 
+        "website.created.success": "Website created", 
         "website.delete": "Delete website", 
         "website.delete.confirm": "Are you sure you want to delete this website?", 
         "website.delete.confirm.info": "Please note: deleting this website will make it invisible to all users that visit it. <strong>This action cannot be undone<strong>.", 
