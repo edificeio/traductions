@@ -9,7 +9,7 @@
         "UPDATED": "Updated", 
         "bad.columns.number": "Incorrect number of columns at line {0}.", 
         "birthDate": "birth date", 
-        "duplicate.externalId.in.file": "Line {0}: {1} is duplicated in the file (doubled with line {2}).", 
+        "duplicate.externalId.in.file": "Line {0}: {1} is duplicated in the file (duplicate of line {2}).", 
         "email.hi": "Hello,", 
         "email.signature": "Best regards,", 
         "empty.attribute": "The attribute {0} is empty.", 

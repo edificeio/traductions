@@ -114,7 +114,7 @@
         "statistics.form.connector": "Connector", 
         "statistics.form.device": "Gerät", 
         "statistics.form.display.chart": "Diagramm anzeigen", 
-        "statistics.form.error.requirements": "Die beantragte Dauer muss ein Jahr oder weniger betragen und das Enddatum darf nicht vor dem Anfangsdatum liegen.", 
+        "statistics.form.error.requirements": "Die gewünschte Dauer muss ein Jahr oder weniger betragen, und das Enddatum darf nicht vor dem Anfangsdatum liegen.", 
         "statistics.form.export.to.csv": "Im CSV-Format exportieren", 
         "statistics.form.from": "Von", 
         "statistics.form.indicator": "Indikator", 

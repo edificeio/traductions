@@ -82,6 +82,7 @@
         "actualites.links.read": "Ler notícias", 
         "actualites.search.return.no.info": "Não foram encontrados resultados para a sua busca", 
         "actualites.set.as.headline": "Publicar na primeira página", 
+        "actualites.thread.delete.error": "Não é possível apagar o feed de notícias", 
         "actualites.thread.empty": "Nenhuma notícia", 
         "actualites.thread.empty.info": "O feed de notícias ainda não contém nenhuma notícia", 
         "actualites.thread.thread.counter": " notícia(s) no tópico", 

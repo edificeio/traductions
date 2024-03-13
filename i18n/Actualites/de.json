@@ -82,6 +82,7 @@
         "actualites.links.read": "News lesen", 
         "actualites.search.return.no.info": "Bei Ihrer Suche wurde kein Newsbeitrag gefunden.", 
         "actualites.set.as.headline": "An erster Stelle platzieren", 
+        "actualites.thread.delete.error": "Newsfeed kann nicht gelöscht werden", 
         "actualites.thread.empty": "Keine News", 
         "actualites.thread.empty.info": "Dieser Newsfeed enthält noch keinen Newsbeitrag", 
         "actualites.thread.thread.counter": " Newsbeitrag (Newsbeiträge) im Feed", 

@@ -9,7 +9,7 @@
         "UPDATED": "Modificato", 
         "bad.columns.number": "Numero di colonne errato alla riga {0}..", 
         "birthDate": "data di nascita", 
-        "duplicate.externalId.in.file": "La riga {0}: {1} è duplicata nel file (duplicando la riga {2}).", 
+        "duplicate.externalId.in.file": "Riga {0} : {1} risulta in doppio nel file (duplicato della riga {2}).", 
         "email.hi": "Ciao,", 
         "email.signature": "Cordiali saluti,", 
         "empty.attribute": "L'attributo {0} è vuoto.", 

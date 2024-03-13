@@ -9,7 +9,7 @@
         "UPDATED": "Modificado", 
         "bad.columns.number": "Número incorreto de colunas na linha{0}.", 
         "birthDate": "Data de nascimento", 
-        "duplicate.externalId.in.file": "A linha {0}: {1} está duplicada no ficheiro (duplicando a linha {2}).", 
+        "duplicate.externalId.in.file": "Linha {0}: {1} está duplicado no arquivo (duplicado com a linha {2}).", 
         "email.hi": "Oi,", 
         "email.signature": "Atenciosamente,", 
         "empty.attribute": "O atributo {0} está vazio.", 
