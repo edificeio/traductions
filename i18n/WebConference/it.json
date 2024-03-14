@@ -33,7 +33,7 @@
         "webconference.ent.link": "Link interno al VLE", 
         "webconference.invitation": "Mandare un invito", 
         "webconference.invitation.cc.label": "Destinatari:", 
-        "webconference.invitation.default.body": "<div>Salve,</br></br>Sei invitato a partecipare ad una videoconferenza.</br>Ecco il link per accedere alla stanza : <a href='{0}'>{1}</a></br></br>L'apertura della stanza avverrà qualche minuto prima dell'inizio della riunione.</br></br>Cordialmente.</div>", 
+        "webconference.invitation.default.body": "<div>Salve,<br/><br/>Sei invitato a partecipare ad una videoconferenza.<br/>Ecco il link per accedere alla stanza : <a href='{0}'>{1}</a><br/><br/>L'apertura della stanza avverrà qualche minuto prima dell'inizio della riunione.<br/><br/>Cordialmente.</div>", 
         "webconference.invitation.default.subject": "Invito ad una videoconferenza", 
         "webconference.invitation.error.invitees": "Pare che tu non abbia selezionato un destinatario!", 
         "webconference.invitation.error.link": "Pare che il tuo invito non contenga alcun link!", 
