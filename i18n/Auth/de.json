@@ -89,7 +89,7 @@
         "email.new.device.infos": "Um Ihr Konto zu schützen, teilen wir Ihnen mit, dass eine Anmeldung bei Ihrer Bildungsplattform auf einem neuen Gerät erfolgt ist.", 
         "email.new.device.ip": "<b>IP-Adresse</b>: {{ip}}", 
         "email.new.device.subject": "Anmeldung auf einem neuen Gerät", 
-        "email.new.device.warning": "Falls Sie das waren, müssen Sie nichts weiter unternehmen. Anderenfalls empfehlen wir Ihnen, <a href=\"{{host}}/auth/forgot#/password\" target=\"_blank\">Ihr Passwort zu ändern.</a>", 
+        "email.new.device.warning": "Falls Sie das waren, müssen Sie nichts weiter unternehmen. Anderenfalls empfehlen wir Ihnen, Ihr Passwort zu ändern.", 
         "email.regards": "Mit herzlichen Grüßen", 
         "email.reset.id.infos": "Sie haben eine erneute Übermittlung Ihres Benutzernamens für das Login angefordert.", 
         "email.reset.infos": "Wenn diese Anfrage nicht von Ihnen stammt, können Sie diese E-Mail ignorieren.", 

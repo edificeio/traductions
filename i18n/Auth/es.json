@@ -89,7 +89,7 @@
         "email.new.device.infos": "Con el fin de proteger su cuenta, le informamos que se ha realizado una conexión a su plataforma educativa desde un nuevo dispositivo.", 
         "email.new.device.ip": "<b>Dirección IP</b>: {{ip}}", 
         "email.new.device.subject": "Conexión desde un nuevo dispositivo", 
-        "email.new.device.warning": "Si de hecho es usted, no se requiere ninguna acción de su parte. De lo contrario, le recomendamos que <a href=\"{{host}}/auth/forgot#/password\" target=\"_blank\">cambie su contraseña.</a>", 
+        "email.new.device.warning": "Si de hecho es usted, no se requiere ninguna acción de su parte. De lo contrario, le recomendamos que cambie su contraseña.", 
         "email.regards": "Atentamente,", 
         "email.reset.id.infos": "Ha solicitado un recordatorio de su nombre de usuario.", 
         "email.reset.infos": "Si usted no ha realizado esta solicitud, puede ignorar este mensaje", 

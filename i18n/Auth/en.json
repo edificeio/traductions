@@ -89,7 +89,7 @@
         "email.new.device.infos": "To safeguard your account, we will notify you when there has been a login to your educational platform from a different device.", 
         "email.new.device.ip": "<b>IP address</b>: {{ip}}", 
         "email.new.device.subject": "Connection from a new device", 
-        "email.new.device.warning": "If it is indeed you, no action is required on your part. Otherwise, we recommend you to <a href=\"{{host}}/auth/forgot#/password\" target=\"_blank\">change your password.</a>", 
+        "email.new.device.warning": "If it is indeed you, no action is required on your part. Otherwise, we recommend you to change your password.", 
         "email.regards": "Regards,", 
         "email.reset.id.infos": "You asked for a reminder of your username.", 
         "email.reset.infos": "If you did not make this request, please ignore this email.", 

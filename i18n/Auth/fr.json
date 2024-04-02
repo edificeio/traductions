@@ -89,7 +89,7 @@
         "email.new.device.infos": "Afin de protéger votre compte, nous vous informons qu'une connexion à votre plateforme éducative a été effectuée sur un nouvel appareil.", 
         "email.new.device.ip": "<b>Adresse IP</b>: {{ip}}", 
         "email.new.device.subject": "Connexion sur un nouvel appareil", 
-        "email.new.device.warning": "S'il s'agit bien de vous, aucune action de votre part n'est requise. Dans le cas contraire, nous vous conseillons de <a href=\"{{host}}/auth/forgot#/password\" target=\"_blank\">modifier votre mot de passe</a> ou de vous rapprocher de votre établissement en cas de difficultés à procéder à ce changement.", 
+        "email.new.device.warning": "S'il s'agit bien de vous, aucune action de votre part n'est requise. Dans le cas contraire, nous vous conseillons de modifier votre mot de passe ou de vous rapprocher de votre établissement en cas de difficultés à procéder à ce changement.", 
         "email.regards": "Cordialement,", 
         "email.reset.id.infos": "Vous avez demandé un rappel de votre identifiant de connexion.", 
         "email.reset.infos": "Si vous n'êtes pas à l'origine de cette demande, vous pouvez ignorer cet email.", 

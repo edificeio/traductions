@@ -89,7 +89,7 @@
         "email.new.device.infos": "Per proteggere il tuo account, ti informiamo che è stato rilevato un'accesso alla tua piattaforma didattica da un nuovo dispositvo.", 
         "email.new.device.ip": "<b>Indirizzo IP</b>: {{ip}}", 
         "email.new.device.subject": "Connessione da un nuovo dispositivo", 
-        "email.new.device.warning": "Se sei stato tu non è richiesto alcun intervento da parte tua. In caso contrario, ti consigliamo di  <a href=\"{{host}}/auth/forgot#/password\" target=\"_blank\">modificare la password.</a>", 
+        "email.new.device.warning": "Se sei stato tu non è richiesto alcun intervento da parte tua. In caso contrario, ti consigliamo di modificare la password.", 
         "email.regards": "Cordiali saluti,", 
         "email.reset.id.infos": "Hai chiesto il recupero del tuo nome utente.", 
         "email.reset.infos": "Se non sei tu ad aver inoltrato la richiesta, ignora questa email.", 
