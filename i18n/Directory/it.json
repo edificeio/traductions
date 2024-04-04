@@ -887,7 +887,7 @@
         "userBook.title": "Il mio account", 
         "userBook.unlock": "Sblocca", 
         "userBook.unlocked": "Sbloccato", 
-        "userbook.renewpassword.error": "Il modulo contiene errori, si prega di verificare che la vecchia password sia corretta e che le due password corrispondano e soddisfino i requisiti di sicurezza.", 
+        "userbook.renewpassword.error": "O formulário contém erros. Verifique se a nova senha ainda não foi usada e se as duas entradas são idênticas.", 
         "userbook.updated.mood": "ha aggiornato il suo umore", 
         "userbook.updated.motto": "ha aggiornato il suo motto", 
         "userbook.userbook_mood": "Cambio d'umore", 

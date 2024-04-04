@@ -887,7 +887,7 @@
         "userBook.title": "Mi cuenta", 
         "userBook.unlock": "Desbloquear", 
         "userBook.unlocked": "Desbloqueado", 
-        "userbook.renewpassword.error": "El formulario contiene errores, compruebe que las dos contraseñas coincidan y cumplan con los requisitos de seguridad.", 
+        "userbook.renewpassword.error": "El formulario contiene errores. Por favor, compruebe que la nueva contraseña no se ha utilizado ya y que las dos entradas son idénticas.", 
         "userbook.updated.mood": "ha actualizado su humor", 
         "userbook.updated.motto": "ha actualizado su lema", 
         "userbook.userbook_mood": "Cambio de humor", 

@@ -887,7 +887,7 @@
         "userBook.title": "Mein Konto", 
         "userBook.unlock": "Entsperren", 
         "userBook.unlocked": "Entsperrt", 
-        "userbook.renewpassword.error": "Das Formular enthält Fehler - bitte überprüfen Sie, ob Ihr altes Passwort korrekt ist und ob die beiden Passwörter übereinstimmen und den Sicherheitsanforderungen entsprechen.", 
+        "userbook.renewpassword.error": "Das Formular enthält Fehler. Bitte überprüfen Sie, ob das neue Passwort nicht bereits verwendet wurde und ob die beiden Eingaben identisch sind.", 
         "userbook.updated.mood": "aktualisierte seine/ihre Stimmung", 
         "userbook.updated.motto": "aktualisierte seinen/ihren Slogan", 
         "userbook.userbook_mood": "Änderung der Stimmung", 
