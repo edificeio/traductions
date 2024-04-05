@@ -212,5 +212,7 @@
         "wayf.label.cgu": "Per consultare i Termini di utilizzo, clicca qui", 
         "wayf.select.profile": "Accedi con il profilo...", 
         "wayf.title": "Benvenuto nel tuo VLE!", 
-        "weak": "Debole"
+        "weak": "Debole",
+        "password.rules.reset": "La password deve essere composta da almeno 6 caratteri. Inoltre deve essere diversa dalle password precedentemente utilizzate.",
+        "password.rules.activation": "La password deve essere composta da almeno 6 caratteri."
 }

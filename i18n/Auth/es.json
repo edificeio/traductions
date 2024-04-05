@@ -212,5 +212,7 @@
         "wayf.label.cgu": "Para consultar la política de uso, haga clic aquí", 
         "wayf.select.profile": "Desea iniciar sesión como...", 
         "wayf.title": "¡Bienvenido!", 
-        "weak": "Débil"
+        "weak": "Débil",
+        "password.rules.reset": "Su contraseña debe contener al menos 6 caracteres. También debe ser diferente de las contraseñas utilizadas anteriormente.",
+        "password.rules.activation": "Su contraseña debe contener al menos 6 caracteres."
 }
