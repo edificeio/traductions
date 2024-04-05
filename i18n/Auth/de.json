@@ -212,5 +212,7 @@
         "wayf.label.cgu": "Um die Benutzungsrichtlinien aufzurufen, klicken Sie hier", 
         "wayf.select.profile": "Möchten Sie sich anmelden als ...", 
         "wayf.title": "Willkommen in Ihrer ENT!", 
-        "weak": "Gering"
+        "weak": "Gering",
+        "password.rules.reset": "Ihr Passwort muss mindestens 6 Zeichen enthalten. Es muss sich außerdem von den bisher verwendeten Passwörtern unterscheiden.",
+        "password.rules.activation": "Ihr Passwort muss mindestens 6 Zeichen enthalten."
 }

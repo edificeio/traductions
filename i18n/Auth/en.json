@@ -212,5 +212,7 @@
         "wayf.label.cgu": "To read the user guidelines, click here", 
         "wayf.select.profile": "Select which profile you would like to use", 
         "wayf.title": "Welcome to your VLE!", 
-        "weak": "Weak"
+        "weak": "Weak",
+        "password.rules.reset": "Your password must contain at least 6 characters. It must also be different from the previous passwords used.",
+        "password.rules.activation": "Your password must contain at least 6 characters."
 }
