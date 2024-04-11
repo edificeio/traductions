@@ -53,7 +53,7 @@
         "auth.notify.not.activated.login": "Votre compte n'est pas activé, veuillez contacter l'administrateur ENT de votre établissement.", 
         "auth.notify.not.activated.mail": "Votre compte n'est pas activé, veuillez contacter l'administrateur ENT de votre établissement.", 
         "auth.notify.password.forgotten": "Si une adresse email est associée à ce compte, un message contenant un lien de renouvellement de mot de passe vous a été envoyé. Pensez à vérifier vos spams.", 
-        "auth.notify.password.forgotten.sms": "Si un numéro de téléphone est associée à ce compte, un code vous a été envoyé sur le numéro de téléphone mobile que vous avez renseigné.",
+        "auth.notify.password.forgotten.sms": "Si un numéro de téléphone est associée à ce compte, un code vous a été envoyé sur le numéro de téléphone mobile que vous avez renseigné.", 
         "auth.old.password": "Ancien mot de passe", 
         "auth.password": "Mot de passe", 
         "auth.phone": "Téléphone mobile", 
@@ -92,7 +92,8 @@
         "email.new.device.infos": "Afin de protéger votre compte, nous vous informons qu'une connexion à votre plateforme éducative a été effectuée sur un nouvel appareil.", 
         "email.new.device.ip": "<b>Adresse IP</b>: {{ip}}", 
         "email.new.device.subject": "Connexion sur un nouvel appareil", 
-        "email.new.device.warning": "S'il s'agit bien de vous, aucune action de votre part n'est requise. Dans le cas contraire, nous vous conseillons de modifier votre mot de passe ou de vous rapprocher de votre établissement en cas de difficultés à procéder à ce changement.", 
+        "email.new.device.warning": "S'il s'agit bien de vous, aucune action de votre part n'est requise. Dans le cas contraire, nous vous conseillons de <a href=\"{{changePasswordLink}}/auth/forgot#/password\" target=\"_blank\">modifier votre mot de passe.</a>", 
+        "email.new.device.warning.federated": "S’il s’agit bien de vous, aucune action de votre part n’est requise. Dans le cas contraire, nous vous conseillons de modifier le mot de passe du compte utilisé pour accéder à votre plateforme éducative.", 
         "email.regards": "Cordialement,", 
         "email.reset.id.infos": "Vous avez demandé un rappel de votre identifiant de connexion.", 
         "email.reset.infos": "Si vous n'êtes pas à l'origine de cette demande, vous pouvez ignorer cet email.", 
@@ -124,6 +125,8 @@
         "password.errors": "Choisissez 8 caractères minimum, lettres et chiffres obligatoires.", 
         "password.identical": "Les mots de passe doivent être identiques", 
         "password.recommandations": " Il est recommandé de mélanger chiffres, lettres, majuscules, minuscules et caractères spéciaux.", 
+        "password.rules.activation": "Votre mot de passe doit contenir au moins 6 caractères.", 
+        "password.rules.reset": "Votre mot de passe doit contenir au moins 6 caractères. Il doit aussi être différent des précédents mots de passe déjà utilisés.", 
         "pattern": "Format invalide", 
         "phone.hi": "Bonjour, ", 
         "phone.hi.withname": "Bonjour {{displayName}}, ", 
@@ -215,7 +218,5 @@
         "wayf.label.cgu": "Pour consulter la charte d'utilisation, cliquez ici", 
         "wayf.select.profile": "Vous souhaitez vous connecter en tant que ...", 
         "wayf.title": "Bienvenue sur votre ENT !", 
-        "weak": "Faible",
-        "password.rules.reset": "Votre mot de passe doit contenir au moins 6 caractères. Il doit aussi être différent des précédents mots de passe déjà utilisés.",
-        "password.rules.activation": "Votre mot de passe doit contenir au moins 6 caractères."
+        "weak": "Faible"
 }

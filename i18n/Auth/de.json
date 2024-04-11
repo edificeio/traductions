@@ -53,7 +53,7 @@
         "auth.notify.not.activated.login": "Ihr Konto ist nicht aktiviert, bitte wenden Sie sich an den ENT-Administrator Ihrer Einrichtung.", 
         "auth.notify.not.activated.mail": "Ihr Konto ist nicht aktiviert, bitte wenden Sie sich an den ENT-Administrator Ihrer Einrichtung.", 
         "auth.notify.password.forgotten": "Wenn diesem Konto eine E-Mail-Adresse zugeordnet ist, wurde Ihnen eine Nachricht mit einem Link zur Erneuerung Ihres Passworts zugesandt. Denken Sie daran, Ihre Spam-Mails zu überprüfen.", 
-        "auth.notify.password.forgotten.sms": "Wenn diesem Konto eine Telefonnummer zugeordnet ist, wurde Ihnen ein Code an die von Ihnen angegebene Handynummer gesendet.",
+        "auth.notify.password.forgotten.sms": "Wenn diesem Konto eine Telefonnummer zugeordnet ist, wurde Ihnen ein Code an die von Ihnen angegebene Handynummer gesendet.", 
         "auth.old.password": "Altes Passwort", 
         "auth.password": "Passwort", 
         "auth.phone": "Mobiltelefon", 
@@ -92,7 +92,8 @@
         "email.new.device.infos": "Um Ihr Konto zu schützen, teilen wir Ihnen mit, dass eine Anmeldung bei Ihrer Bildungsplattform auf einem neuen Gerät erfolgt ist.", 
         "email.new.device.ip": "<b>IP-Adresse</b>: {{ip}}", 
         "email.new.device.subject": "Anmeldung auf einem neuen Gerät", 
-        "email.new.device.warning": "Falls Sie das waren, müssen Sie nichts weiter unternehmen. Anderenfalls empfehlen wir Ihnen, Ihr Passwort zu ändern.", 
+        "email.new.device.warning": "Wenn Sie es sind, ist keine Aktion Ihrerseits erforderlich. Andernfalls empfehlen wir Ihnen, <a href=\"{{changePasswordLink}}/auth/forgot#/password\" target=\"_blank\">Ihr Passwort zu ändern.</a>", 
+        "email.new.device.warning.federated": "Wenn Sie es sind, ist keine Aktion Ihrerseits erforderlich. Andernfalls empfehlen wir Ihnen, das Passwort des Kontos zu ändern, mit dem Sie auf Ihre Bildungsplattform zugreifen.", 
         "email.regards": "Mit herzlichen Grüßen", 
         "email.reset.id.infos": "Sie haben eine erneute Übermittlung Ihres Benutzernamens für das Login angefordert.", 
         "email.reset.infos": "Wenn diese Anfrage nicht von Ihnen stammt, können Sie diese E-Mail ignorieren.", 
@@ -124,6 +125,8 @@
         "password.errors": "Es müssen mindestens 8 Zeichen enthalten sein, darunter Buchstaben und Zahlen.", 
         "password.identical": "Die Passwörter müssen identisch sein", 
         "password.recommandations": " Es wird empfohlen, Zahlen, Buchstaben, Groß- und Kleinbuchstaben sowie Sonderzeichen zu mischen.", 
+        "password.rules.activation": "Ihr Passwort muss mindestens 6 Zeichen enthalten.", 
+        "password.rules.reset": "Ihr Passwort muss mindestens 6 Zeichen enthalten. Es muss sich außerdem von den bisher verwendeten Passwörtern unterscheiden.", 
         "pattern": "Ungültiges Format", 
         "phone.hi": "Guten Tag, ", 
         "phone.hi.withname": "Guten Tag {{displayName}},", 
@@ -215,7 +218,5 @@
         "wayf.label.cgu": "Um die Benutzungsrichtlinien aufzurufen, klicken Sie hier", 
         "wayf.select.profile": "Möchten Sie sich anmelden als ...", 
         "wayf.title": "Willkommen in Ihrer ENT!", 
-        "weak": "Gering",
-        "password.rules.reset": "Ihr Passwort muss mindestens 6 Zeichen enthalten. Es muss sich außerdem von den bisher verwendeten Passwörtern unterscheiden.",
-        "password.rules.activation": "Ihr Passwort muss mindestens 6 Zeichen enthalten."
+        "weak": "Gering"
 }
