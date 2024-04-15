@@ -53,7 +53,7 @@
         "auth.notify.not.activated.login": "Il tuo account non è attivo. Contatta l'amministrazione VLE della tua scuola.", 
         "auth.notify.not.activated.mail": "Il tuo account non è attivo. Contatta l'amministrazione VLE della tua scuola.", 
         "auth.notify.password.forgotten": "Se a questo account è associato un indirizzo e-mail, è stato inviato un messaggio contenente un link per il rinnovo della password. Ricordatevi di controllare lo spam.", 
-        "auth.notify.password.forgotten.sms": "Se a questo account è associato un numero di telefono, è stato inviato un codice al numero di cellulare inserito.",
+        "auth.notify.password.forgotten.sms": "Se a questo account è associato un numero di telefono, è stato inviato un codice al numero di cellulare inserito.", 
         "auth.old.password": "Vecchia password", 
         "auth.password": "Password", 
         "auth.phone": "Telefono cellulare", 
@@ -92,7 +92,8 @@
         "email.new.device.infos": "Per proteggere il tuo account, ti informiamo che è stato rilevato un'accesso alla tua piattaforma didattica da un nuovo dispositvo.", 
         "email.new.device.ip": "<b>Indirizzo IP</b>: {{ip}}", 
         "email.new.device.subject": "Connessione da un nuovo dispositivo", 
-        "email.new.device.warning": "Se sei stato tu non è richiesto alcun intervento da parte tua. In caso contrario, ti consigliamo di modificare la password.", 
+        "email.new.device.warning": "Se sei tu, non è richiesta alcuna azione da parte tua. Altrimenti, ti consigliamo di <a href=\"{{changePasswordLink}}/auth/forgot#/password\" target=\"_blank\">cambiare la tua password.</a>", 
+        "email.new.device.warning.federated": "Se sei tu, non è richiesta alcuna azione da parte tua. In caso contrario, ti consigliamo di modificare la password dell'account utilizzato per accedere alla tua piattaforma didattica.", 
         "email.regards": "Cordiali saluti,", 
         "email.reset.id.infos": "Hai chiesto il recupero del tuo nome utente.", 
         "email.reset.infos": "Se non sei tu ad aver inoltrato la richiesta, ignora questa email.", 
@@ -124,6 +125,8 @@
         "password.errors": "La password deve essere composta da almeno 8 caratteri e deve necessariamente contenere lettere e numeri.", 
         "password.identical": "Le due password devono essere identiche.", 
         "password.recommandations": "Si consiglia di alternare numeri, lettere maiuscole, minuscole e caratteri speciali.", 
+        "password.rules.activation": "La password deve essere composta da almeno 6 caratteri.", 
+        "password.rules.reset": "La password deve essere composta da almeno 6 caratteri. Inoltre deve essere diversa dalle password precedentemente utilizzate.", 
         "pattern": "Formato non valido", 
         "phone.hi": "Ciao, ", 
         "phone.hi.withname": "Ciao {{displayName}},", 
@@ -215,7 +218,5 @@
         "wayf.label.cgu": "Per consultare i Termini di utilizzo, clicca qui", 
         "wayf.select.profile": "Accedi con il profilo...", 
         "wayf.title": "Benvenuto nel tuo VLE!", 
-        "weak": "Debole",
-        "password.rules.reset": "La password deve essere composta da almeno 6 caratteri. Inoltre deve essere diversa dalle password precedentemente utilizzate.",
-        "password.rules.activation": "La password deve essere composta da almeno 6 caratteri."
+        "weak": "Debole"
 }
