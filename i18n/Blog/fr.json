@@ -192,7 +192,7 @@
   "post.state.published.empty": "Pas de billets publiés",
   "post.state.submitted.contrib.empty": "Pas de billets à valider",
   "post.state.submitted.empty": "Pas de billets envoyés",
-  "post.title.placeholder": "Entrez le titre de votre billet",
+  "post.title.placeholder": "Écrire ici le titre",
   "posts.filter": "Filtrer",
   "print": "Imprimer",
   "print.include.comments": "Un ou plusieurs des posts de ce blog contiennent des commentaires. Voulez-vous les inclure dans l'impression ?",
