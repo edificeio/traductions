@@ -225,7 +225,7 @@
         "form.error.pattern": "Informazione non valida", 
         "form.error.required": "Campo obbligatorio", 
         "form.optional": "Facoltativo", 
-        "form.user.alias.pattern": "- Sono consentiti solo lettere minuscole, cifre, punto (.) e trattino (-)", 
+        "form.user.alias.pattern": "- Sono consentiti solo lettere minuscole, cifre e punto (.)", 
         "forum.create": "Forum: crea categorie", 
         "forum.list": "Forum: elenca categorie", 
         "forum.view": "Forum: accedi al servizio", 

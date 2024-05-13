@@ -38,6 +38,7 @@
         "invalid.duplicate": "The attribute {0} contains a value {1} that already exists.", 
         "invalid.edt.key": "Invalid EDT encryption key", 
         "invalid.epj": "Invalid user: {0}", 
+        "invalid.maxSize": "Line {0}: The {1} attribute has exceeded the maximum accepted length of 64 characters.",
         "invalid.student.line": "The relative line {0} contains an invalid B50 student: {1}.", 
         "invalid.value": "Line {0}: The attribute {1} contains an invalid value {2}.", 
         "lastName": "last name", 

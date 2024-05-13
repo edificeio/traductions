@@ -225,7 +225,7 @@
         "form.error.pattern": "Ungültige Eingabe", 
         "form.error.required": "Pflichtfeld", 
         "form.optional": "Optional", 
-        "form.user.alias.pattern": "- Nur Kleinbuchstaben, Ziffern, Punkt (.) und Gedankenstrich (-) sind zulässig", 
+        "form.user.alias.pattern": "- Nur Kleinbuchstaben, Ziffern und Punkt (.) sind zulässig", 
         "forum.create": "Forum: Kategorien erstellen", 
         "forum.list": "Forum: Kategorien auflisten", 
         "forum.view": "Forum: Dienst aufrufen", 
