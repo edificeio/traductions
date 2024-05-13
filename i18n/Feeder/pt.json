@@ -38,6 +38,7 @@
         "invalid.duplicate": "O atributo {0} contém um valor {1} que já existe.", 
         "invalid.edt.key": "Chave de criptografia EDT inválida", 
         "invalid.epj": "Usuário inválido: {0}", 
+        "invalid.maxSize": "Linha {0}: O atributo {1} excedeu o comprimento máximo aceite de 64 caracteres.",
         "invalid.student.line": "A linha Pai/Mãe {0} contém um aluno inválido B50: {1}.", 
         "invalid.value": "Linha {0}: O atributo {1} contém um valor inválido {2}.", 
         "lastName": "Sobrenome", 

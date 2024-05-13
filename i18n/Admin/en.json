@@ -225,7 +225,7 @@
         "form.error.pattern": "Invalid information", 
         "form.error.required": "Mandatory field", 
         "form.optional": "Optional", 
-        "form.user.alias.pattern": "- Use only lower-case letters, numbers, periods (.), or dashes (-)", 
+        "form.user.alias.pattern": "- Use only lower-case letters, numbers or periods (.)", 
         "forum.create": "Forum: Create categories", 
         "forum.list": "Forum: List categories", 
         "forum.view": "Forum: Access service", 

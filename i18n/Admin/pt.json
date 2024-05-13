@@ -225,7 +225,7 @@
         "form.error.pattern": "Informação inválida", 
         "form.error.required": "Campo obrigatório", 
         "form.optional": "Opcional", 
-        "form.user.alias.pattern": "- Apenas letras minúsculas, números, ponto (.) e traço(-) são autorizados", 
+        "form.user.alias.pattern": "- Apenas letras minúsculas, números e ponto (.) são autorizados", 
         "forum.create": "Forum: criar categorias", 
         "forum.list": "Forum: listar categorias", 
         "forum.view": "Forum: acessar", 
