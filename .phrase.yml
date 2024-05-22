@@ -4,8 +4,6 @@ define: &id_es 7f92cf6afae528542fee0ef25e81e0cf
 define: &id_it 2aed9797bc26c289721be154f2a7a21a
 define: &id_de 5545db123aca2219191da402e9857e3b
 define: &id_pt ae687139f64a5e25f79d4d89c34ac74e
-define: &tag_schoolbook SchoolBook
-define: &tag_actualites Actualites
 
 phrase:
   project_id: e23c01702ed5ecd6ec64bff3ed98fa36
@@ -13,133 +11,55 @@ phrase:
 
   push:
     sources:
-      #  SCHOOLBOOK
-      - file: ./i18n/SchoolBook/fr.json
-        params:
-          locale_id: *id_fr
-          tags: *tag_schoolbook
-          format_options:
-            enable_pluralization: false
-      - file: ./i18n/SchoolBook/en.json
-        params:
-          locale_id: *id_en
-          tags: *tag_schoolbook
-          format_options:
-            enable_pluralization: false
-      - file: ./i18n/SchoolBook/es.json
-        params:
-          locale_id: *id_es
-          tags: *tag_schoolbook
-          format_options:
-            enable_pluralization: false
-      - file: ./i18n/SchoolBook/it.json
-        params:
-          locale_id: *id_it
-          tags: *tag_schoolbook
-          format_options:
-            enable_pluralization: false
-      - file: ./i18n/SchoolBook/de.json
-        params:
-          locale_id: *id_de
-          tags: *tag_schoolbook
-          format_options:
-            enable_pluralization: false
-      - file: ./i18n/SchoolBook/pt.json
-        params:
-          locale_id: *id_pt
-          tags: *tag_schoolbook
-          format_options:
-            enable_pluralization: false
-
-      #  ACTUALITIES
       - file: ./i18n/Actualites/fr.json
         params:
           locale_id: *id_fr
-          tags: *tag_actualites
           format_options:
             enable_pluralization: false
       - file: ./i18n/Actualites/en.json
         params:
           locale_id: *id_en
-          tags: *tag_actualites
           format_options:
             enable_pluralization: false
       - file: ./i18n/Actualites/es.json
         params:
           locale_id: *id_es
-          tags: *tag_actualites
           format_options:
             enable_pluralization: false
       - file: ./i18n/Actualites/it.json
         params:
           locale_id: *id_it
-          tags: *tag_actualites
           format_options:
             enable_pluralization: false
       - file: ./i18n/Actualites/de.json
         params:
           locale_id: *id_de
-          tags: *tag_actualites
           format_options:
             enable_pluralization: false
       - file: ./i18n/Actualites/pt.json
         params:
           locale_id: *id_pt
-          tags: *tag_actualites
           format_options:
             enable_pluralization: false
     update_translations: true
 
   pull:
     targets:
-      #  SCHOOLBOOK
-      - file: ./i18n/SchoolBook/fr.json
-        params:
-          locale_id: *id_fr
-          tags: *tag_schoolbook
-      - file: ./i18n/SchoolBook/en.json
-        params:
-          locale_id: *id_en
-          tags: *tag_schoolbook
-      - file: ./i18n/SchoolBook/es.json
-        params:
-          locale_id: *id_es
-          tags: *tag_schoolbook
-      - file: ./i18n/SchoolBook/it.json
-        params:
-          locale_id: *id_it
-          tags: *tag_schoolbook
-      - file: ./i18n/SchoolBook/de.json
-        params:
-          locale_id: *id_de
-          tags: *tag_schoolbook
-      - file: ./i18n/SchoolBook/pt.json
-        params:
-          locale_id: *id_pt
-          tags: *tag_schoolbook
-
-      #  ACTUALITIES
       - file: ./i18n/Actualites/fr.json
         params:
           locale_id: *id_fr
-          tags: *tag_actualites
       - file: ./i18n/Actualites/en.json
         params:
           locale_id: *id_en
-          tags: *tag_actualites
       - file: ./i18n/Actualites/es.json
         params:
           locale_id: *id_es
-          tags: *tag_actualites
       - file: ./i18n/Actualites/it.json
         params:
           locale_id: *id_it
-          tags: *tag_actualites
       - file: ./i18n/Actualites/de.json
         params:
           locale_id: *id_de
-          tags: *tag_actualites
       - file: ./i18n/Actualites/pt.json
         params:
           locale_id: *id_pt
-          tags: *tag_actualites
