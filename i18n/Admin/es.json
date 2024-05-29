@@ -225,7 +225,7 @@
         "form.error.pattern": "Entrada no válida", 
         "form.error.required": "Campo obligatorio", 
         "form.optional": "Opcional", 
-        "form.user.alias.pattern": "- Solo se permiten letras minúsculas, números, puntos (.) y guiones (-)", 
+        "form.user.alias.pattern": "- Solo se permiten letras minúsculas, números y puntos (.)", 
         "forum.create": "Foro: crear categorías\n", 
         "forum.list": "Foro: listar categorías\n", 
         "forum.view": "Foro: acceder al servicio\n", 

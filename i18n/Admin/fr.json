@@ -225,7 +225,7 @@
         "form.error.pattern": "Saisie invalide", 
         "form.error.required": "Champ requis", 
         "form.optional": "Optionnel", 
-        "form.user.alias.pattern": " - Seuls les lettres minuscules, chiffres, point (.) et tiret (-) sont autorisés", 
+        "form.user.alias.pattern": " - Seuls les lettres minuscules, chiffres et point (.) sont autorisés", 
         "forum.create": "Forum : créer des catégories", 
         "forum.list": "Forum : lister des catégories", 
         "forum.view": "Forum : accéder au service", 
