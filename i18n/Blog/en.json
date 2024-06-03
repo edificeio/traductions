@@ -178,7 +178,7 @@
         "open": "Open", 
         "post.author.avatar": "Author avatar", 
         "post.dated.draft": "Saved [[date]]", 
-        "post.dated.published": "Published[[date]]", 
+        "post.dated.published": "Published [[date]]", 
         "post.dated.submitted": "Submitted [[date]]", 
         "post.empty": "Your post is empty", 
         "post.oldFormat.open": "See last version", 
