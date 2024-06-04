@@ -38,7 +38,7 @@
         "invalid.duplicate": "Das Attribut {0} enthält einen bereits vorhandenen Wert {1}.", 
         "invalid.edt.key": "Der EDT-Verschlüsselungscode ist ungültig", 
         "invalid.epj": "Benutzer ohne Benutzername: {0}", 
-        "invalid.maxSize": "Zeile {0}: Das Attribut {1} hat die maximal zulässige Länge von 64 Zeichen überschritten.",
+        "invalid.maxSize": "Zeile {0}: Das Attribut {1} hat die maximal zulässige Länge von 64 Zeichen überschritten.", 
         "invalid.student.line": "Der Elternteil in Zeile {0} enthält einen ungültigen Schüler B50: {1}.", 
         "invalid.value": "Zeile {0} : Das Attribut {1} enthält einen ungültigen Wert {2}.", 
         "lastName": "Name", 

@@ -38,7 +38,7 @@
         "invalid.duplicate": "L'attributo {0} contiene un valore {1} già esistente", 
         "invalid.edt.key": "La chiave di crittografia EDT non è valida", 
         "invalid.epj": "Utente senza credenziali: {0}", 
-        "invalid.maxSize": "Linea {0}: L'attributo {1} ha superato la lunghezza massima accettata di 64 caratteri.",
+        "invalid.maxSize": "Linea {0}: L'attributo {1} ha superato la lunghezza massima accettata di 64 caratteri.", 
         "invalid.student.line": "La riga genitore {0} contiene uno studente non valido B50: {1}.", 
         "invalid.value": "Riga {0}: L' attributo {1} contiene un valore non valido {2}.", 
         "lastName": "cognome", 
