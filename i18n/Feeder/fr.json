@@ -38,7 +38,7 @@
         "invalid.duplicate": "L'attribut {0} contient une valeur {1} qui existe déjà.", 
         "invalid.edt.key": "La clé de cryptage EDT est invalide", 
         "invalid.epj": "Utilisateur sans identifiant : {0}", 
-        "invalid.maxSize": "Ligne {0} : L'attribut {1} a dépassé la longueur maximale acceptée de 64 caractères.",
+        "invalid.maxSize": "Ligne {0} : L'attribut {1} a dépassé la longueur maximale acceptée de 64 caractères.", 
         "invalid.student.line": "Le parent ligne {0} contient un élève invalide : {1}.", 
         "invalid.value": "Ligne {0} : L'attribut {1} contient une valeur invalide {2}.", 
         "lastName": "nom", 
