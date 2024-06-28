@@ -11,6 +11,7 @@
         "accessiblePalette": "Palette accessible", 
         "actualites": "Actualités", 
         "add": "Ajouter", 
+        "addMultiple": "Ajouter ([[number]])",
         "admin.appRegistry": "Applications", 
         "admin.calendar": "Calendrier", 
         "admin.communication": "Communication", 
