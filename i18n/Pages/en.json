@@ -137,6 +137,7 @@
         "pages.modified.on": "Modified on [[website.lastModified]]", 
         "pages.navigation.desc": "The navigation bar allows visitors to browse your site's pages", 
         "pages.navigation.title": "Navigation", 
+        "pages.paging.showMore": "Show more pages", 
         "pages.project": "Projects", 
         "pages.projects.root": "My projects", 
         "pages.properties": "Properties", 
