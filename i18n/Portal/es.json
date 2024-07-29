@@ -71,7 +71,7 @@
         "audience.views.uniqueViewsPerProfile.guest": "Invitado", 
         "audience.views.uniqueViewsPerProfile.personnel": "Personal", 
         "audience.views.uniqueViewsPerProfile.relative": "Padres", 
-        "audience.views.uniqueViewsPerProfile.student": "Aluno", 
+        "audience.views.uniqueViewsPerProfile.student": "Alumno", 
         "audience.views.uniqueViewsPerProfile.teacher": "Profesor", 
         "auth.admin.welcome.hide": "Ocultar el saludo", 
         "auth.admin.welcome.title": "Texto de bienvenida", 
