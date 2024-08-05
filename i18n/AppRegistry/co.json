@@ -80,6 +80,7 @@
         "appregistry.idMode": "Modu d'idintificazioni", 
         "appregistry.inherited.application": "Applicazioni riditata", 
         "appregistry.inherits": "Sparta l'applicazioni cù i suttistrutturi", 
+        "appregistry.jwtBearer": "JWT Bearer", 
         "appregistry.levels-of-education": "Niveddu d'educazioni", 
         "appregistry.levels-of-education.1": "Primu gradu", 
         "appregistry.levels-of-education.2": "Sicondu gradu", 

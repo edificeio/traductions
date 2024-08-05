@@ -80,6 +80,7 @@
         "appregistry.idMode": "Identification mode", 
         "appregistry.inherited.application": "Inherited application.", 
         "appregistry.inherits": "Share the application with the sub-structures", 
+        "appregistry.jwtBearer": "JWT Bearer", 
         "appregistry.levels-of-education": "Level of education", 
         "appregistry.levels-of-education.1": "Elementary school", 
         "appregistry.levels-of-education.2": "Secondary school", 

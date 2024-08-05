@@ -29,6 +29,8 @@
         "GRR2RegisteredService.name": "GRR2", 
         "GRRRegisteredService.description": "Sirviziu CAS spicificu <a href='http://grr.devome.com/' target='_blank'>GRR</a>, lugiziali di risirvazioni di a risorsa.", 
         "GRRRegisteredService.name": "GRR", 
+        "GenericRegisteredService.description": "Sirviziu CAS genericu", 
+        "GenericRegisteredService.name": "Generic", 
         "GepiRegisteredService.description": "Sirviziu CAS spicificu <a href='http://gepi.mutualibre.org/' target='_blank'>GEPI</a>, lugiziali di noti, assenzi è quaternu di testu.", 
         "GepiRegisteredService.name": "Gepi", 
         "IjboxRegisteredService.description": "Sirviziu CAS 3.0 vultendu u principaliAttributeName è l'UAI di u stabilimentu à qualissu apparteni l'utilizatori.", 
