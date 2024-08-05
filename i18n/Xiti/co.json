@@ -1,0 +1,20 @@
+{
+        "xiti.admin.header": "Parametri di l'applicazioni XiTi", 
+        "xiti.id.active": "Attivazioni marcatura", 
+        "xiti.id.collectivite": "ID di a cullittività", 
+        "xiti.id.etab": "ID di u stabilimentu", 
+        "xiti.id.exploitant": "ID di l'uparatori", 
+        "xiti.id.plateforme": "ID di a piattaforma", 
+        "xiti.id.projet": "ID di u prughjettu", 
+        "xiti.mass.capture": "Silizzioni in massa", 
+        "xiti.masscapture.code": "Dipartimentu (075, 971, ecc.)", 
+        "xiti.plateforme.parameters": "Parametri piattaforma", 
+        "xiti.project.variables": "Variabili prughjettu", 
+        "xiti.structure.name": "Nomu di a struttura", 
+        "xiti.structure.parameters": "Parametri struttura", 
+        "xiti.structures.update.all": "Missa à ghjornu", 
+        "xiti.structures.update.fail": "A missa à ghjornu ùn s'hè pussuta fà", 
+        "xiti.structures.update.succeed": "A missa à ghjornu hè stata rializata cù successu", 
+        "xiti.title": "XiTi", 
+        "xiti.validate": "Validà"
+}
