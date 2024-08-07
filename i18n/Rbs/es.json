@@ -51,7 +51,7 @@
         "rbs.booking.bad.request.deletion.periodical.booking.without.boolean": "No se puede eliminar una reserva periódica sin operadores Booleanos", 
         "rbs.booking.bad.request.enddate.or.occurrences": "Se debe introducir la fecha de finalización de la reserva periódica o el número de ocurrencias.", 
         "rbs.booking.bad.request.first.day.not.selected": "El primer horario de reserva debe ser para un día de la semana seleccionada.", 
-        "rbs.booking.bad.request.invalid.dates": "La fecha de inicio debe ser superior a la fecha actual y la fecha final debe ser superior a la fecha de inicio.", 
+        "rbs.booking.bad.request.invalid.dates": "La fecha de inicio debe ser superior a la fecha actual y la fecha de finalización debe ser superior a la fecha de inicio.", 
         "rbs.booking.bad.request.invalid.days": "La tabla de los días seleccionados no se ha podido recuperar, o no tiene 7 días.", 
         "rbs.booking.bad.request.invalid.enddates": "El primer y último horario de reserva deben terminar a la misma hora.", 
         "rbs.booking.bad.request.invalid.first.slot": "El primer horario de reserva debe empezar y terminar el mismo día.", 

@@ -33,7 +33,7 @@
         "webconference.ent.link": "VLE link:", 
         "webconference.invitation": "Send an invitation", 
         "webconference.invitation.cc.label": "Recipients:", 
-        "webconference.invitation.default.body": "<div>Hello,</br></br>You are invited to a webconference.</br>You can access the room via this link: <a href='{0}'>{1}</a></br></br>The room will open a few minutes before the meeting.</br></br>Thank you!</div>", 
+        "webconference.invitation.default.body": "<div>Hello,<br/><br/>You are invited to a webconference.<br/>You can access the room via this link: <a href='{0}'>{1}</a><br/><br/>The room will open a few minutes before the meeting.<br/><br/>Thank you!</div>", 
         "webconference.invitation.default.subject": "Invitation to a webconference room", 
         "webconference.invitation.error.invitees": "It looks like you haven’t selected a recipient!", 
         "webconference.invitation.error.link": "It looks like your invitation doesn’t include a room link!", 

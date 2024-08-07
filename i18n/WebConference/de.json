@@ -33,7 +33,7 @@
         "webconference.ent.link": "Link über die ENT:", 
         "webconference.invitation": "Einladung senden", 
         "webconference.invitation.cc.label": "Empfänger:", 
-        "webconference.invitation.default.body": "<div>Guten Tag,</br></br>Sie werden eingeladen, an einer Videokonferenz teilzunehmen.</br>Hier ist Link zum Raum: <a href='{0}'>{1}</a></br></br>Der Raum wird einige Minuten vor Beginn geöffnet.</br></br>Freundliche Grüße.</div>", 
+        "webconference.invitation.default.body": "<div>Guten Tag,<br/><br/>Sie werden eingeladen, an einer Videokonferenz teilzunehmen.<br/>Hier ist Link zum Raum: <a href='{0}'>{1}</a><br/><br/>Der Raum wird einige Minuten vor Beginn geöffnet.<br/><br/>Freundliche Grüße.</div>", 
         "webconference.invitation.default.subject": "Einladung in einen Videokonferenzraum", 
         "webconference.invitation.error.invitees": "Sie haben offenbar keinen Empfänger ausgewählt!", 
         "webconference.invitation.error.link": "Ihre Einladung enthält offenbar keinen Link zum Raum!", 

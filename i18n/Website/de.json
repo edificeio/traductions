@@ -25,6 +25,7 @@
         "website.connect.button": "Zur Anmeldung im Netzwerk wird die Schaltfläche \"Login\" auf der Startseite der Website angezeigt", 
         "website.contrib": "Beitragen", 
         "website.create.success": "Die Website wurde erfolgreich gespeichert. Sie wird innerhalb einer Stunde erstellt.", 
+        "website.created.success": "Die Website wurde erfolgreich erstellt.", 
         "website.delete": "Löschen einer Website", 
         "website.delete.confirm": "Möchten Sie diese Website wirklich löschen?", 
         "website.delete.confirm.info": "Achtung: Durch das Löschen wird die Website unsichtbar für alle Benutzer, die sie üblicherweise besuchen. <strong>Diese Aktion ist nicht mehr rückgängig zu machen<strong>.", 

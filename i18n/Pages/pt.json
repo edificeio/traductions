@@ -137,6 +137,7 @@
         "pages.modified.on": "Modificado em[[website.lastModified]]", 
         "pages.navigation.desc": "A navegação permite que visitantes percorram as páginas do seu site.", 
         "pages.navigation.title": "Navegação", 
+        "pages.paging.showMore": "Mostrar mais páginas", 
         "pages.project": "Projetos", 
         "pages.projects.root": "Meus projetos", 
         "pages.properties": "Propriedades", 

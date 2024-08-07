@@ -137,6 +137,7 @@
         "pages.modified.on": "Geändert am [[website.lastModified]]", 
         "pages.navigation.desc": "Mithilfe der Navigationsliste können Ihre Besucher die Seiten Ihrer Website durchsuchen", 
         "pages.navigation.title": "Navigationsliste", 
+        "pages.paging.showMore": "Weitere Seiten anzeigen", 
         "pages.project": "Projekte", 
         "pages.projects.root": "Meine Projekte", 
         "pages.properties": "Eigenschaften", 

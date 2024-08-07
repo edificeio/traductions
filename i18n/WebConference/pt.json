@@ -33,7 +33,7 @@
         "webconference.ent.link": "Link via AVA:", 
         "webconference.invitation": "Enviar convite", 
         "webconference.invitation.cc.label": "Destinatários:", 
-        "webconference.invitation.default.body": "<div>Olá,</br></br>Você foi convidado para participar de uma videoconferência.</br>Link de acesso à sala: <a href='{0}'>{1}</a></br></br>A sala será aberta alguns minutos antes da reunião.</br></br>Atenciosamente.</div>", 
+        "webconference.invitation.default.body": "<div>Olá,<br/><br/>Você foi convidado para participar de uma videoconferência.<br/>Link de acesso à sala: <a href='{0}'>{1}</a><br/><br/>A sala será aberta alguns minutos antes da reunião.<br/><br/>Atenciosamente.</div>", 
         "webconference.invitation.default.subject": "Convite para uma sala de videoconferência", 
         "webconference.invitation.error.invitees": "Parece que não selecionou nenhum destinatário!", 
         "webconference.invitation.error.link": "Parece que seu convite não contém um link para a sala!", 

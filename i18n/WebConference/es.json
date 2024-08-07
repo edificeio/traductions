@@ -33,7 +33,7 @@
         "webconference.ent.link": "Vínculo a través de la plataforma", 
         "webconference.invitation": "Enviar una invitación", 
         "webconference.invitation.cc.label": "Destinatarios:", 
-        "webconference.invitation.default.body": "<div>Hola:</br></br>Está invitado a participar en una videoconferencia.</br>Aquí está el vínculo para acceder a la sala: <a href='{0}'>{1}</a></br></br>La sala se abrirá unos minutos antes de la reunión.</br></br>Atentamente.</div>", 
+        "webconference.invitation.default.body": "<div>Hola:<br/><br/>Está invitado a participar en una videoconferencia.<br/>Aquí está el vínculo para acceder a la sala: <a href='{0}'>{1}</a><br/><br/>La sala se abrirá unos minutos antes de la reunión.<br/><br/>Atentamente.</div>", 
         "webconference.invitation.default.subject": "Invitación a una sala de videoconferencias", 
         "webconference.invitation.error.invitees": "¡Parece ser que no ha seleccionado ningún destinatario!", 
         "webconference.invitation.error.link": "¡Parece ser que la invitación no contiene el vínculo de la sala!", 

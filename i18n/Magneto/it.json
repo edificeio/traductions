@@ -56,7 +56,7 @@
         "magneto.card.options.duplicate": "Duplicate", 
         "magneto.card.options.edit": "Edit", 
         "magneto.card.options.hide": "Hide", 
-        "magneto.card.options.hide.section.off": "Hide for readers", 
+        "magneto.card.options.hide.section.off": "Hide from readers", 
         "magneto.card.options.hide.section.on": "Show to readers", 
         "magneto.card.options.lock": "Lock", 
         "magneto.card.options.move": "Move", 

@@ -82,6 +82,7 @@
         "actualites.links.read": "Lire les actualités", 
         "actualites.search.return.no.info": "Votre recherche ne retourne aucune actualité", 
         "actualites.set.as.headline": "Mettre à la une", 
+        "actualites.thread.delete.error": "Impossible de supprimer le fil d'actualités", 
         "actualites.thread.empty": "Aucune actualité", 
         "actualites.thread.empty.info": "Ce fil d'actualités ne contient pas encore d'actualité", 
         "actualites.thread.thread.counter": " actualité(s) dans le fil", 
