@@ -11,32 +11,32 @@ phrase:
 
   push:
     sources:
-      - file: ./i18n/Actualites/fr.json
+      - file: ./i18n/Portal/fr.json
         params:
           locale_id: *id_fr
           format_options:
             enable_pluralization: false
-      - file: ./i18n/Actualites/en.json
+      - file: ./i18n/Portal/en.json
         params:
           locale_id: *id_en
           format_options:
             enable_pluralization: false
-      - file: ./i18n/Actualites/es.json
+      - file: ./i18n/Portal/es.json
         params:
           locale_id: *id_es
           format_options:
             enable_pluralization: false
-      - file: ./i18n/Actualites/it.json
+      - file: ./i18n/Portal/it.json
         params:
           locale_id: *id_it
           format_options:
             enable_pluralization: false
-      - file: ./i18n/Actualites/de.json
+      - file: ./i18n/Portal/de.json
         params:
           locale_id: *id_de
           format_options:
             enable_pluralization: false
-      - file: ./i18n/Actualites/pt.json
+      - file: ./i18n/Portal/pt.json
         params:
           locale_id: *id_pt
           format_options:
@@ -45,21 +45,21 @@ phrase:
 
   pull:
     targets:
-      - file: ./i18n/Actualites/fr.json
+      - file: ./i18n/Portal/fr.json
         params:
           locale_id: *id_fr
-      - file: ./i18n/Actualites/en.json
+      - file: ./i18n/Portal/en.json
         params:
           locale_id: *id_en
-      - file: ./i18n/Actualites/es.json
+      - file: ./i18n/Portal/es.json
         params:
           locale_id: *id_es
-      - file: ./i18n/Actualites/it.json
+      - file: ./i18n/Portal/it.json
         params:
           locale_id: *id_it
-      - file: ./i18n/Actualites/de.json
+      - file: ./i18n/Portal/de.json
         params:
           locale_id: *id_de
-      - file: ./i18n/Actualites/pt.json
+      - file: ./i18n/Portal/pt.json
         params:
           locale_id: *id_pt
