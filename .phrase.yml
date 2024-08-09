@@ -4,6 +4,7 @@ define: &id_es 7f92cf6afae528542fee0ef25e81e0cf
 define: &id_it 2aed9797bc26c289721be154f2a7a21a
 define: &id_de 5545db123aca2219191da402e9857e3b
 define: &id_pt ae687139f64a5e25f79d4d89c34ac74e
+define: &id_co efe1cd2afb57242ee8a92d297eb9dcc5
 
 phrase:
   project_id: e23c01702ed5ecd6ec64bff3ed98fa36
@@ -41,6 +42,11 @@ phrase:
           locale_id: *id_pt
           format_options:
             enable_pluralization: false
+      - file: ./i18n/Portal/co.json
+        params:
+          locale_id: *id_co
+          format_options:
+            enable_pluralization: false
     update_translations: true
 
   pull:
@@ -63,3 +69,6 @@ phrase:
       - file: ./i18n/Portal/pt.json
         params:
           locale_id: *id_pt
+      - file: ./i18n/Portal/co.json
+        params:
+          locale_id: *id_co
