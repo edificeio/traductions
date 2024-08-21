@@ -596,6 +596,7 @@
         "management.message.flash.form.title": "Titolo*", 
         "management.message.flash.future": "Futuro", 
         "management.message.flash.language": "Lingua", 
+        "management.message.flash.language.co": "Corsa",
         "management.message.flash.language.de": "Tedesco", 
         "management.message.flash.language.en": "Inglese", 
         "management.message.flash.language.es": "Spagnolo", 

@@ -596,6 +596,7 @@
         "management.message.flash.form.title": "Titel *", 
         "management.message.flash.future": "In Kürze", 
         "management.message.flash.language": "Sprache", 
+        "management.message.flash.language.co": "Korsika", 
         "management.message.flash.language.de": "Deutsch", 
         "management.message.flash.language.en": "Englisch", 
         "management.message.flash.language.es": "Spanisch", 
