@@ -143,6 +143,7 @@
         "pages.properties": "Properties", 
         "pages.publication": "Publication", 
         "pages.publish": "Publish in applications", 
+        "pages.publish.groups.adml": "As a local administrator, you must first be logged in to the administration console to use this feature.", 
         "pages.publish.groups.info": "Select the user groups (you included) that will have access to the application", 
         "pages.publish.reconnexion": "This change will become effective the next time you connect to the site", 
         "pages.publish.title": "Show in applications", 

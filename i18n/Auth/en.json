@@ -84,6 +84,7 @@
         "email.changed.pw.infos": "The password for your {{#i18n}}project.name{{/i18n}} account has been reset.", 
         "email.changed.warning": "If you did not change your password, please contact your local administrator or your school’s admin team.", 
         "email.click.to.reset": "To complete this action, please click on the link below.", 
+        "email.forgot.password.reset": "You will then be able to enter your identifier and the renewal code", 
         "email.hi": "Hello,", 
         "email.hi.withname": "Hello {{displayName}},", 
         "email.login": "Your username ", 

@@ -143,6 +143,7 @@
         "pages.properties": "Eigenschaften", 
         "pages.publication": "Veröffentlichung", 
         "pages.publish": "In den Anwendungen veröffentlichen", 
+        "pages.publish.groups.adml": "Als lokaler Administrator müssen Sie zunächst an der Verwaltungskonsole angemeldet sein, um diese Funktion nutzen zu können.", 
         "pages.publish.groups.info": "Wählen Sie die Gruppen von Benutzern aus (Sie inbegriffen), denen die Anwendung zur Verfügung stehen soll", 
         "pages.publish.reconnexion": "Diese Änderung wird bei der nächsten Anmeldung wirksam", 
         "pages.publish.title": "In den Anwendungen anzeigen", 

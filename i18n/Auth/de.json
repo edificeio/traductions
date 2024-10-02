@@ -84,6 +84,7 @@
         "email.changed.pw.infos": "Das Passwort für Ihr Konto {{#i18n}}project.name{{/i18n}} wurde zurückgesetzt.", 
         "email.changed.warning": "Wenn Sie diese Aktion nicht selbst veranlasst haben, empfehlen wir Ihnen, sich an Ihren lokalen Administrator oder das Direktionsteam Ihrer Einrichtung zu wenden.", 
         "email.click.to.reset": "Klicken Sie zum Zurücksetzen auf nachstehenden Link:", 
+        "email.forgot.password.reset": "Anschließend können Sie Ihre Kennung und den Verlängerungscode eingeben", 
         "email.hi": "Guten Tag,", 
         "email.hi.withname": "Guten Tag {{displayName}},", 
         "email.login": "Ihr Benutzername ", 

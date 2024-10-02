@@ -84,6 +84,7 @@
         "email.changed.pw.infos": "Le mot de passe de votre compte {{#i18n}}project.name{{/i18n}} a été réinitialisé.", 
         "email.changed.warning": "Si vous n’êtes pas à l’origine de cette action, nous vous conseillons de contacter votre administrateur local ou l'équipe de direction de votre établissement.", 
         "email.click.to.reset": "Pour procéder à cette réinitialisation, veuillez cliquer sur le lien ci-dessous :", 
+        "email.forgot.password.reset": "Vous pourrez alors saisir votre identifiant et le code de renouvellement", 
         "email.hi": "Bonjour,", 
         "email.hi.withname": "Bonjour {{displayName}},", 
         "email.login": "Votre identifiant ", 

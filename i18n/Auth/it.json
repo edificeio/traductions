@@ -84,6 +84,7 @@
         "email.changed.pw.infos": "La password el tuo account {{#i18n}}project.name{{/i18n}} è stata reimpostata.", 
         "email.changed.warning": "Se non sei tu ad aver eseguito questa operazione, ti consigliamo di contattare il tuo amministratore locale oppure la direzione del tuo istituto. ", 
         "email.click.to.reset": "Per procedere, clicca su questo link:", 
+        "email.forgot.password.reset": "Potrai quindi inserire il tuo identificativo e il codice di rinnovo", 
         "email.hi": "Ciao,", 
         "email.hi.withname": "Ciao {{displayName}},", 
         "email.login": "Il tuo nome utente ", 

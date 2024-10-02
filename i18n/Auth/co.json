@@ -84,6 +84,7 @@
         "email.changed.pw.infos": "U segnu di u vosciu contu {{#i18n}}project.name{{/i18n}} hè statu riinizializatu.", 
         "email.changed.warning": "Sì vo ùn seti à l'origini di st'azzioni, vi cunsigliemu di cuntattà u vosciu amministratori lucali o a squatra di dirizzioni di u vosciu stabilimentu.", 
         "email.click.to.reset": "Pà pruceda à sta riinizializazioni, cliccheti annant'à u ligamu quì suttu :", 
+        "email.forgot.password.reset": "Tandu puderà entre in u vostru identificatore è u codice di rinnuvamentu", 
         "email.hi": "Bonghjornu,", 
         "email.hi.withname": "Bonghjornu {{displayName}},", 
         "email.login": "A voscia idintificazioni", 

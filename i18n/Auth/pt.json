@@ -84,6 +84,7 @@
         "email.changed.pw.infos": "A senha da sua conta {{#i18n}}project.name{{/i18n}} foi reiniciada.", 
         "email.changed.warning": "Se você não solicitou a modificação de sua senha, entre em contato com seu administrador local na direção da escola.", 
         "email.click.to.reset": "Para reinicializar, por favor clique no link abaixo.", 
+        "email.forgot.password.reset": "Você poderá então inserir seu identificador e o código de renovação", 
         "email.hi": "Bom dia,", 
         "email.hi.withname": "Oi {{displayName}},", 
         "email.login": "Login ", 

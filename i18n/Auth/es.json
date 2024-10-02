@@ -84,6 +84,7 @@
         "email.changed.pw.infos": "Se ha restablecido la contraseña de su cuenta {{#i18n}}project.name{{/i18n}}.", 
         "email.changed.warning": "Si no inició esta acción, le recomendamos que contacte con su administrador local o el equipo de dirección de su establecimiento escolar.", 
         "email.click.to.reset": "Para poder llevar a cabo el restablecimiento, haga clic en el siguiente vínculo:", 
+        "email.forgot.password.reset": "A continuación podrás introducir tu identificador y el código de renovación.", 
         "email.hi": "Hola,", 
         "email.hi.withname": "Hola {{displayName}},", 
         "email.login": "Su nombre de usuario ", 
