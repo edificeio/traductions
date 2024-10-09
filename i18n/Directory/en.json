@@ -160,6 +160,7 @@
         "classAdmin.template.relative": "Relative of", 
         "classAdmin.template.reset": "Temporary password", 
         "classAdmin.template.url": "Login address", 
+        "classAdmin.template.downloadAppInfo": "or download ONE Pocket from the App Store or Google Play",
         "classAdmin.title": "Class settings", 
         "classAdmin.unblock.error": "The selected users could not be unblocked.", 
         "classAdmin.unblock.success": "The selected users were unblocked.", 

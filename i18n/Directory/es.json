@@ -160,6 +160,7 @@
         "classAdmin.template.relative": "Responsable de", 
         "classAdmin.template.reset": "Código de renovación de contraseña", 
         "classAdmin.template.url": "Dirección de inicio de sesión", 
+        "classAdmin.template.downloadAppInfo": "o descarga ONE Pocket desde App Store o Google Play",
         "classAdmin.title": "Configuración de la clase", 
         "classAdmin.unblock.error": "No ha sido posible desbloquear a los usuarios.", 
         "classAdmin.unblock.success": "Los usuarios se han desbloqueado.", 

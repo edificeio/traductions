@@ -160,6 +160,7 @@
         "classAdmin.template.relative": "Verantwortlich für", 
         "classAdmin.template.reset": "Erneuerungscode", 
         "classAdmin.template.url": "Anmeldeadresse", 
+        "classAdmin.template.downloadAppInfo": "an oder laden Sie ONE Pocket aus dem App Store oder von Google Play herunter.",
         "classAdmin.title": "Einstellungen der Klasse", 
         "classAdmin.unblock.error": "Die Benutzer konnten nicht entsperrt werden.", 
         "classAdmin.unblock.success": "Die Benutzer wurden entsperrt.", 

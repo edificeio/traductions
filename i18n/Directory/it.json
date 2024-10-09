@@ -160,6 +160,7 @@
         "classAdmin.template.relative": "Responsabile di", 
         "classAdmin.template.reset": "Password provvisoria", 
         "classAdmin.template.url": "Indirizzo di login", 
+        "classAdmin.template.downloadAppInfo": "o scaricate ONE Pocket dall'App Store o da Google Play.",
         "classAdmin.title": "Impostazioni della classe", 
         "classAdmin.unblock.error": "Non è stato possibile sbloccare gli utenti selezionati.", 
         "classAdmin.unblock.success": "Gli utenti selezionati sono stati sbloccati.", 
