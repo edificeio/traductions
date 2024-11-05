@@ -217,7 +217,7 @@
         "incidents.punishments.get.grouped.err": "Se ha producido un error al cargar los castigos", 
         "incidents.punishments.punishments.sanctions.button.form": "Castigo/sanción", 
         "incidents.sanctions": "Sanciones", 
-        "incidents.search.personal": "Buscar personal", 
+        "incidents.search.personal": "Buscar personal administrativo", 
         "incidents.search.student": "Buscar alumno", 
         "incidents.select.category": "Seleccionar categoría", 
         "incidents.select.type": "Seleccionar tipo", 
