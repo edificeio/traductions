@@ -643,6 +643,8 @@
         "support.bugtracker-issue-closed": "Encerramento de pedido de ajuda prioritário", 
         "support.bugtracker-issue-resolved": "Resolução da questão prioritária", 
         "support.bugtracker-issue-updated": "Atualização do pedido de ajuda prioritário", 
+        "support.export-events": "Exportação de solicitações concluída", 
+        "support.export-events-error": "Exportando solicitações com erro", 
         "support.push.export.finished": "Exportação finalizada com sucesso", 
         "support.push.notif.title": "Exportação de pedidos de assistência AVA finalizada com sucesso", 
         "support.push.notif.title.error": "Erro durante exportação de pedidos de assistência AVA", 

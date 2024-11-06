@@ -643,6 +643,8 @@
         "support.bugtracker-issue-closed": "Escalated ticket closed", 
         "support.bugtracker-issue-resolved": "Escalated ticket resolved", 
         "support.bugtracker-issue-updated": "Escalated ticket updated", 
+        "support.export-events": "Export of requests completed", 
+        "support.export-events-error": "Exporting requests in error", 
         "support.push.export.finished": "Export complete", 
         "support.push.notif.title": "VLE help requests exported", 
         "support.push.notif.title.error": "An error occurred while exporting the VLE help requests", 

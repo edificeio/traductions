@@ -643,6 +643,8 @@
         "support.bugtracker-issue-closed": "Cierre de una solicitud de soporte prioritaria", 
         "support.bugtracker-issue-resolved": "Resolución de una solicitud de soporte prioritaria", 
         "support.bugtracker-issue-updated": "Actualización de una solicitud de soporte prioritaria", 
+        "support.export-events": "Exportación de solicitudes completadas", 
+        "support.export-events-error": "Exportar solicitudes por error", 
         "support.push.export.finished": "Exportación finalizada", 
         "support.push.notif.title": "Exportación de las solicitudes de Asistencia de la plataforma finalizada", 
         "support.push.notif.title.error": "Error durante la exportación de las solicitudes de Asistencia de la plataforma", 

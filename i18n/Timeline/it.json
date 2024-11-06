@@ -643,6 +643,8 @@
         "support.bugtracker-issue-closed": "Chiusura di una richiesta \"scalata\"", 
         "support.bugtracker-issue-resolved": "Risoluzione di una richiesta \"scalata\"", 
         "support.bugtracker-issue-updated": "Aggiornamento di una richiesta \"scalata\"", 
+        "support.export-events": "Esportazione delle richieste completata", 
+        "support.export-events-error": "Esportazione delle richieste per errore", 
         "support.push.export.finished": "Esportazione terminata", 
         "support.push.notif.title": "Esportazione delle richieste di assistenza VLE terminata", 
         "support.push.notif.title.error": "Errore nell'esportazione delle richieste di assistenza VLE", 

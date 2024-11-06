@@ -643,6 +643,8 @@
         "support.bugtracker-issue-closed": "Schließen eines eskalierten Tickets", 
         "support.bugtracker-issue-resolved": "Problembehebung bei eskaliertem Ticket", 
         "support.bugtracker-issue-updated": "Aktualisierung eines eskalierten Tickets", 
+        "support.export-events": "Export der Anfragen abgeschlossen", 
+        "support.export-events-error": "Fehlerhaftes Exportieren von Anfragen", 
         "support.push.export.finished": "Export abgeschlossen", 
         "support.push.notif.title": "Export der ENT-Support-Tickets abgeschlossen", 
         "support.push.notif.title.error": "Fehler beim Export der ENT-Support-Tickets", 

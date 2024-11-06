@@ -643,6 +643,8 @@
         "support.bugtracker-issue-closed": "Fermeture d'une demande escaladée", 
         "support.bugtracker-issue-resolved": "Résolution d'une demande escaladée", 
         "support.bugtracker-issue-updated": "Mise à jour d'une demande escaladée", 
+        "support.export-events": "Export des demandes terminé", 
+        "support.export-events-error": "Export des demandes en erreur", 
         "support.push.export.finished": "Exportation terminé", 
         "support.push.notif.title": "Exportation des demandes d'assistance ENT terminé", 
         "support.push.notif.title.error": "Erreur lors de l'exportation des demandes d'assistance ENT", 

@@ -643,6 +643,8 @@
         "support.bugtracker-issue-closed": "Chjuditura d'una dumanda appiccicata", 
         "support.bugtracker-issue-resolved": "Risuluzioni d'una dumanda appiccicata", 
         "support.bugtracker-issue-updated": "Missa à ghjornu d'una dumanda appiccicata", 
+        "support.export-events": "L'esportazione di e dumande hè finita", 
+        "support.export-events-error": "Esporta richieste in errore", 
         "support.push.export.finished": "Spurtazioni compia", 
         "support.push.notif.title": "Spurtazioni di i dumandi d'assistenza SNT compia", 
         "support.push.notif.title.error": "Errori mentri a spurtazioni di i dumandi d'assistenza SNT", 
