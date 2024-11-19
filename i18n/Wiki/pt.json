@@ -115,6 +115,7 @@
         "wiki.list.toolbar.action.read": "Para consultar", 
         "wiki.manager": "Administrar", 
         "wiki.modal.delete.listpage.warning": "Páginas das quais você não é o autor não serão excluídas.", 
+        "wiki.modal.delete.listpages.warning": "As páginas podem conter subpáginas, elas também serão excluídas.", 
         "wiki.modal.delete.page.btn": "Excluir página", 
         "wiki.modal.delete.page.cancel": "Cancelar", 
         "wiki.modal.delete.page.header": "Excluindo a página", 

@@ -264,6 +264,7 @@
         "comment.save": "Salvar", 
         "comment.several": "[[number]] comentários", 
         "comment.update.date": "Modificado [[date]]", 
+        "common.service.admc-only": "Este serviço está reservado para administradores de console.", 
         "community": "Comunidades", 
         "competences": "Avaliações", 
         "confirm": "Confirmar", 

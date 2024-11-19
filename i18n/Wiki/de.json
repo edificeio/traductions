@@ -115,6 +115,7 @@
         "wiki.list.toolbar.action.read": "Zur Beratung", 
         "wiki.manager": "Verwalten", 
         "wiki.modal.delete.listpage.warning": "Seiten, deren Autor nicht Sie sind, werden nicht gelöscht.", 
+        "wiki.modal.delete.listpages.warning": "Seiten können Unterseiten enthalten, diese werden ebenfalls gelöscht.", 
         "wiki.modal.delete.page.btn": "Seite löschen", 
         "wiki.modal.delete.page.cancel": "Stornieren", 
         "wiki.modal.delete.page.header": "Seite löschen", 

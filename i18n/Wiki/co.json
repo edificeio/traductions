@@ -115,6 +115,7 @@
         "wiki.list.toolbar.action.read": "Per cunsultà", 
         "wiki.manager": "Gistiscia", 
         "wiki.modal.delete.listpage.warning": "E pagine di quale ùn site micca l'autore ùn saranu micca sguassate.", 
+        "wiki.modal.delete.listpages.warning": "E pagine ponu cuntene sottupagine, seranu ancu eliminate.", 
         "wiki.modal.delete.page.btn": "Sguassà a pagina", 
         "wiki.modal.delete.page.cancel": "Cancella", 
         "wiki.modal.delete.page.header": "Sguassà a pagina", 

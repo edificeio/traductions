@@ -160,7 +160,7 @@
         "classAdmin.template.id": "Username", 
         "classAdmin.template.relative": "Relative of", 
         "classAdmin.template.reset": "Temporary password", 
-        "classAdmin.template.url": "Login address", 
+        "classAdmin.template.url": "Log in to", 
         "classAdmin.title": "Class settings", 
         "classAdmin.unblock.error": "The selected users could not be unblocked.", 
         "classAdmin.unblock.success": "The selected users were unblocked.", 

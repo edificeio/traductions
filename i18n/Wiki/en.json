@@ -115,6 +115,7 @@
         "wiki.list.toolbar.action.read": "To consult", 
         "wiki.manager": "Manage", 
         "wiki.modal.delete.listpage.warning": "Pages of which you are not the author will not be deleted.", 
+        "wiki.modal.delete.listpages.warning": "Pages may contain subpages, they will also be deleted.", 
         "wiki.modal.delete.page.btn": "Delete page", 
         "wiki.modal.delete.page.cancel": "Cancel", 
         "wiki.modal.delete.page.header": "Deleting the page", 
