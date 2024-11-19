@@ -45,7 +45,7 @@
         "export.hi": "Bonjour,", 
         "export.info": "Vous avez demandé un export de vos données.", 
         "export.regards": "Cordialement,", 
-        "export.signature": "L'équipe Open Digital Education", 
+        "export.signature": "L'équipe Edifice", 
         "exportId.not.found": "L'export demandé n'existe pas.", 
         "get.export.path.error": "Erreur lors de la recherche de l'export.", 
         "import.browse": "Parcourir", 

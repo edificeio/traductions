@@ -107,7 +107,7 @@
         "email.reset.infos": "Si usted no ha realizado esta solicitud, puede ignorar este mensaje", 
         "email.reset.infos2": "Ha solicitado restablecer la contraseña.", 
         "email.reset.pw.infos": "Ha solicitado restablecer la contraseña.", 
-        "email.signature": "El equipo Open Digital Education", 
+        "email.signature": "El equipo Edifice", 
         "fed.auth.error.user.not.found": "El nombre no coincide con la dirección. Póngase en contacto con su administrador.", 
         "fed.form.user.redirect": "Si no se le redirige automáticamente, puede hacer clic en el siguiente botón.", 
         "fed.form.user.wait": "Espere por favor, se le redirigirá a la aplicación solicitada.", 

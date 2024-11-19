@@ -107,7 +107,7 @@
         "email.reset.infos": "If you did not make this request, please ignore this email.", 
         "email.reset.infos2": "You have requested that your password be reset.", 
         "email.reset.pw.infos": "You asked to reset your password.", 
-        "email.signature": "The Open Digital Education team", 
+        "email.signature": "The Edifice team", 
         "fed.auth.error.user.not.found": "Your academic account is not registered with the VLE. Please enter your VLE login details or contact your school.", 
         "fed.form.user.redirect": "If you are not redirected automatically, click on the button below.", 
         "fed.form.user.wait": "Thank you for your patience. You will be redirected to the requested application.", 

@@ -45,7 +45,7 @@
         "export.hi": "Hello,", 
         "export.info": "You requested an export of your data.", 
         "export.regards": "Regards,", 
-        "export.signature": "The Open Digital Education team", 
+        "export.signature": "The Edifice team", 
         "exportId.not.found": "The archive does not exist", 
         "get.export.path.error": "An error occurred in finding the archive.", 
         "import.browse": "Browse", 
