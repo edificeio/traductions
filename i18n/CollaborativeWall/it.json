@@ -49,10 +49,10 @@
         "collaborativewall.print": "Stampa lavagna", 
         "collaborativewall.printNotes": "Stampa i post-it", 
         "collaborativewall.printNotesWallFull": "Stampa i post-it", 
-        "collaborativewall.push.notif.shared": "{0} ha condiviso con te la lavagna collaborativa {1}", 
+        "collaborativewall.push.notif.shared": "{0} ha condiviso con te la lavagna interattiva {1}",
         "collaborativewall.read": "Lettore", 
         "collaborativewall.see.more": "Vedi altro", 
-        "collaborativewall.title": "Lavagna collaborativa", 
+        "collaborativewall.title": "Lavagna interattiva",
         "collaborativewall.toast.redo": "Ultima azione ripristinata", 
         "collaborativewall.toast.undo": "Ultima azione annullata", 
         "collaborativewall.toolbar.center": "Rimetti a fuoco la vista", 
@@ -113,5 +113,5 @@
         "group.school.Student": "Studenti della {0}.", 
         "group.school.Teacher": "Insegnanti della {0}.", 
         "tooltip.shared": "Muro condiviso", 
-        "warning.no.mobile": "La lavagna collaborativa non è ottimizzata per l'utilizzo da dispositivo mobile. Per apportare modifiche si consiglia l'utilizzo di un computer."
+        "warning.no.mobile": "La lavagna interattiva non è ottimizzata per l'utilizzo da dispositivo mobile. Per apportare modifiche si consiglia l'utilizzo di un computer."
 }
