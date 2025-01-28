@@ -77,7 +77,7 @@
         "wiki.createform.cancel": "Cancel", 
         "wiki.createform.change.picture": "Change image", 
         "wiki.createform.create": "Save", 
-        "wiki.createform.input.placeholder": "Enter the title of your wiki", 
+        "wiki.createform.input.placeholder": "Enter the title of your lecture", 
         "wiki.createform.page.label": "Page title", 
         "wiki.createform.page.placeholder": "Enter your page title", 
         "wiki.createform.page.save": "Save page", 

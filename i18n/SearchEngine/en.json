@@ -30,6 +30,6 @@
         "tooltip.description": "Resource description", 
         "tooltip.owner": "Resource owner", 
         "tooltip.title": "Resource title", 
-        "wikisearchingevents": "Wiki", 
+        "wikisearchingevents": "Lecture and Wiki", 
         "workspacesearchingevents": "Workspace"
 }

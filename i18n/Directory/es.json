@@ -760,7 +760,7 @@
         "pattern": "Formato no válido", 
         "phone.hi": "Hola: ", 
         "phone.hi.withname": "Hola {{displayName}}: ", 
-        "phone.signature": "El equipo Edifice",
+        "phone.signature": "El equipo Edifice", 
         "phone.validation.message.body": "El código de verificación de su número de teléfono es", 
         "prive": "Solo usted puede ver esta información", 
         "pronote.id": "Identificador de Pronote", 

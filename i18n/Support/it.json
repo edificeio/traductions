@@ -10,7 +10,7 @@
         "blog": "Blog", 
         "calendar": "Agenda", 
         "collaborativeeditor": "Pad", 
-        "collaborativewall": "Lavagna interattiva",
+        "collaborativewall": "Lavagna interattiva", 
         "community": "Community", 
         "competences": "Valutazioni", 
         "diary": "Quaderno dei compiti", 
@@ -193,6 +193,6 @@
         "support.toggle.change.to": "Passa a&nbsp;", 
         "support.view.histo": "Visualizza cronologia", 
         "timelinegenerator": "Sequenza temporale", 
-        "wiki": "Wiki", 
+        "wiki": "Corsi e Wiki", 
         "workspaceworkspace": "Spazio documentale"
 }

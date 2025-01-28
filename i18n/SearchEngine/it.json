@@ -3,7 +3,7 @@
         "blogsearchingevents": "Blog", 
         "calendarsearchingevents": "Calendario", 
         "collaborativeeditorsearchingevents": "Pad", 
-        "collaborativewallsearchingevents": "Lavagna interattiva",
+        "collaborativewallsearchingevents": "Lavagna interattiva", 
         "filters.all": "Tutti", 
         "filters.title": "Filtra", 
         "forumsearchingevents": "Forum", 
@@ -30,6 +30,6 @@
         "tooltip.description": "Descrizione della risorsa", 
         "tooltip.owner": "Proprietario della risorsa", 
         "tooltip.title": "Titolo della risorsa", 
-        "wikisearchingevents": "Wiki", 
+        "wikisearchingevents": "Corsi e Wiki", 
         "workspacesearchingevents": "Area documentale"
 }
