@@ -658,7 +658,7 @@
         "email.validation.hi": "Bonghjornu,", 
         "email.validation.intro": "Pà virificà u vosciu adrizzu mail, circheti d'utilizà u codici siguenti", 
         "email.validation.outro": "Sì vo ùn eti micca dumandatu stu codici, vi cunsigliemu di cambià subitu u vosciu segnu in vista di sicurizà l'accessu à u vosciu contu.", 
-        "email.validation.subject": "U vosciu codici di virificazioni d'email", 
+        "email.validation.subject": "{{projectName}} : U vosciu codici di virificazioni d'email", 
         "error.CSVExtraction-eleves.csv": "Errori in l'archiviu elevi", 
         "error.CSVExtraction-enseignants.csv": "Errori in l'archiviu insignanti", 
         "error.CSVExtraction-responsables.csv": "Errori in l'archiviu ghjinitori", 

@@ -658,7 +658,7 @@
         "email.validation.hi": "Hola:", 
         "email.validation.intro": "Para verificar su dirección de correo electrónico, utilice el siguiente código", 
         "email.validation.outro": "Si no solicitó este código, le recomendamos que cambie inmediatamente su contraseña para asegurar el acceso a su cuenta.", 
-        "email.validation.subject": "Su código de verificación de correo electrónico", 
+        "email.validation.subject": "{{projectName}} :  Su código de verificación de correo electrónico",
         "error.CSVExtraction-eleves.csv": "Errores en el archivo de alumnos", 
         "error.CSVExtraction-enseignants.csv": "Errores en el archivo de profesores", 
         "error.CSVExtraction-responsables.csv": "Errores en el archivo de padres", 

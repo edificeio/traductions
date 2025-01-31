@@ -658,7 +658,7 @@
         "email.validation.hi": "Hallo", 
         "email.validation.intro": "Zur Überprüfung Ihrer E-Mail-Adresse verwenden Sie bitte den folgenden Code", 
         "email.validation.outro": "Wenn Sie diesen Code nicht angefordert haben, empfehlen wir Ihnen, sofort Ihr Passwort zu ändern, um den Zugang zu Ihrem Konto zu sichern.", 
-        "email.validation.subject": "Ihr E-Mail-Überprüfungscode", 
+        "email.validation.subject": "{{projectName}} : Ihr E-Mail-Überprüfungscode",
         "error.CSVExtraction-eleves.csv": "Fehler in der Datei Schüler", 
         "error.CSVExtraction-enseignants.csv": "Fehler in der Datei Lehrpersonen", 
         "error.CSVExtraction-responsables.csv": "Fehler in der Datei Eltern", 
