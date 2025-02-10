@@ -627,7 +627,7 @@
         "presences.register.legend.students": "Alumnos", 
         "presences.register.list.title": "Lista de asistencias", 
         "presences.register.loading.text": "Cargando alumnos....", 
-        "presences.register.notify.body": "<p>La lista de asistencia de la clase <em>{0} {1}</em> de <em>{2}</em> a <em>{3}</em> aún no ha sido registrada.</p><p style="margin-top: 15px;">Control escolar <em>{4}</em></p>", 
+        "presences.register.notify.body": "<p>La lista de asistencia de la clase <em>{0} {1}</em> de <em>{2}</em> a <em>{3}</em> aún no ha sido registrada.</p><p style=\"margin-top: 15px;\">Control escolar <em>{4}</em></p>", 
         "presences.register.notify.err": "Error al enviar la notificación", 
         "presences.register.notify.subject": "Recordatorio: Lista de asistencia del {0} no registrada", 
         "presences.register.open.404": "La lista de asistencia seleccionada no ha sido encontrada", 
