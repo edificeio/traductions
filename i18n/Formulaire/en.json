@@ -311,7 +311,7 @@
         "formulaire.read": "Access", 
         "formulaire.recap": "Summary", 
         "formulaire.remind": "Reminder", 
-        "formulaire.remind.default.body": "<div>Hello,</br></br>You have still not answered the following form: <a href='{0}'>{1}</a></br></br>Sincerely.</div>", 
+        "formulaire.remind.default.body": "<div>Hello,<br><br>You have still not answered the following form: <a href=\"{0}\">{1}</a><br><br>Sincerely.</div>", 
         "formulaire.remind.default.subject": "You have a form that still needs to be answered", 
         "formulaire.remind.description.multipleFalse": "The reminder message will be sent to all users who have not yet answered the form.", 
         "formulaire.remind.description.multipleTrue": "The reminder message will be sent to all users to whom the form was sent.", 

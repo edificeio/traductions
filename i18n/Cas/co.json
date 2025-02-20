@@ -47,6 +47,8 @@
         "MSELRegisteredService.name": "MSEL", 
         "MilliwebRegisteredService.description": "Sirviziu CAS spicificu <a href='https://milliweb.fr/' target='_blank'>Milliweb</a>, L'EDUCAZIONI NUMERICA MUBILI.", 
         "MilliwebRegisteredService.name": "Milliweb", 
+        "OdeRegisteredService.description": "U serviziu CAS 3.0 specificu per ODE, u serviziu ODE usa l'identificatore esternu senza prefissu accademicu cum'è l'attributu principale.", 
+        "OdeRegisteredService.name": "ODE", 
         "PearltreesRegisteredService.description": "Sirviziu CAS spicificu <a href='https://www.pearltrees.com/' target='_blank'>Pearltrees</a>, sirviziu web di spartera di cuntinutu numericu.", 
         "PearltreesRegisteredService.name": "Pearltrees", 
         "PmbRegisteredService.description": "Sirviziu CAS spicificu pà Pmb vultendu u principaliAttributeName è l'UAIs di i stabilimenti principali (cità sculari) à qualissi apparteni l'utilizatori.", 
