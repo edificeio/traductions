@@ -132,7 +132,7 @@
         "classAdmin.manageUsers": "Gestion des utilisateurs", 
         "classAdmin.massmailing": "Créer les fiches de connexion", 
         "classAdmin.newPdf": "Fiches de connexions  - détaillées - [[date]].pdf",
-        "classAdmin.no.relatives": "Aucun parents rattaché",
+        "classAdmin.no.relatives": "Aucun parent rattaché",
         "classAdmin.noAttachment": "Aucun rattachement de classe", 
         "classAdmin.noAttachment.message": "Vous n'êtes rattaché à <b>aucune classe</b>, pour visualiser les listes d'utilisateurs veuillez vous rattacher aux classes que vous voulez administrer ou contacter un administrateur.", 
         "classAdmin.or": "ou", 

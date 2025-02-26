@@ -132,7 +132,7 @@
         "classAdmin.manageUsers": "Gestión de usuarios", 
         "classAdmin.massmailing": "Crear archivos de inicio de sesión", 
         "classAdmin.newPdf": "Archivos de conexiones  - detallados - [[date]].pdf",
-        "classAdmin.no.relatives": "No hay padres adjuntos",
+        "classAdmin.no.relatives": "No hay padre adjunto",
         "classAdmin.noAttachment": "Ninguna clase asignada", 
         "classAdmin.noAttachment.message": "No está asignado a <b>ninguna clase</b>, para poder ver las listas de usuarios, debe estar asignado a las clases que desea administrar o contacte con un administrador.", 
         "classAdmin.or": "o", 
