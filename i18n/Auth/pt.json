@@ -164,7 +164,7 @@
         "validate-mail.step1.btn": "Verificar o meu e-mail", 
         "validate-mail.step1.form.mail": "E-mail", 
         "validate-mail.step1.form.placeholder": "exemplo@exemplo.com", 
-        "validate-mail.step1.hint": "Para melhorar a segurança de sua conta, verifique o seu e-mail", 
+        "validate-mail.step1.hint": "Por favor, insira seu novo endereço de e-mail. Em seguida, enviaremos a você um código para este endereço para verificar sua validade.",
         "validate-mail.step1.hint.adml": "Como administrador do estabelecimento,  você tem acesso a informações sensíveis.", 
         "validate-mail.step1.hint.force": "A plataforma está cada vez mais segura", 
         "validate-mail.step1.title": "Verifique seu e-mail", 

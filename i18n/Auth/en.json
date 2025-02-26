@@ -164,7 +164,7 @@
         "validate-mail.step1.btn": "Verify my email", 
         "validate-mail.step1.form.mail": "Email", 
         "validate-mail.step1.form.placeholder": "exemple@exemple.com", 
-        "validate-mail.step1.hint": "To improve your account's security, you must verify your email address.", 
+        "validate-mail.step1.hint": "Please enter your new email address. We will then send you a code to this address to verify its validity.",
         "validate-mail.step1.hint.adml": "As your school's admin, you have access to sensitive information.", 
         "validate-mail.step1.hint.force": "Your platform is becoming more secure.", 
         "validate-mail.step1.title": "Verify your email address", 

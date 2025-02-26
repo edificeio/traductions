@@ -164,7 +164,7 @@
         "validate-mail.step1.btn": "Verificar mi correo electronico", 
         "validate-mail.step1.form.mail": "Correo electrónico", 
         "validate-mail.step1.form.placeholder": "exemple@exemple.com", 
-        "validate-mail.step1.hint": "Para mejorar la seguridad de su cuenta, debe verificar su dirección de correo electrónico.", 
+        "validate-mail.step1.hint": "Por favor ingrese su nueva dirección de correo electrónico. Luego le enviaremos un código a esta dirección para verificar su validez.",
         "validate-mail.step1.hint.adml": "Como administrador de su establecimiento escolar, tiene acceso a información confidencial.", 
         "validate-mail.step1.hint.force": "Su plataforma es cada vez más segura.", 
         "validate-mail.step1.title": "Verifique su dirección de correo electrónico", 

@@ -164,7 +164,7 @@
         "validate-mail.step1.btn": "Meine E-Mail-Adresse überprüfen", 
         "validate-mail.step1.form.mail": "E-Mail", 
         "validate-mail.step1.form.placeholder": "beispiel@beispiel.com", 
-        "validate-mail.step1.hint": "Um die Sicherheit Ihres Kontos zu erhöhen, müssen Sie Ihre E-Mail-Adresse überprüfen.", 
+        "validate-mail.step1.hint": "Bitte geben Sie Ihre neue E-Mail-Adresse ein. Wir senden Ihnen dann einen Code an diese Adresse, um die Gültigkeit zu überprüfen.",
         "validate-mail.step1.hint.adml": "Als Administrator Ihrer Einrichtung haben Sie Zugang zu sensiblen Informationen.", 
         "validate-mail.step1.hint.force": "Die Sicherheit auf Ihrer Plattform entwickelt sich weiter.", 
         "validate-mail.step1.title": "Überprüfung Ihrer E-Mail-Adresse", 
