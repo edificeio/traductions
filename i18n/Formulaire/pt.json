@@ -311,7 +311,7 @@
         "formulaire.read": "Acesso", 
         "formulaire.recap": "Recapitulativo", 
         "formulaire.remind": "Lembrete", 
-        "formulaire.remind.default.body": "<div>Olá,<br><br>Você não respondeu ao formulário seguinte: <a href=\"{0}\">{1}</a><br><br>Atenciosamente.</div>", 
+        "formulaire.remind.default.body": "<div>Olá,</br></br>Você não respondeu ao formulário seguinte: <a href='{0}'>{1}</a></br></br>Atenciosamente.</div>", 
         "formulaire.remind.default.subject": "Você tem um formulário à espera de respostas", 
         "formulaire.remind.description.multipleFalse": "O lembrete será enviado a todos os usuários que ainda não responderam ao formulário", 
         "formulaire.remind.description.multipleTrue": "O lembrete será enviado a todos os usuários que receberam o formulário", 

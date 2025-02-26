@@ -47,7 +47,7 @@
         "MSELRegisteredService.name": "MSEL", 
         "MilliwebRegisteredService.description": "Service CAS spécifique <a href='https://milliweb.fr/' target='_blank'>Milliweb</a>, L'ÉDUCATION NUMÉRIQUE MOBILE.", 
         "MilliwebRegisteredService.name": "Milliweb", 
-        "OdeRegisteredService.description": "Servizio CAS 3.0 specifico per ODE, il servizio ODE utilizza l'identificatore esterno senza prefisso accademico come attributo principale.", 
+        "OdeRegisteredService.description": "Servizio CAS 3.0 specifico per ODE, il servizio ODE utilizza l'identificativo esterno senza prefisso accademico come attributo principale.", 
         "OdeRegisteredService.name": "ODE", 
         "PearltreesRegisteredService.description": "Service CAS spécifique <a href='https://www.pearltrees.com/' target='_blank'>Pearltrees</a>, service web de partage de contenu numérique.", 
         "PearltreesRegisteredService.name": "Pearltrees", 

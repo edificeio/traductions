@@ -28,7 +28,7 @@
         "import.error": "Fehler beim Import.", 
         "import.report": "Befüllungsbericht", 
         "init.importer.error": "Fehler bei der Initialisierung des Importeurs.", 
-        "invalid.aliasAd": "Zeile {0}: Es sind nur Kleinbuchstaben, Zahlen und Punkte (.) zulässig, der Punkt darf nicht das erste oder letzte Zeichen sein.", 
+        "invalid.aliasAd": "Zeile {0}: Nur Kleinbuchstaben, Zahlen und der Punkt (.) sind zulässig, wobei der Punkt nicht das erste oder das letzte Zeichen sein darf.", 
         "invalid.array.type": "Das Attribut {0} müsste eine Tabelle sein, ist aber vom Typ {1}.", 
         "invalid.attribute": "Das Attribut {0} ist ungültig.", 
         "invalid.bounce.email": "Das Attribut {0} enthält die E-Mail-Adresse {1}, die nicht zu verwenden ist.", 

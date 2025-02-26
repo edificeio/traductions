@@ -44,7 +44,7 @@
         "drafts": "Bozze", 
         "e400": "L'applicazione ha rilevato un errore. Se il problema persiste, contattare il supporto.", 
         "e401": "Non disponi delle autorizzazioni di accesso a questo contenuto", 
-        "e401.page": "Non hai il diritto di accedere a questo contenuto.", 
+        "e401.page": "Non hai il diritto di accedere a questo contenuto", 
         "e403": "Il server ha rifiutato la tua richiesta", 
         "e404": "Indirizzo non trovato", 
         "e408": "Tempo scaduto, si prega di riprovare.", 

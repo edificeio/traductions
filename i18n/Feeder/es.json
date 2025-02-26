@@ -28,7 +28,7 @@
         "import.error": "Se ha producido un error durante la importación.", 
         "import.report": "Informe de entrada", 
         "init.importer.error": "Se ha producido un error durante la inicialización del importador.", 
-        "invalid.aliasAd": "Línea {0}: solo se permiten letras minúsculas, números y punto (.), el punto no puede ser el primer ni el último carácter.", 
+        "invalid.aliasAd": "Línea {0}: solo se pueden utilizar letras minúsculas, números y puntos (.). Un punto no puede ser el primer ni el último carácter.", 
         "invalid.array.type": "El atributo {0} debería ser una tabla. Sin embargo, es de tipo {1}.", 
         "invalid.attribute": "El atributo {0} no es válido.", 
         "invalid.bounce.email": "El atributo {0} contiene la dirección de correo electrónico {1} que no es utilizable.", 

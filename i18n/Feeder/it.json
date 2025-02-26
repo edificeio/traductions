@@ -28,7 +28,7 @@
         "import.error": "Errore di importazione.", 
         "import.report": "Rapporto di input", 
         "init.importer.error": "Errore di inizializzazione dell'importazione.", 
-        "invalid.aliasAd": "Riga {0}: sono consentiti solo lettere minuscole, numeri e punto (.), il punto non può essere il primo o l'ultimo carattere.", 
+        "invalid.aliasAd": "Riga {0}: Sono consentite solo le lettere minuscole, i numeri e il punto (.),  il punto non può essere il primo o l'ultimo carattere.", 
         "invalid.array.type": "L'attributo {0} deve essere una tabella. Ma è di tipo {1}.", 
         "invalid.attribute": "L'attributo {0} non è valido.", 
         "invalid.bounce.email": "L' attributo {0} contiene un indirizzo email {1} ​​non utilizzabile.", 

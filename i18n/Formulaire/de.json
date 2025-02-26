@@ -311,7 +311,7 @@
         "formulaire.read": "Zugang", 
         "formulaire.recap": "Zusammenstellung", 
         "formulaire.remind": "Erinnerung", 
-        "formulaire.remind.default.body": "<div>Guten Tag,<br><br>Sie haben das folgende Formular immer noch nicht beantwortet: <a href=\"{0}\">{1}</a><br><br>Freundliche Grüße.</div>", 
+        "formulaire.remind.default.body": "<div>Guten Tag,</br></br>Sie haben das folgende Formular immer noch nicht beantwortet: <a href='{0}'>{1}</a></br></br>Freundliche Grüße.</div>", 
         "formulaire.remind.default.subject": "Eines Ihrer Formulare ist noch unbeantwortet", 
         "formulaire.remind.description.multipleFalse": "Die Erinnerungsnachricht wird an alle Benutzer gesendet, die das Formular noch nicht beantwortet haben.", 
         "formulaire.remind.description.multipleTrue": "Die Erinnerungsnachricht wird an alle Benutzer gesendet, an die das Formular übermittelt wurde.", 

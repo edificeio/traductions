@@ -28,7 +28,7 @@
         "import.error": "Error during uploading.", 
         "import.report": "Input report", 
         "init.importer.error": "Error when initializing the importer.", 
-        "invalid.aliasAd": "Line {0}: Only lowercase letters, numbers and period (.) are allowed, period cannot be the first or last character.", 
+        "invalid.aliasAd": "Line {0}: Only lowercase letters, numbers and periods (.) can be used. A period cannot be the first or last character.", 
         "invalid.array.type": "The attribute {0} should be an array, but it is a {1}.", 
         "invalid.attribute": "The attribute {0} is invalid.", 
         "invalid.bounce.email": "The attribute {0} contains the email address {1}, which is not usable.", 

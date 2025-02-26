@@ -44,7 +44,7 @@
         "drafts": "Entwürfe", 
         "e400": "In der Anwendung ist ein Fehler aufgetreten. Falls dieses Problem wiederholt auftritt, wenden Sie sich bitte an den Support.", 
         "e401": "Sie haben keine Zugriffsrechte für diesen Inhalt", 
-        "e401.page": "Sie haben kein Recht, auf diese Inhalte zuzugreifen.", 
+        "e401.page": "Sie sind nicht berechtigt, auf diesen Inhalt zuzugreifen.", 
         "e403": "Der Server hat Ihre Anfrage abgelehnt", 
         "e404": "Adresse nicht gefunden", 
         "e408": "Wartezeit überschritten, bitte versuchen Sie es erneut.", 

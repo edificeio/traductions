@@ -143,7 +143,7 @@
         "pages.properties": "Proprietà", 
         "pages.publication": "Pubblicazione", 
         "pages.publish": "Pubblica nelle applicazioni", 
-        "pages.publish.groups.adml": "In qualità di amministratore locale, devi prima aver effettuato l'accesso alla console di amministrazione per utilizzare questa funzionalità.", 
+        "pages.publish.groups.adml": "In qualità di amministratore locale, devi prima essere connesso alla console di amministrazione per utilizzare questa funzionalità.", 
         "pages.publish.groups.info": "Seleziona i gruppi di utenti (voi compresi) che potranno usare l'applicazione", 
         "pages.publish.reconnexion": "Questa modifica sarà efficace al vostro prossimo accesso", 
         "pages.publish.title": "Visualizza nelle applicazioni", 

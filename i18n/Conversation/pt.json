@@ -44,7 +44,7 @@
         "drafts": "Rascunho", 
         "e400": "O aplicativo encontrou um erro. Se o problema se repetir, entre em contato com o suporte.", 
         "e401": "Você não possui permissão para acessar o conteúdo.", 
-        "e401.page": "Você não tem o direito de acessar este conteúdo.", 
+        "e401.page": "Você não tem permissão para acessar esse conteúdo.", 
         "e403": "O servidor não aceitou a solicitação", 
         "e404": "A página solicitada não existe.", 
         "e408": "Tempo limite de espera esgotado. Tente novamente.", 

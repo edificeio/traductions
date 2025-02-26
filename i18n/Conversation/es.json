@@ -44,7 +44,7 @@
         "drafts": "Borradores", 
         "e400": "La aplicación ha detectado un error. Si el problema persiste, póngase en contacto con soporte.", 
         "e401": "No tiene derechos de acceso a este contenido.", 
-        "e401.page": "No tienes derecho a acceder a este contenido.", 
+        "e401.page": "No tiene permiso para acceder a este contenido.", 
         "e403": "El servidor ha rechazado su solicitud", 
         "e404": "Dirección no encontrada", 
         "e408": "Tiempo de espera superado, inténtelo de nuevo.", 

@@ -83,7 +83,7 @@
         "massmailing.filters.type": "Tipo", 
         "massmailing.form.description": "Ingrese aquí los distintos textos que desee agregar en el envío de correo masivo desde la aplicación Asistencias", 
         "massmailing.from": "Del", 
-        "massmailing.history.title": "Histórico de envío de correo masivo", 
+        "massmailing.history.title": "Historial de envío de correo masivo", 
         "massmailing.home.title": "Creación y envío de correo masivo", 
         "massmailing.hours": "Horarios", 
         "massmailing.in-progress": "Envío de correo masivo en curso. La operación puede tardar unos minutos...", 

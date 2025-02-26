@@ -143,7 +143,7 @@
         "pages.properties": "Propiedades", 
         "pages.publication": "Publicación", 
         "pages.publish": "Publicar en las aplicaciones", 
-        "pages.publish.groups.adml": "Como administrador local, primero debe iniciar sesión en la consola de administración para utilizar esta función.", 
+        "pages.publish.groups.adml": "Como administrador local, primero debe iniciar sesión en la consola de administración para poder utilizar esta función.", 
         "pages.publish.groups.info": "Seleccione el grupo de usuarios (usted incluido) que dispondrán de la aplicación", 
         "pages.publish.reconnexion": "Este cambio será efectivo a partir de la próxima conexión.", 
         "pages.publish.title": "Mostrar en las aplicaciones", 
