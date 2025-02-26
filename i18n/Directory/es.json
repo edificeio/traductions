@@ -57,7 +57,7 @@
         "class.search.noresults.description": "No se han encontrado resultados.<br>Modifique la búsqueda.", 
         "class.search.noresults.title": "Está vacío. ¿Hay alguien?", 
         "classAdmin.add.myClass": "Agregar a mi clase",
-        "classAdmin.add.relative": "Agregar un administrador",
+        "classAdmin.add.relative": "Agregar un responsable",
         "classAdmin.add.users": "Agregar usuarios", 
         "classAdmin.apps.visibility": "Gestionar la visibilidad de las aplicaciones", 
         "classAdmin.block.error": "No ha sido posible bloquear a los usuarios.", 
