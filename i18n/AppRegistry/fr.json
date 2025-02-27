@@ -162,6 +162,7 @@
         "confirm": "Confirmer", 
         "conversation.create.draft": "Messagerie : créer un brouillon", 
         "conversation.send": "Messagerie : envoyer un message", 
+        "conversation.stimulation.exercise": "Messagerie : suggestion de création d'exercice", 
         "conversation.view": "Messagerie : accéder à la messagerie", 
         "deselect.all": "Tout désélectionner", 
         "forum.create": "Forum : créer des catégories", 

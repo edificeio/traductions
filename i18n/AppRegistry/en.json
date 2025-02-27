@@ -162,6 +162,7 @@
         "confirm": "Confirm", 
         "conversation.create.draft": "Mailbox: create a draft", 
         "conversation.send": "Mailbox: send a message", 
+        "conversation.stimulation.exercise": "Messaging: exercise creation suggestion", 
         "conversation.view": "Mailbox: open mailbox", 
         "deselect.all": "Deselect all", 
         "forum.create": "Forum: create categories", 

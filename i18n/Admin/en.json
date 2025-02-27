@@ -161,6 +161,7 @@
         "connectors": "Connectors", 
         "conversation.create.draft": "Inbox: Write a draft", 
         "conversation.send": "Inbox: Send a message", 
+        "conversation.stimulation.exercise": "Messaging: exercise creation suggestion", 
         "conversation.view": "Inbox: Open inbox", 
         "country": "Country", 
         "country2": "Country 2", 
