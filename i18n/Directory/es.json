@@ -86,7 +86,7 @@
         "classAdmin.delete.title": "Eliminar usuarios", 
         "classAdmin.download.failed": "Error de descarga", 
         "classAdmin.download.info": "Descarga en curso", 
-        "classAdmin.duplicate": "Duplicados eliminados", 
+        "classAdmin.duplicate": "Cuenta duplicada detectada", 
         "classAdmin.duplicate.label.none": "(actualmente sin clase)", 
         "classAdmin.duplicate.label.one": " (Actualmente en la clase [[className]])", 
         "classAdmin.duplicate.label.several": " (en las clases [[classNames]])", 
