@@ -180,5 +180,6 @@
         "template.title": "Assignment notebooks", 
         "timeline.homeworks.shared": "a partagé avec vous le cahier de textes", 
         "title": "Titre", 
-        "unsetImage": "Supprimer l'image"
+        "unsetImage": "Supprimer l'image",
+        "tooltip.shared": "Cahier de textes partagé"
 }
