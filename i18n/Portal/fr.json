@@ -929,6 +929,7 @@
         "tiptap.attachments.delete": "Supprimer", 
         "tiptap.attachments.download": "Télécharger", 
         "tiptap.bubblemenu.edit": "Retoucher", 
+        "tiptap.bubblemenu.delete": "Delete",
         "tiptap.link.toolbar.edit": "Modifier", 
         "tiptap.link.toolbar.open": "Ouvrir dans un nouvel onglet", 
         "tiptap.link.toolbar.tooltip.edit": "Modifier le lien", 
