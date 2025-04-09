@@ -969,6 +969,7 @@
         "tiptap.toolbar.color.a13y": "Accessible palette", 
         "tiptap.toolbar.color.a13y.hint": "Cette palette assure un contraste qui permet aux personnes atteintes de daltonisme de distinguer les différentes nuances de couleurs.", 
         "tiptap.toolbar.color.text": "Couleur du texte", 
+        "tiptap.toolbar.information.pane": "Information pane",
         "tiptap.toolbar.embed.iframe": "Élément embed/iframe", 
         "tiptap.toolbar.emojis.activities": "Activités", 
         "tiptap.toolbar.emojis.animalsNature": "Animaux et nature", 
