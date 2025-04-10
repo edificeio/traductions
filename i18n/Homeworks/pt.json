@@ -11,9 +11,9 @@
         "explorer.emptyScreen.title2d.consultation": "É hora de criar um caderno digital.",
         "explorer.emptyScreen.title2d.create": "É hora de criar um caderno digital.",
         "explorer.emptyScreen.trash.empty": "Não há cadernos no lixo no momento.",
-        "explorer.emptyScreen.txt1d.consultation": "Com o aplicativo Caderno, não há mais desculpas para jovens distraídos. Anote todas as atividades, compartilhe com as crianças, pais e todos ficam informados!",
+        "explorer.emptyScreen.txt1d.consultation": "Em breve você poderá visualizar todas as atividades para fazer neste caderno digital. Ótimo, certo?",
         "explorer.emptyScreen.txt1d.create": "Com o aplicativo Cahier de textes, não há mais desculpas para jovens distraídos. Anote todas as atividades, compartilhe com as crianças, pais e todos ficam sabendo!",
-        "explorer.emptyScreen.txt2d.consultation": "Com o aplicativo Cahier de textes, não há mais desculpas para jovens distraídos. Anote todas as atividades, compartilhe com as crianças, pais e todo mundo sabe!",
+        "explorer.emptyScreen.txt2d.consultation": "Em breve você poderá visualizar todas as atividades para fazer neste caderno digital. Ótimo, certo?",
         "explorer.emptyScreen.txt2d.create": "Com o aplicativo Cahier de textes, não há mais desculpas para jovens distraídos. Anote todas as atividades, compartilhe com as crianças, pais e todo mundo sabe!",
         "explorer.filter.all": "Todos os cadernos",
         "explorer.filter.owner": "Meus cadernos",
@@ -180,5 +180,6 @@
         "template.title": "Deveres",
         "timeline.homeworks.shared": "compartilhou com você um caderno de deveres",
         "title": "Título",
+        "tooltip.shared": "Bloco de anotações compartilhado",
         "unsetImage": "Apagar a imagem"
 }

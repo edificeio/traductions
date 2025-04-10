@@ -22,9 +22,9 @@
         "explorer.emptyScreen.title2d.consultation": "Arbeiten Sie überall und jederzeit zusammen!",
         "explorer.emptyScreen.title2d.create": "Arbeiten Sie überall und jederzeit zusammen!",
         "explorer.emptyScreen.trash.empty": "Arbeiten Sie überall und jederzeit zusammen!",
-        "explorer.emptyScreen.txt1d.consultation": "Ein Gruppenprojekt? Mit der Anwendung Collaborative Pad können Sie mit mehreren Händen gleichzeitig einen Text schreiben und dank des Chats ganz einfach parallel Ratschläge austauschen. Fangen wir an?",
+        "explorer.emptyScreen.txt1d.consultation": "Mit der Collaborative Pad App können Léa, Enzo und Chloé gemeinsam ihre Präsentation über Meeresschildkröten schreiben. Ob in der Schule oder zu Hause – jeder kann in seinem eigenen Tempo mitmachen. Zauberhaft!",
         "explorer.emptyScreen.txt1d.create": "Ein Gruppenprojekt? Mit der Anwendung Collaborative Pad können Sie mit mehreren Händen gleichzeitig einen Text schreiben und dank des Chats ganz einfach parallel Ratschläge austauschen. Fangen wir an?",
-        "explorer.emptyScreen.txt2d.consultation": "Ein Gruppenprojekt? Mit der Anwendung Collaborative Pad können Sie mit mehreren Händen gleichzeitig einen Text schreiben und dank des Chats ganz einfach parallel Ratschläge austauschen. Fangen wir an?",
+        "explorer.emptyScreen.txt2d.consultation": "Mit der Collaborative Pad App können Léa, Enzo und Chloé gemeinsam ihre Präsentation über Meeresschildkröten schreiben. Ob in der Schule oder zu Hause – jeder kann in seinem eigenen Tempo mitmachen. Zauberhaft!",
         "explorer.emptyScreen.txt2d.create": "Ein Gruppenprojekt? Mit der Anwendung Collaborative Pad können Sie mit mehreren Händen gleichzeitig einen Text schreiben und dank des Chats ganz einfach parallel Ratschläge austauschen. Fangen wir an?",
         "explorer.filter.all": "Alle Pads",
         "explorer.filter.owner": "Meine Pads",
@@ -57,5 +57,6 @@
         "group.school.Personnel": "Personalmitglieder der {0}.",
         "group.school.Relative": "Eltern der {0}.",
         "group.school.Student": "Schüler der {0}.",
-        "group.school.Teacher": "Lehrpersonen der {0}."
+        "group.school.Teacher": "Lehrpersonen der {0}.",
+        "tooltip.shared": "Gemeinsames Pad"
 }

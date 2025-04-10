@@ -22,9 +22,9 @@
         "explorer.emptyScreen.title2d.consultation": "Trabalhem juntos em qualquer lugar, a qualquer hora!",
         "explorer.emptyScreen.title2d.create": "Trabalhem juntos em qualquer lugar, a qualquer hora!",
         "explorer.emptyScreen.trash.empty": "Nenhum Pad na lixeira no momento.",
-        "explorer.emptyScreen.txt1d.consultation": "Um projeto de grupo? Com ​​o aplicativo Collaborative Pad, escreva um texto simultaneamente com várias mãos e troque conselhos facilmente, em paralelo, graças ao chat. Vamos começar?",
+        "explorer.emptyScreen.txt1d.consultation": "Com o aplicativo Collaborative Pad, Léa, Enzo e Chloé podem escrever suas apresentações sobre tartarugas marinhas juntos. Na escola ou em casa, todos podem participar em seu próprio ritmo. Mágico!",
         "explorer.emptyScreen.txt1d.create": "Um projeto de grupo? Com ​​o aplicativo Collaborative Pad, escreva um texto simultaneamente com várias mãos e troque conselhos facilmente, em paralelo, graças ao chat. Vamos começar?",
-        "explorer.emptyScreen.txt2d.consultation": "Um projeto de grupo? Com ​​o aplicativo Collaborative Pad, escreva um texto simultaneamente com várias mãos e troque conselhos facilmente, em paralelo, graças ao chat. Vamos começar?",
+        "explorer.emptyScreen.txt2d.consultation": "Com o aplicativo Collaborative Pad, Léa, Enzo e Chloé podem escrever suas apresentações sobre tartarugas marinhas juntos. Na escola ou em casa, todos podem participar em seu próprio ritmo. Mágico!",
         "explorer.emptyScreen.txt2d.create": "Um projeto de grupo? Com ​​o aplicativo Collaborative Pad, escreva um texto simultaneamente com várias mãos e troque conselhos facilmente, em paralelo, graças ao chat. Vamos começar?",
         "explorer.filter.all": "Todos os Pads",
         "explorer.filter.owner": "Meus Pads",
@@ -57,5 +57,6 @@
         "group.school.Personnel": "Funcionários de {0}.",
         "group.school.Relative": "Pais de {0}.",
         "group.school.Student": "Alunos de {0}.",
-        "group.school.Teacher": "Professores de {0}."
+        "group.school.Teacher": "Professores de {0}.",
+        "tooltip.shared": "Pad Compartilhado"
 }

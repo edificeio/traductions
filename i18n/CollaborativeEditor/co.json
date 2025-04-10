@@ -22,9 +22,9 @@
         "explorer.emptyScreen.title2d.consultation": "U travagliu inseme in ogni locu, in ogni momentu!",
         "explorer.emptyScreen.title2d.create": "U travagliu inseme in ogni locu, in ogni momentu!",
         "explorer.emptyScreen.trash.empty": "Nisun Pad in a basura per u mumentu.",
-        "explorer.emptyScreen.txt1d.consultation": "Un prughjettu di gruppu ? Cù l'applicazione Collaborative Pad, scrivite un testu simultaneamente cù parechje mani è scambià facilmente cunsiglii, in parallelu, grazia à u chat. Cuminciamu ?",
+        "explorer.emptyScreen.txt1d.consultation": "Cù l'app Collaborative Pad, Léa, Enzo è Chloé ponu scrive a so presentazione nantu à e tartarughe marine inseme. À a scola o in casa, ognunu pò participà à u so ritmu. Magia !",
         "explorer.emptyScreen.txt1d.create": "Un prughjettu di gruppu ? Cù l'applicazione Collaborative Pad, scrivite un testu simultaneamente cù parechje mani è scambià facilmente cunsiglii, in parallelu, grazia à u chat. Cuminciamu ?",
-        "explorer.emptyScreen.txt2d.consultation": "Un prughjettu di gruppu ? Cù l'applicazione Collaborative Pad, scrivite un testu simultaneamente cù parechje mani è scambià facilmente cunsiglii, in parallelu, grazia à u chat. Cuminciamu ?",
+        "explorer.emptyScreen.txt2d.consultation": "Cù l'app Collaborative Pad, Léa, Enzo è Chloé ponu scrive a so presentazione nantu à e tartarughe marine inseme. À a scola o in casa, ognunu pò participà à u so ritmu. Magia !",
         "explorer.emptyScreen.txt2d.create": "Un prughjettu di gruppu ? Cù l'applicazione Collaborative Pad, scrivite un testu simultaneamente cù parechje mani è scambià facilmente cunsiglii, in parallelu, grazia à u chat. Cuminciamu ?",
         "explorer.filter.all": "Tutti i Pads",
         "explorer.filter.owner": "I mo Pads",
@@ -57,5 +57,6 @@
         "group.school.Personnel": "=VLOOKUP(A33, Actualites!$A$1:$H$168, 8, FALSE)",
         "group.school.Relative": "=VLOOKUP(A34, Actualites!$A$1:$H$168, 8, FALSE)",
         "group.school.Student": "=VLOOKUP(A35, Actualites!$A$1:$H$168, 8, FALSE)",
-        "group.school.Teacher": "=VLOOKUP(A36, Actualites!$A$1:$H$168, 8, FALSE)"
+        "group.school.Teacher": "=VLOOKUP(A36, Actualites!$A$1:$H$168, 8, FALSE)",
+        "tooltip.shared": "Pad spartutu"
 }

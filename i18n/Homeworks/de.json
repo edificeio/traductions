@@ -11,9 +11,9 @@
         "explorer.emptyScreen.title2d.consultation": "Es ist Zeit, ein digitales Notizbuch zu erstellen.",
         "explorer.emptyScreen.title2d.create": "Es ist Zeit, ein digitales Notizbuch zu erstellen.",
         "explorer.emptyScreen.trash.empty": "Im Moment liegen keine Notizbücher im Müll.",
-        "explorer.emptyScreen.txt1d.consultation": "Mit der Notizbuch-Anwendung gibt es keine Ausreden mehr für geistesabwesende junge Menschen. Schreiben Sie alle Aktivitäten auf, teilen Sie sie mit Kindern, Eltern und alle sind informiert!",
+        "explorer.emptyScreen.txt1d.consultation": "In Kürze können Sie alle Aktivitäten in diesem digitalen Notizbuch einsehen. Großartig, oder?",
         "explorer.emptyScreen.txt1d.create": "Mit der Cahier de textes-Anwendung gibt es keine Ausreden mehr für geistesabwesende junge Menschen. Schreiben Sie alle Aktivitäten auf, teilen Sie sie mit Kindern, Eltern und alle wissen Bescheid!",
-        "explorer.emptyScreen.txt2d.consultation": "Mit der Cahier de textes-Anwendung gibt es keine Ausreden mehr für geistesabwesende junge Menschen. Schreiben Sie alle Aktivitäten auf, teilen Sie sie mit Kindern, Eltern und alle wissen Bescheid!",
+        "explorer.emptyScreen.txt2d.consultation": "In Kürze können Sie alle Aktivitäten in diesem digitalen Notizbuch einsehen. Großartig, oder?",
         "explorer.emptyScreen.txt2d.create": "Mit der Anwendung „Cahier de textes“ gibt es für geistesabwesende junge Menschen keine Ausreden mehr. Schreiben Sie alle Aktivitäten auf, teilen Sie sie mit Kindern, Eltern und alle wissen Bescheid!",
         "explorer.filter.all": "Alle Notizbücher",
         "explorer.filter.owner": "Meine Notizbücher",
@@ -180,5 +180,6 @@
         "template.title": "Hausaufgabenhefte",
         "timeline.homeworks.shared": "teilte mit Ihnen das Hausaufgabenheft",
         "title": "Titel",
+        "tooltip.shared": "Geteiltes Notizbuch",
         "unsetImage": "Bild löschen"
 }

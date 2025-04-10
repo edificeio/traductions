@@ -11,9 +11,9 @@
         "explorer.emptyScreen.title2d.consultation": "È il momento di creare un quaderno digitale.",
         "explorer.emptyScreen.title2d.create": "È il momento di creare un quaderno digitale.",
         "explorer.emptyScreen.trash.empty": "Nessun quaderno nel cestino al momento.",
-        "explorer.emptyScreen.txt1d.consultation": "Con l'applicazione del quaderno, niente più scuse per i giovani distratti. Annota tutte le attività, condividile con i bambini, i genitori e tutti sono informati!",
+        "explorer.emptyScreen.txt1d.consultation": "Presto potrete visualizzare tutte le attività da svolgere su questo quaderno digitale. Fantastico, vero?",
         "explorer.emptyScreen.txt1d.create": "Con l'applicazione del quaderno di testo, niente più scuse per i giovani distratti. Annota tutte le attività, condividile con i bambini, i genitori e tutti sanno!",
-        "explorer.emptyScreen.txt2d.consultation": "Con l'applicazione del quaderno di testo, niente più scuse per i giovani distratti. Annota tutte le attività, condividile con bambini, genitori e tutti sanno! Con l'applicazione Cahier de textes, niente più scuse per i giovani distratti. Annota tutte le attività, condividile con bambini, genitori e tutti sanno!",
+        "explorer.emptyScreen.txt2d.consultation": "Presto potrete visualizzare tutte le attività da svolgere su questo quaderno digitale. Fantastico, vero?",
         "explorer.emptyScreen.txt2d.create": "Cù l'applicazione Cahier de textes, ùn ci hè più scuse per i ghjovani distratti. Scrivite tutte l'attività, sparte cù i zitelli, i genitori è tutti i sà !",
         "explorer.filter.all": "Tutti i notebook",
         "explorer.filter.owner": "I miei notebook",
@@ -180,5 +180,6 @@
         "template.title": "Diari dei compiti",
         "timeline.homeworks.shared": "ha condiviso con te il diario dei compiti",
         "title": "Titolo",
+        "tooltip.shared": "Taccuino condiviso",
         "unsetImage": "Elimina immagine"
 }

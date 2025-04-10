@@ -11,9 +11,9 @@
         "explorer.emptyScreen.title2d.consultation": "It's time to create a digital notebook.",
         "explorer.emptyScreen.title2d.create": "It's time to create a digital notebook.",
         "explorer.emptyScreen.trash.empty": "No notebooks in the trash at the moment.",
-        "explorer.emptyScreen.txt1d.consultation": "With the Notebook application, no more excuses for absent-minded young people. Write down all the activities, share them with children, parents and everyone is informed!",
+        "explorer.emptyScreen.txt1d.consultation": "Soon you'll be able to view all the activities in this digital workbook. Isn't that great?",
         "explorer.emptyScreen.txt1d.create": "With the Cahier de textes application, no more excuses for absent-minded young people. Write down all the activities, share them with children, parents and everyone knows!",
-        "explorer.emptyScreen.txt2d.consultation": "With the Cahier de textes application, no more excuses for absent-minded young people. Write down all the activities, share them with children, parents and everyone knows!",
+        "explorer.emptyScreen.txt2d.consultation": "Soon you'll be able to view all the activities in this digital workbook. Isn't that great?",
         "explorer.emptyScreen.txt2d.create": "With the Cahier de textes application, no more excuses for absent-minded young people. Write down all the activities, share them with children, parents and everyone knows!",
         "explorer.filter.all": "All notebooks",
         "explorer.filter.owner": "My notebooks",
@@ -180,5 +180,6 @@
         "template.title": "Homework notebooks",
         "timeline.homeworks.shared": "shared a homework notebook with you",
         "title": "Title",
+        "tooltip.shared": "Shared workbook",
         "unsetImage": "Delete image"
 }

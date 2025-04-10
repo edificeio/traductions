@@ -11,9 +11,9 @@
         "explorer.emptyScreen.title2d.consultation": "Es hora de crear un cuaderno digital.",
         "explorer.emptyScreen.title2d.create": "Es hora de crear un cuaderno digital.",
         "explorer.emptyScreen.trash.empty": "No hay cuadernos en la papelera por el momento.",
-        "explorer.emptyScreen.txt1d.consultation": "Con la aplicación Cuaderno, se acabaron las excusas para los jóvenes despistados. ¡Anota todas las actividades, compártelas con los niños, los padres y todo el mundo estará informado!",
+        "explorer.emptyScreen.txt1d.consultation": "Próximamente podrás visualizar todas las actividades a realizar en este cuaderno digital. Genial, ¿verdad?",
         "explorer.emptyScreen.txt1d.create": "Con la aplicación Cuaderno de textos, se acabaron las excusas para los jóvenes despistados. ¡Anota todas las actividades, compártelas con los niños, los padres y todo el mundo estará informado!",
-        "explorer.emptyScreen.txt2d.consultation": "Con la aplicación Cuaderno de textos, se acabaron las excusas para los jóvenes despistados. ¡Anota todas las actividades, compártelas con los niños, los padres y todo el mundo lo sabe!",
+        "explorer.emptyScreen.txt2d.consultation": "Próximamente podrás visualizar todas las actividades a realizar en este cuaderno digital. Genial, ¿verdad?",
         "explorer.emptyScreen.txt2d.create": "Con la aplicación Cuaderno de textos, ya no hay excusas para los jóvenes despistados. ¡Anota todas las actividades, compártelas con los niños, los padres y todo el mundo lo sabe!",
         "explorer.filter.all": "Todos los cuadernos",
         "explorer.filter.owner": "Mis cuadernos",
@@ -180,5 +180,6 @@
         "template.title": "Cuadernos de deberes",
         "timeline.homeworks.shared": "ha compartido con usted la libreta de tareas",
         "title": "Título",
+        "tooltip.shared": "Cuaderno compartido",
         "unsetImage": "Eliminar imagen"
 }
