@@ -645,6 +645,7 @@
         "explorer.trash.toast": "Ressource(s) restaurée(s) avec succès à la racine des dossiers",
         "explorer.tree.search": "Résultats de la recherche",
         "explorer.tree.trash": "Corbeille",
+        "insufficient.rights.to.modify.shares": "Erreur partage : Vous n’avez pas les droits pour cette action",
         "file.heavy": "Fichier lourd",
         "file.light": "Fichier léger",
         "file.too.large": "Espace insuffisant pour stocker le fichier.",
