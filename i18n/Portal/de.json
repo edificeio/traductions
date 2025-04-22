@@ -645,6 +645,7 @@
         "explorer.trash.toast": "Ressource(n) erfolgreich im Stammverzeichnis der Ordner wiederhergestellt",
         "explorer.tree.search": "Suchergebnisse",
         "explorer.tree.trash": "Papierkorb",
+        "insufficient.rights.to.modify.shares": "Freigabefehler: Sie haben nicht die Rechte für diese Aktion",
         "file.heavy": "Große Datei",
         "file.light": "Kleine Datei",
         "file.too.large": "Nicht genügend Platz zum Speichern der Datei.",

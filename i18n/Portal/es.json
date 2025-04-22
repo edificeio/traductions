@@ -645,6 +645,7 @@
         "explorer.trash.toast": "Recurso(s) restaurado(s) correctamente a las carpetas raíz",
         "explorer.tree.search": "Resultados de la búsqueda",
         "explorer.tree.trash": "Papelera",
+        "insufficient.rights.to.modify.shares": "Error al compartir: No tienes los derechos para esta acción",
         "file.heavy": "Archivo grande",
         "file.light": "Archivo pequeño",
         "file.too.large": "No hay suficiente espacio para almacenar el archivo.",

@@ -645,6 +645,7 @@
         "explorer.trash.toast": "Resource(s) restored to the root folder",
         "explorer.tree.search": "Search results",
         "explorer.tree.trash": "Trash",
+        "insufficient.rights.to.modify.shares": "Sharing error: You do not have the rights for this action",
         "file.heavy": "Large file",
         "file.light": "Small file",
         "file.too.large": "Not enough space to store this file.",

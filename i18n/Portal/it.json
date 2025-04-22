@@ -645,6 +645,7 @@
         "explorer.trash.toast": "Risorsa(e) ripristinata(e) correttamente nella cartella di origine",
         "explorer.tree.search": "Risultati della ricerca",
         "explorer.tree.trash": "Cestino",
+        "insufficient.rights.to.modify.shares": "Errore di condivisione: non hai i diritti per questa azione",
         "file.heavy": "File pesante",
         "file.light": "File leggero",
         "file.too.large": "Spazio di archiviazione pieno.",
