@@ -129,6 +129,8 @@
         "bbm.video.url.title": "URL de la vidéo",
         "bbm.video.useEmbedCode": "Utiliser un code embed ou iframe",
         "bbm.workspace": "Espace doc",
+        "bbm.linker.int.app.exercizer": "Exercises distribués",
+        "bbm.linker.int.app.forms": "Formulaires distribués",
         "blocked.extension": "Erreur : l'extension du fichier est interdite.",
         "blog": "Blog",
         "blur": "Flouter",
