@@ -967,7 +967,7 @@
         "workspace": "Workspace",
         "workspace.comment": "Comment on a file (visible only to the resource author and folder managers)",
         "workspace.comment-folder": "Comment on a folder (visible only to folder managers)",
-        "workspace.contrib-folder": "Addition to a folder",
+        "workspace.contrib-folder": "Addition to a folder (only for file managers)",
         "workspace.contrib-version": "Version added to a document",
         "workspace.share": "File shared",
         "workspace.share-folder": "Folder shared",

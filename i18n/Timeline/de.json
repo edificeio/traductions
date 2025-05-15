@@ -967,7 +967,7 @@
         "workspace": "Dokumentenbereich",
         "workspace.comment": "Kommentar zu einer Datei (nur für den Autor der Ressource und die Manager des Ordners)",
         "workspace.comment-folder": "Kommentar zu einem Ordner (nur für die Manager des Ordners)",
-        "workspace.contrib-folder": "Beitrag in einem Ordner",
+        "workspace.contrib-folder": "Beitrag in einem Ordner (nur für Dateimanager)",
         "workspace.contrib-version": "Hinzufügen einer Version zu einem Dokument",
         "workspace.share": "Teilen einer Datei",
         "workspace.share-folder": "Teilen eines Ordners",

@@ -967,7 +967,7 @@
         "workspace": "Espaço de documentos",
         "workspace.comment": "Comentário de um arquivo (somente pelo autor do recurso ou pelos administradores da pasta)",
         "workspace.comment-folder": "Comentário de uma pasta (somente pelos administradores da pasta)",
-        "workspace.contrib-folder": "Contribuição em uma pasta",
+        "workspace.contrib-folder": "Contribuição em uma pasta (somente para gerenciadores de arquivos)",
         "workspace.contrib-version": "Versão adicionada a um documento",
         "workspace.share": "Compartilhamento de arquivo",
         "workspace.share-folder": "Compartilhamento de uma pasta",

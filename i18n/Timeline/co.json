@@ -967,7 +967,7 @@
         "workspace": "Spaziu ducumintariu",
         "workspace.comment": "Cumentu nantu à un schedariu (solu per l'autore di a risorsa è i gestori di u schedariu)",
         "workspace.comment-folder": "Cumentu nantu à un schedariu (solu per i gestori di file)",
-        "workspace.contrib-folder": "Cuntribuiscia in un cartulari",
+        "workspace.contrib-folder": "Cuntribuiscia in un cartulari (solu per i gestori di file)",
         "workspace.contrib-version": "Aghjunta d'una virsioni à un ducumentu",
         "workspace.share": "Spartera d'un archiviu",
         "workspace.share-folder": "Spartera d'un cartulari",
