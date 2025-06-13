@@ -269,7 +269,7 @@
         "transfer.subject": "Objet : ",
         "transfer.title": "Message transféré",
         "transfer.to": "À : ",
-        "trash": "Supprimer",
+        "trash": "Corbeille",
         "trash.empty.confirm.description": "Êtes-vous sûr de vouloir vider la corbeille ? Tous les messages seront supprimés définitivement.",
         "trash.empty.confirm.title": "Vider la corbeille",
         "trash.empty.text": "Aucun message dans votre corbeille pour le moment.",

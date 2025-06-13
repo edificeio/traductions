@@ -269,7 +269,7 @@
         "transfer.subject": "Subject :",
         "transfer.title": "Message forwarded",
         "transfer.to": "To :",
-        "trash": "Delete",
+        "trash": "Trash",
         "trash.empty.confirm.description": "Are you sure you want to empty the trash? All messages will be permanently deleted.",
         "trash.empty.confirm.title": "Empty trash",
         "trash.empty.text": "No messages in your trash at the moment.",
