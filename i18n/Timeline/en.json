@@ -199,7 +199,7 @@
   "carnet-de-bord.widget.new.homework": "Homework in",
   "carnet-de-bord.widget.nodata": "No data available",
   "carnet-de-bord.widget.of": "from",
-  "carnet-de-bord.widget.pronote.access.error": "Unable to connect to Pronote. If the problem continues, please contact your school admin.",
+  "carnet-de-bord.widget.pronote.access.error": "We encountered a communication problem with the Pronote service.\nAsk your school administration to check the Pronote settings.",
   "carnet-de-bord.widget.pronote.connection.error": "Cannot connect to the Pronote server",
   "carnet-de-bord.widget.pronote.unregistered.error": "You don't have access to the Pronote application.",
   "carnet-de-bord.widget.pronote.uri.error": "The Pronote server address is not currently entered into the VLE administration console.",

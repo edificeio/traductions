@@ -199,7 +199,7 @@
   "carnet-de-bord.widget.new.homework": "Trabajo en",
   "carnet-de-bord.widget.nodata": "No hay ningún dato disponible.",
   "carnet-de-bord.widget.of": "de",
-  "carnet-de-bord.widget.pronote.access.error": "No es posible conectar con Pronote. Si el problema persiste, contacte al administrador de su establecimiento.",
+  "carnet-de-bord.widget.pronote.access.error": "Encontramos un problema de comunicación con el servicio Pronote.\nSolicita a la administración de tu establecimiento que revise la configuración de Pronote.",
   "carnet-de-bord.widget.pronote.connection.error": "Problema de conexión con el servidor Pronote",
   "carnet-de-bord.widget.pronote.unregistered.error": "No tiene acceso a la aplicación Pronote.",
   "carnet-de-bord.widget.pronote.uri.error": "La dirección del servidor Pronote no se ha introducido correctamente en la consola de administración de NEO.",

@@ -375,7 +375,7 @@
   "presences.init.check.teachers.warning.2": "These teachers must be assigned to classes via the console by an administrator",
   "presences.init.check.teachers.warning.3": "Are you sure you want to continue?",
   "presences.init.error": "An error occurred when resetting the school",
-  "presences.init.state.warning": "Your school has not yet launched the application.",
+  "presences.init.state.warning": "A inscrição ainda não foi inicializada pela escola. Em casos raros, você pode não ser alocado em nenhuma turma.",
   "presences.init.success": "Reset successful",
   "presences.init.title": "Data has been reset to default",
   "presences.input": "Input",

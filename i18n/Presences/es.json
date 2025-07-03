@@ -375,7 +375,7 @@
   "presences.init.check.teachers.warning.2": "Estos docentes deben ser asignados a sus clases por un administrador de consola.",
   "presences.init.check.teachers.warning.3": "¿Seguro que quieres continuar?",
   "presences.init.error": "Se ha producido un error al inicializar la instalación.",
-  "presences.init.state.warning": "El establecimiento escolar aún no ha inicializado la aplicación.",
+  "presences.init.state.warning": "La escuela aún no ha iniciado la solicitud. En raras ocasiones, es posible que no se le asigne ninguna clase.",
   "presences.init.success": "Inicialización efectuada",
   "presences.init.title": "Inicializar datos predeterminados",
   "presences.input": "Ingresar",

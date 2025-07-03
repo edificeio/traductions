@@ -199,7 +199,7 @@
   "carnet-de-bord.widget.new.homework": "Arbeit in",
   "carnet-de-bord.widget.nodata": "Keine Daten verfügbar.",
   "carnet-de-bord.widget.of": "von",
-  "carnet-de-bord.widget.pronote.access.error": "Pronote-Anmeldung nicht möglich. Wenn das Problem weiterhin besteht, kontaktieren Sie bitte den Administrator Ihrer Einrichtung.",
+  "carnet-de-bord.widget.pronote.access.error": "Wir haben ein Kommunikationsproblem mit dem Pronote-Dienst festgestellt.\nBitten Sie die Verwaltung Ihres Unternehmens, die Pronote-Einstellungen zu überprüfen.",
   "carnet-de-bord.widget.pronote.connection.error": "Problem beim Pronote-Serverzugriff",
   "carnet-de-bord.widget.pronote.unregistered.error": "Sie haben keine Zugriffsberechtigung für die Anwendung Pronote.",
   "carnet-de-bord.widget.pronote.uri.error": "Die Adresse des Pronote-Servers wurde in der Administrationskonsole der ENT nicht richtig eingetragen.",

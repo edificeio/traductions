@@ -199,7 +199,7 @@
   "carnet-de-bord.widget.new.homework": "Dever de casa em",
   "carnet-de-bord.widget.nodata": "Não há dados disponíveis",
   "carnet-de-bord.widget.of": "de",
-  "carnet-de-bord.widget.pronote.access.error": "Impossível conectar com Pronote. Se o problema persistir, entrar em contato com o Administrador do seu estabelecimento.",
+  "carnet-de-bord.widget.pronote.access.error": "Encontramos um problema de comunicação com o serviço Pronote.\nPeça à administração do seu estabelecimento para verificar as configurações do Pronote.",
   "carnet-de-bord.widget.pronote.connection.error": "Não foi possível conectar ao servidor Pronote",
   "carnet-de-bord.widget.pronote.unregistered.error": "Você não tem acesso ao aplicativo Pronote.",
   "carnet-de-bord.widget.pronote.uri.error": "O endereço do servidor Pronote não foi corretamente digitado nas configurações do AVA.",

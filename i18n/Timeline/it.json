@@ -199,7 +199,7 @@
   "carnet-de-bord.widget.new.homework": "Compiti di",
   "carnet-de-bord.widget.nodata": "Nessun dato disponibile",
   "carnet-de-bord.widget.of": "da",
-  "carnet-de-bord.widget.pronote.access.error": "Connessione Pronote impossibile. Se il problema persiste, si prega di consultare un amministratore del proprio istituto.",
+  "carnet-de-bord.widget.pronote.access.error": "Abbiamo riscontrato un problema di comunicazione con il servizio Pronote.\nChiedi all'amministrazione del tuo istituto di controllare le impostazioni di Pronote.",
   "carnet-de-bord.widget.pronote.connection.error": "Problema di connessione al server Pronote",
   "carnet-de-bord.widget.pronote.unregistered.error": "Accesso all'applicazione Pronote non consentito.",
   "carnet-de-bord.widget.pronote.uri.error": "L'indirizzo del server Pronote non risulta attualmente inserito nella console di amministrazione del VLE.",

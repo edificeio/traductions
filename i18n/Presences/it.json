@@ -375,7 +375,7 @@
   "presences.init.check.teachers.warning.2": "L'attaccamento di questi docenti alle classi deve essere effettuato in console da un amministratore.",
   "presences.init.check.teachers.warning.3": "Sei sicuro di voler continuare?",
   "presences.init.error": "Si è verificato un errore durante l'inizializzazione dello stabilimento",
-  "presences.init.state.warning": "La domanda non è stata ancora inizializzata dallo stabilimento.",
+  "presences.init.state.warning": "La domanda non è ancora stata avviata dalla scuola. In rari casi, potresti non essere assegnato ad alcuna classe.",
   "presences.init.success": "Inizializzazione riuscita",
   "presences.init.title": "Inizializza i dati predefiniti",
   "presences.input": "Per inserire",
