@@ -254,6 +254,8 @@
   "signature.modal.toggle.label": "Signatur aktivieren",
   "signature.notify.activated": "Signatur aktiviert",
   "signature.notify.deactivated": "Signatur deaktiviert",
+  "signature.notify.error": "Fehler beim Speichern der Signatur",
+  "signature.notify.saved": "Unterschrift aufgezeichnet",
   "size": "Größe",
   "sniplet.ml.content.placeholder": "Inhalt der Nachricht",
   "sniplet.ml.description": "Die Mailingliste gestattet es Ihnen, eine Nachricht an sämtliche Besucher der Website zu senden.",

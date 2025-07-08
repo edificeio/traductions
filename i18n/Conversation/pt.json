@@ -254,6 +254,8 @@
   "signature.modal.toggle.label": "Ativar assinatura",
   "signature.notify.activated": "Assinatura activada",
   "signature.notify.deactivated": "Assinatura desactivada",
+  "signature.notify.error": "Erro ao salvar assinatura",
+  "signature.notify.saved": "Assinatura registrada",
   "size": "Tamanho",
   "sniplet.ml.content.placeholder": "Conteúdo da mensagem",
   "sniplet.ml.description": "A lista de divulgação possibilita enviar uma mensagem a um conjunto de visitantes do site.",

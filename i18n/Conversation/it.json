@@ -254,6 +254,8 @@
   "signature.modal.toggle.label": "Attiva firma",
   "signature.notify.activated": "Firma attivata",
   "signature.notify.deactivated": "Firma disattivata",
+  "signature.notify.error": "Errore durante il salvataggio della firma",
+  "signature.notify.saved": "Firma registrata",
   "size": "Dimensioni",
   "sniplet.ml.content.placeholder": "Contenuto del messaggio:",
   "sniplet.ml.description": "La lista di distribuzione consente di inviare un messaggio a tutti i visitatori del sito.",

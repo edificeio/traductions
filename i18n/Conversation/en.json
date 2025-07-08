@@ -254,6 +254,8 @@
   "signature.modal.toggle.label": "Activate signature",
   "signature.notify.activated": "Signature activated",
   "signature.notify.deactivated": "Signature deactivated",
+  "signature.notify.error": "Error saving signature",
+  "signature.notify.saved": "Signature recorded",
   "size": "Size",
   "sniplet.ml.content.placeholder": "Message content",
   "sniplet.ml.description": "The mailing list lets you send a message to all site visitors.",

@@ -254,6 +254,8 @@
   "signature.modal.toggle.label": "Attivà a firma",
   "signature.notify.activated": "Firma attivata",
   "signature.notify.deactivated": "Firma disattivata",
+  "signature.notify.error": "Errore di salvataggio di a firma",
+  "signature.notify.saved": "Firma registrata",
   "size": "Diminsioni",
   "sniplet.ml.content.placeholder": "Cuntinutu di u missaghju",
   "sniplet.ml.description": "A lista di difusioni vi permetti di mandà un missaghju à l'insembu di i visitadori di u situ.",
