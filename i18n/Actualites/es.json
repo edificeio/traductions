@@ -151,6 +151,8 @@
   "thread.owner": "Propietario: ",
   "thread.publish": "Publicar",
   "thread.read": "Leer",
+  "thread.structure.label": "Estructura del archivo adjunto:",
+  "thread.structure.placeholder": "Elegir",
   "thread.title": "Título del suministro de noticias",
   "thread.title.edit": "Modificar el suministro de noticias",
   "thread.title.new": "Nuevo suministro de noticias",

@@ -151,6 +151,8 @@
   "thread.owner": "Proprietario: ",
   "thread.publish": "Pubblica",
   "thread.read": "Leggi",
+  "thread.structure.label": "Struttura dell'allegato:",
+  "thread.structure.placeholder": "Scegliere",
   "thread.title": "Titolo del newsfeed",
   "thread.title.edit": "Modifica il newsfeed",
   "thread.title.new": "Nuovo feed",

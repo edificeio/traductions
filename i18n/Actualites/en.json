@@ -151,6 +151,8 @@
   "thread.owner": "Owner: ",
   "thread.publish": "Publish",
   "thread.read": "Read",
+  "thread.structure.label": "Attachment structure:",
+  "thread.structure.placeholder": "To choose",
   "thread.title": "Title of the newsfeed",
   "thread.title.edit": "Edit newsfeed",
   "thread.title.new": "New feed",
