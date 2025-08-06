@@ -775,7 +775,7 @@
   "my.apps.onboarding.modal.screen2.text": "¿Quieres saber más sobre una aplicación? Haz clic en el menú que aparece al pasar el cursor sobre el icono y luego en <strong>“\"Más información sobre la aplicación\"</strong>.<br/><br/>Este menú también te da acceso directo a los recursos de la <strong>Biblioteca haciendo clic en \"Ver ejemplos\"</strong>. ¡Perfecto para inspirarte!",
   "my.apps.onboarding.modal.screen2.title": "¿Qué es esta aplicación?",
   "my.apps.onboarding.modal.screen3.alt": "News",
-  "my.apps.onboarding.modal.screen3.text": "⭐️ Para acceder rápidamente a tus apps favoritas, añádelas a tus favoritos: se marcarán con una estrella y se agruparán en la pestaña \"Favoritos\". <br/><br/>¿Una nueva función que no te puedes perder? </br>Un punto rojo aparece en la campana de la esquina superior derecha y abre un panel de información.",
+  "my.apps.onboarding.modal.screen3.text": "Para acceder rápidamente a tus apps favoritas, añádelas a tus favoritos: se marcarán con una estrella y se agruparán en la pestaña \"Favoritos\". <br/><br/>¿Una nueva función que no te puedes perder? </br>Un punto rojo aparece en la campana de la esquina superior derecha y abre un panel de información.",
   "my.apps.onboarding.modal.screen3.title": "Todos tenemos nuestros hábitos...",
   "my.apps.open.application": "Abra la aplicación",
   "my.apps.remove.favorite": "Eliminar de favoritos",
