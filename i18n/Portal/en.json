@@ -732,6 +732,7 @@
   "linker.tooltip": "Information bubble",
   "linker.warning": "Search files in your applications to create a link. Don't forget to share them so they can be seen by your readers.",
   "lock": "Block",
+  "lool": "Office Suite",
   "lystore": "Lystore",
   "magneto": "Magneto",
   "manager": "Manage",
@@ -754,6 +755,7 @@
   "mepty.calendar.title": "All your documents, floating high up in the cloud...",
   "messagerie": "Mailbox",
   "mindmap": "Mind Map",
+  "minetest": "Minetest",
   "missing.buffer.error": "Your audio recording was not saved",
   "monday": "Monday",
   "multimedia.notebook": "Multimedia notebook",
@@ -1186,5 +1188,6 @@
   "workspace.tree.shared": "Shared with me",
   "write.file.error": "Your audio recording was not saved",
   "yes": "Yes",
-  "zh_CN": "Mandarin (Chinese)"
+  "zh_CN": "Mandarin (Chinese)",
+  "zimbra": "Mailbox"
 }

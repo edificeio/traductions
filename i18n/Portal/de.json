@@ -732,6 +732,7 @@
   "linker.tooltip": "Tooltip",
   "linker.warning": "Suchen Sie Dokumente in Ihren Anwendungen, um einen Link zu erstellen. Vergessen Sie nicht, sie zu teilen, damit sie Ihren Lesern zugänglich sind.",
   "lock": "Sperren",
+  "lool": "Office Suite",
   "lystore": "Lystore",
   "magneto": "Magneto",
   "manager": "Verwalten",
@@ -754,6 +755,7 @@
   "mepty.calendar.title": "Ihre Dokumente in der Cloud…",
   "messagerie": "E-Mail",
   "mindmap": "Mindmap",
+  "minetest": "Minetest",
   "missing.buffer.error": "Ihre Tonaufnahme konnte nicht gespeichert werden",
   "monday": "Montag",
   "multimedia.notebook": "Multimediaheft",
@@ -1186,5 +1188,6 @@
   "workspace.tree.shared": "Mit mir geteilt",
   "write.file.error": "Ihre Tonaufnahme konnte nicht gespeichert werden",
   "yes": "Ja",
-  "zh_CN": "Mandarin (Chinesisch)"
+  "zh_CN": "Mandarin (Chinesisch)",
+  "zimbra": "E-Mail"
 }

@@ -732,6 +732,7 @@
   "linker.tooltip": "Infurmazioni",
   "linker.warning": "Ricircheti ducumenti in a voscia applicazioni pà crià un ligamu. Ùn isminticheti di spartali pà rendali accissibuli à i vosci littori.",
   "lock": "Bluccà",
+  "lool": "Suite d'uffiziu",
   "lystore": "Lystore",
   "magneto": "Magneto",
   "manager": "Gistiscia",
@@ -754,6 +755,7 @@
   "mepty.calendar.title": "I vosci ducumenti, com'è nant'à un nivulu...",
   "messagerie": "Missaghjaria",
   "mindmap": "Carta mintali",
+  "minetest": "Minetest",
   "missing.buffer.error": "U vosciu arrighjistramentu audiò ùn hè statu salvu",
   "monday": "luni",
   "multimedia.notebook": "Quaternu multimediali",
@@ -1186,5 +1188,6 @@
   "workspace.tree.shared": "Spartuti cù mecu",
   "write.file.error": "Ùn s'hè pussutu salvà u vosciu arrighjistramentu audiò",
   "yes": "Iè",
-  "zh_CN": "Mandarinu (Chinesu)"
+  "zh_CN": "Mandarinu (Chinesu)",
+  "zimbra": "Missaghjaria"
 }

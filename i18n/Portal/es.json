@@ -732,6 +732,7 @@
   "linker.tooltip": "Mensaje informativo",
   "linker.warning": "Búsqueda de documentos en sus aplicaciones para crear un vínculo. No olvide compartirlos para que los lectores puedan acceder a ellos.",
   "lock": "Bloquear",
+  "lool": "Paquete ofimático",
   "lystore": "Lystore",
   "magneto": "Magneto",
   "manager": "Gestionar",
@@ -754,6 +755,7 @@
   "mepty.calendar.title": "Sus documentos en la nube...",
   "messagerie": "Correo electrónico",
   "mindmap": "Mapa mental",
+  "minetest": "Minetest",
   "missing.buffer.error": "No se ha guardado su grabación de audio",
   "monday": "Lunes",
   "multimedia.notebook": "Cuaderno multimedia",
@@ -1186,5 +1188,6 @@
   "workspace.tree.shared": "Compartidos conmigo",
   "write.file.error": "No se ha podido guardar su grabación de audio",
   "yes": "Sí",
-  "zh_CN": "Mandarín (Chino)"
+  "zh_CN": "Mandarín (Chino)",
+  "zimbra": "Correo"
 }

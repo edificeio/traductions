@@ -43,6 +43,7 @@
   "rack.mine": "Il mio schedario",
   "rack.move": "Sposta",
   "rack.name": "Nome del documento",
+  "rack.nextcloud.sync.success": "Sincronizzato con l'area del documento",
   "rack.notify.copyToWorkspace": "Il documento è stato copiato nell'area documentale",
   "rack.notify.copyToWorkspace.plural": "I documenti sono stati copiati nell'area documentale",
   "rack.notify.deleted": "Il documento è stato eliminato.",

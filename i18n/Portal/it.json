@@ -732,6 +732,7 @@
   "linker.tooltip": "Informazioni",
   "linker.warning": "Cerca i documenti nelle tue applicazioni per creare un link. Non dimenticare di condividerli e renderli accessibili ai tuoi lettori.",
   "lock": "Blocca",
+  "lool": "Suite per ufficio",
   "lystore": "Lystore",
   "magneto": "Magneto",
   "manager": "Gestisci",
@@ -754,6 +755,7 @@
   "mepty.calendar.title": "I tuoi documenti, come su una nuvola...",
   "messagerie": "Posta elettronica",
   "mindmap": "Mappa mentale",
+  "minetest": "Minetest",
   "missing.buffer.error": "Non è stato possibile salvare la tua registrazione audio",
   "monday": "lunedì",
   "multimedia.notebook": "Quaderno multimediale",
@@ -1186,5 +1188,6 @@
   "workspace.tree.shared": "Condivisi con me",
   "write.file.error": "Non è stato possibile salvare la tua registrazione audio",
   "yes": "Si",
-  "zh_CN": "Mandarino (Cinese)"
+  "zh_CN": "Mandarino (Cinese)",
+  "zimbra": "Messaggistica"
 }

@@ -732,6 +732,7 @@
   "linker.tooltip": "Tooltip",
   "linker.warning": "Busque arquivos nos seus aplicativos para criar um link. Não esqueça de compartilhar, para que os outros leitores possam acessá-los.",
   "lock": "Bloquear",
+  "lool": "Conjunto de escritório",
   "lystore": "Lystore",
   "magneto": "Magneto",
   "manager": "Administrar",
@@ -754,6 +755,7 @@
   "mepty.calendar.title": "Seus arquivos dentro de uma nuvem...",
   "messagerie": "Mensagens",
   "mindmap": "Mapa mental",
+  "minetest": "Minetest",
   "missing.buffer.error": "Seu áudio não foi gravado",
   "monday": "Segunda",
   "multimedia.notebook": "Caderno multimídia",
@@ -1186,5 +1188,6 @@
   "workspace.tree.shared": "Compartilhado comigo",
   "write.file.error": "Seu áudio não foi gravado",
   "yes": "Sim",
-  "zh_CN": "Mandarim (chinês)"
+  "zh_CN": "Mandarim (chinês)",
+  "zimbra": "Mensagens"
 }
