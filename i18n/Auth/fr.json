@@ -40,6 +40,7 @@
   "auth.mail": "Courriel",
   "auth.message.header": "Mot de passe oublié",
   "auth.message.title": "Mot de passe oublié",
+  "auth.meta.description": "Connexion à votre ENT : un accès sécurisé et rapide à tous vos services numériques éducatifs.",
   "auth.notify.id.forgotten": "Si cette adresse email est valide, un message contenant votre identifiant vous a été envoyé. Pensez à vérifier vos spams.",
   "auth.notify.invalid.mail.login": "Aucune adresse courriel renseignée pour cet utilisateur. Veuillez contacter l'administrateur ENT de votre établissement.",
   "auth.notify.invalid.receivers.all.login": "Échec de l'envoi, le numéro de téléphone enregistré n'est pas valide.",
@@ -63,7 +64,6 @@
   "auth.reset.invalid.argument": "Le formulaire contient des erreurs. Veuillez vérifier que le nouveau mot de passe n’a pas déjà été utilisé et que les deux saisies sont identiques.",
   "auth.reset.title": "Réinitialisation du mot de passe",
   "auth.resetCodeSent": "Un mail vous a été envoyé, avec les instructions pour changer votre mot de passe.",
-  "auth.title": "Authentification",
   "auth.welcome": "Bienvenue !",
   "auth.welcome.disable": "Désactiver le message d'accueil",
   "auth.welcome.p1": "Bienvenue sur Ent-Core, le moteur d'ENT versatile basé sur la JVM !",
@@ -224,6 +224,7 @@
   "validate-sms.success.paragraph2.fullscreen": "Vous pouvez fermer cette fenêtre.",
   "validate-sms.title": "Vérification de votre numéro de téléphone mobile",
   "wayf.label.cgu": "Pour consulter la charte d'utilisation, cliquez ici",
+  "wayf.meta.description": "Connexion à votre espace numérique scolaire : un accès simple, sécurisé et intuitif pour toute la communauté éducative.",
   "wayf.select.profile": "Vous souhaitez vous connecter en tant que ...",
   "wayf.title": "Bienvenue sur votre ENT !",
   "weak": "Faible"

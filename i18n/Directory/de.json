@@ -1018,7 +1018,7 @@
   "wizard.tooltip.transition": "Bei Beginn eines neuen Schuljahres zu wählende Option",
   "wizard.tooltip.type": " ",
   "wizard.transition": "Wechsel des Schuljahres",
-  "wizard.transition.details": "Achtung: <br /> - Alle nicht in der Datei enthaltenen Klassen werden gelöscht. <br /> - Die vorhandenen Klassen und Klassengruppen werden gelöscht. <br /> - Die mit diesen Klassen und diesen Gruppen verbundenen Freigaben werden ebenfalls gelöscht. <br /> - Die Kommunikationsregeln werden zurückgesetzt (zurück auf die Defaultregeln).",
+  "wizard.transition.details": "Achtung: <br /> - Alle nicht in der Datei enthaltenen Klassen werden gelöscht. <br /> - Vorhandene Klassen, Klassengruppen und Funktionsgruppen werden gelöscht und anschließend neu erstellt. <br /> - Die mit diesen Klassen und diesen Gruppen verbundenen Freigaben werden ebenfalls gelöscht. <br /> - Die Kommunikationsregeln werden zurückgesetzt (zurück auf die Defaultregeln).",
   "wizard.type": "Geben Sie die Quelle der Dateien an, die Sie importieren möchten",
   "wizard.type.BE1D": "Datenbank Schüler Grundschule (ONDE)",
   "wizard.type.CSV": "CSV",

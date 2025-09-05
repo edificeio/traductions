@@ -40,6 +40,7 @@
   "auth.mail": "E-Mail",
   "auth.message.header": "Passwort vergessen",
   "auth.message.title": "Passwort vergessen",
+  "auth.meta.description": "Anmeldung zu Ihrem digitalen Schulbereich: Ein sicherer und schneller Zugang zu all Ihren digitalen Bildungsdiensten.",
   "auth.notify.id.forgotten": "Wenn diese E-Mail-Adresse gültig ist, wurde eine Nachricht mit Ihrem Benutzernamen an Sie gesendet. Denken Sie daran, Ihre Spam-Mails zu überprüfen.",
   "auth.notify.invalid.mail.login": "Keine E-Mail-Adresse eingegeben für diesen Benutzer. Bitte wenden Sie sich an den ENT-Administrator Ihrer Einrichtung.",
   "auth.notify.invalid.receivers.all.login": "Senden fehlgeschlagen, die gespeicherte Telefonnummer ist nicht gültig.",
@@ -63,7 +64,6 @@
   "auth.reset.invalid.argument": "Das Formular enthält Fehler. Bitte überprüfen Sie, ob das neue Passwort nicht bereits verwendet wurde und ob die beiden Eingaben identisch sind.",
   "auth.reset.title": "Zurücksetzen des Passworts",
   "auth.resetCodeSent": "Es wurde eine E-Mail mit Anweisungen zur Änderung Ihres Passworts an Sie versandt.",
-  "auth.title": "Authentifizierung",
   "auth.welcome": "Willkommen!",
   "auth.welcome.disable": "Willkommensnachricht deaktivieren",
   "auth.welcome.p1": "Willkommen bei ENT-Core, der vielseitigen JVM-basierten ENT-Maschine!",
@@ -224,6 +224,7 @@
   "validate-sms.success.paragraph2.fullscreen": "Sie können das Fenster schließen.",
   "validate-sms.title": "Überprüfung Ihrer Mobilfunknummer",
   "wayf.label.cgu": "Um die Benutzungsrichtlinien aufzurufen, klicken Sie hier",
+  "wayf.meta.description": "Anmeldung zu Ihrem digitalen Schulbereich: Ein einfacher, sicherer und intuitiver Zugang für die gesamte Bildungsgemeinschaft.",
   "wayf.select.profile": "Möchten Sie sich anmelden als ...",
   "wayf.title": "Willkommen in Ihrer ENT!",
   "weak": "Gering"

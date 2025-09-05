@@ -40,6 +40,7 @@
   "auth.mail": "Email",
   "auth.message.header": "Password dimenticata",
   "auth.message.title": "Password dimenticata",
+  "auth.meta.description": "Accesso al tuo spazio digitale scolastico: Un accesso sicuro e rapido a tutti i tuoi servizi educativi digitali.",
   "auth.notify.id.forgotten": "Se a questo account è associato un indirizzo e-mail, è stato inviato un messaggio contenente un link per il rinnovo della password. Ricordatevi di controllare lo spam.",
   "auth.notify.invalid.mail.login": "Non è stato fornito alcun indirizzo email per questo utente. Si prega di contattare l'amministratore VLE del proprio istituto.",
   "auth.notify.invalid.receivers.all.login": "Invio non riuscito, il numero di telefono inserito in fase di registrazione non è valido.",
@@ -63,7 +64,6 @@
   "auth.reset.invalid.argument": "Il modulo contiene errori. Verificate che la nuova password non sia già stata utilizzata e che le due voci siano identiche.",
   "auth.reset.title": "Reimpostazione della password",
   "auth.resetCodeSent": "E' stata inviata una email al tuo indirizzo con le istruzioni per modificare la password.",
-  "auth.title": "Autenticazione",
   "auth.welcome": "Benvenuto!",
   "auth.welcome.disable": "Disabilita il messaggio di benvenuto",
   "auth.welcome.p1": "Benvenuto su VLE-Core, il motore VLE versatile di tipo JVM!",
@@ -224,6 +224,7 @@
   "validate-sms.success.paragraph2.fullscreen": "Puoi chiudere questa finestra.",
   "validate-sms.title": "Verifica del numero di cellulare ",
   "wayf.label.cgu": "Per consultare i Termini di utilizzo, clicca qui",
+  "wayf.meta.description": "Accesso al tuo spazio digitale scolastico: Un accesso semplice, sicuro e intuitivo per tutta la comunità educativa.",
   "wayf.select.profile": "Accedi con il profilo...",
   "wayf.title": "Benvenuto nel tuo VLE!",
   "weak": "Debole"

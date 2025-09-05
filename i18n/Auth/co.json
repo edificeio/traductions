@@ -40,6 +40,7 @@
   "auth.mail": "Currieri mail",
   "auth.message.header": "Segnu sminticatu",
   "auth.message.title": "Segnu sminticatu",
+  "auth.meta.description": "Connessione à u vostru spaziu numericu sculare: un accessu sicuru è rapidu à tutti i vostri servizii numarichi educativi.",
   "auth.notify.id.forgotten": "Sì quist'adrizzu mail hè validu, un missaghju chì cunteni a voscia idintificazioni vi hè statu mandatu. Pinseti à virificà i spam.",
   "auth.notify.invalid.mail.login": "Nisciun adrizzu mail rinsignatu pà st'utilizatori. Circheti di cuntattà l'amministratori SNT di u vosciu stabilimentu.",
   "auth.notify.invalid.receivers.all.login": "Fiascu di l'inviu, u numaru di telefonu arrighjistratu ùn hè validu.",
@@ -63,7 +64,6 @@
   "auth.reset.invalid.argument": "U furmulariu cunteni l'errori. Virificheti chì u novu segnu ùn hè ghjà statu utilizatu è chì i dui intruti sighini identichi.",
   "auth.reset.title": "Riinizializà u segnu",
   "auth.resetCodeSent": "Un mail vi hè statu mandatu, cù l'istruzzioni pà scambià u vosciu segnu.",
-  "auth.title": "Autenticazioni",
   "auth.welcome": "Benvinutu !",
   "auth.welcome.disable": "Disabilità u missaghju d'accolta",
   "auth.welcome.p1": "Benvinutu annant'à SNT-Core, u mutori di SNT versatili basatu annant'à a JVM !",
@@ -224,6 +224,7 @@
   "validate-sms.success.paragraph2.fullscreen": "Pudeti chjuda sta finestra.",
   "validate-sms.title": "Virificazioni di u vosciu numaru di telefonu mubili",
   "wayf.label.cgu": "Pà cunsultà a carta d'utilizazioni, cliccheti quì",
+  "wayf.meta.description": "Connessione à u vostru spaziu numericu sculare : un accessu simplice, sicuru è intuitivu per tutta a cumunità educativa.",
   "wayf.select.profile": "Vi vuleti cunnittà cù u prufilu...",
   "wayf.title": "Benvinutu annant'à u vosciu SNT !",
   "weak": "Debbuli"

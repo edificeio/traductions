@@ -40,6 +40,7 @@
   "auth.mail": "Correo electrónico",
   "auth.message.header": "Contraseña olvidada",
   "auth.message.title": "Contraseña olvidada",
+  "auth.meta.description": "Conexión a su espacio digital escolar: Un acceso seguro y rápido a todos sus servicios educativos digitales.",
   "auth.notify.id.forgotten": "Si esta cuenta de correo electrónico es válida, se le ha enviado un mensaje con sus datos de acceso. Recuerde revisar su correo no deseado.",
   "auth.notify.invalid.mail.login": "No se ha introducido ninguna dirección de correo electrónico para este usuario. Póngase en contacto con el administrador de su escuela.",
   "auth.notify.invalid.receivers.all.login": "Error de envío, el número de teléfono registrado no es válido.",
@@ -63,7 +64,6 @@
   "auth.reset.invalid.argument": "El formulario contiene errores. Por favor, compruebe que la nueva contraseña no se ha utilizado ya y que las dos entradas son idénticas.",
   "auth.reset.title": "Restablecimiento de contraseña",
   "auth.resetCodeSent": "Se le ha enviado un correo electrónico con instrucciones para cambiar su contraseña.",
-  "auth.title": "Autenticación",
   "auth.welcome": "Bienvenido",
   "auth.welcome.disable": "Desactivar mensaje de bienvenida",
   "auth.welcome.p1": "¡Bienvenido a Ent-Core, el versátil motor de EAV (Entorno de aprendizaje virtual) basado en la JVM!",
@@ -224,6 +224,7 @@
   "validate-sms.success.paragraph2.fullscreen": "Puede cerrar esta ventana.",
   "validate-sms.title": "Verificación del número de teléfono móvil",
   "wayf.label.cgu": "Para consultar la política de uso, haga clic aquí",
+  "wayf.meta.description": "Conexión a su espacio digital escolar: Un acceso simple, seguro e intuitivo para toda la comunidad educativa.",
   "wayf.select.profile": "Desea iniciar sesión como...",
   "wayf.title": "¡Bienvenido!",
   "weak": "Débil"
