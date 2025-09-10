@@ -587,7 +587,7 @@
   "management.edt.reports.less": "Ver menos",
   "management.edt.reports.manual": "Informe manual del {{date}}",
   "management.edt.reports.more": "Ver más",
-  "management.edt.tab": "Grupos de enseñanza",
+  "management.edt.tab": "Flujos de los grupos de enseñanza",
   "management.message.flash": "Mensaje Flash",
   "management.message.flash.all": "Todos",
   "management.message.flash.author": "Autor",
