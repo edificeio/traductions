@@ -64,6 +64,7 @@
   "auth.reset.invalid.argument": "Il modulo contiene errori. Verificate che la nuova password non sia già stata utilizzata e che le due voci siano identiche.",
   "auth.reset.title": "Reimpostazione della password",
   "auth.resetCodeSent": "E' stata inviata una email al tuo indirizzo con le istruzioni per modificare la password.",
+  "auth.title": "Autenticazione",
   "auth.welcome": "Benvenuto!",
   "auth.welcome.disable": "Disabilita il messaggio di benvenuto",
   "auth.welcome.p1": "Benvenuto su VLE-Core, il motore VLE versatile di tipo JVM!",

@@ -43,6 +43,7 @@
   "rack.mine": "A me cantara",
   "rack.move": "Spiazzà",
   "rack.name": "Nomu di u ducumentu",
+  "rack.nextcloud.sync.success": "Sincronizatu cù u spaziu documentariu",
   "rack.notify.copyToWorkspace": "U ducumentu hè statu cupiatu in u spaziu ducumintariu",
   "rack.notify.copyToWorkspace.plural": "I ducumenti sò stati cupiati in u spaziu ducumintariu",
   "rack.notify.deleted": "U ducumentu hè statu cacciatu.",

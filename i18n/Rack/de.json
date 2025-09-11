@@ -43,6 +43,7 @@
   "rack.mine": "Mein Ablagefach",
   "rack.move": "Verschieben",
   "rack.name": "Name des Dokuments",
+  "rack.nextcloud.sync.success": "Synchronisiert mit dem Dokumentationsbereich",
   "rack.notify.copyToWorkspace": "Das Dokument wurde in den Dokumentenbereich kopiert",
   "rack.notify.copyToWorkspace.plural": "Die Dokumente wurden in den Dokumentenbereich kopiert",
   "rack.notify.deleted": "Das Dokument wurde gelöscht.",

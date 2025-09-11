@@ -64,6 +64,7 @@
   "auth.reset.invalid.argument": "El formulario contiene errores. Por favor, compruebe que la nueva contraseña no se ha utilizado ya y que las dos entradas son idénticas.",
   "auth.reset.title": "Restablecimiento de contraseña",
   "auth.resetCodeSent": "Se le ha enviado un correo electrónico con instrucciones para cambiar su contraseña.",
+  "auth.title": "Autenticación",
   "auth.welcome": "Bienvenido",
   "auth.welcome.disable": "Desactivar mensaje de bienvenida",
   "auth.welcome.p1": "¡Bienvenido a Ent-Core, el versátil motor de EAV (Entorno de aprendizaje virtual) basado en la JVM!",

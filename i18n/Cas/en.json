@@ -57,6 +57,8 @@
   "ProEPSRegisteredService.name": "ProEPS",
   "PronoteRegisteredService.description": "Service CAS spécifique <a href='https://www.index-education.com/fr/presentation-pronote.php' target='_blank'>Pronote</a>, logiciel de gestion de vie scolaire.",
   "PronoteRegisteredService.name": "Pronote",
+  "ProtectedEmailRegisteredService.description": "CAS service that only transmits internal or academic email.",
+  "ProtectedEmailRegisteredService.name": "Unalterable enamel",
   "SalvumRegisteredService.description": "Service CAS spécifique <a href='https://www.salvum.org/' target='_blank'>Salvum</a>, site de formation au secourisme.",
   "SalvumRegisteredService.name": "Salvum",
   "Spip2RegisteredService.description": "Service CAS spécifique pour Spip, le service Spip2 utilise l'identifiant externe sans préfixe académique comme attribut principal.",

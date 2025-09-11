@@ -43,6 +43,7 @@
   "rack.mine": "Meu escaninho",
   "rack.move": "Mover",
   "rack.name": "Nome do arquivo",
+  "rack.nextcloud.sync.success": "Sincronizado com a área de documentos",
   "rack.notify.copyToWorkspace": "O documento foi copiado no espaço de documentos",
   "rack.notify.copyToWorkspace.plural": "Os documentos foram copiados no espaço de documentos",
   "rack.notify.deleted": "O documento foi apagado",

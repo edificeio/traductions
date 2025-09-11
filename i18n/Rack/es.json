@@ -43,6 +43,7 @@
   "rack.mine": "Mi casillero",
   "rack.move": "Mover",
   "rack.name": "Nombre del documento",
+  "rack.nextcloud.sync.success": "Sincronizado con el área de documentos",
   "rack.notify.copyToWorkspace": "El documento se ha copiado en el espacio documental",
   "rack.notify.copyToWorkspace.plural": "Los documentos se han copiado en el espacio documental",
   "rack.notify.deleted": "El documento se ha eliminado",

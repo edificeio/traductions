@@ -64,6 +64,7 @@
   "auth.reset.invalid.argument": "U furmulariu cunteni l'errori. Virificheti chì u novu segnu ùn hè ghjà statu utilizatu è chì i dui intruti sighini identichi.",
   "auth.reset.title": "Riinizializà u segnu",
   "auth.resetCodeSent": "Un mail vi hè statu mandatu, cù l'istruzzioni pà scambià u vosciu segnu.",
+  "auth.title": "Autentificazione",
   "auth.welcome": "Benvinutu !",
   "auth.welcome.disable": "Disabilità u missaghju d'accolta",
   "auth.welcome.p1": "Benvinutu annant'à SNT-Core, u mutori di SNT versatili basatu annant'à a JVM !",

@@ -57,6 +57,8 @@
   "ProEPSRegisteredService.name": "ProEPS",
   "PronoteRegisteredService.description": "Sirviziu CAS spicificu <a href='https://www.index-education.com/fr/presentation-pronote.php' target='_blank'>Pronote</a>, lugiziali di gistioni di vita sculari.",
   "PronoteRegisteredService.name": "Pronote",
+  "ProtectedEmailRegisteredService.description": "Serviziu CAS chì trasmette solu email internu o email accademicu.",
+  "ProtectedEmailRegisteredService.name": "Email immutabile",
   "SalvumRegisteredService.description": "Sirviziu CAS spicificu <a href='https://www.salvum.org/' target='_blank'>Salvum</a>, situ di furmazioni à a succurrenza. ",
   "SalvumRegisteredService.name": "Salvum",
   "Spip2RegisteredService.description": "Sirviziu CAS spicificu pà Spip, u sirviziu Spip2 aproda l'ID sternu senza prifissu accademicu com'è assignazioni principali.",

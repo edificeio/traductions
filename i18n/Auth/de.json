@@ -64,6 +64,7 @@
   "auth.reset.invalid.argument": "Das Formular enthält Fehler. Bitte überprüfen Sie, ob das neue Passwort nicht bereits verwendet wurde und ob die beiden Eingaben identisch sind.",
   "auth.reset.title": "Zurücksetzen des Passworts",
   "auth.resetCodeSent": "Es wurde eine E-Mail mit Anweisungen zur Änderung Ihres Passworts an Sie versandt.",
+  "auth.title": "Authentifizierung",
   "auth.welcome": "Willkommen!",
   "auth.welcome.disable": "Willkommensnachricht deaktivieren",
   "auth.welcome.p1": "Willkommen bei ENT-Core, der vielseitigen JVM-basierten ENT-Maschine!",

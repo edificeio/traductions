@@ -43,6 +43,7 @@
   "rack.mine": "My rack",
   "rack.move": "Move",
   "rack.name": "File name",
+  "rack.nextcloud.sync.success": "Synchronized with document space",
   "rack.notify.copyToWorkspace": "The file has been copied to Filespace",
   "rack.notify.copyToWorkspace.plural": "The documents have been copied to Filespace",
   "rack.notify.deleted": "The file has been deleted",

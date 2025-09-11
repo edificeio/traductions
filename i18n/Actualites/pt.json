@@ -151,6 +151,8 @@
   "thread.owner": "Proprietário: ",
   "thread.publish": "Publicar",
   "thread.read": "Ler",
+  "thread.structure.label": "Estrutura do relatório :",
+  "thread.structure.placeholder": "Escolha",
   "thread.title": "Título do feed de notícias",
   "thread.title.edit": "Modificar o feed de notícias",
   "thread.title.new": "Novo feed",
