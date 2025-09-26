@@ -59,7 +59,7 @@
   "webconference.room.generate.public.link": "Generar un vínculo público",
   "webconference.room.generate.streaming": "Activar streaming de la sala",
   "webconference.room.generate.streaming.key": "Clave de streaming",
-  "webconference.room.generate.streaming.link": "URL RMTP",
+  "webconference.room.generate.streaming.link": "URL RTMP",
   "webconference.room.generate.waiting.room": "Activar la sala de espera",
   "webconference.room.join": "Unirse a la sala",
   "webconference.room.join.opened": "Ya hay una sesión en curso para la sala que desea abrir.",
