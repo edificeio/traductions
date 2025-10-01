@@ -107,7 +107,7 @@
   "stats.none": "None",
   "stats.onboarding.adml.bottomlevelstructure": "...",
   "stats.onboarding.adml.toplevelstructure": "...",
-  "stats.onboarding.content": "We have identified a problem in the Statistics module. The data for September 9 to 24, 2025 are incorrect. We therefore invite you to disregard it for your analyses. Our teams are actively working to rectify the situation. We apologize for the inconvenience and thank you for your understanding.",
+  "stats.onboarding.content": "<p>We have identified a problem in the Statistics module.</p><p>The data for <b>September 9 to 24</b> 2025 is incorrect. We therefore invite you to disregard it for your analyses.</p><p>Our teams are actively working to correct the situation. We apologize for any inconvenience caused and thank you for your understanding.</p>",
   "stats.onboarding.title": "Temporary problem in the statistics",
   "stats.others": "Others",
   "stats.personnel": "Staff",

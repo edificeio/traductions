@@ -107,7 +107,7 @@
   "stats.none": "Keine",
   "stats.onboarding.adml.bottomlevelstructure": "...",
   "stats.onboarding.adml.toplevelstructure": "...",
-  "stats.onboarding.content": "Wir haben ein Problem im Statistikmodul identifiziert. Die Daten vom 9. bis 24. September 2025 sind fehlerhaft. Wir bitten Sie daher, diese Daten bei Ihren Analysen nicht zu berücksichtigen. Unsere Teams arbeiten aktiv daran, die Situation zu beheben. Wir entschuldigen uns für die entstandenen Unannehmlichkeiten und danken Ihnen für Ihr Verständnis.",
+  "stats.onboarding.content": "<p>Wir haben ein Problem im Statistikmodul identifiziert.</p><p>Die Daten vom <b>9. bis 24. September</b> 2025 sind fehlerhaft. Wir bitten Sie daher, diese bei Ihren Analysen nicht zu berücksichtigen.</p><p>Unsere Teams arbeiten aktiv daran, die Situation zu beheben. Wir entschuldigen uns für die entstandenen Unannehmlichkeiten und danken Ihnen für Ihr Verständnis.</p>.",
   "stats.onboarding.title": "Vorübergehendes Problem in den Statistiken",
   "stats.others": "Sonstige",
   "stats.personnel": "Personalmitglieder",

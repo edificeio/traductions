@@ -107,7 +107,7 @@
   "stats.none": "Ningún",
   "stats.onboarding.adml.bottomlevelstructure": "...",
   "stats.onboarding.adml.toplevelstructure": "...",
-  "stats.onboarding.content": "Hemos detectado un problema en el módulo Estadísticas. Los datos del 9 al 24 de septiembre de 2025 son incorrectos. Por lo tanto, le rogamos que no tenga en cuenta estos datos para sus análisis. Nuestros equipos están trabajando activamente para rectificar la situación. Rogamos disculpen las molestias ocasionadas y les agradecemos su comprensión.",
+  "stats.onboarding.content": "<p>Hemos detectado un problema en el módulo Estadísticas.</p><p>Los datos del <b>9 al 24 de septiembre</b> de 2025 son incorrectos. Por lo tanto, le invitamos a no tenerlos en cuenta para sus análisis.</p><p>Nuestros equipos están trabajando activamente para corregir la situación. Le pedimos disculpas por las molestias ocasionadas y le agradecemos su comprensión.</p> <p>Por favor, póngase en contacto con nosotros.",
   "stats.onboarding.title": "Problema temporal con las estadísticas",
   "stats.others": "Otros",
   "stats.personnel": "Personal administrativo",

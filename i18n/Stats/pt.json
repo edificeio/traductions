@@ -107,7 +107,7 @@
   "stats.none": "Nenhum",
   "stats.onboarding.adml.bottomlevelstructure": "...",
   "stats.onboarding.adml.toplevelstructure": "...",
-  "stats.onboarding.content": "Identificámos um problema no módulo Estatísticas. Os dados relativos ao período de 9 a 24 de setembro de 2025 estão incorrectos. Pedimos-lhe, por conseguinte, que não tenha em conta estes dados nas suas análises. As nossas equipas estão a trabalhar ativamente para corrigir a situação. Pedimos desculpa por qualquer incómodo causado e agradecemos a vossa compreensão.",
+  "stats.onboarding.content": "<p>Identificámos um problema no módulo Estatísticas.</p><p>Os dados de <b>9 a 24 de setembro</b> de 2025 estão incorrectos. Por conseguinte, convidamo-lo a não os ter em conta nas suas análises.</p><p>As nossas equipas estão a trabalhar ativamente para corrigir a situação. Pedimos desculpa por qualquer inconveniente causado e agradecemos a vossa compreensão.</p>",
   "stats.onboarding.title": "Problema temporário com as estatísticas",
   "stats.others": "Outros",
   "stats.personnel": "Funcionários",
