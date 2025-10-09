@@ -246,6 +246,7 @@
   "community.wizard.stepInvitations.alert.message": "I vostri preferiti di spartera cumpariscenu prima in a vostra lista quandu cercate un gruppu o una persona, pudete truvà li in u diretoriu.",
   "community.wizard.stepInvitations.alert.message.bold": "Dritti",
   "community.wizard.stepInvitations.alert.message.firstPart": "Solu l'utilizatori attualmente in i gruppi seranu aghjunti.",
+  "community.wizard.stepInvitations.alert.message.secondPart": "Pudete aghjunghje più utilizatori dopu.",
   "community.wizard.stepInvitations.search.placeholder": "Cerca nome d'utilizatore, gruppi, preferiti, ...",
   "community.wizard.stepInvitations.search.title": "Cerca è aghjunghje utilizatori",
   "community.wizard.stepInvitations.tab.emptyMessage.bold": "barra di ricerca",

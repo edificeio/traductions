@@ -246,6 +246,7 @@
   "community.wizard.stepInvitations.alert.message": "Ihre Freigabefavoriten erscheinen zuerst in Ihrer Liste, wenn Sie nach einer Gruppe oder Person suchen. Sie können sie im Verzeichnis finden.",
   "community.wizard.stepInvitations.alert.message.bold": "Rechte",
   "community.wizard.stepInvitations.alert.message.firstPart": "Es werden nur Benutzer hinzugefügt, die sich derzeit in den Gruppen befinden.",
+  "community.wizard.stepInvitations.alert.message.secondPart": "Später können Sie weitere Nutzer hinzufügen.",
   "community.wizard.stepInvitations.search.placeholder": "Suche nach Benutzernamen, Gruppen, Favoriten, ...",
   "community.wizard.stepInvitations.search.title": "Suchen und Hinzufügen von Benutzern",
   "community.wizard.stepInvitations.tab.emptyMessage.bold": "Suchleiste",

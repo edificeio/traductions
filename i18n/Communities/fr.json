@@ -249,6 +249,7 @@
   "community.wizard.stepInvitations.alert.message": "Vos favoris de partage s’affichent en priorité dans votre liste lorsque vous recherchez un groupe ou une personne, vous pouvez les retrouver dans l’annuaire.",
   "community.wizard.stepInvitations.alert.message.bold": "Droits",
   "community.wizard.stepInvitations.alert.message.firstPart": "Seuls les utilisateurs actuellement présents dans les groupes seront ajoutés.",
+  "community.wizard.stepInvitations.alert.message.secondPart": "Vous pourrez ajouter plus d'utilisateurs par la suite.",
   "community.wizard.stepInvitations.search.placeholder": "Rechercher nom d’utilisateur, groupes, favoris, ...",
   "community.wizard.stepInvitations.search.title": "Rechercher et ajouter des utilisateurs",
   "community.wizard.stepInvitations.tab.emptyMessage.bold": "barre de recherche",

@@ -246,6 +246,7 @@
   "community.wizard.stepInvitations.alert.message": "Your sharing favorites appear first in your list when you search for a group or person, you can find them in the directory.",
   "community.wizard.stepInvitations.alert.message.bold": "Rights",
   "community.wizard.stepInvitations.alert.message.firstPart": "Only users currently in the groups will be added.",
+  "community.wizard.stepInvitations.alert.message.secondPart": "You can add more users later.",
   "community.wizard.stepInvitations.search.placeholder": "Search username, groups, favorites, ...",
   "community.wizard.stepInvitations.search.title": "Search and add users",
   "community.wizard.stepInvitations.tab.emptyMessage.bold": "search bar",

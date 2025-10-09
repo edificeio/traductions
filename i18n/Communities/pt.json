@@ -246,6 +246,7 @@
   "community.wizard.stepInvitations.alert.message": "Seus favoritos de compartilhamento aparecem primeiro na sua lista quando você pesquisa um grupo ou pessoa. Você pode encontrá-los no diretório.",
   "community.wizard.stepInvitations.alert.message.bold": "Direito de acesso",
   "community.wizard.stepInvitations.alert.message.firstPart": "Somente usuários atualmente nos grupos serão adicionados.",
+  "community.wizard.stepInvitations.alert.message.secondPart": "Pode adicionar mais utilizadores mais tarde.",
   "community.wizard.stepInvitations.search.placeholder": "Pesquisar nome de usuário, grupos, favoritos, ...",
   "community.wizard.stepInvitations.search.title": "Pesquisar e adicionar usuários",
   "community.wizard.stepInvitations.tab.emptyMessage.bold": "barra de pesquisa",
