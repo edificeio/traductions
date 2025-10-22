@@ -286,7 +286,7 @@
   "date.format.currentWeek": "dddd",
   "date.format.currentYear": "D MMM",
   "date.format.pretty": "em [[date]] à [[time]]",
-  "date.format.previousYear": "D MMM AAAA",
+  "date.format.previousYear": "D MMM YYYY",
   "date.format.yesterday": "ontem",
   "de_DE": "Alemão",
   "default": "Padrão",
