@@ -62,6 +62,7 @@
   "appregistry.crossRoles": "Übergreifende Rollen",
   "appregistry.delete": "Löschen",
   "appregistry.delete.application": "Anwendung löschen",
+  "appregistry.distributions": "Zuweisungen",
   "appregistry.do.lock": "Sperren",
   "appregistry.do.unlock": "Entsperren",
   "appregistry.external.app.header": "Dieser Link/Connector ist nur für die Mitglieder der im Reiter \"Zugriffsrechte\" ausgewählten Gruppen sichtbar.",

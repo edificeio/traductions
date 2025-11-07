@@ -62,6 +62,7 @@
   "appregistry.crossRoles": "Cross-cutting roles",
   "appregistry.delete": "Delete",
   "appregistry.delete.application": "Delete the application.",
+  "appregistry.distributions": "Distributions",
   "appregistry.do.lock": "Lock",
   "appregistry.do.unlock": "Unlock",
   "appregistry.external.app.header": "This link/connector will only be visible for members of the groups selected on the \"Permissions tab\".",

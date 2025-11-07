@@ -113,6 +113,7 @@
   "bbm.linker.int.notfound": "Nessuna risorsa trovata in base alla tua ricerca.",
   "bbm.linker.open.tab": "Apri il link in una nuova scheda",
   "bbm.studio.modal.title": "Studio",
+  "bbm.upload.alert": "I media vengono importati nell'ordine cronologico in cui sono stati creati. È possibile modificare l'ordine una volta completata l'importazione.",
   "bbm.video": "Fotocamera",
   "bbm.video.caption": "Sorridi, sei immortalato(a)! Puoi registrare fino a 3 minuti di video. ",
   "bbm.video.modal.title": "Aggiungi un video",

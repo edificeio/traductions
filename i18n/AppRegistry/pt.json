@@ -62,6 +62,7 @@
   "appregistry.crossRoles": "Funções transversas",
   "appregistry.delete": "Apagar",
   "appregistry.delete.application": "Eliminar o aplicativo",
+  "appregistry.distributions": "Distribuições",
   "appregistry.do.lock": "Bloquear",
   "appregistry.do.unlock": "Desbloquear",
   "appregistry.external.app.header": "Esse link/conector será apenas visível para os membros dos grupos selecionados na aba \"Direitos de acesso \".",
