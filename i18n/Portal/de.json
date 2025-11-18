@@ -605,7 +605,7 @@
   "explorer.modal.share.avatar.me.alt": "Mein Avatar",
   "explorer.modal.share.avatar.shared.alt": "Avatar des geteilten Elements",
   "explorer.modal.share.search": "Nach Nutzern suchen",
-  "explorer.modal.share.search.placeholder": "Benutzernamen, Gruppen, Favoriten",
+  "explorer.modal.share.search.placeholder": "Nach einem Nutzer, einer Gruppe oder einem Favoriten suchen",
   "explorer.modal.share.sharebookmark.placeholder": "Den Namen des Favoriten eingeben",
   "explorer.modal.share.sharebookmark.save": "Favorit speichern",
   "explorer.modal.share.usersWithAccess": "Nutzer mit Zugang",
