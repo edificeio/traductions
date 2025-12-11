@@ -42,6 +42,7 @@
   "conversation.copyToWorkspace.notify.partialFailed": "[[riuscito]]/[[conteggio]] documenti copiati.\nDettagli dell'errore:\n[[details]]",
   "conversation.copyToWorkspace.notify.success_one": "Il documento è stato copiato nello spazio documenti",
   "conversation.copyToWorkspace.notify.success_other": "Sono stati copiati [[count]] documenti nello spazio documenti",
+  "conversation.edit.warn.no.visible.recipients": "I diritti di comunicazione sono stati modificati, pertanto non è stato possibile aggiungere alcuni utenti o gruppi nel segnalibro.",
   "conversation.error.duplicate.folder": "Esiste già una cartella con lo stesso nome",
   "conversation.error.new.folder": "Non è stato possibile creare la cartella",
   "conversation.error.recall.mail": "Non è stato possibile richiamare il messaggio.",

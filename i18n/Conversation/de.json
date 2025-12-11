@@ -42,6 +42,7 @@
   "conversation.copyToWorkspace.notify.partialFailed": "[[succeeded]]/[[count]] kopierte Dokumente.\nFehlerdetails:\n[[details]]",
   "conversation.copyToWorkspace.notify.success_one": "Das Dokument wurde in den Dokumentenbereich kopiert",
   "conversation.copyToWorkspace.notify.success_other": "[[count]] Dokumente wurden in den Dokumentenbereich kopiert",
+  "conversation.edit.warn.no.visible.recipients": "Ihre Kommunikationsrechte wurden geändert, daher konnten einige Benutzer oder Gruppen Ihres Favoriten nicht hinzugefügt werden.",
   "conversation.error.duplicate.folder": "Ein Ordner mit demselben Namen existiert bereits",
   "conversation.error.new.folder": "Der Ordner konnte nicht erstellt werden",
   "conversation.error.recall.mail": "Die Nachricht konnte nicht zurückgerufen werden.",

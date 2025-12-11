@@ -176,6 +176,7 @@
   "calendar.recurrence.every.week": "Jede Woche",
   "calendar.recurrence.every.week.day": "Jeden Wochentag",
   "calendar.recurrence.every.year": "Jedes Jahr",
+  "calendar.recurrence.impossible": "Sie können keine Rekursion auf ein eingeschränktes Ereignis anwenden.",
   "calendar.recurrence.monthes": "Monat",
   "calendar.recurrence.occurrences": "Veranstaltungen",
   "calendar.recurrence.onlc": "am",

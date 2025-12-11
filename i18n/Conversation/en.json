@@ -42,6 +42,7 @@
   "conversation.copyToWorkspace.notify.partialFailed": "[[succeeded]]/[[count]] documents copied.\nError details:\n[[details]]",
   "conversation.copyToWorkspace.notify.success_one": "The document has been copied to the document area",
   "conversation.copyToWorkspace.notify.success_other": "[[count]] documents have been copied to the document area",
+  "conversation.edit.warn.no.visible.recipients": "Your communication rights have been modified, so some users or groups of your favorite could not be added.",
   "conversation.error.duplicate.folder": "A folder with the same name already exists",
   "conversation.error.new.folder": "The folder could not be created",
   "conversation.error.recall.mail": "The message could not be recalled.",

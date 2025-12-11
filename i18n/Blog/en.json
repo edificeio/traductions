@@ -99,6 +99,7 @@
   "draft.save": "Draft",
   "draft.saved": "Draft saved",
   "e404": "Address not found",
+  "explorer.comments.allowReplies": "Allow replies to comments",
   "explorer.create.title": "New Blog",
   "explorer.emptyScreen.app.alt": "Illustration of the blog app without resources",
   "explorer.emptyScreen.label": "This folder is empty for now. You can start organizing your blogs here starting now!",

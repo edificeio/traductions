@@ -99,6 +99,7 @@
   "draft.save": "Borrador",
   "draft.saved": "Borrador guardado",
   "e404": "Dirección no encontrada",
+  "explorer.comments.allowReplies": "Autorizar las respuestas a los comentarios",
   "explorer.create.title": "Nuevo blog",
   "explorer.emptyScreen.app.alt": "Ilustración de la aplicación de blog sin recursos.",
   "explorer.emptyScreen.label": "Esta carpeta está actualmente vacía. ¡Puede empezar a organizar sus blogs aquí desde ya mismo!",

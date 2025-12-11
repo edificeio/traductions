@@ -42,6 +42,7 @@
   "conversation.copyToWorkspace.notify.partialFailed": "[[succeeded]]/[[count]] documentos copiados.\nDetalles del error:\n[[details]]",
   "conversation.copyToWorkspace.notify.success_one": "El documento se ha copiado en el espacio de documentos",
   "conversation.copyToWorkspace.notify.success_other": "[[count]] documentos se han copiado en el espacio de documentos",
+  "conversation.edit.warn.no.visible.recipients": "Tus derechos de comunicación han sido modificados, por lo que algunos usuarios o grupos de tu marcador no han podido ser añadidos.",
   "conversation.error.duplicate.folder": "Ya existe una carpeta con el mismo nombre",
   "conversation.error.new.folder": "No se ha podido crear la carpeta",
   "conversation.error.recall.mail": "No se ha podido recuperar el mensaje.",

@@ -176,6 +176,7 @@
   "calendar.recurrence.every.week": "Every week",
   "calendar.recurrence.every.week.day": "Every day of the week",
   "calendar.recurrence.every.year": "Every year",
+  "calendar.recurrence.impossible": "You cannot apply a recurrence to a restricted event.",
   "calendar.recurrence.monthes": "months",
   "calendar.recurrence.occurrences": "occurrences",
   "calendar.recurrence.onlc": "the",

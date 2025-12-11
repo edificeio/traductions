@@ -99,6 +99,7 @@
   "draft.save": "Brouillon",
   "draft.saved": "Brouillon enregistré",
   "e404": "Adresse introuvable",
+  "explorer.comments.allowReplies": "Autoriser les réponses aux commentaires",
   "explorer.create.title": "Nouveau Blog",
   "explorer.emptyScreen.app.alt": "Illustration de l'application blog sans ressources",
   "explorer.emptyScreen.label": "Ce dossier est vide pour le moment. Vous pouvez organiser vos blogs dedans, dès maintenant !",
