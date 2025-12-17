@@ -97,7 +97,7 @@
   "community.modal.addMember.header.title": "Ajouter des membres",
   "community.modal.delete.cancel": "Annuler",
   "community.modal.delete.confirm": "Supprimer la communauté",
-  "community.modal.delete.description": "La communauté va être supprimée. Les ressources ne seront pas supprimées, elles seront simplement détachées de la communauté.",
+  "community.modal.delete.description": "La communauté va être supprimée. Les ressources resteront accessibles dans les autres applications.",
   "community.modal.delete.title": "Supprimer la communauté",
   "community.modal.invitation.body.add": "vous a ajouté à la communauté",
   "community.modal.invitation.body.toBe": "pour être",
