@@ -107,7 +107,7 @@
   "bbm.linker.ext.url": "URL du lien externe",
   "bbm.linker.ext.url.placeholder": "http://www.exemple-lien.com",
   "bbm.linker.int": "Ressources internes",
-  "bbm.linker.int.app.exercizer": "Exercises distribués",
+  "bbm.linker.int.app.exercizer": "Exercices distribués",
   "bbm.linker.int.app.forms": "Formulaires distribués",
   "bbm.linker.int.choose": "Choix de l'application",
   "bbm.linker.int.empty": "Sélectionnez, en haut à gauche, l’application dans laquelle se trouve la ressource que vous voulez ajouter !",

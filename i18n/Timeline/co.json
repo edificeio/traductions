@@ -302,6 +302,8 @@
   "exercizer.correcthomework.submit": "hà currettu u vosciu duveru di u sughjettu",
   "exercizer.due.modified": "hà mudificatu a data di fini di u sughjettu",
   "exercizer.from": "di u",
+  "exercizer.generated_error": "An error occurred while creating the file.",
+  "exercizer.generated_success": "U vostru eserciziu hè statu generatu cù successu; per piacè vedelu quì:",
   "exercizer.homeworkreminder": "Richjamu automaticu",
   "exercizer.homeworkreminder.body": "Richjamu : a data limita pà renda u duveru",
   "exercizer.homeworkreminder.body.b": "hè u",

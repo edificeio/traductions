@@ -302,6 +302,8 @@
   "exercizer.correcthomework.submit": "corrigiu o dever ",
   "exercizer.due.modified": "modificou a data do fim do dever",
   "exercizer.from": "de",
+  "exercizer.generated_error": "An error occurred while creating the file.",
+  "exercizer.generated_success": "O seu exercício foi gerado, consulte-o aqui:",
   "exercizer.homeworkreminder": "Lembrete automático",
   "exercizer.homeworkreminder.body": "Lembrete: a data limite de entraga do dever",
   "exercizer.homeworkreminder.body.b": "é",

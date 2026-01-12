@@ -302,6 +302,8 @@
   "exercizer.correcthomework.submit": "has corrected your homework",
   "exercizer.due.modified": "changed the assignment's end date",
   "exercizer.from": "from",
+  "exercizer.generated_error": "An error occurred while creating the file.",
+  "exercizer.generated_success": "Your exercise has been generated, please consult it here :",
   "exercizer.homeworkreminder": "Automatic homework reminder",
   "exercizer.homeworkreminder.body": "Reminder: Your homework is due",
   "exercizer.homeworkreminder.body.b": "on",

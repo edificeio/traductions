@@ -302,6 +302,8 @@
   "exercizer.correcthomework.submit": "hat Ihre Hausaufgabe korrigiert zum Thema",
   "exercizer.due.modified": "änderte das Enddatum des Themas",
   "exercizer.from": "vom",
+  "exercizer.generated_error": "An error occurred while creating the file.",
+  "exercizer.generated_success": "Ihre Übung wurde generiert. Bitte sehen Sie sie sich hier an:",
   "exercizer.homeworkreminder": "Automatische Erinnerung",
   "exercizer.homeworkreminder.body": "Erinnerung: Letzter Abgabetermin für die Hausaufgabe",
   "exercizer.homeworkreminder.body.b": "ist der",

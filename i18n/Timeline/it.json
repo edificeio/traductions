@@ -302,6 +302,8 @@
   "exercizer.correcthomework.submit": "ha corretto il tuo compito a casa sul soggetto",
   "exercizer.due.modified": "ha modificato la data di fine del soggetto",
   "exercizer.from": "da",
+  "exercizer.generated_error": "An error occurred while creating the file.",
+  "exercizer.generated_success": "Il vostro esercizio è stato generato, consultatelo qui:",
   "exercizer.homeworkreminder": "Promemoria automatico",
   "exercizer.homeworkreminder.body": "Promemoria: la data limite per la consegna del compito",
   "exercizer.homeworkreminder.body.b": "è il",

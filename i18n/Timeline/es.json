@@ -302,6 +302,8 @@
   "exercizer.correcthomework.submit": "ha corregido los deberes del tema",
   "exercizer.due.modified": "ha modificado la fecha de finalización del tema",
   "exercizer.from": "del",
+  "exercizer.generated_error": "Error al generar el archivo",
+  "exercizer.generated_success": "Su ejercicio ha sido generado, por favor consúltelo aquí:",
   "exercizer.homeworkreminder": "Recordatorio automático",
   "exercizer.homeworkreminder.body": "Recordatorio: la fecha límite para la entrega de deberes",
   "exercizer.homeworkreminder.body.b": "es el",
