@@ -813,7 +813,7 @@
   "manual.groups": "Manuelle Gruppen",
   "manualGroups.multi.combo.title": "Manuelle Gruppen",
   "massmail": "Mailing",
-  "massmail.accounts": "Konten-Mailing",
+  "massmail.accounts": "Konten verteilen",
   "massmail.classname": "Klasse",
   "massmail.confirm": "Sind Sie sicher, dass Sie {{nbUsers}} Benutzer(n) seine (ihre) ID per Mail zusenden möchten?",
   "massmail.error": "Fehler beim Mailing",

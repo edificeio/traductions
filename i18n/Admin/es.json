@@ -813,7 +813,7 @@
   "manual.groups": "Grupos manuales",
   "manualGroups.multi.combo.title": "Grupos manuales",
   "massmail": "Envío de correo masivo",
-  "massmail.accounts": "Envío de correo masivo de las cuentas",
+  "massmail.accounts": "Distribuir cuentas",
   "massmail.classname": "Clase",
   "massmail.confirm": "¿Está seguro de que desea enviar su nombre de usuario por correo electrónico a {{nbUsers}} usuario(s)?",
   "massmail.error": "Error de envío de correo masivo",

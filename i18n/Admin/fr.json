@@ -813,7 +813,7 @@
   "manual.groups": "Groupes manuels",
   "manualGroups.multi.combo.title": "Groupes manuels",
   "massmail": "Publipostage",
-  "massmail.accounts": "Publipostage des comptes",
+  "massmail.accounts": "Distribuer les comptes",
   "massmail.classname": "Classe",
   "massmail.confirm": "Êtes-vous sûr de vouloir envoyer leur identifiant par mail à {{nbUsers}} utilisateur(s) ?",
   "massmail.error": "Erreur lors du publipostage",

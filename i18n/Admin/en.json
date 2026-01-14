@@ -813,7 +813,7 @@
   "manual.groups": "Manual groups",
   "manualGroups.multi.combo.title": "Manual groups",
   "massmail": "Mass email",
-  "massmail.accounts": "Account mass email",
+  "massmail.accounts": "Distribute accounts",
   "massmail.classname": "Class",
   "massmail.confirm": "Are you sure you want to email username information to {{nbUsers}} user(s)?",
   "massmail.error": "An error occurred while sending the mass email",

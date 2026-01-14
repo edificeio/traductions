@@ -813,7 +813,7 @@
   "manual.groups": "Gruppi manuali",
   "manualGroups.multi.combo.title": "Gruppi manuali",
   "massmail": "Mailing di massa",
-  "massmail.accounts": "Mailing degli account",
+  "massmail.accounts": "Distribuzione dei conti",
   "massmail.classname": "Classe",
   "massmail.confirm": "Sei sicuro di voler inviare il proprio identificativo per email a  {{nbUsers}} utente(i) ?",
   "massmail.error": "Si è verificato un errore durante la cancellazione del gruppo.",

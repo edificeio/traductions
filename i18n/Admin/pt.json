@@ -813,7 +813,7 @@
   "manual.groups": "Grupos manuais",
   "manualGroups.multi.combo.title": "Grupos manuais",
   "massmail": "Mala direta",
-  "massmail.accounts": "Mala direta das contas",
+  "massmail.accounts": "Distribuição de contas",
   "massmail.classname": "Turma",
   "massmail.confirm": "Confirma o envio dos logins por e-mail a {{nbUsers}} usuário(s) ?",
   "massmail.error": "Um erro ocorreu durante o envio da mala direta",

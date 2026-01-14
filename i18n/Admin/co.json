@@ -813,7 +813,7 @@
   "manual.groups": "Gruppi manuali",
   "manualGroups.multi.combo.title": "Gruppi manuali",
   "massmail": "Mailing di massa",
-  "massmail.accounts": "Mailing d i conti",
+  "massmail.accounts": "Distribuisce i conti",
   "massmail.classname": "Classa",
   "massmail.confirm": "Seti sicuru di vulè invià a so ID par via d'un mail à {{nbUsers}} utilizatori ?",
   "massmail.error": "Errori mentri u mailing",
