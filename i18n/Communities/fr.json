@@ -112,6 +112,7 @@
   "community.modal.settings.header.title": "Propriétés de la communauté",
   "community.modal.settings.tabs.cover": "Bannière",
   "community.modal.settings.tabs.general": "Général",
+  "community.move": "Déplacer",
   "community.next": "Suivant",
   "community.notification.accepted.your.request": "ont accepté votre demande. Vous pouvez à présent y accéder",
   "community.notification.accepted.your.request.body": "{{userName}}, votre demande pour rejoindre la communauté {{communityName}} a été acceptée",

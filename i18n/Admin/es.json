@@ -989,6 +989,7 @@
   "notify.user.create.content": "El usuario {{user}} se ha creado correctamente.",
   "notify.user.create.error.content": "El usuario {{user}} no se ha podido crear.",
   "notify.user.create.error.title": "Error durante la creación",
+  "notify.user.create.manual-group-link.error.content": "El usuario no ha podido ser añadido a los grupos manuales asociados a sus funciones.",
   "notify.user.create.title": "Creación efectuada",
   "notify.user.delete.content": "El usuario {{user}} se ha eliminado correctamente.",
   "notify.user.delete.error.content": "El usuario {{user}} no se ha podido eliminar.",

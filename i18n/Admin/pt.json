@@ -989,6 +989,7 @@
   "notify.user.create.content": "O usuário {{user}} foi adicionado.",
   "notify.user.create.error.content": "O usuário {{user}} não pôde ser adicionado.",
   "notify.user.create.error.title": "Um erro ocorreu ao adicionar o usuário.",
+  "notify.user.create.manual-group-link.error.content": "O utilizador não pôde ser adicionado aos grupos manuais associados às suas funções.",
   "notify.user.create.title": "Usuário criado",
   "notify.user.delete.content": "O usuário{{user}} foi apagado.",
   "notify.user.delete.error.content": "O usuário {{user}} não pôde ser apagado.",

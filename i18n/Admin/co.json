@@ -989,6 +989,7 @@
   "notify.user.create.content": "L'utilizatori {{user}} hè propiu statu criatu.",
   "notify.user.create.error.content": "L'utilizatori {{user}} ùn s'hè pussutu crià.",
   "notify.user.create.error.title": "Errori mentri a criazioni.",
+  "notify.user.create.manual-group-link.error.content": "L'utilizatore ùn hà pussutu esse aghjuntu à i gruppi manuali assuciati à e so funzioni.",
   "notify.user.create.title": "Criazioni fatta",
   "notify.user.delete.content": "L'utilizatori {{user}} hè propiu statu cacciatu.",
   "notify.user.delete.error.content": "L'utilizatori {{user}} ùn s'hè pussutu caccià.",
