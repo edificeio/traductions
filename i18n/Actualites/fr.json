@@ -225,6 +225,8 @@
   "actualites.read.more": "Lire la suite",
   "actualites.search.return.no.info": "Votre recherche ne retourne aucune actualité",
   "actualites.set.as.headline": "Mettre à la une",
+  "actualites.textsimplifier.button.generate": "Générer",
+  "actualites.textsimplifier.label.write": "Commencez à écrire pour générer une suggestion de texte plus facile à lire et à comprendre.",
   "actualites.thread.delete.error": "Impossible de supprimer le fil d'actualités",
   "actualites.thread.empty": "Aucune actualité",
   "actualites.thread.empty.info": "Ce fil d'actualités ne contient pas encore d'actualité",

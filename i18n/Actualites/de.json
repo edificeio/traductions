@@ -225,6 +225,8 @@
   "actualites.read.more": "Mehr anzeigen",
   "actualites.search.return.no.info": "Bei Ihrer Suche wurde kein Newsbeitrag gefunden.",
   "actualites.set.as.headline": "An erster Stelle platzieren",
+  "actualites.textsimplifier.button.generate": "Generieren",
+  "actualites.textsimplifier.label.write": "Beginnen Sie zu schreiben, um einen Textvorschlag zu generieren, der leichter zu lesen und zu verstehen ist.",
   "actualites.thread.delete.error": "Newsfeed kann nicht gelöscht werden",
   "actualites.thread.empty": "Keine News",
   "actualites.thread.empty.info": "Dieser Newsfeed enthält noch keinen Newsbeitrag",

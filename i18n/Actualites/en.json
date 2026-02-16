@@ -225,6 +225,8 @@
   "actualites.read.more": "Read more",
   "actualites.search.return.no.info": "No news items match your search",
   "actualites.set.as.headline": "Add to front page",
+  "actualites.textsimplifier.button.generate": "Generate",
+  "actualites.textsimplifier.label.write": "Start writing to generate a text suggestion that's easier to read and understand.",
   "actualites.thread.delete.error": "Newsfeed cannot be deleted",
   "actualites.thread.empty": "No news",
   "actualites.thread.empty.info": "This newsfeed does not contain any news yet",

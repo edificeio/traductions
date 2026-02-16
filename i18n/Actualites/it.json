@@ -225,6 +225,8 @@
   "actualites.read.more": "Leggi di più",
   "actualites.search.return.no.info": "La ricerca non ha prodotto risultati",
   "actualites.set.as.headline": "Porta in prima pagina",
+  "actualites.textsimplifier.button.generate": "Generare",
+  "actualites.textsimplifier.label.write": "Iniziare a scrivere per generare una proposta di testo più facile da leggere e da capire.",
   "actualites.thread.delete.error": "Impossibile cancellare il newsfeed",
   "actualites.thread.empty": "Nessuna notizia",
   "actualites.thread.empty.info": "Questo newsfeed non contiene ancora notizie",
