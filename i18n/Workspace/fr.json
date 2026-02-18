@@ -242,6 +242,8 @@
   "workspace.invalidfile.placeholder": "Fichier invalide",
   "workspace.leave.comment": "Laisser un commentaire",
   "workspace.loading": "Chargement en cours",
+  "workspace.lool.create-document": "Créer un document",
+  "workspace.lool.modal.error": "Impossible de charger la fenêtre de création de document. Veuillez réessayer.",
   "workspace.lool.open": "Éditer",
   "workspace.manager": "Gérer",
   "workspace.move": "Déplacer",

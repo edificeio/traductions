@@ -128,7 +128,7 @@
   "actualites.info.createForm.publish": "Publicà",
   "actualites.info.createForm.publishedSuccess": "L'articulu di nutizia hè statu publicatu cù successu.",
   "actualites.info.createForm.required": "Campi richiesti",
-  "actualites.info.createForm.rights.infoMessage": "L'articulu di nutizia serà visibile solu una volta publicatu. Tutti l'utilizatori chì anu u permessu di pubblicà in questu feed vedranu ancu u vostru articulu di nutizia, ma a notificazione di publicazione serà mandata solu à e persone chì aghjunghjite quì.",
+  "actualites.info.createForm.rights.infoMessage": "L'articulu di nutizia serà visibile solu dopu a so publicazione. L'utilizatori chì ponu publicà vedranu l'articulu di nutizia, ma solu quelli chì aghjunghjite quì riceveranu una notificazione.",
   "actualites.info.createForm.rights.subtitle": "Definite quale puderà leghje è cummentà e nutizie.",
   "actualites.info.createForm.rights.title": "Creà una nutizia",
   "actualites.info.createForm.saveDraft": "Bruttacopia",

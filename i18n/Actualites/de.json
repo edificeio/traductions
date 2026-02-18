@@ -128,7 +128,7 @@
   "actualites.info.createForm.publish": "Veröffentlichen",
   "actualites.info.createForm.publishedSuccess": "Die Nachrichten wurden erfolgreich veröffentlicht",
   "actualites.info.createForm.required": "Erforderliche Felder",
-  "actualites.info.createForm.rights.infoMessage": "Die Nachricht ist nur sichtbar, wenn sie veröffentlicht wurde. Alle Nutzer, die das Recht haben, in diesem Feed zu posten, sehen auch Ihre Neuigkeiten, aber die Benachrichtigung über die Veröffentlichung wird nur an die Personen gesendet, die Sie hier hinzufügen.",
+  "actualites.info.createForm.rights.infoMessage": "Die Nachricht ist nur sichtbar, wenn sie gepostet wurde. Nutzer, die veröffentlichen können, sehen Ihre Neuigkeiten, aber nur diejenigen, die Sie hier hinzufügen, erhalten eine Benachrichtigung.",
   "actualites.info.createForm.rights.subtitle": "Legen Sie fest, wer die Nachrichten lesen und kommentieren darf.",
   "actualites.info.createForm.rights.title": "Erstellen einer Aktualität",
   "actualites.info.createForm.saveDraft": "Entwurf",

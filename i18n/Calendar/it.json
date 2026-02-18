@@ -29,7 +29,7 @@
   "calendar.edit.event": "Modifica un evento",
   "calendar.edit.recurrence": "Modifica ricorrenza",
   "calendar.edit.recurrent.event": "Modifica evento ricorrente",
-  "calendar.email": "Email",
+  "calendar.email": "Messaggio (interno)",
   "calendar.error.booking.saving": "Si è verificato un problema nel salvataggio della/delle prenotazione/i",
   "calendar.error.date": "La data di fine deve essere superiore o uguale alla data di inizio.",
   "calendar.error.date.far": "La durata dell'evento non deve superare 80 anni",

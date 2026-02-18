@@ -208,6 +208,8 @@
   "workspace.invalidfile.placeholder": "Arquivo inválido",
   "workspace.leave.comment": "Fechar comentário",
   "workspace.loading": "Carregando...",
+  "workspace.lool.create-document": "Criar um documento",
+  "workspace.lool.modal.error": "Não é possível carregar a janela de criação de documentos. Por favor, tente novamente.",
   "workspace.lool.open": "Editar",
   "workspace.manager": "Gerenciar",
   "workspace.move": "Mover",

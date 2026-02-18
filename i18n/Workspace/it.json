@@ -208,6 +208,8 @@
   "workspace.invalidfile.placeholder": "File non valido",
   "workspace.leave.comment": "Lascia un commento",
   "workspace.loading": "Caricamento",
+  "workspace.lool.create-document": "Crea un documento",
+  "workspace.lool.modal.error": "Impossibile caricare la finestra di creazione del documento. Riprovare.",
   "workspace.lool.open": "Modifica",
   "workspace.manager": "Gestisci",
   "workspace.move": "Sposta",

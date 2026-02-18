@@ -218,6 +218,8 @@
   "workspace.invalidfile.placeholder": "Archiviu invalidu",
   "workspace.leave.comment": "Lacà un cumentu",
   "workspace.loading": "Scaricamentu in cursu",
+  "workspace.lool.create-document": "Crià un ducumentu",
+  "workspace.lool.modal.error": "Ùn si pò caricà a finestra di creazione di documenti. Per piacè pruvate torna.",
   "workspace.lool.open": "Edità",
   "workspace.manager": "Gistiscia",
   "workspace.move": "Spiazzà",

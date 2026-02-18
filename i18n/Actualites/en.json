@@ -128,7 +128,7 @@
   "actualites.info.createForm.publish": "Publish",
   "actualites.info.createForm.publishedSuccess": "News successfully published",
   "actualites.info.createForm.required": "Required fields",
-  "actualites.info.createForm.rights.infoMessage": "The news item will only be visible once it has been published. All users who have the right to publish on this feed will also see your news, but the publication notification will only be sent to the people you add here.",
+  "actualites.info.createForm.rights.infoMessage": "News will only be visible once published. Users who can publish will see your news, but only those you add here will receive a notification.",
   "actualites.info.createForm.rights.subtitle": "Define who can read and comment on the news.",
   "actualites.info.createForm.rights.title": "Creating a news item",
   "actualites.info.createForm.saveDraft": "Draft",

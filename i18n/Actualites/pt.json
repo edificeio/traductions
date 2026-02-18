@@ -128,7 +128,7 @@
   "actualites.info.createForm.publish": "Publicar",
   "actualites.info.createForm.publishedSuccess": "A notícia foi publicada com sucesso",
   "actualites.info.createForm.required": "Campos obrigatórios",
-  "actualites.info.createForm.rights.infoMessage": "A notícia só será visível depois de ter sido publicada. Todos os utilizadores que têm o direito de publicar neste feed também verão as suas notícias, mas a notificação da publicação só será enviada às pessoas que adicionar aqui.",
+  "actualites.info.createForm.rights.infoMessage": "A notícia só será visível depois de ter sido publicada. Os utilizadores que podem publicar verão as suas notícias, mas apenas aqueles que adicionar aqui receberão uma notificação.",
   "actualites.info.createForm.rights.subtitle": "Definir quem pode ler e comentar as notícias.",
   "actualites.info.createForm.rights.title": "Criar uma notícia",
   "actualites.info.createForm.saveDraft": "Rascunho",

@@ -208,6 +208,8 @@
   "workspace.invalidfile.placeholder": "Invalid file",
   "workspace.leave.comment": "Leave a comment",
   "workspace.loading": "Loading",
+  "workspace.lool.create-document": "Create a document",
+  "workspace.lool.modal.error": "Unable to load the document creation window. Please try again.",
   "workspace.lool.open": "Edit",
   "workspace.manager": "Manage",
   "workspace.move": "Move",
