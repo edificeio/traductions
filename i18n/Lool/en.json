@@ -34,6 +34,8 @@
   "lool.doc.powerpoint.description": "Design impactful presentations with slides, animations and diagrams",
   "lool.doc.powerpoint.title": "Presentation",
   "lool.doc.word.description": "Create and format text documents with advanced layout, tables and images",
+  "lool.doc.word.title": "Text",
+  "lool.document.protected": "Contributor only",
   "lool.error.loading": "Error loading information",
   "lool.extensions.groups": "File extension groups",
   "lool.file": "File",

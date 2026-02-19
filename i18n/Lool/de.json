@@ -34,6 +34,8 @@
   "lool.doc.powerpoint.description": "Gestalten Sie eindrucksvolle Präsentationen mit Folien, Animationen und Diagrammen.",
   "lool.doc.powerpoint.title": "Präsentation",
   "lool.doc.word.description": "Erstellen und formatieren Sie Textdokumente mit erweitertem Seitenlayout, Tabellen und Bildern.",
+  "lool.doc.word.title": "Text",
+  "lool.document.protected": "Nur Mitwirkende",
   "lool.error.loading": "Fehler beim Laden von Informationen",
   "lool.extensions.groups": "Verteilung nach Dateierweiterung",
   "lool.file": "Datei",
