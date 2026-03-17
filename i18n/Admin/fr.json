@@ -22,6 +22,7 @@
   "actualites.admin": "Actualités : gérer les fils d'actualités",
   "actualites.create": "Actualités : créer des actualités",
   "actualites.edit": "Actualités : modifier ses actualités",
+  "actualites.genai.falc": "Utiliser la simplification de texte (FALC)",
   "actualites.infos.list": "Actualités : lister les actualités",
   "actualites.threads.list": "Actualités : lister les fils d'actualités",
   "actualites.view": "Actualités : accéder au service actualités",
