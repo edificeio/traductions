@@ -22,6 +22,7 @@
   "actualites.admin": "News: Newsfeeds verwalten",
   "actualites.create": "News: News erstellen",
   "actualites.edit": "News: Seine News ändern",
+  "actualites.genai.falc": "Textvereinfachung (FALC) verwenden",
   "actualites.infos.list": "News: News auflisten",
   "actualites.threads.list": "News: Newsfeeds auflisten",
   "actualites.view": "News: News-Dienst aufrufen",

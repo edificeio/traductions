@@ -22,6 +22,7 @@
   "actualites.admin": "News: Manage your Newsfeed",
   "actualites.create": "News: Create a News update",
   "actualites.edit": "News: Edit your News",
+  "actualites.genai.falc": "Using text simplification (FALC)",
   "actualites.infos.list": "News: List your News",
   "actualites.threads.list": "News: List your Newsfeed threads",
   "actualites.view": "News: Access News service",

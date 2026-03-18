@@ -22,6 +22,7 @@
   "actualites.admin": "Noticias: gestionar el suministro de noticias\n",
   "actualites.create": "Noticias: crear noticias\n",
   "actualites.edit": "Noticias: modificar noticias\n",
+  "actualites.genai.falc": "Uso de la simplificación de textos (FALC)",
   "actualites.infos.list": "Noticias: listar noticias\n",
   "actualites.threads.list": "Noticias: listar los suministros de noticias\n",
   "actualites.view": "Noticias: acceder al servicio de noticias\n",
