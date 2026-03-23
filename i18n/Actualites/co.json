@@ -114,7 +114,7 @@
   "actualites.info.createForm.dates.customized.expirationDate": "L'articulu serà visibile da a so publicazione finu à [[expirationDate]].",
   "actualites.info.createForm.dates.default": "Per difettu, a nutizia serà visibile da u mumentu di a publicazione è per un annu.",
   "actualites.info.createForm.dates.modal.cancelButton": "Annullà",
-  "actualites.info.createForm.dates.modal.dateFormat": "DD MMMM AAAA",
+  "actualites.info.createForm.dates.modal.dateFormat": "DD MMMM YYYY",
   "actualites.info.createForm.dates.modal.expirationDate": "Data di scaduta",
   "actualites.info.createForm.dates.modal.publicationDate": "Data di publicazioni",
   "actualites.info.createForm.dates.modal.publicationInfo": "L'articulu serà publicatu à 7:00 di a mattina di a data scelta.",

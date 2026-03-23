@@ -114,7 +114,7 @@
   "actualites.info.createForm.dates.customized.expirationDate": "A notícia estará visível a partir do momento em que for publicada até à [[expirationDate]].",
   "actualites.info.createForm.dates.default": "Por defeito, a notícia será visível assim que for publicada e durante um ano.",
   "actualites.info.createForm.dates.modal.cancelButton": "Cancelar",
-  "actualites.info.createForm.dates.modal.dateFormat": "DD MMMM AAAA",
+  "actualites.info.createForm.dates.modal.dateFormat": "DD MMMM YYYY",
   "actualites.info.createForm.dates.modal.expirationDate": "Data de expiração",
   "actualites.info.createForm.dates.modal.publicationDate": "Data de publicação",
   "actualites.info.createForm.dates.modal.publicationInfo": "A notícia será publicada às 7 horas da manhã da data escolhida.",
