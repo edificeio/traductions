@@ -605,7 +605,7 @@
   "explorer.modal.onboarding.trash.title": "Es gibt Neues in Ihren Anwendungen!",
   "explorer.modal.props.btn.cancel.label": "Abbrechen",
   "explorer.modal.props.btn.record.label": "Speichern",
-  "explorer.modal.share.alert.community": "Sie können Gemeinschaften nur dann aus der Freigabe entfernen, wenn Sie die betreffende Gemeinschaft besuchen.",
+  "explorer.modal.share.alert.community": "Communities: Sie können eine Ressource direkt aus der jeweiligen Community heraus freigeben/freigeben.",
   "explorer.modal.share.avatar.me.alt": "Mein Avatar",
   "explorer.modal.share.avatar.shared.alt": "Avatar des geteilten Elements",
   "explorer.modal.share.search": "Nach Nutzern suchen",

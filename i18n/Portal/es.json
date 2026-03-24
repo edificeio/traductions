@@ -605,7 +605,7 @@
   "explorer.modal.onboarding.trash.title": "¡Novedades en las aplicaciones!",
   "explorer.modal.props.btn.cancel.label": "Cancelar",
   "explorer.modal.props.btn.record.label": "Guardar",
-  "explorer.modal.share.alert.community": "Sólo puede eliminar comunidades de la acción accediendo a la comunidad en cuestión.",
+  "explorer.modal.share.alert.community": "Comunidades: Puedes compartir/descompartir un recurso directamente desde la comunidad correspondiente.",
   "explorer.modal.share.avatar.me.alt": "Mi avatar",
   "explorer.modal.share.avatar.shared.alt": "Avatar del elemento compartido",
   "explorer.modal.share.search": "Buscar usuarios",
