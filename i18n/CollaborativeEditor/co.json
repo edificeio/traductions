@@ -40,7 +40,7 @@
   "group.Discipline": "=VLOOKUP(A16, Actualites!$A$1:$H$168, 8, FALSE)",
   "group.Func": "=VLOOKUP(A17, Actualites!$A$1:$H$168, 8, FALSE)",
   "group.Guest": "=VLOOKUP(A18, Actualites!$A$1:$H$168, 8, FALSE)",
-  "group.HeadTeacher": "=VLOOKUP(A19, Actualites!$A$1:$H$168, 8, FALSE)",
+  "group.HeadTeacher": "I prufessori principali di {0}.",
   "group.Personnel": "=VLOOKUP(A20, Actualites!$A$1:$H$168, 8, FALSE)",
   "group.Relative": "=VLOOKUP(A21, Actualites!$A$1:$H$168, 8, FALSE)",
   "group.Student": "=VLOOKUP(A22, Actualites!$A$1:$H$168, 8, FALSE)",
