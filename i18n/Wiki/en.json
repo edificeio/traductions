@@ -280,7 +280,7 @@
   "wiki.toast.error.restore.page": "Your page could not be restored",
   "wiki.toast.error.save.page": "Your page could not be saved",
   "wiki.toast.success.create.comment": "Your comment was saved",
-  "wiki.toast.success.delete.comment": "Your comment was deleted",
+  "wiki.toast.success.delete.comment": "The comment has been deleted",
   "wiki.toast.success.delete.page": "Your page was deleted",
   "wiki.toast.success.duplicate.page": "Your page was duplicated",
   "wiki.toast.success.duplicate.page.multiple": "Your page has been successfully duplicated to [[count]] Courses and Wiki",

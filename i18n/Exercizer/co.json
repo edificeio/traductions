@@ -141,7 +141,7 @@
   "exercizer.export.desc": "Attinzioni, u furmatu moodle (.xml) ùn pidda micca in carica tutti i tippi di quistioni, quissi allistinati quì suttu ùn sarani spurtati",
   "exercizer.export.format": "à u furmatu moodle",
   "exercizer.export.lightbox.choice1": "I punteghji automatichi, finali è cumenti pà elevu - <em>furmatu CSV</em>",
-  "exercizer.export.lightbox.choice2": "I risposti cumpletti (fora di zoni da riempia) pà elevu - <em>furmatu CSV</em>",
+  "exercizer.export.lightbox.choice2": "Risposte cumplette per studiente (e dumande cù i spazii vuoti da riempie seranu ignorate) - <em>furmatu CSV</em>",
   "exercizer.export.lightbox.question": "Vuleti spurtà :",
   "exercizer.export.lightbox.title": "Spurtà i statistichi",
   "exercizer.export.student.name": "Nomu di l'elevu",

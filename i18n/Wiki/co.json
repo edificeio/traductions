@@ -280,7 +280,7 @@
   "wiki.toast.error.restore.page": "A vostra pagina ùn pudia esse restaurata",
   "wiki.toast.error.save.page": "A vostra pagina ùn pudia esse salvata",
   "wiki.toast.success.create.comment": "U vostru cumentu hè statu arregistratu bè",
-  "wiki.toast.success.delete.comment": "U vostru cumentu hè statu sguassatu",
+  "wiki.toast.success.delete.comment": "U cummentariu hè statu sguassatu cù successu.",
   "wiki.toast.success.delete.page": "A vostra pagina hè stata sguassata",
   "wiki.toast.success.duplicate.page": "A vostra pagina hè stata duplicata cù successu",
   "wiki.toast.success.duplicate.page.multiple": "A vostra pagina hè stata duplicata cù successu à [[count]] Corsi è Wiki",

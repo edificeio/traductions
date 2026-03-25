@@ -280,7 +280,7 @@
   "wiki.toast.error.restore.page": "Ihre Seite konnte nicht wiederhergestellt werden",
   "wiki.toast.error.save.page": "Ihre Seite konnte nicht gespeichert werden",
   "wiki.toast.success.create.comment": "Ihr Kommentar wurde erfolgreich gespeichert",
-  "wiki.toast.success.delete.comment": "Ihr Kommentar wurde erfolgreich gelöscht",
+  "wiki.toast.success.delete.comment": "Der Kommentar wurde tatsächlich gelöscht",
   "wiki.toast.success.delete.page": "Ihre Seite wurde erfolgreich gelöscht",
   "wiki.toast.success.duplicate.page": "Ihre Seite wurde erfolgreich dupliziert",
   "wiki.toast.success.duplicate.page.multiple": "Ihre Seite wurde erfolgreich in [[count]] Kurse und Wiki dupliziert",

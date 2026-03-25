@@ -141,7 +141,7 @@
   "exercizer.export.desc": "Atención: el formato moodle (.xml) no admite todo tipo de preguntas y las que se enumeran a continuación no se exportarán.",
   "exercizer.export.format": "formato moodle",
   "exercizer.export.lightbox.choice1": "Las puntuaciones automáticas, finales y comentarios por alumno - <em>formato CSV</em>",
-  "exercizer.export.lightbox.choice2": "Las respuestas completas (excluyendo los campos vacíos) por alumno - <em>formato CSV</em>",
+  "exercizer.export.lightbox.choice2": "Respuestas completas por alumno (se ignorarán las preguntas que se rellenen con espacios en blanco) - <em>formato CSV</em>.",
   "exercizer.export.lightbox.question": "Desea exportar:",
   "exercizer.export.lightbox.title": "Exportar estadísticas",
   "exercizer.export.student.name": "Nombre del alumno",

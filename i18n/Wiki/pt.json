@@ -280,7 +280,7 @@
   "wiki.toast.error.restore.page": "Não foi possível restaurar a página",
   "wiki.toast.error.save.page": "Não foi possível salvar a página",
   "wiki.toast.success.create.comment": "O comentário foi salvo",
-  "wiki.toast.success.delete.comment": "O comentário foi apagado",
+  "wiki.toast.success.delete.comment": "O comentário foi eliminado",
   "wiki.toast.success.delete.page": "A página foi apagada com sucesso",
   "wiki.toast.success.duplicate.page": "A página foi duplicada com sucesso",
   "wiki.toast.success.duplicate.page.multiple": "Sua página foi duplicada com sucesso para [[count]] Cursos e Wiki",

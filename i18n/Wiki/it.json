@@ -280,7 +280,7 @@
   "wiki.toast.error.restore.page": "Non è stato possibile ripristinare la tua pagina",
   "wiki.toast.error.save.page": "Non è stato possibile salvare la tua pagina",
   "wiki.toast.success.create.comment": "Il tuo commento è stato salvato correttamente",
-  "wiki.toast.success.delete.comment": "Il tuo commento è stato eliminato correttamente",
+  "wiki.toast.success.delete.comment": "Il commento è stato cancellato",
   "wiki.toast.success.delete.page": "La tua pagina è stata eliminata correttamente",
   "wiki.toast.success.duplicate.page": "La tua pagina è stata duplicata correttamente",
   "wiki.toast.success.duplicate.page.multiple": "La tua pagina è stata duplicata correttamente in [[count]] Corsi e Wiki",
