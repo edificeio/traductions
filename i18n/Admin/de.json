@@ -992,6 +992,8 @@
   "notify.user.create.error.title": "Fehler bei der Erstellung",
   "notify.user.create.manual-group-link.error.content": "Der Benutzer konnte nicht zu den manuellen Gruppen hinzugefügt werden, die mit seinen Funktionen verknüpft sind.",
   "notify.user.create.manual-group-link.error.title": "Fehler bei der Zuordnung zu manuellen Gruppen",
+  "notify.user.create.manual-group-link.success.content": "Der Benutzer wurde tatsächlich zu den manuellen Gruppen hinzugefügt, die mit seinen Funktionen verknüpft sind.",
+  "notify.user.create.manual-group-link.success.title": "Zuordnung zu manuellen Gruppen durchgeführt",
   "notify.user.create.title": "Erstellung erfolgt",
   "notify.user.delete.content": "Der Benutzer {{user}} wurde erfolgreich gelöscht.",
   "notify.user.delete.error.content": "Der Benutzer {{user}} konnte nicht gelöscht werden.",

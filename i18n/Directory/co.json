@@ -769,6 +769,7 @@
   "phone.hi": "Bonghjornu,",
   "phone.hi.withname": "Bonghjornu {{displayName}}, ",
   "phone.signature": "A squatra Edifice",
+  "phone.validation.error.empty": "Un numeru di telefunu hè necessariu",
   "phone.validation.message.body": "U vosciu codici di virificazioni di numaru di telefonu hè",
   "prive": "Ùn seti chè vo à veda st'infurmazioni",
   "pronote.id": "Pronote-ID",

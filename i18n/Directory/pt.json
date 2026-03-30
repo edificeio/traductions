@@ -769,6 +769,7 @@
   "phone.hi": "Oi,",
   "phone.hi.withname": "Oi {{displayName}}, ",
   "phone.signature": "A Edifice Education",
+  "phone.validation.error.empty": "O número de telefone é obrigatório",
   "phone.validation.message.body": "O código de verificação do seu número de celular é",
   "prive": "Esta informação só pode ser visualizada por você",
   "pronote.id": "Nome de usuário Pronote",

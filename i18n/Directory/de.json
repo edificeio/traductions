@@ -769,6 +769,7 @@
   "phone.hi": "Hallo,",
   "phone.hi.withname": "Guten Tag {{displayName}},",
   "phone.signature": "Das Edifice Team",
+  "phone.validation.error.empty": "Die Telefonnummer wird benötigt",
   "phone.validation.message.body": "Ihr Code zur Überprüfung der Telefonnummer lautet",
   "prive": "Diese Information ist nur für Sie sichtbar",
   "pronote.id": "Pronote-ID",

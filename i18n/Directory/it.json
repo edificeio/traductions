@@ -769,6 +769,7 @@
   "phone.hi": "Ciao,",
   "phone.hi.withname": "Ciao {{displayName}}, ",
   "phone.signature": "Il Team Edifice",
+  "phone.validation.error.empty": "Il numero di telefono è richiesto",
   "phone.validation.message.body": "Il codice di verifica del tuo telefono cellulare è",
   "prive": "Questa informazione è visibile solo a te",
   "pronote.id": "Nome utente Pronote",
