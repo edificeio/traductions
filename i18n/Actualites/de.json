@@ -12,7 +12,7 @@
   "actualites.adminThreads.modal.delete": "Löschen Sie",
   "actualites.adminThreads.modal.delete.error": "Der Thread konnte nicht gelöscht werden.",
   "actualites.adminThreads.modal.delete.paragraph": "Sind Sie sicher, dass Sie den Thread löschen möchten?",
-  "actualites.adminThreads.modal.delete.paragraph.many": "Sind Sie sicher, dass Sie den Thread löschen möchten?\nDadurch werden alle [[count]] kommenden oder veröffentlichten Nachrichten, die mit diesem Thread verknüpft sind, gelöscht.",
+  "actualites.adminThreads.modal.delete.paragraph.many": "🚨 ACHTUNG: Sind Sie sicher, dass Sie diesen Thread für ALLE Benutzer löschen wollen?\nDadurch werden auch [[count]] kommende oder veröffentlichte Nachrichten, die mit diesem Thread verknüpft sind, gelöscht.",
   "actualites.adminThreads.modal.delete.paragraph.none": "Sind Sie sicher, dass Sie den Thread löschen möchten?\nEs gibt keine Neuigkeiten in dem Thread, Sie können ihn also getrost löschen.",
   "actualites.adminThreads.modal.delete.paragraph.one": "Sind Sie sicher, dass Sie den Thread löschen möchten? Wenn Sie den Thread löschen, werden auch die Nachrichten gelöscht.",
   "actualites.adminThreads.modal.delete.success": "Thread erfolgreich gelöscht.",

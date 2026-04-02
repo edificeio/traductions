@@ -12,7 +12,7 @@
   "actualites.adminThreads.modal.delete": "Cancellare",
   "actualites.adminThreads.modal.delete.error": "Non è stato possibile cancellare la discussione.",
   "actualites.adminThreads.modal.delete.paragraph": "Sei sicuro di voler cancellare il thread?",
-  "actualites.adminThreads.modal.delete.paragraph.many": "Sei sicuro di voler cancellare il feed?\nIn questo modo si cancelleranno tutte le notizie in arrivo o pubblicate [[count]] collegate a questo feed.",
+  "actualites.adminThreads.modal.delete.paragraph.many": "🚨 ATTENZIONE: sei sicuro di voler cancellare questo feed per TUTTI gli utenti?\nIn questo modo verranno cancellate le notizie in arrivo o pubblicate relative a questo feed.",
   "actualites.adminThreads.modal.delete.paragraph.none": "Siete sicuri di voler eliminare il feed?\nNon ci sono notizie nel feed, quindi potete eliminarlo senza problemi.",
   "actualites.adminThreads.modal.delete.paragraph.one": "Siete sicuri di voler eliminare il feed? L'eliminazione del feed comporta la cancellazione di una notizia.",
   "actualites.adminThreads.modal.delete.success": "Filo cancellato con successo.",

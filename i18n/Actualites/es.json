@@ -12,7 +12,7 @@
   "actualites.adminThreads.modal.delete": "Eliminar",
   "actualites.adminThreads.modal.delete.error": "No se ha podido eliminar el hilo.",
   "actualites.adminThreads.modal.delete.paragraph": "¿Seguro que quieres borrar el hilo?",
-  "actualites.adminThreads.modal.delete.paragraph.many": "¿Estás seguro de que quieres borrar el feed?\nAl hacerlo, se eliminarán todas las noticias [[count]] próximas o publicadas vinculadas a este feed.",
+  "actualites.adminThreads.modal.delete.paragraph.many": "🚨 ADVERTENCIA: ¿estás seguro de que quieres eliminar este feed para TODOS los usuarios?\nSi lo haces, se borrarán [[count]] las noticias próximas o publicadas relacionadas con este feed.",
   "actualites.adminThreads.modal.delete.paragraph.none": "¿Seguro que quieres borrar el feed?\nNo hay noticias en el feed, así que puedes borrarlo sin miedo.",
   "actualites.adminThreads.modal.delete.paragraph.one": "¿Estás seguro de que quieres borrar el feed? Al borrar el feed se borrará una noticia.",
   "actualites.adminThreads.modal.delete.success": "Cable borrado con éxito.",

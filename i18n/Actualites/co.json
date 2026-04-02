@@ -12,7 +12,7 @@
   "actualites.adminThreads.modal.delete": "Scaccià",
   "actualites.adminThreads.modal.delete.error": "U filu ùn hà pussutu esse sguassatu.",
   "actualites.adminThreads.modal.delete.paragraph": "Sì sicuru chì vulete sguassà u filu?",
-  "actualites.adminThreads.modal.delete.paragraph.many": "Site sicuru di vulè sguassà u filu ?\nQuesta azzione hà da purtà à [[count]] a cancellazione di qualsiasi nutizia futura o publicata in leia cù questu filu.",
+  "actualites.adminThreads.modal.delete.paragraph.many": "🚨 ATTENZIONE: Site sicuru di vulè sguassà stu filu per TUTTI l'utilizatori ?\nQuesta azzione sguassà qualsiasi [[count]] nutizie future o publicate relative à stu filu.",
   "actualites.adminThreads.modal.delete.paragraph.none": "Site sicuru di vulè sguassà u filu ?\nÙn ci hè nisuna nutizia in u filu, pudete sguassà lu senza preoccupazione.",
   "actualites.adminThreads.modal.delete.paragraph.one": "Site sicuru di vulè sguassà u filu ? Sguassà u filu eliminerà a nutizia.",
   "actualites.adminThreads.modal.delete.success": "U filu hè statu sguassatu cù successu.",

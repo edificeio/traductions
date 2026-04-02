@@ -12,7 +12,7 @@
   "actualites.adminThreads.modal.delete": "Eliminar",
   "actualites.adminThreads.modal.delete.error": "Não foi possível apagar o tópico.",
   "actualites.adminThreads.modal.delete.paragraph": "Tens a certeza de que queres apagar o tópico?",
-  "actualites.adminThreads.modal.delete.paragraph.many": "Tem a certeza de que pretende apagar o feed?\nSe o fizer, elimina todas as notícias futuras ou publicadas [[count]] ligadas a este feed.",
+  "actualites.adminThreads.modal.delete.paragraph.many": "AVISO: tem a certeza de que pretende apagar este feed para TODOS os utilizadores?\nSe o fizeres, irás eliminar as notícias futuras ou publicadas relacionadas com este feed.",
   "actualites.adminThreads.modal.delete.paragraph.none": "Tem a certeza de que pretende apagar o feed?\nNão existem notícias no feed, pelo que pode eliminá-lo sem receio.",
   "actualites.adminThreads.modal.delete.paragraph.one": "Tem a certeza de que pretende apagar o feed? A eliminação do feed resultará na eliminação de um item de notícias.",
   "actualites.adminThreads.modal.delete.success": "Fio eliminado com sucesso.",

@@ -12,7 +12,7 @@
   "actualites.adminThreads.modal.delete": "Delete",
   "actualites.adminThreads.modal.delete.error": "The thread could not be removed.",
   "actualites.adminThreads.modal.delete.paragraph": "Are you sure you want to delete the thread?",
-  "actualites.adminThreads.modal.delete.paragraph.many": "Are you sure you want to delete the feed?\nThis action will delete any upcoming or published [[count]] news related to this feed.",
+  "actualites.adminThreads.modal.delete.paragraph.many": "🚨 ATTENTION: are you sure you want to delete this feed for ALL users?\nThis action will result in the deletion of [[count]] upcoming or published news related to this thread.",
   "actualites.adminThreads.modal.delete.paragraph.none": "Are you sure you want to delete the feed?\nThere are no news items in the feed, so you can safely delete it.",
   "actualites.adminThreads.modal.delete.paragraph.one": "Are you sure you want to delete the feed? Deleting the feed will result in the deletion of a news item.",
   "actualites.adminThreads.modal.delete.success": "Thread successfully deleted.",
