@@ -178,6 +178,7 @@
   "rbs.booking.periodic.delete.details": "Das ausgewählte Zeitfenster",
   "rbs.booking.periodic.delete.this_and_future_occurrence": "Alles löschen",
   "rbs.booking.periodic.delete.this_occurrence": "Löschen",
+  "rbs.booking.process.conflict": "Diese Reservierung kann nicht bestätigt werden, da sie mit einer bereits bestätigten Reservierung für diesen Slot in Konflikt steht.",
   "rbs.booking.refuse": "Ablehnen",
   "rbs.booking.refuse.multi.begin": "Ablehnen die ",
   "rbs.booking.refuse.multi.end": " Reservierungen?",

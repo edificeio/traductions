@@ -178,6 +178,7 @@
   "rbs.booking.periodic.delete.details": "Período seleccionado",
   "rbs.booking.periodic.delete.this_and_future_occurrence": "Eliminar todo",
   "rbs.booking.periodic.delete.this_occurrence": "Eliminar todo",
+  "rbs.booking.process.conflict": "Esta reserva no se puede validar porque entra en conflicto con una reserva ya validada para esta franja horaria.",
   "rbs.booking.refuse": "Rechazar",
   "rbs.booking.refuse.multi.begin": "¿Rechazar las ",
   "rbs.booking.refuse.multi.end": " reservas?",

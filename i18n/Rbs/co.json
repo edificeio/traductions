@@ -178,6 +178,7 @@
   "rbs.booking.periodic.delete.details": "L'urariu silizziunatu",
   "rbs.booking.periodic.delete.this_and_future_occurrence": "Scaccià tuttu",
   "rbs.booking.periodic.delete.this_occurrence": "Scaccià ",
+  "rbs.booking.process.conflict": "Sta riservazione ùn pò esse validata perchè hè in cunflittu cù una riservazione digià validata per questu intervallu orariu.",
   "rbs.booking.refuse": "Rifusà",
   "rbs.booking.refuse.multi.begin": "Rifusà i",
   "rbs.booking.refuse.multi.end": "risirvazioni ?",

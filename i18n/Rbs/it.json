@@ -178,6 +178,7 @@
   "rbs.booking.periodic.delete.details": "Periodo selezionato",
   "rbs.booking.periodic.delete.this_and_future_occurrence": "Cancella tutto",
   "rbs.booking.periodic.delete.this_occurrence": "Cancella ",
+  "rbs.booking.process.conflict": "Questa prenotazione non può essere convalidata perché è in conflitto con una prenotazione già convalidata per questo slot.",
   "rbs.booking.refuse": "Rifiuta",
   "rbs.booking.refuse.multi.begin": "Rifiutare le ",
   "rbs.booking.refuse.multi.end": " prenotazioni?",

@@ -209,6 +209,8 @@
   "noReply.enabled.warning.recipient": "The sender has deactivated the possibility of replying to the message.",
   "noReply.enabled.warning.sender": "You have disabled replies to this message.",
   "nosubject": "(No subject)",
+  "onboarding.modal.clean.text": "From June 1, 2026, messages in your inbox will be deleted automatically 3 years after the date they were sent. To keep them, simply put them away in a folder.<br /><br />This action frees up your storage space and saves 8 tons of CO₂ per year. Remember to file your important messages now and regularly!",
+  "onboarding.modal.clean.title": "Sorting your messages",
   "onboarding.modal.screen1.alt": "Illustration of a magic wand transforming a web application",
   "onboarding.modal.screen1.text": "Your Messaging app is evolving to become simpler and more intuitive. Integrate multimedia content more easily with the new text editor. Also discover other improvements designed to make your daily life easier!",
   "onboarding.modal.screen1.title": "Messaging gets a facelift!",

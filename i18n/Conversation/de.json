@@ -209,6 +209,8 @@
   "noReply.enabled.warning.recipient": "Der Absender hat die Möglichkeit, auf seine Nachricht zu antworten, deaktiviert.",
   "noReply.enabled.warning.sender": "Sie haben die Möglichkeit, auf diese Nachricht zu antworten, deaktiviert.",
   "nosubject": "(Kein Betreff)",
+  "onboarding.modal.clean.text": "Ab dem 1. Juni 2026 werden die Nachrichten in Ihrem Posteingang 3 Jahre nach dem Datum, an dem sie gesendet wurden, automatisch gelöscht. Um sie aufzubewahren, können Sie sie einfach in einem Ordner ablegen.<br /><br />Diese Maßnahme macht Ihren Speicherplatz frei und spart 8 Tonnen CO₂ pro Jahr ein. Denken Sie daran, Ihre wichtigen Nachrichten jetzt und regelmäßig abzulegen!",
+  "onboarding.modal.clean.title": "Sortieren Sie Ihre Nachrichten",
   "onboarding.modal.screen1.alt": "Illustration eines Zauberstabs, der eine Webanwendung verwandelt",
   "onboarding.modal.screen1.text": "Ihre Messaging-App wird immer einfacher und intuitiver. Integrieren Sie Multimedia-Inhalte einfacher mit dem neuen Texteditor. Entdecken Sie außerdem weitere Verbesserungen, die Ihnen den Alltag erleichtern!",
   "onboarding.modal.screen1.title": "Der Messenger bekommt ein neues Gesicht!",

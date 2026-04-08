@@ -209,6 +209,8 @@
   "noReply.enabled.warning.recipient": "Il mittente ha disattivato l'opzione di risposta al messaggio.",
   "noReply.enabled.warning.sender": "Hai disattivato la possibilità di rispondere a questo messaggio.",
   "nosubject": "(Nessun oggetto)",
+  "onboarding.modal.clean.text": "Dal 1° giugno 2026, i messaggi nella casella di posta elettronica verranno eliminati automaticamente 3 anni dopo la data di invio. Per conservarli, basta riporli in una cartella.<br /><br />Questa azione libera spazio di archiviazione e fa risparmiare 8 tonnellate di CO₂ all'anno. Pensate ad archiviare i vostri messaggi importanti ora e regolarmente!",
+  "onboarding.modal.clean.title": "Ordinamento dei messaggi",
   "onboarding.modal.screen1.alt": "Illustrazione di una bacchetta magica che trasforma un'applicazione web",
   "onboarding.modal.screen1.text": "La tua app di messaggistica si sta evolvendo per diventare più semplice e intuitiva. Integra i contenuti multimediali più facilmente con il nuovo editor di testo. Scopri anche altri miglioramenti pensati per semplificarti la vita quotidiana!",
   "onboarding.modal.screen1.title": "Messaggistica si rinnova!",

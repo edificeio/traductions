@@ -178,6 +178,7 @@
   "rbs.booking.periodic.delete.details": "Selected period",
   "rbs.booking.periodic.delete.this_and_future_occurrence": "Delete all",
   "rbs.booking.periodic.delete.this_occurrence": "Delete",
+  "rbs.booking.process.conflict": "This booking cannot be validated, as it conflicts with a booking already validated in this slot.",
   "rbs.booking.refuse": "Decline",
   "rbs.booking.refuse.multi.begin": "Decline the",
   "rbs.booking.refuse.multi.end": " reservations?",
