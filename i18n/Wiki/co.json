@@ -61,6 +61,8 @@
   "wiki.all.pages": "Tutti i pagini",
   "wiki.assistant.ai.step1.description": "Sceglite u livellu è a materia di u vostru corsu",
   "wiki.assistant.ai.step1.level": "Livellu",
+  "wiki.assistant.ai.step1.level.college": "Culleghju",
+  "wiki.assistant.ai.step1.level.lycee": "Liceu",
   "wiki.assistant.ai.step1.select.level": "-- Sceglite un livellu --",
   "wiki.assistant.ai.step1.select.sequence": "-- Sceglite una sequenza --",
   "wiki.assistant.ai.step1.select.subject": "-- Sceglite una materia da insignà --",

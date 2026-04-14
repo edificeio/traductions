@@ -61,6 +61,8 @@
   "wiki.all.pages": "Tutte le pagine",
   "wiki.assistant.ai.step1.description": "Scegliere il livello e la materia del corso",
   "wiki.assistant.ai.step1.level": "Livello",
+  "wiki.assistant.ai.step1.level.college": "College",
+  "wiki.assistant.ai.step1.level.lycee": "Liceo",
   "wiki.assistant.ai.step1.select.level": "-- Scegliere un livello --",
   "wiki.assistant.ai.step1.select.sequence": "-- Scegliere una sequenza --",
   "wiki.assistant.ai.step1.select.subject": "-- Scegliere una materia di insegnamento --",
