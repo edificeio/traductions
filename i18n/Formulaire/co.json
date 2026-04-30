@@ -336,7 +336,7 @@
   "formulaire.read": "Accessu",
   "formulaire.recap": "Ricapitulativu",
   "formulaire.remind": "Ramentu",
-  "formulaire.remind.default.body": "<div>Bonghjornu,<br><br>Ùn eti ancu rispostu à u furmulariu siguenti : <a href=\"{0}\">{1}</a><br><br>Curdialamenti.</div>",
+  "formulaire.remind.default.body": "<div>Bonghjornu,<br><br>Ùn eti ancu rispostu à u furmulariu siguenti : <a href=\"{{0}}\">{{1}}</a><br><br>Curdialamenti.</div>",
   "formulaire.remind.default.subject": "T'aveti un furmulariu in attesa di risposta",
   "formulaire.remind.description.multipleFalse": "U missaghju di richjamu hà da essa trasmissu à tutti l'utilizatori ch'ùn ani ancu rispostu à u furmulariu.",
   "formulaire.remind.description.multipleTrue": "U missaghju di richjamu hà da essa trasmissu à tutti l'utilizatori à qualissi hè statu mandatu u furmulariu.",

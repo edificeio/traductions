@@ -336,7 +336,7 @@
   "formulaire.read": "Accesso",
   "formulaire.recap": "Riepilogo",
   "formulaire.remind": "Reminder",
-  "formulaire.remind.default.body": "<div>Ciao,<br><br>Non hai ancora risposto al seguente questionario : <a href=\"{0}\">{1}</a><br><br>Cordialmente.</div>",
+  "formulaire.remind.default.body": "<div>Ciao,<br><br>Non hai ancora risposto al seguente questionario : <a href=\"{{0}}\">{{1}}</a><br><br>Cordialmente.</div>",
   "formulaire.remind.default.subject": "Hai un questionario in attesa di risposte",
   "formulaire.remind.description.multipleFalse": "Un promemoria verrà inviato a tutti gli utenti che non hanno ancora risposto al questionario",
   "formulaire.remind.description.multipleTrue": "Un promemoria verrà inviato a tutti gli utenti ai quali è stato inviato il questionario",

@@ -336,7 +336,7 @@
   "formulaire.read": "Acceso",
   "formulaire.recap": "Resumen\n",
   "formulaire.remind": "Recordatorio",
-  "formulaire.remind.default.body": "<div>Hola:<br><br>Todavía no ha contestado al formulario siguiente: <a href=\"{0}\">{1}</a><br><br>Saludos.</div>",
+  "formulaire.remind.default.body": "<div>Hola:<br><br>Todavía no ha contestado al formulario siguiente: <a href=\"{{0}}\">{{1}}</a><br><br>Saludos.</div>",
   "formulaire.remind.default.subject": "Tiene un formulario pendiente de respuesta",
   "formulaire.remind.description.multipleFalse": "El mensaje recordatorio se enviará a todos los usuarios que aún no hayan contestado al formulario.",
   "formulaire.remind.description.multipleTrue": "El mensaje recordatorio se enviará a todos los usuarios que hayan recibido el formulario.",
