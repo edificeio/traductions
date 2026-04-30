@@ -280,6 +280,7 @@
   "formulaire.public": "Public",
   "formulaire.question.add.choice.other.link": "\"Others\" field",
   "formulaire.question.add.choice.other.text": "or add one",
+  "formulaire.question.creation.error.type": "Unsupported question type : {{questionType}}",
   "formulaire.question.cursor.default.max.val": "10",
   "formulaire.question.cursor.default.min.val": "1",
   "formulaire.question.cursor.default.step": "1",

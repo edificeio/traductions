@@ -280,6 +280,7 @@
   "formulaire.public": "Pubblico",
   "formulaire.question.add.choice.other.link": "campo \"Altri\"",
   "formulaire.question.add.choice.other.text": "o aggiungere un",
+  "formulaire.question.creation.error.type": "Tipo di domanda non supportata : {{questionType}}",
   "formulaire.question.cursor.default.max.val": "10",
   "formulaire.question.cursor.default.min.val": "1",
   "formulaire.question.cursor.default.step": "1",

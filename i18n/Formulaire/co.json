@@ -280,6 +280,7 @@
   "formulaire.public": "Publicu",
   "formulaire.question.add.choice.other.link": "campu \"Altri\"",
   "formulaire.question.add.choice.other.text": "o aghjunghja un",
+  "formulaire.question.creation.error.type": "Tipu di quistione micca supportatu: {{questionType}}",
   "formulaire.question.cursor.default.max.val": "10",
   "formulaire.question.cursor.default.min.val": "1",
   "formulaire.question.cursor.default.step": "1",
