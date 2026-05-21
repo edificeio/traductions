@@ -1,4 +1,9 @@
 {
+  "Guest": "Guest",
+  "Personnel": "Staff",
+  "Relative": "Relative",
+  "Student": "Student",
+  "Teacher": "Teacher",
   "choose": "Browse",
   "collection.appHeaderAction.button.newCollection": "New collection",
   "collection.collection": "My collections",

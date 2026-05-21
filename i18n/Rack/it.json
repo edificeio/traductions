@@ -1,4 +1,9 @@
 {
+  "Guest": "Ospite",
+  "Personnel": "Personale",
+  "Relative": "Genitore",
+  "Student": "Studente",
+  "Teacher": "Insegnante",
   "choose": "Sfoglia",
   "collection.appHeaderAction.button.newCollection": "Nuova collezione",
   "collection.collection": "Le mie collezioni",

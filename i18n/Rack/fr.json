@@ -1,4 +1,9 @@
 {
+  "Guest": "Invité",
+  "Personnel": "Personnel",
+  "Relative": "Parent",
+  "Student": "Élève",
+  "Teacher": "Enseignant",
   "choose": "Parcourir",
   "collection.appHeaderAction.button.newCollection": "Nouvelle collecte",
   "collection.collection": "Mes collectes",

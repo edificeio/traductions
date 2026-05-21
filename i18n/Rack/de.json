@@ -1,4 +1,9 @@
 {
+  "Guest": "Gast",
+  "Personnel": "Personal",
+  "Relative": "Elternteil",
+  "Student": "Schüler",
+  "Teacher": "Lehrperson",
   "choose": "Durchsuchen",
   "collection.appHeaderAction.button.newCollection": "Neue Sammlung",
   "collection.collection": "Meine Sammlungen",
