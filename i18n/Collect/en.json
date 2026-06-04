@@ -77,6 +77,6 @@
   "collection.wizard.create.form.title": "Name",
   "collection.wizard.create.form.title.placeholder": "Name of collection",
   "collection.wizard.form.title": "Creating the collection",
-  "collection.wizard.members.alert.message": "You can create the collection without recipients and add some later. Only <strong>students</strong> and <strong>parents</strong> can be added to the collection.",
+  "collection.wizard.members.alert.message": "You can create the collection without recipients and add new ones later.",
   "collection.wizard.members.title": "Sharing the collection"
 }

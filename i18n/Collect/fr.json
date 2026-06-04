@@ -77,6 +77,6 @@
   "collection.wizard.create.form.title": "Nom",
   "collection.wizard.create.form.title.placeholder": "Nom de la collecte",
   "collection.wizard.form.title": "Création de la collecte",
-  "collection.wizard.members.alert.message": "Vous pouvez créer la collecte sans destinataires et en ajouter plus tard. Seuls les <strong>élèves</strong> et les <strong>parents</strong> peuvent être ajoutés à la collecte.",
+  "collection.wizard.members.alert.message": "Vous pouvez créer la collecte sans destinataires et en ajouter plus tard.",
   "collection.wizard.members.title": "Partage de la collecte"
 }

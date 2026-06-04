@@ -77,6 +77,6 @@
   "collection.wizard.create.form.title": "Nome",
   "collection.wizard.create.form.title.placeholder": "Nome della collezione",
   "collection.wizard.form.title": "Creazione della collezione",
-  "collection.wizard.members.alert.message": "È possibile creare la raccolta senza destinatari e aggiungerne alcuni in seguito. Solo gli <strong>studenti</strong> e i <strong>genitori</strong> possono essere aggiunti alla raccolta.",
+  "collection.wizard.members.alert.message": "È possibile creare la raccolta senza destinatari e aggiungerli in seguito.",
   "collection.wizard.members.title": "Condividere la collezione"
 }

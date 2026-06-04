@@ -77,6 +77,6 @@
   "collection.wizard.create.form.title": "Name",
   "collection.wizard.create.form.title.placeholder": "Name der Sammlung",
   "collection.wizard.form.title": "Erstellen der Sammlung",
-  "collection.wizard.members.alert.message": "Sie können die Sammlung ohne Empfänger erstellen und später Empfänger hinzufügen. Nur <strong>Schüler</strong> und <strong>Eltern</strong> können der Sammlung hinzugefügt werden.",
+  "collection.wizard.members.alert.message": "Sie können die Sammlung ohne Empfänger erstellen und später weitere Empfänger hinzufügen.",
   "collection.wizard.members.title": "Teilen der Sammlung"
 }
