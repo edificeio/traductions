@@ -760,6 +760,8 @@
   "timeline.archive.success": "Vous pouvez télécharger l'archive : ",
   "timeline.archive.success.warning": "Ce lien est utilisable aujourd'hui pour une seule utilisation. Pour obtenir un autre lien, veuillez relancer un nouvel export.",
   "timeline.assistancetic-notification": "Votre ticket d'incident a été créé. Veuillez garder votre code {{ticketNumber}}",
+  "timeline.beta.hide.error": "Erreur de paramétrage de la page d'accueil",
+  "timeline.beta.message.new": "Et si votre accueil était plus moderne ? La nouvelle version est là. Testez-la, vous pouvez revenir à tout moment.",
   "timeline.beta.switch.error": "Erreur de paramétrage de la page d'accueil",
   "timeline.beta.switch.new": "Basculer vers la nouvelle page d'accueil",
   "timeline.beta.switch.previous": "Basculer vers la page d'accueil classique",
