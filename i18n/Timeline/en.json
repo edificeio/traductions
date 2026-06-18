@@ -760,6 +760,8 @@
   "timeline.archive.success": "You can download the archive: ",
   "timeline.archive.success.warning": "This link can be used one single time today. To receive another link, please start export again.",
   "timeline.assistancetic-notification": "Your incident ticket has been created. Please keep your code {{ticketNumber}}",
+  "timeline.beta.hide.error": "Home page settings error",
+  "timeline.beta.message.new": "What if your homepage were more modern? The new version is here. Give it a try—you can always go back at any time.",
   "timeline.beta.switch.error": "Home page settings error",
   "timeline.beta.switch.new": "Switch to new home page",
   "timeline.beta.switch.previous": "Switch to classic home page",

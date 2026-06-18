@@ -760,6 +760,8 @@
   "timeline.archive.success": "Puede descargar el archivo: ",
   "timeline.archive.success.warning": "Este vínculo se utiliza actualmente para un solo uso. Para obtener otro vínculo, inicie una nueva exportación.",
   "timeline.assistancetic-notification": "Su ticket de incidencia ha sido creado. Por favor, guarde su código {{ticketNumber}}",
+  "timeline.beta.hide.error": "Error de configuración de la página de inicio",
+  "timeline.beta.message.new": "¿Y si tu página de inicio fuera más moderna? Ya está disponible la nueva versión. Pruébala; puedes volver a la anterior en cualquier momento.",
   "timeline.beta.switch.error": "Error de configuración de la página de inicio",
   "timeline.beta.switch.new": "Cambiar a la nueva página de inicio",
   "timeline.beta.switch.previous": "Cambiar a la página de inicio clásica",

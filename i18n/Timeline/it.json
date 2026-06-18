@@ -760,6 +760,8 @@
   "timeline.archive.success": "È possibile scaricare l'archivio: ",
   "timeline.archive.success.warning": "Questo link è valido oggi per un singolo utilizzo. Per richiedere un nuovo link, si prega di iniziare una nuova esportazione.",
   "timeline.assistancetic-notification": "La segnalazione di incidente è stata creata. Si prega di conservare il codice {{ticketNumber}}",
+  "timeline.beta.hide.error": "Errore nelle impostazioni della pagina iniziale",
+  "timeline.beta.message.new": "E se la vostra pagina di benvenuto fosse più moderna? La nuova versione è disponibile. Provatela: potete tornare alla versione precedente in qualsiasi momento.",
   "timeline.beta.switch.error": "Errore nelle impostazioni della pagina iniziale",
   "timeline.beta.switch.new": "Passare alla nuova home page",
   "timeline.beta.switch.previous": "Passare alla pagina iniziale classica",

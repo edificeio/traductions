@@ -760,6 +760,8 @@
   "timeline.archive.success": "Sie können das Archiv herunterladen: ",
   "timeline.archive.success.warning": "Dieser Link kann heute einmalig verwendet werden. Um einen neuen Link zu erhalten, starten Sie bitte einen neuen Export.",
   "timeline.assistancetic-notification": "Ihr Vorfallticket wurde erstellt. Bitte behalten Sie Ihren Code {{ticketNumber}}",
+  "timeline.beta.hide.error": "Fehler bei der Einstellung der Startseite",
+  "timeline.beta.message.new": "Wie wäre es mit einer moderneren Startseite? Die neue Version ist da. Probieren Sie sie aus – Sie können jederzeit wieder zur alten Version zurückkehren.",
   "timeline.beta.switch.error": "Fehler bei der Einstellung der Startseite",
   "timeline.beta.switch.new": "Auf die neue Startseite umschalten",
   "timeline.beta.switch.previous": "Zur klassischen Startseite wechseln",

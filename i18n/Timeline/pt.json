@@ -760,6 +760,8 @@
   "timeline.archive.success": "Você pode baixar o arquivo: ",
   "timeline.archive.success.warning": "Este link é utilizável hoje, uma única vez. Para obter um novo link, inicie uma nova exportação.",
   "timeline.assistancetic-notification": "O seu ticket de incidente foi criado. Por favor, guarde o seu código {{ticketNumber}}",
+  "timeline.beta.hide.error": "Erro nas definições da página inicial",
+  "timeline.beta.message.new": "E se a sua página inicial fosse mais moderna? A nova versão já está disponível. Experimente-a; pode voltar à versão anterior a qualquer momento.",
   "timeline.beta.switch.error": "Erro nas definições da página inicial",
   "timeline.beta.switch.new": "Mudar para a nova página inicial",
   "timeline.beta.switch.previous": "Mudar para a página inicial clássica",

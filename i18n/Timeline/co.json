@@ -760,6 +760,8 @@
   "timeline.archive.success": "Pudeti scaricà l'archiviu :",
   "timeline.archive.success.warning": "Stu ligamu hè validu oghji pà un'utilizazioni sola. Pà ottena un altru ligamu, circheti di rilancià una nova spurtazioni.",
   "timeline.assistancetic-notification": "U vostru bigliettu d'incidente hè statu creatu. Per piacè cunservate u vostru codice {{ticketNumber}}",
+  "timeline.beta.hide.error": "Errore di cunfigurazione di a pagina iniziale",
+  "timeline.beta.message.new": "È s'è a vostra zona di ricezione fussi più muderna ? A nova versione hè quì. Pruvatela, pudete vultà in ogni mumentu.",
   "timeline.beta.switch.error": "Errore di cunfigurazione di a pagina iniziale",
   "timeline.beta.switch.new": "Passà à a nova pagina iniziale",
   "timeline.beta.switch.previous": "Passà à a pagina iniziale classica",
