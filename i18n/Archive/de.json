@@ -54,7 +54,7 @@
   "import.drag-drop-info": "Übernehmen Sie Dateien durch Ziehen/Ablegen von Ihrem Gerät oder klicken Sie auf Durchsuchen",
   "import.drop-files": "Dateien ablegen",
   "import.gigabytes": "GB",
-  "import.info": "Importieren Sie Ihre Exportdatei im Format .zip <br /> <strong>Achtung! Diese Datei muss aus dem Tab Export der Anwendung \"Meine Daten\" stammen</strong>.",
+  "import.info": "Laden Sie Ihre Exportdatei im ZIP-Format hoch <br /> <strong>Bitte beachten Sie, dass diese Datei über die Registerkarte „Export“ der Anwendung „Meine Daten“ </strong> erstellt worden sein muss.",
   "import.info.warnpad": "Anmerkung: Der Import von der Anwendung Pad ist derzeit nicht verfügbar.",
   "import.kilobytes": "kB",
   "import.megabytes": "MB",
