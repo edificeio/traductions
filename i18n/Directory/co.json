@@ -1031,7 +1031,7 @@
   "wizard.tooltip.transition": "Uzzioni à silizziunà mentri una nova riintrata sculari",
   "wizard.tooltip.type": " ",
   "wizard.transition": "Cambiamentu d'annata sculari",
-  "wizard.transition.details": "Attinzioni : <br /> - Tutti i classi assenti da l'archiviu ani da essa scacciati. <br /> - I classi è i gruppi di classi esistenti sò scacciati po ricriati. <br /> - I sparteri assuciati à sti classi è sti gruppi sò dinò scacciati. <br /> - I reguli di cumunicazioni sò riinizializati (ritornu à i reguli preditarminati).",
+  "wizard.transition.details": "Attenzione:<br /> - Questa opzione deve esse verificata solu quandu si carica u schedariu di u studiente.<br /> - Tutte e classi mancanti da u schedariu seranu sguassate.<br /> - E classi, i gruppi di classi è i gruppi di funzioni esistenti sò sguassati è dopu ricreati.<br /> - L&#39;azzioni assuciate à queste classi è gruppi sò ancu sguassate.<br /> - E regule di cumunicazione sò resettate (ritornu à e regule predefinite).",
   "wizard.type": "Indicà l'origini di l'archivii chì vo eti da impurtà",
   "wizard.type.BE1D": "Basa elevi 1u gradu (ONDE)",
   "wizard.type.CSV": "CSV",

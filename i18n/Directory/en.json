@@ -1031,7 +1031,7 @@
   "wizard.tooltip.transition": "Option to be selected at the start of a new school year",
   "wizard.tooltip.type": " ",
   "wizard.transition": "Change of school year",
-  "wizard.transition.details": "Please note: <br /> - All classes absent from the file will be deleted. <br /> - Existing classes, class groups, and function groups are deleted and then recreated. <br /> - The things shared with these classes and groups are also deleted. <br /> - The communication rules have been reset (back to default rules).",
+  "wizard.transition.details": "Note: <br /> - This option should only be checked when uploading the student file. <br /> - Any classes not included in the file will be deleted. <br /> - Existing classes, class groups, and function groups are deleted and then recreated. <br /> - The shares associated with these classes and groups are also deleted. <br /> - Communication rules are reset (return to default rules).",
   "wizard.type": "Indicate the source of the files you are going to import",
   "wizard.type.BE1D": "Database for primary school students (ONDE)",
   "wizard.type.CSV": "CSV",

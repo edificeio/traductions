@@ -1031,7 +1031,7 @@
   "wizard.tooltip.transition": "Selecionar opção se for um novo ano escolar",
   "wizard.tooltip.type": " ",
   "wizard.transition": "Mudança de ano escolar",
-  "wizard.transition.details": "Atenção : <br /> - Todas as turmas não contidas no arquivo serão suprimidas. <br /> - As classes, grupos de classes e grupos de funções existentes são eliminados e depois recriados. <br /> - Os compartilhamentos associados a essas turmas e esses grupos também serão apagados. <br /> - As regras de comunicação serão reinicializadas (as regras iniciais serão restauradas).",
+  "wizard.transition.details": "Atenção: <br /> - Esta opção só deve ser assinalada ao carregar o ficheiro dos alunos. <br /> - Todas as turmas que não constarem do ficheiro serão eliminadas. <br /> - As turmas, os grupos de turmas e os grupos de funções existentes são eliminados e, em seguida, recriados. <br /> - As partilhas associadas a essas turmas e grupos também serão eliminadas. <br /> - As regras de comunicação serão reiniciadas (regresso às regras predefinidas).",
   "wizard.type": "Indique a fonte dos arquivos que deseja importar",
   "wizard.type.BE1D": "Base de alunos 1o grau (ONDE)",
   "wizard.type.CSV": "CSV",

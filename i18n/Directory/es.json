@@ -1031,7 +1031,7 @@
   "wizard.tooltip.transition": "Opción para seleccionar durante un nuevo año escolar",
   "wizard.tooltip.type": " ",
   "wizard.transition": "Cambio de año escolar",
-  "wizard.transition.details": "Advertencia: <br /> - se eliminarán todas las clases ausentes del archivo. <br /> - Se eliminan las clases, los grupos de clases y grupos de funciones existentes. <br /> - Las comparticiones asociadas a estas clases y grupos también se eliminan. <br /> - Las reglas de comunicación se restablecen (retorno a las reglas predeterminadas).",
+  "wizard.transition.details": "Atención: <br /> - Esta opción solo debe marcarse al cargar el archivo de alumnos. <br /> - Se eliminarán todas las clases que no figuren en el archivo. <br /> - Las clases, los grupos de clases y los grupos de funciones existentes se eliminan y se vuelven a crear. <br /> - También se eliminarán los recursos compartidos asociados a estas clases y grupos. <br /> - Las reglas de comunicación se restablecerán (se volverá a las configuración predeterminada).",
   "wizard.type": "Indique el origen de los archivos que va a importar",
   "wizard.type.BE1D": "Base de alumnos de 1er grado (ONDE)",
   "wizard.type.CSV": "CSV",
