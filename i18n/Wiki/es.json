@@ -285,7 +285,7 @@
   "wiki.toast.error.restore.page": "No se ha podido restaurar su página",
   "wiki.toast.error.save.page": "No se ha podido guardar su página",
   "wiki.toast.success.create.comment": "Su comentario se ha guardado correctamente",
-  "wiki.toast.success.delete.comment": "El comentario ha sido eliminado",
+  "wiki.toast.success.delete.comment": "Su comentario se ha eliminado correctamente",
   "wiki.toast.success.delete.page": "Su página se ha eliminado correctamente",
   "wiki.toast.success.duplicate.page": "Su página se ha duplicado correctamente",
   "wiki.toast.success.duplicate.page.multiple": "Su página se ha duplicado correctamente en [[count]] Cursos y Wiki",
