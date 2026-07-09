@@ -317,7 +317,7 @@
   "presences.export.lightbox.warning.7": "el archivo se puede descargar directamente después de ser validado.",
   "presences.export.lightbox.warning.8": "También habrá una copia disponible en su espacio documental.",
   "presences.export.new.csv": "Registro de asistencia (CSV)",
-  "presences.export.tocsv": "Exportar CSV",
+  "presences.export.tocsv": "Lista de eventos (CSV)",
   "presences.export.topdf": "Exportar PDF",
   "presences.filter.on": "Filtrar por:",
   "presences.filters": "Filtros",

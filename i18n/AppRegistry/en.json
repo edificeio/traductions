@@ -54,7 +54,7 @@
   "appregistry.clientId": "Client IDs",
   "appregistry.code": "Code",
   "appregistry.confirm.app.deletion": "Please confirm the permanent removal of the application ",
-  "appregistry.connector.opts.header": "<p>The connector settings allow you to share the user authentication with another site so that the user will not need to be reauthenticated.</p><p>This type of link is only possible with certain websites. Check with the support section of this website or the VLE help service to find out the settings to change.</p>",
+  "appregistry.connector.opts.header": "<p>A connector (CAS or OAuth) can be used to propagate the user's authentication to another site so that they do not need to re-authenticate.</p><p>This type of link is only possible with certain websites, such as <a href=\"https://help.edifice.io/hc/en/articles/14545756568092-%C3%89tape-1-Cr%C3%A9ation-et-configuration-du-connecteur-Pronote\" target=\"_blank\" style=\"text-decoration: underline; color:inherit;\">Pronote</a>. Ask the support of the website in question or the ENT Help Desk for the settings to be made.</p>",
   "appregistry.connector.parameters": "Connector settings",
   "appregistry.create": "Create",
   "appregistry.createApp": "Create an application",

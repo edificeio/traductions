@@ -54,7 +54,7 @@
   "appregistry.clientId": "Idintificazioni di u clienti",
   "appregistry.code": "Codici",
   "appregistry.confirm.app.deletion": "Circheti di cunfirmà a supprissioni difinitiva di l'applicazioni ",
-  "appregistry.connector.opts.header": "</p>I parametri di u cunnettori permettini di sparghja l'autentificazioni di l'utilizatori versu un altru situ par ch'ùn avissi bisognu di ricumincià l'autentificazioni.</p><p>Stu tippu di ligamu ùn hè pussibuli chè cù certi siti web. Rinsignetivi accantu à u supportu di u situ web in quistioni o di u sirviziu d'assitenza di l'ENT par cunnoscia i cunfigurazioni da fà.</p>",
+  "appregistry.connector.opts.header": "<p>Un connettore (CAS o OAuth) permette di propagà l'autenticazione di l'utente à un altru situ in modu chì ùn abbia micca bisognu di autenticassi di novu.</p><p> Stu tipu di ligame hè pussibule solu cù certi siti web, cum'è <a href=\"https://help.edifice.io/hc/fr/articles/14545756568092-%C3%89tape-1-Cr%C3%A9ation-et-configuration-du-connecteur-Pronote\" target=\"_blank\" style=\"text-decoration: underline; color:inherit;\">Pronote</a> . Cuntattate a squadra di supportu di u situ web o u serviziu d'assistenza ENT per sapè ne di più nantu à i paràmetri necessarii.</p>",
   "appregistry.connector.parameters": "Cunfigurazioni di u cunnettori",
   "appregistry.create": "Crià",
   "appregistry.createApp": "Crià un'applicazioni",

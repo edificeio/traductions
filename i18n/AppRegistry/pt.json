@@ -54,7 +54,7 @@
   "appregistry.clientId": "Login do cliente",
   "appregistry.code": "Código",
   "appregistry.confirm.app.deletion": "Confirmar a supressão definitiva do aplicativo ",
-  "appregistry.connector.opts.header": "<p>Os parâmetros do conector permitem a utilização da autentificação do usuário em outro site, para que uma nova autentificação não seja necessária.</p><p>Esse tipo de link só funciona em alguns sites. Informe-se com o suporte do site em questão ou no serviço de assistência do AVA sobre os parâmetros a serem digitados.</p>",
+  "appregistry.connector.opts.header": "<p>Um conector (CAS ou OAuth) permite propagar a autenticação do usuário para outro site, evitando que ele precise se autenticar novamente.</p><p>Esse tipo de conexão só é possível com determinados sites, como o <a href=\"https://help.edifice.io/hc/fr/articles/14545756568092-%C3%89tape-1-Cr%C3%A9ation-et-configuration-du-connecteur-Pronote\" target=\"_blank\" style=\"text-decoration: underline; color:inherit;\">Pronote</a>. Consulte o suporte do site em questão ou o serviço de assistência do ENT para saber quais configurações devem ser realizadas.</p>",
   "appregistry.connector.parameters": "Parâmetros do conector",
   "appregistry.create": "Criar",
   "appregistry.createApp": "Criar aplicativo",

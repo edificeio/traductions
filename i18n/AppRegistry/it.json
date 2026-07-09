@@ -54,7 +54,7 @@
   "appregistry.clientId": "Credenziali cliente",
   "appregistry.code": "Codice",
   "appregistry.confirm.app.deletion": "Si prega di confermare la rimozione definitiva dell'applicazione ",
-  "appregistry.connector.opts.header": "<p>Le impostazioni di collegamento consentono di propagare l'autenticazione utente a un altro sito rendendo non necessaria la ri-autenticazione.</p><p>Questo tipo di collegamento è possibile solo per alcuni siti web. Verifica con il supporto tecnico del sito o con l' helpdesk VLE quali impostazioni scegliere.</p>",
+  "appregistry.connector.opts.header": "<p>Un connettore (CAS o OAuth) consente di trasferire l'autenticazione dell'utente a un altro sito, evitando così la necessità di autenticarsi nuovamente.</p><p>Questo tipo di collegamento è possibile solo con determinati siti web, come <a href=\"https://help.edifice.io/hc/fr/articles/14545756568092-%C3%89tape-1-Cr%C3%A9ation-et-configuration-du-connecteur-Pronote\" target=\"_blank\" style=\"text-decoration: underline; color:inherit;\">Pronote</a>. Rivolgiti al supporto del sito web in questione o al servizio di assistenza dell'ENT per conoscere le configurazioni necessarie.</p>",
   "appregistry.connector.parameters": "Impostazioni del connettore",
   "appregistry.create": "Crea",
   "appregistry.createApp": "Crea un'applicazione",

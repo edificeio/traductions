@@ -54,7 +54,7 @@
   "appregistry.clientId": "Client IDs",
   "appregistry.code": "Code",
   "appregistry.confirm.app.deletion": "Bitte bestätigen Sie das endgültige Löschen der Anwendung ",
-  "appregistry.connector.opts.header": "<p>Über die Parameter des Connectors können Sie die Benutzerauthentifizierung an eine andere Website weitergeben, damit der Benutzer sich nicht erneut authentifizieren muss.</p><p>Dieser Linktyp ist nur bei bestimmten Websites möglich. Erkundigen Sie sich wegen der nötigen Einstellungen beim Support der betreffenden Website oder beim Support-Service der ENT.</p>",
+  "appregistry.connector.opts.header": "<p>Ein Connector (CAS oder OAuth) ermöglicht die Übertragung der Benutzerauthentifizierung auf eine andere Website, sodass sich der Benutzer nicht erneut anmelden muss.</p><p>Diese Art der Verknüpfung ist nur bei bestimmten Websites möglich, wie zum Beispiel <a href=\"https://help.edifice.io/hc/fr/articles/14545756568092-%C3%89tape-1-Cr%C3%A9ation-et-configuration-du-connecteur-Pronote\" target=\"_blank\" style=\"text-decoration: underline; color:inherit;\">Pronote</a>. Erkundigen Sie sich beim Support der jeweiligen Website oder beim Support-Team Ihres ENT (Bildungsportal), welche Einstellungen erforderlich sind.</p>",
   "appregistry.connector.parameters": "Parameter des Connectors",
   "appregistry.create": "Erstellen",
   "appregistry.createApp": "Anwendung erstellen",

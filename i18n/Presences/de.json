@@ -317,7 +317,7 @@
   "presences.export.lightbox.warning.7": "the file can be downloaded directly after it is validated.",
   "presences.export.lightbox.warning.8": "A copy will also be available in your Filespace.",
   "presences.export.new.csv": "Anwesenheitsliste (CSV)",
-  "presences.export.tocsv": "CSV export",
+  "presences.export.tocsv": "Ereignisliste (CSV)",
   "presences.export.topdf": "PDF export",
   "presences.filter.on": "Filter for:",
   "presences.filters": "Filters",
