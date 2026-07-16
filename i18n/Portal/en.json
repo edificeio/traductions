@@ -611,7 +611,7 @@
   "explorer.modal.onboarding.trash.title": "The latest from your apps!",
   "explorer.modal.props.btn.cancel.label": "Cancel",
   "explorer.modal.props.btn.record.label": "Save",
-  "explorer.modal.share.alert.community": "You can only remove communities from sharing by going to the community in question.",
+  "explorer.modal.share.alert.community": "If this resource is shared from Communities, sharing is managed from the community concerned.",
   "explorer.modal.share.avatar.me.alt": "My avatar",
   "explorer.modal.share.avatar.shared.alt": "Shared item avatar",
   "explorer.modal.share.search": "Search users",

@@ -611,7 +611,7 @@
   "explorer.modal.onboarding.trash.title": "Novità nelle tue applicazioni!",
   "explorer.modal.props.btn.cancel.label": "Annulla",
   "explorer.modal.props.btn.record.label": "Salva",
-  "explorer.modal.share.alert.community": "Comunità: è possibile condividere/discondividere una risorsa direttamente dalla comunità di riferimento.",
+  "explorer.modal.share.alert.community": "Se questa risorsa viene condivisa da Community, la gestione della condivisione avviene all'interno della community interessata.",
   "explorer.modal.share.avatar.me.alt": "Il mio avatar",
   "explorer.modal.share.avatar.shared.alt": "Avater dell'elemento condiviso",
   "explorer.modal.share.search": "Ricerca utenti",

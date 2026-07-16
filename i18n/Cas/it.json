@@ -65,6 +65,8 @@
   "Spip2RegisteredService.name": "SPIP2",
   "SpipRegisteredService.description": "Service CAS spécifique pour le <a href='https://www.site.ac-aix-marseille.fr/' target='blank'>SPIP de l'Académie Aix-Marseille</a>",
   "SpipRegisteredService.name": "SPIP",
+  "SynchroMoodleRegistredService.description": "Servizio CAS specifico per la sincronizzazione e la connessione con Moodle",
+  "SynchroMoodleRegistredService.name": "Sincronizzazione Moodle",
   "UaiRegisteredService.description": "Invia solamente la lista UAI al cliente CAS",
   "UaiRegisteredService.name": "UAI",
   "UidRegisteredService.description": "Invia solo lo username esterno al cliente CAS.",
