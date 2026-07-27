@@ -51,6 +51,7 @@
   "community.courses.title": "Empfohlene Kurse",
   "community.create": "Erstellen Sie",
   "community.delete": "Löschen",
+  "community.discussion.delete.modal.toast.success": "Die Diskussion wurde erfolgreich gelöscht.",
   "community.discussion.feature_coming_soon.description": "In einiger Zeit werden Sie in der Lage sein, Diskussionen zu erstellen und diese mit Mitgliedern Ihrer Community zu teilen.",
   "community.discussion.feature_coming_soon.title": "Ihr Diskussionsbereich kommt diesen Sommer!",
   "community.discussions.no_discussions": "Keine Diskussionen zum Anzeigen",

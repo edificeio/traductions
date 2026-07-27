@@ -392,6 +392,7 @@
   "directory.favorite.name": "Bookmark name",
   "directory.favorite.share": "share bookmarks",
   "directory.favorites": "Favorites",
+  "directory.federated": "Federated",
   "directory.feeding": "Input",
   "directory.filterResults": "Filter results",
   "directory.filters": "Filters",

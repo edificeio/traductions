@@ -43,6 +43,7 @@
   "conversation.copyToWorkspace.notify.success_one": "Le document a été copié dans l'espace documentaire",
   "conversation.copyToWorkspace.notify.success_other": "[[count]] documents ont été copiés dans l'espace documentaire",
   "conversation.edit.warn.no.visible.recipients": "Vos droits de communication ont été modifiés, en conséquent certains utilisateurs ou groupes de votre favori n’ont pas pu être ajouté.",
+  "conversation.error.alreadysend": "Ce message a déjà été envoyé",
   "conversation.error.duplicate.folder": "Un dossier portant le même nom existe déjà",
   "conversation.error.new.folder": "Le dossier n'a pas pu être créé",
   "conversation.error.recall.mail": "Le message n'a pas pu être rappelé.",
