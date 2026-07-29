@@ -45,6 +45,7 @@
   "lastName": "Nomu",
   "mapping.unknown.error": "Errori scunnisciutu mentri a ricirca di l'idintificazioni.",
   "missing.attribute": "Linea {0} : Attributu {1} mancanti.",
+  "missing.column.childClasses": "A colonna \"Classi di i studienti\" hè ubligatoria quandu si importa un genitore cù un studiente unitu per nome è cognome.",
   "missing.columns": "Linea {0} : culonna mancanti.",
   "missing.student": "Elevu mancanti : {0}",
   "missing.student.soft": "Linea {0} : u parenti {2} {3} riffarinziighja un elevu micca trovu.",

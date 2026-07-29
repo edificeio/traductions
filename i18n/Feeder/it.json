@@ -45,6 +45,7 @@
   "lastName": "cognome",
   "mapping.unknown.error": "Errore di ricerca credenziali sconosciuto.",
   "missing.attribute": "Riga {0}: Attributo {1} mancante.",
+  "missing.column.childClasses": "La colonna \"Corsi dello studente\" è obbligatoria quando si importa un genitore con uno studente collegato tramite nome e cognome.",
   "missing.columns": "Riga {0}: colonna mancante.",
   "missing.student": "Studente mancante: {0}",
   "missing.student.soft": "Riga {0} : il genitore {2} {3} fa riferimento ad un alunno non trovato",

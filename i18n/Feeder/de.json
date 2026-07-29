@@ -45,6 +45,7 @@
   "lastName": "Name",
   "mapping.unknown.error": "Unbekannter Fehler bei der Suche der Benutzerdaten.",
   "missing.attribute": "Zeile {0} : Attribut {1} fehlt.",
+  "missing.column.childClasses": "Die Spalte „Kurse des Schülers“ ist obligatorisch, wenn ein übergeordnetes Element mit einem Schüler importiert wird, der über Vor- und Nachnamen verknüpft ist.",
   "missing.columns": "Zeile {0} : Spalte fehlt.",
   "missing.student": "Schüler fehlt: {0}",
   "missing.student.soft": "Zeile {0}: Der Elternteil {2} {3} steht in Bezug zu einem nicht gefundenen Schüler.",

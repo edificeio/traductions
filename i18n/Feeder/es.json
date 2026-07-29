@@ -45,6 +45,7 @@
   "lastName": "apellido",
   "mapping.unknown.error": "Se ha producido un error desconocido durante la búsqueda de nombres de usuario.",
   "missing.attribute": "Línea {0}: Falta atributo {1}.",
+  "missing.column.childClasses": "La columna \"Clases del alumno\" es obligatoria al importar un padre con un alumno unido por nombre y apellido.",
   "missing.columns": "Línea {0}: falta columna.",
   "missing.student": "Falta alumno : {0}",
   "missing.student.soft": "Línea {0}: el padre {2} {3} hace referencia a un alumno que no se ha encontrado.",

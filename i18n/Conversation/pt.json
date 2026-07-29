@@ -43,6 +43,7 @@
   "conversation.copyToWorkspace.notify.success_one": "O documento foi copiado para o espaço de documentos",
   "conversation.copyToWorkspace.notify.success_other": "[[count]] documentos foram copiados para o espaço de documentos",
   "conversation.edit.warn.no.visible.recipients": "Os seus direitos de comunicação foram modificados, pelo que não foi possível adicionar alguns utilizadores ou grupos no seu marcador.",
+  "conversation.error.alreadysend": "Esta mensagem já foi enviada.",
   "conversation.error.duplicate.folder": "Já existe uma pasta com o mesmo nome",
   "conversation.error.new.folder": "Não foi possível criar a pasta",
   "conversation.error.recall.mail": "Não foi possível recuperar a mensagem.",

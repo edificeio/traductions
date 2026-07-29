@@ -45,6 +45,7 @@
   "lastName": "last name",
   "mapping.unknown.error": "Unknown error when searching for usernames.",
   "missing.attribute": "Line {0}: Missing attribute {1}.",
+  "missing.column.childClasses": "The \"Student classes\" column is mandatory when importing parent with student join by first and last name.",
   "missing.columns": "Line {0}: missing column.",
   "missing.student": "Missing student: {0}",
   "missing.student.soft": "Line {0}: the parent {2} {3} is referencing a student who was not found.",

@@ -45,6 +45,7 @@
   "lastName": "Sobrenome",
   "mapping.unknown.error": "Erro desconhecido durante busca de nomes de usuários",
   "missing.attribute": "Linha {0}: Falta atributo {1}.",
+  "missing.column.childClasses": "A coluna \"Turmas do aluno\" é obrigatória ao importar um responsável com um aluno cadastrado por nome e sobrenome.",
   "missing.columns": "Linha {0}: falta coluna.",
   "missing.student": "Falta aluno: {0}",
   "missing.student.soft": "Linha {0}:o pai ou mãe {2} {3} está relacionado a um aluno que não foi encontrado.",

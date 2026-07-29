@@ -43,6 +43,7 @@
   "conversation.copyToWorkspace.notify.success_one": "U documentu hè statu copiatu in l'area di u documentu.",
   "conversation.copyToWorkspace.notify.success_other": "[[count]] documenti sò stati copiati in l'area di u documentu.",
   "conversation.edit.warn.no.visible.recipients": "I vostri diritti di cumunicazione sò stati mudificati; di cunsiguenza, certi utilizatori o gruppi in i vostri preferiti ùn anu pussutu esse aghjunti.",
+  "conversation.error.alreadysend": "Stu missaghju hè digià statu mandatu.",
   "conversation.error.duplicate.folder": "Un cartulari cù u stessu nomu esisti ghjà",
   "conversation.error.new.folder": "U cartulare ùn hà pussutu esse creatu.",
   "conversation.error.recall.mail": "U messagiu ùn hà pussutu esse richiamatu.",
