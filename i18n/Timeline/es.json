@@ -357,6 +357,7 @@
   "exercizer.unassigncopy": "Al retirar los deberes ",
   "exercizer.unassigncopy.body": "se ha cancelado la programación del tema",
   "exercizer.unassigncopy.body.b": "que se debía entregar el",
+  "external.external_notification": "Notificación de un servicio externo",
   "filters.all": "Todo",
   "filters.all.none": "Todo / Ninguno",
   "filters.close": "Cerrar",

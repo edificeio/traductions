@@ -357,6 +357,7 @@
   "exercizer.unassigncopy": "Rücknahme einer Arbeit",
   "exercizer.unassigncopy.body": "hat das Thema aus der Planung genommen",
   "exercizer.unassigncopy.body.b": "- vorgesehener Abgabetermin",
+  "external.external_notification": "Benachrichtigung von einem externen Dienst",
   "filters.all": "Alles",
   "filters.all.none": "Alle / Keine",
   "filters.close": "Zuklappen",

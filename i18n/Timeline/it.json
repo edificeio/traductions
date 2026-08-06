@@ -357,6 +357,7 @@
   "exercizer.unassigncopy": "Ritiro del compito",
   "exercizer.unassigncopy.body": "ha eliminato la programmazione del soggetto",
   "exercizer.unassigncopy.body.b": "la cui consegna era prevista per il",
+  "external.external_notification": "Notifica da un servizio esterno",
   "filters.all": "Tutti",
   "filters.all.none": "Tutti / Nessuno",
   "filters.close": "Chiudi",

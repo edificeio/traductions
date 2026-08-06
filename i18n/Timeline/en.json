@@ -357,6 +357,7 @@
   "exercizer.unassigncopy": "Remove assignment",
   "exercizer.unassigncopy.body": "has unscheduled the assignment",
   "exercizer.unassigncopy.body.b": "that was due on",
+  "external.external_notification": "Notification from an external service",
   "filters.all": "All",
   "filters.all.none": "All/None",
   "filters.close": "Close",

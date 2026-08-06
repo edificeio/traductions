@@ -357,6 +357,7 @@
   "exercizer.unassigncopy": "Retirar o dever",
   "exercizer.unassigncopy.body": "desprogramou o dever",
   "exercizer.unassigncopy.body.b": "que devia se entregue em",
+  "external.external_notification": "Notificação de um serviço externo",
   "filters.all": "Tudo",
   "filters.all.none": "Tudo / Nenhum",
   "filters.close": "Fechar",

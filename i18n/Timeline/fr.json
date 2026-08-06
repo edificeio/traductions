@@ -357,6 +357,8 @@
   "exercizer.unassigncopy": "Retrait de copie",
   "exercizer.unassigncopy.body": "a déprogrammé le sujet",
   "exercizer.unassigncopy.body.b": "qui était à rendre le",
+  "external": "Services externes",
+  "external.external_notification": "Notification depuis un service externe",
   "filters.all": "Tout",
   "filters.all.none": "Tout / Aucun",
   "filters.close": "Replier",
