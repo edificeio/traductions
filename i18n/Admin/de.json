@@ -864,7 +864,7 @@
   "massmail.filename": "Mailing_pdf",
   "massmail.filters": "Mailingliste filtern",
   "massmail.firstsort": "Nach",
-  "massmail.info.authMode": "In Ihrer Einrichtung sind einige Konten für die externe Authentifizierung im ENT-System konfiguriert (z. B. EduConnect, Arena, LiÀ, FranceConnect usw.). Die betroffenen Benutzer sind in der folgenden Liste nicht aufgeführt, da Sie ihnen keinen ENT-Benutzernamen/kein ENT-Passwort zuweisen möchten. Es handelt sich um die automatisch geladenen Konten (AAF, CSV) für die folgenden Profile: {{profiles}} .",
+  "massmail.info.authMode": "In Ihrer Einrichtung sind einige Konten für die externe Authentifizierung im ENT-System konfiguriert (z. B. EduConnect, Arena, LiÀ, FranceConnect usw.). Die betroffenen Benutzer sind in der folgenden Liste nicht aufgeführt, da Sie ihnen keinen ENT-Benutzernamen/kein ENT-Passwort zuweisen möchten. Es handelt sich um die automatisch geladenen Konten (AAF) für die folgenden Profile: {{profiles}} .",
   "massmail.link.user": "Benutzerblatt aufrufen",
   "massmail.mail": "Per E-Mail senden",
   "massmail.mail.done": "Mailing per E-Mail erfolgt",

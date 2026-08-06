@@ -372,6 +372,7 @@
   "formulaire.infected_file_notification": "Notificación de un intento de cargar un archivo infectado",
   "formulaire.new_form_notification": "Notificación de nuevo formulario para contestar",
   "formulaire.response_notification": "Notificación de respuesta a un formulario",
+  "formulaire.response_public_notification": "Notificación de respuesta a un formulario (público)",
   "forum": "Foro",
   "forum.category-shared": "Compartir categoría",
   "forum.message-created": "Nuevo mensaje en el foro",
