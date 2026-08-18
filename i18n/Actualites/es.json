@@ -36,7 +36,7 @@
   "actualites.adminThreads.searchPlaceholder": "Introduzca el nombre de un centro de enseñanza",
   "actualites.adminThreads.shareModal.modalTitle": "Gestión de derechos",
   "actualites.adminThreads.shareModal.success": "Colaboradores actualizados.",
-  "actualites.adminThreads.shareRightsButton": "Gestión de derechos",
+  "actualites.adminThreads.shareRightsButton": "Gestionar los derechos",
   "actualites.adminThreads.shareRightsInfo": "Determine aquí qué usuarios pueden contribuir al hilo y cuál es su nivel de permisos. Los lectores se añaden al publicar una noticia. Por defecto, los usuarios autorizados para publicar verán todas las noticias para poder desempeñar su función de moderador.",
   "actualites.adminThreads.threadActions": "Acciones por cable",
   "actualites.adminThreads.threadInfoCount_one": "[[count]] Noticias publicadas en el hilo",

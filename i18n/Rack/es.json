@@ -67,7 +67,7 @@
   "rack.modal.delete.documents.header": "Eliminar documentos de forma permanente",
   "rack.modal.delete.documents.subtitle": "¿Estás seguro de que quieres borrar este documento definitivamente?",
   "rack.modal.delete.documents.warning": "Esta acción es irreversible.",
-  "rack.modal.restore.document.btn": "Mover",
+  "rack.modal.restore.document.btn": "Restaurar",
   "rack.modal.restore.document.header": "Restaurar documento",
   "rack.modal.restore.document.subtitle": "¿Seguro que quieres restaurar este documento?",
   "rack.modal.restore.documents.btn": "Restaurar",
