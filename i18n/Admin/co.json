@@ -773,7 +773,7 @@
   "management.structure.notification.schedules.confirm.off": "Site sicuru di vulè disattivà i periodi di silenziu per tutti l'utilizatori di u stabilimentu ?",
   "management.structure.notification.schedules.confirm.on": "Site sicuru di vulè attivà i periodi di tranquillità per tutti l'utilizatori di u stabilimentu ?",
   "management.structure.notification.schedules.confirm.title": "Spiaggia tranquilla",
-  "management.structure.notification.schedules.info.text": "Definite i periodi di tempu durante i quali l'utilizatori ponu riceve notificazioni da l'ENT. Per difettu, e notificazioni ùn sò mai bluccate.",
+  "management.structure.notification.schedules.info.text": "E notificazioni ùn sò micca bluccate per difettu.",
   "management.structure.notification.schedules.info.title": "Drittu di disconnessione: Attivà o disattivà i periodi di tranquillità",
   "management.structure.notification.schedules.paragraph": "Quandu sò attivate, l'ore di notificazione sò da u luni à u venneri, da 7:00 à 20:00. Fora di queste ore, e notificazioni (email è mobile) sò bluccate è mandate in un email di riassuntu o in una notificazione push quandu l'ore di notificazione ripiglianu.",
   "management.structure.notification.schedules.save": "Salvà",

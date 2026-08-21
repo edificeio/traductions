@@ -773,7 +773,7 @@
   "management.structure.notification.schedules.confirm.off": "Sei sicuro di voler disattivare i periodi di silenzio per tutti gli utenti della struttura?",
   "management.structure.notification.schedules.confirm.on": "Sei sicuro di voler attivare i periodi di silenzio per tutti gli utenti della struttura?",
   "management.structure.notification.schedules.confirm.title": "Spiaggia tranquilla",
-  "management.structure.notification.schedules.info.text": "Definisci i periodi di tempo durante i quali gli utenti possono ricevere notifiche dall'ENT. Per impostazione predefinita, le notifiche non vengono mai bloccate.",
+  "management.structure.notification.schedules.info.text": "Le notifiche non sono bloccate per impostazione predefinita.",
   "management.structure.notification.schedules.info.title": "Diritto di disconnessione: Attiva o disattiva i periodi di silenzio",
   "management.structure.notification.schedules.paragraph": "Quando attivate, le notifiche vengono inviate dal lunedì al venerdì, dalle 7:00 alle 20:00. Al di fuori di questi orari, le notifiche (e-mail e SMS) vengono bloccate e inviate tramite un'e-mail riassuntiva o una notifica push al ripristino degli orari di notifica.",
   "management.structure.notification.schedules.save": "Salva",

@@ -102,7 +102,7 @@
   "support.header.sync.modal.body": "Si alguna vez se ha interrumpido la sincronización entre Zendesk y Assistance ENT, se puede utilizar este botón para reiniciarla.",
   "support.header.sync.modal.close": "Cerrar",
   "support.header.sync.modal.title": "Sincronización con el ticket escalado",
-  "support.header.update.button": "Ticket de actualización",
+  "support.header.update.button": "Actualizar el ticket",
   "support.header.update.error": "No se ha podido actualizar el ticket.",
   "support.header.update.success": "El billete ha sido actualizado.",
   "support.histo.back": "Atrás",

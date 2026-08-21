@@ -773,7 +773,7 @@
   "management.structure.notification.schedules.confirm.off": "Tem certeza de que deseja desativar os períodos de silêncio para todos os usuários do estabelecimento?",
   "management.structure.notification.schedules.confirm.on": "Tem certeza de que deseja ativar os períodos de silêncio para todos os usuários do estabelecimento?",
   "management.structure.notification.schedules.confirm.title": "Praia tranquila",
-  "management.structure.notification.schedules.info.text": "Defina os períodos de tempo durante os quais os usuários podem receber notificações da ENT. Por padrão, as notificações nunca são bloqueadas.",
+  "management.structure.notification.schedules.info.text": "As notificações não são bloqueadas por padrão.",
   "management.structure.notification.schedules.info.title": "Direito de desconexão: ativar ou desativar períodos de silêncio",
   "management.structure.notification.schedules.paragraph": "Quando ativadas, as notificações funcionam de segunda a sexta-feira, das 7h às 20h. Fora desse horário, as notificações (e-mails e mensagens de celular) são bloqueadas e enviadas em um e-mail de resumo ou notificação push quando o horário de notificações for retomado.",
   "management.structure.notification.schedules.save": "Salvar",

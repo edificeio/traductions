@@ -773,7 +773,7 @@
   "management.structure.notification.schedules.confirm.off": "Sind Sie sicher, dass Sie die Ruhezeiten für alle Nutzer des Gebäudes deaktivieren möchten?",
   "management.structure.notification.schedules.confirm.on": "Möchten Sie wirklich Ruhezeiten für alle Nutzer des Betriebs aktivieren?",
   "management.structure.notification.schedules.confirm.title": "Ruhiger Strand",
-  "management.structure.notification.schedules.info.text": "Legen Sie die Zeiträume fest, in denen Benutzer Benachrichtigungen vom ENT erhalten können. Standardmäßig werden Benachrichtigungen nie blockiert.",
+  "management.structure.notification.schedules.info.text": "Benachrichtigungen werden nicht standardmäßig blockiert.",
   "management.structure.notification.schedules.info.title": "Recht auf Trennung: Ruhezeiten aktivieren oder deaktivieren",
   "management.structure.notification.schedules.paragraph": "Wenn diese Funktion aktiviert ist, erfolgen die Benachrichtigungen von Montag bis Freitag von 7:00 bis 20:00 Uhr. Außerhalb dieser Zeiten werden Benachrichtigungen (E-Mails und mobile Benachrichtigungen) blockiert und in einer zusammenfassenden E-Mail oder Push-Benachrichtigung versendet, sobald die Benachrichtigungszeiten wieder aufgenommen werden.",
   "management.structure.notification.schedules.save": "Speichern",
