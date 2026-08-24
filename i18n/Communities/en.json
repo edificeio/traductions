@@ -61,7 +61,7 @@
   "community.discussions.appHeader.button.createDiscussion": "New thread",
   "community.discussions.appHeader.title": "All discussions",
   "community.discussions.createdBy": "Created by [[name]], on [[date]]",
-  "community.discussions.emptyScreen.subtitle": "Need some inspiration for your next field trips? Looking for suggestions for new additions to the library? Create a category, share it with the bright minds around you, and start a discussion to get some great ideas!",
+  "community.discussions.emptyScreen.subtitle": "Start a discussion to let your students ask questions about the course, give their perspective on a topic, or exchange ideas...",
   "community.discussions.emptyScreen.title": "Create discussion spaces for your community",
   "community.discussions.lastMessage": "Last post on [[date]]",
   "community.discussions.messages.delete.confirm.body": "Are you sure you want to delete the message?",

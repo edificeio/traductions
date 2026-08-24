@@ -25,7 +25,7 @@
   "lool.create.choose.type": "Seleccione el tipo de documento que desea crear.",
   "lool.create.document": "Crear un documento {{type}}",
   "lool.create.failed.loading": "Error al recuperar las carpetas",
-  "lool.create.from.workspace": "Crear desde el área de documentos",
+  "lool.create.from.workspace": "Crear desde el espacio documental",
   "lool.create.illustration": "Ilustración de la creación de documentos",
   "lool.create.info.text": "Si desea crear un archivo de texto, una presentación o un libro de trabajo con OnlyOffice, <strong>diríjase al Espacio de documentos para crearlos</strong>. Una vez creados, se añadirán automáticamente a la lista de archivos de su Espacio de documentos.",
   "lool.create.new.document": "Crear un nuevo documento",

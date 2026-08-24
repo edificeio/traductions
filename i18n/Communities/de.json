@@ -61,7 +61,7 @@
   "community.discussions.appHeader.button.createDiscussion": "Neue Diskussion",
   "community.discussions.appHeader.title": "Alle Diskussionen",
   "community.discussions.createdBy": "Erstellt von [[name]] am [[date]]",
-  "community.discussions.emptyScreen.subtitle": "Keine Ideen für die nächsten Schulausflüge? Auf der Suche nach neuen Vorschlägen für die Schulbibliothek? Legen Sie eine Kategorie an, teilen Sie sie mit den hellen Köpfen in Ihrer Umgebung und starten Sie Diskussionen zum Austausch Ihrer genialen Ideen!",
+  "community.discussions.emptyScreen.subtitle": "Starten Sie eine Diskussion, damit Ihre Schüler Fragen zum Unterrichtsstoff stellen, ihre Meinung zu einem Thema äußern oder Ideen austauschen können...",
   "community.discussions.emptyScreen.title": "Schaffen Sie Diskussionsforen für Ihre Community.",
   "community.discussions.lastMessage": "Letzte Nachricht am [[date]]",
   "community.discussions.messages.delete.confirm.body": "Möchtest du die Nachricht wirklich löschen?",
