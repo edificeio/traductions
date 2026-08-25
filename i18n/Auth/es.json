@@ -157,7 +157,7 @@
   "phone.validation.error.invalid.format": "El formato del número de teléfono no es válido.",
   "phone.validation.error.invalid.number": "Este número de teléfono no es válido.",
   "phone.validation.error.not.mobile": "Este número no es un número de móvil.",
-  "phone.validation.error.premium.blocked": "Los números de tarificación adicional no están permitidos.",
+  "phone.validation.error.premium.blocked": "No se permiten números de tarificación especial.",
   "project.name": "ENT",
   "required": "Campo obligatorio",
   "reset.error": "El formulario contiene errores. Por favor, compruebe que la nueva contraseña no se ha utilizado ya y que las dos entradas son idénticas.",
