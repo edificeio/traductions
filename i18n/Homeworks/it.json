@@ -73,6 +73,8 @@
   "homeworks.day.short.thursday": "G",
   "homeworks.day.short.tuesday": "M",
   "homeworks.day.short.wednesday": "M",
+  "homeworks.deconnexion.modal.content": "Al fine di preservare la serenità degli studenti e il loro diritto alla disconnessione, raccomandiamo di assegnare i compiti in classe e di consegnarli poi in formato digitale entro un lasso di tempo ragionevole.",
+  "homeworks.deconnexion.modal.title": "Promemoria sul diritto di disconnessione",
   "homeworks.discard.modification": "Annulla",
   "homeworks.done": "Fatto",
   "homeworks.edit.properties": "Modifica le proprietà",

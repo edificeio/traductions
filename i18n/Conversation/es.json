@@ -210,7 +210,7 @@
   "noReply.enabled.warning.recipient": "El remitente ha desactivado la opción de responder al mensaje.",
   "noReply.enabled.warning.sender": "Ha desactivado la posibilidad de responder a este mensaje.",
   "nosubject": "(Sin asunto)",
-  "onboarding.modal.clean.text": "A partir del 1 de junio de 2026, los mensajes de tu bandeja de entrada se eliminarán automáticamente 3 años después de la fecha en que se enviaron. Para conservarlos, simplemente guárdelos en una carpeta.<br /><br />Esta acción libera su espacio de almacenamiento y ahorra 8 toneladas de CO₂ al año. ¡Piense en archivar sus mensajes importantes ahora y con regularidad!",
+  "onboarding.modal.clean.text": "A partir del 1 de junio de 2026, los mensajes de la bandeja de entrada se eliminarán automáticamente 3 años después de la fecha en que se enviaron. Para conservarlos, guárdelos en una carpeta.<br /><br />Esta acción libera el espacio de almacenamiento y ahorra 8 toneladas de CO₂ al año. ¡Piense en archivar los mensajes importantes desde ya mismo y con regularidad!",
   "onboarding.modal.clean.title": "Clasificar los mensajes",
   "onboarding.modal.screen1.alt": "Ilustración de una varita mágica que transforma una aplicación web",
   "onboarding.modal.screen1.text": "Tu app de Mensajes está evolucionando para ser más sencilla e intuitiva. Integra contenido multimedia más fácilmente con el nuevo editor de texto. ¡Descubre también otras mejoras diseñadas para simplificarte el día a día!",

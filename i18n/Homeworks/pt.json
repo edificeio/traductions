@@ -73,6 +73,8 @@
   "homeworks.day.short.thursday": "Q",
   "homeworks.day.short.tuesday": "T",
   "homeworks.day.short.wednesday": "Q",
+  "homeworks.deconnexion.modal.content": "Para preservar a tranquilidade dos alunos e seu direito de se desconectar, recomendamos que você dê a tarefa de casa em sala de aula e a envie em formato digital dentro de um prazo razoável.",
+  "homeworks.deconnexion.modal.title": "Lembrete sobre o direito de desconectar",
   "homeworks.discard.modification": "Cancelar",
   "homeworks.done": "Feito",
   "homeworks.edit.properties": "Modificar as propriedades",

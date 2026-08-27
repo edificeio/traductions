@@ -297,7 +297,7 @@
   "formulaire.public": "Público",
   "formulaire.question.add.choice.other.link": "campo \"Otros\"",
   "formulaire.question.add.choice.other.text": "o agregar un",
-  "formulaire.question.creation.error.type": "Tipo de pregunta no admitida : {{questionType}}",
+  "formulaire.question.creation.error.type": "Tipo de pregunta no admitida: {{questionType}}",
   "formulaire.question.cursor.default.max.val": "10",
   "formulaire.question.cursor.default.min.val": "1",
   "formulaire.question.cursor.default.step": "1",

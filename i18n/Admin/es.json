@@ -1596,7 +1596,7 @@
   "totp.enrolled": "Clave asignada",
   "totp.error": "Error al actualizar la clave TOTP",
   "totp.format.error": "Caracteres permitidos: A-Z y 2-7",
-  "totp.not.enrolled": "No está configurado",
+  "totp.not.enrolled": "Sin configurar",
   "totp.remove": "Eliminar",
   "totp.removed": "Clave TOTP eliminada",
   "totp.saved": "Clave TOTP guardada",
