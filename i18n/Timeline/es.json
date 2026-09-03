@@ -846,7 +846,7 @@
   "timeline.archive.link": "haga clic aquí para iniciar la descarga",
   "timeline.archive.success": "Puede descargar el archivo: ",
   "timeline.archive.success.warning": "Este vínculo se utiliza actualmente para un solo uso. Para obtener otro vínculo, inicie una nueva exportación.",
-  "timeline.assistancetic-notification": "Se ha creado el tique de incidencia. Guarde el código {{ticketNumber}}",
+  "timeline.assistancetic-notification": "Se ha creado el ticket de incidencia. Guarde el código {{ticketNumber}}",
   "timeline.beta.hide.error": "Error de configuración de la página de inicio",
   "timeline.beta.message.new": "¿Y si tu página de inicio fuera más moderna? Ya está disponible la nueva versión. Pruébala; puedes volver a la anterior en cualquier momento.",
   "timeline.beta.switch.error": "Error de configuración de la página de inicio",

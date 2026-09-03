@@ -87,7 +87,7 @@
   "wiki.assistant.ai.step4.structure.result.wait.button.finished": "Ver contenido generado",
   "wiki.assistant.ai.step4.structure.result.wait.info": "Mejorar las páginas actuales...",
   "wiki.assistant.ai.step4.structure.result.wait.info.finished": "Página de enriquecimiento completa",
-  "wiki.assistant.ai.step4.structure.result.warning": "Este esquema no pretende sustituir a una secuencia didáctica elaborada por un profesor. No olvide comprobar y enriquecer el contenido.",
+  "wiki.assistant.ai.step4.structure.result.warning": "Este borrador no pretende sustituir a una secuencia didáctica elaborada por un profesor. No olvide revisar y ampliar el contenido.",
   "wiki.assistant.card.ai.button": "Nuevo borrador",
   "wiki.assistant.card.ai.description": "Elija el nivel y la especialidad docente; basándose en el plan de estudios oficial, la IA genera un borrador. A continuación, tendrá que comprobar y modificar el contenido de la secuencia didáctica.",
   "wiki.assistant.card.ai.header": "Versión beta",

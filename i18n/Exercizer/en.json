@@ -52,7 +52,7 @@
   "exercizer.choose.library.button": "Import an existing assignment",
   "exercizer.choose.simple": "Allows students to turn in homework in file form and track student submissions.",
   "exercizer.choose.simple.button": "Discover Casier",
-  "exercizer.choose.simple.info": "The topics to be submitted are being revamped and become collections in Bins! Your old topics remain in Exercises.",
+  "exercizer.choose.simple.info": "The topics to be submitted are being revamped and become collections in Rack! Your old topics remain in Exercises.",
   "exercizer.choose.simple.title": "Assignment",
   "exercizer.close": "Close",
   "exercizer.confirm.submitted1": "Are you sure you want to mark that the following students have turned in their assignment?",

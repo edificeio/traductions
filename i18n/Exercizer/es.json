@@ -52,7 +52,7 @@
   "exercizer.choose.library.button": "Importar tema existente",
   "exercizer.choose.simple": "Permite programar la entrega de deberes en forma de archivo y hacer un seguimiento de los deberes entregados por los estudiantes.",
   "exercizer.choose.simple.button": "Descubrir la taquilla",
-  "exercizer.choose.simple.info": "Las tareas que debes entregar se están renovando y ahora se encuentran en la sección de Taquillas. Tus tareas anteriores permanecen en la sección de Ejercicios.",
+  "exercizer.choose.simple.info": "Las tareas que debes entregar se están renovando y se convertirán en colecciones en el Casillero. Tus tareas antiguas permanecen en Ejercicios.",
   "exercizer.choose.simple.title": "Tema para entregar",
   "exercizer.close": "Cerrar",
   "exercizer.confirm.submitted1": "¿Está seguro de que desea considerar los deberes de los siguientes alumnos como entregados?",
