@@ -773,7 +773,7 @@
   "management.structure.notification.schedules.confirm.off": "Are you sure you want to disable silent beaches for all users of the property?",
   "management.structure.notification.schedules.confirm.on": "Are you sure you want to activate silent ranges for all users of the property?",
   "management.structure.notification.schedules.confirm.title": "Quiet hours",
-  "management.structure.notification.schedules.info.text": "By default, notifications are not blocked.",
+  "management.structure.notification.schedules.info.text": "This page allows you to define whether email or mobile notifications are blocked at night and on weekends.",
   "management.structure.notification.schedules.info.title": "Right to disconnect: restrict the hours of receipt of notifications",
   "management.structure.notification.schedules.paragraph": "Once enabled, users will receive email and mobile notifications only from Monday to Friday from 07:00 to 20:00.\nOutside these time slots, a silent range is set up: notifications are blocked, and when notification ranges resume, they are sent in a summary email or mobile notification.",
   "management.structure.notification.schedules.save": "Save",

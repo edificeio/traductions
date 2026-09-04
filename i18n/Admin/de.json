@@ -773,7 +773,7 @@
   "management.structure.notification.schedules.confirm.off": "Sind Sie sicher, dass Sie die Ruhezeiten für alle Nutzer des Gebäudes deaktivieren möchten?",
   "management.structure.notification.schedules.confirm.on": "Möchten Sie wirklich Ruhezeiten für alle Nutzer des Betriebs aktivieren?",
   "management.structure.notification.schedules.confirm.title": "Ruhiger Strand",
-  "management.structure.notification.schedules.info.text": "Benachrichtigungen werden nicht standardmäßig blockiert.",
+  "management.structure.notification.schedules.info.text": "Auf dieser Seite können Sie festlegen, ob E-Mail- oder mobile Benachrichtigungen nachts und am Wochenende blockiert werden sollen.",
   "management.structure.notification.schedules.info.title": "Recht auf Abschaltung: Beschränken Sie die Zeiten, zu denen Benachrichtigungen empfangen werden",
   "management.structure.notification.schedules.paragraph": "Sobald die Funktion aktiviert ist, erhalten die Nutzer E-Mail- und Mobilbenachrichtigungen nur von Montag bis Freitag, von 7:00 Uhr bis 20:00 Uhr.\nAußerhalb dieser Zeiträume wird eine Ruhephase aktiviert: Benachrichtigungen werden blockiert. Sobald die Benachrichtigungsphasen wieder aufgenommen werden, werden die Informationen in einer zusammenfassenden E-Mail oder per mobiler Benachrichtigung versendet.",
   "management.structure.notification.schedules.save": "Speichern",

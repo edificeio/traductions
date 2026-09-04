@@ -773,7 +773,7 @@
   "management.structure.notification.schedules.confirm.off": "¿Está seguro de que desea desactivar los márgenes de silencio para todos los usuarios del establecimiento?",
   "management.structure.notification.schedules.confirm.on": "¿Está seguro de que desea activar los márgenes de silencio para todos los usuarios del establecimiento?",
   "management.structure.notification.schedules.confirm.title": "Margen de silencio",
-  "management.structure.notification.schedules.info.text": "Las notificaciones no están bloqueadas por defecto.",
+  "management.structure.notification.schedules.info.text": "Esta página te permite definir si se bloquean las notificaciones por correo electrónico o en el móvil durante la noche y los fines de semana.",
   "management.structure.notification.schedules.info.title": "Derecho a desconectarse: restringir las horas en las que se reciben las notificaciones.",
   "management.structure.notification.schedules.paragraph": "Una vez activada la función, los usuarios recibirán notificaciones por correo electrónico y en sus teléfonos móviles únicamente de lunes a viernes, de 7:00 a 20:00 horas.\nFuera de estos intervalos de tiempo, se activa un período de silencio: las notificaciones se bloquean. Cuando se reanudan los períodos de notificación, se envían mediante un correo electrónico de resumen o una notificación móvil.",
   "management.structure.notification.schedules.save": "Ahorrar",
