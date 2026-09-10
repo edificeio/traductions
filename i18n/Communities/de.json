@@ -118,7 +118,7 @@
   "community.home.announcements.media": "Medien",
   "community.home.announcements.modal.content.required": "Die Beschreibung muss ausgefüllt werden",
   "community.home.announcements.modal.media.add": "Fügen Sie bis zu 9 Medien hinzu",
-  "community.home.announcements.modal.media.max": "Maximale Anzahl an Medien erreicht. Wenn Sie mehr Medien hinzufügen möchten, erstellen Sie auf der Registerkarte Dokumente und Ressourcen einen Blog oder eine News.",
+  "community.home.announcements.modal.media.max": "Maximale Anzahl an Zeichen oder Medien erreicht. Wenn Sie mehr Informationen hinzufügen möchten, erstellen Sie eine zweite Anzeige oder einen Blog auf der Registerkarte Dokumente und Ressourcen.",
   "community.home.announcements.modal.textarea.placeholder": "Was möchten Sie bekannt geben?",
   "community.home.announcements.modal.title": "Neue Anzeige",
   "community.home.announcements.placeholder": "Neue Anzeige...",

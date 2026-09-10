@@ -118,7 +118,7 @@
   "community.home.announcements.media": "meios",
   "community.home.announcements.modal.content.required": "A descrição deve ser preenchida",
   "community.home.announcements.modal.media.add": "Adicionar até 9 suportes de dados",
-  "community.home.announcements.modal.media.max": "Número máximo de meios de comunicação atingido. Se pretender adicionar mais meios de comunicação, crie um blogue ou uma notícia no separador Documentos e recursos.",
+  "community.home.announcements.modal.media.max": "Número máximo de caracteres ou meios de comunicação atingido. Se pretender adicionar mais informações, crie um segundo anúncio ou um blogue no separador Documentos e recursos.",
   "community.home.announcements.modal.textarea.placeholder": "O que é que quer anunciar?",
   "community.home.announcements.modal.title": "Novo anúncio",
   "community.home.announcements.placeholder": "Novo anúncio...",

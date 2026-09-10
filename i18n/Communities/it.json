@@ -118,7 +118,7 @@
   "community.home.announcements.media": "media",
   "community.home.announcements.modal.content.required": "La descrizione deve essere compilata",
   "community.home.announcements.modal.media.add": "Aggiungere fino a 9 supporti",
-  "community.home.announcements.modal.media.max": "Numero massimo di media raggiunto. Se volete aggiungere altri media, create un blog o una notizia nella scheda Documenti e risorse.",
+  "community.home.announcements.modal.media.max": "Numero massimo di caratteri o media raggiunto. Se desiderate aggiungere altre informazioni, create un secondo annuncio o un blog nella scheda Documenti e risorse.",
   "community.home.announcements.modal.textarea.placeholder": "Cosa vuoi annunciare?",
   "community.home.announcements.modal.title": "Nuovo annuncio",
   "community.home.announcements.placeholder": "Nuovo annuncio...",
