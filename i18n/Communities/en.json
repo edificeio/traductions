@@ -118,7 +118,7 @@
   "community.home.announcements.media": "media",
   "community.home.announcements.modal.content.required": "The description must be filled in",
   "community.home.announcements.modal.media.add": "Add up to 9 media",
-  "community.home.announcements.modal.media.max": "Maximum number of characters or media reached. If you want to add more information, create a second announcement or a blog in the Documents and resources tab.",
+  "community.home.announcements.modal.media.max": "Maximum number of media reached. If you want to add more media, create a blog or a news item in the Documents and resources tab.",
   "community.home.announcements.modal.textarea.placeholder": "What would you like to announce?",
   "community.home.announcements.modal.title": "New advert",
   "community.home.announcements.placeholder": "New announcement...",

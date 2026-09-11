@@ -118,7 +118,7 @@
   "community.home.announcements.media": "médias",
   "community.home.announcements.modal.content.required": "La description doit être renseignée",
   "community.home.announcements.modal.media.add": "Ajoutez jusqu’à 9 médias",
-  "community.home.announcements.modal.media.max": "Nombre maximum de caractères ou de médias atteint. Si vous souhaitez ajouter plus d’informations, créez une deuxième annonce ou un blog dans l’onglet des Documents et ressources.",
+  "community.home.announcements.modal.media.max": "Nombre maximum de médias atteint. Si vous souhaitez ajouter plus de médias, créez un blog ou une actualité dans l’onglet des Documents et ressources.",
   "community.home.announcements.modal.textarea.placeholder": "Que souhaitez-vous annoncer ?",
   "community.home.announcements.modal.title": "Nouvelle annonce",
   "community.home.announcements.placeholder": "Nouvelle annonce...",
