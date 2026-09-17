@@ -115,7 +115,7 @@
   "bbm.linker.int.notfound": "Unfortunately, your search didn't return any matching resources.",
   "bbm.linker.open.tab": "Open link in new window",
   "bbm.studio.modal.title": "Studio",
-  "bbm.upload.alert": "Media are imported in chronological order of creation. You can change the order once the import is complete.",
+  "bbm.upload.alert": "The order of media import is in the chosen order. You can change the order once the import is complete.",
   "bbm.video": "Camera",
   "bbm.video.caption": "Smile—you're on camera! You can record up to 3 minutes of video.",
   "bbm.video.modal.title": "Add video",

@@ -115,7 +115,7 @@
   "bbm.linker.int.notfound": "Keine Ressourcen zu Ihrer Suche gefunden.",
   "bbm.linker.open.tab": "Link in neuem Tab öffnen",
   "bbm.studio.modal.title": "Das Studio",
-  "bbm.upload.alert": "Die Reihenfolge, in der die Medien importiert werden, erfolgt in der chronologischen Reihenfolge ihrer Erstellung. Sie können die Reihenfolge ändern, sobald der Import abgeschlossen ist",
+  "bbm.upload.alert": "Die Mediendateien werden in der von Ihnen gewählten Reihenfolge importiert. Sie können die Reihenfolge nach Abschluss des Imports ändern.",
   "bbm.video": "Kamera",
   "bbm.video.caption": "Bitte lächeln, Sie werden gefilmt! Sie können bis zu 3 Minuten Video aufzeichnen.",
   "bbm.video.modal.title": "Video hinzufügen",

@@ -115,7 +115,7 @@
   "bbm.linker.int.notfound": "No se encontraron recursos para su búsqueda.",
   "bbm.linker.open.tab": "Abrir el vínculo en una nueva pestaña",
   "bbm.studio.modal.title": "El estudio",
-  "bbm.upload.alert": "Los medios se importan en el orden cronológico en que se crearon. Puedes cambiar el orden una vez finalizada la importación.",
+  "bbm.upload.alert": "Los archivos multimedia se importarán en el orden que haya seleccionado. Puede cambiar el orden una vez finalizada la importación.",
   "bbm.video": "Cámara",
   "bbm.video.caption": "¡Sonría, le están filmando! Puede grabar hasta 3 minutos de video",
   "bbm.video.modal.title": "Agregar video",
