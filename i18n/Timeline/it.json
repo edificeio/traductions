@@ -446,7 +446,7 @@
   "homepage.crna.widget.create.video.title": "Registra video",
   "homepage.crna.widget.empty": "Nessun articolo disponibile",
   "homepage.crna.widget.error": "Si è verificato un errore",
-  "homepage.crna.widget.mediacentre.empty": "Nessuna risorsa nei preferiti",
+  "homepage.crna.widget.mediacentre.empty": "Le tue risorse preferite verranno visualizzate qui non appena le selezionerai. Accedi al servizio Media Center (oppure fai clic su \"vedi altro\") e seleziona le risorse che desideri aggiungere ai preferiti.",
   "homepage.crna.widget.mediacentre.empty-pins": "Aggiungere una risorsa appuntata",
   "homepage.crna.widget.mediacentre.error": "Impossibile stabilire una connessione con Mediacentre. Se il problema persiste, aprire una richiesta di assistenza tramite il modulo di supporto ENT.",
   "homepage.crna.widget.mediacentre.favorites": "I miei preferiti",

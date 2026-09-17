@@ -446,7 +446,7 @@
   "homepage.crna.widget.create.video.title": "Salvar vídeo",
   "homepage.crna.widget.empty": "Nenhum item disponível",
   "homepage.crna.widget.error": "Ocorreu um erro",
-  "homepage.crna.widget.mediacentre.empty": "Nenhum recurso nos favoritos",
+  "homepage.crna.widget.mediacentre.empty": "Seus recursos favoritos serão exibidos aqui assim que você os selecionar. Acesse o serviço Central de Mídia (ou clique em \"ver mais\") e selecione os recursos que deseja adicionar aos seus favoritos.",
   "homepage.crna.widget.mediacentre.empty-pins": "Não foram identificados recursos.",
   "homepage.crna.widget.mediacentre.error": "Não foi possível estabelecer conexão com o Mediacentre. Se o problema persistir, abra uma solicitação de suporte no módulo de Suporte ENT.",
   "homepage.crna.widget.mediacentre.favorites": "Os meus favoritos",

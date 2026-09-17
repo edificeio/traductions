@@ -446,7 +446,7 @@
   "homepage.crna.widget.create.video.title": "Video aufzeichnen",
   "homepage.crna.widget.empty": "Keine Artikel verfügbar",
   "homepage.crna.widget.error": "Es ist ein Fehler aufgetreten",
-  "homepage.crna.widget.mediacentre.empty": "Keine Ressourcen in den Favoriten",
+  "homepage.crna.widget.mediacentre.empty": "Ihre bevorzugten Ressourcen werden hier angezeigt, sobald Sie sie auswählen. Gehen Sie zum Mediencenter (oder klicken Sie auf „Mehr anzeigen“) und wählen Sie die Ressourcen aus, die Sie zu Ihren Favoriten hinzufügen möchten.",
   "homepage.crna.widget.mediacentre.empty-pins": "Es wurden keine Ressourcen identifiziert.",
   "homepage.crna.widget.mediacentre.error": "Es konnte keine Verbindung zum Mediacenter hergestellt werden. Sollte das Problem weiterhin bestehen, öffnen Sie bitte eine Supportanfrage im ENT-Supportmodul.",
   "homepage.crna.widget.mediacentre.favorites": "Meine Favoriten",

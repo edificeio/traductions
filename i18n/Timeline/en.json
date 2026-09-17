@@ -446,7 +446,7 @@
   "homepage.crna.widget.create.video.title": "Save video",
   "homepage.crna.widget.empty": "No items available",
   "homepage.crna.widget.error": "An error has occurred",
-  "homepage.crna.widget.mediacentre.empty": "No favorites resources",
+  "homepage.crna.widget.mediacentre.empty": "Your favorite resources will be displayed here as soon as you select them. Go to the Media Center service (or click \"see more\") and select the resources you want to favorite.",
   "homepage.crna.widget.mediacentre.empty-pins": "Adding a pinned resource",
   "homepage.crna.widget.mediacentre.error": "A connection with Mediacentre cannot be established. If the problem persists, open a help request on the ENT Support module.",
   "homepage.crna.widget.mediacentre.favorites": "My favourites",
