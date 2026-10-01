@@ -329,6 +329,7 @@
   "community.resources.applications.wiki.card.link.description": "Zeigen Sie einen bestehenden Kurs und ein Wiki an, für die Sie Administrator sind. Sie können den angezeigten Kurs jederzeit ändern.",
   "community.resources.applications.wiki.card.link.title": "Einen bestehenden Kurs anzeigen",
   "community.resources.applications.wiki.edit": "Bearbeiten des Wikis",
+  "community.resources.applications.wiki.emptyscreen.alert": "Solange dieser Tab leer ist, wird er den Mitgliedern nicht angezeigt.",
   "community.resources.applications.wiki.new": "Neues Wiki",
   "community.resources.applications.wiki.select": "Einen bestehenden Kurs verlinken",
   "community.resources.applications.wiki.unlink.confirm.modal.body.1": "Der Kurs wird nicht mehr in der Community sichtbar sein, bleibt aber über die Anwendung Kurse und Wiki im NTU verfügbar.",

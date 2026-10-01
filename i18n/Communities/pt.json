@@ -329,6 +329,7 @@
   "community.resources.applications.wiki.card.link.description": "Exiba um curso e um wiki existentes dos quais você seja administrador. Você pode alterar o curso a ser exibido a qualquer momento.",
   "community.resources.applications.wiki.card.link.title": "Exibir um curso existente",
   "community.resources.applications.wiki.edit": "Editar o wiki",
+  "community.resources.applications.wiki.emptyscreen.alert": "Enquanto esta aba estiver vazia, ela não será exibida para os membros.",
   "community.resources.applications.wiki.new": "Novo wiki",
   "community.resources.applications.wiki.select": "Ligação a uma disciplina existente",
   "community.resources.applications.wiki.unlink.confirm.modal.body.1": "A disciplina deixará de ser visível na comunidade, mas continuará disponível na aplicação Cursos e Wiki no ORL.",

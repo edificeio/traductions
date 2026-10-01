@@ -329,6 +329,7 @@
   "community.resources.applications.wiki.card.link.description": "Affichez un Cours et Wiki existant dont vous êtes gestionnaire. À tout moment, vous pouvez changer le cours à afficher.",
   "community.resources.applications.wiki.card.link.title": "Afficher un cours existant",
   "community.resources.applications.wiki.edit": "Modifier le wiki",
+  "community.resources.applications.wiki.emptyscreen.alert": "Tant que cet onglet est vide, il ne sera pas affiché aux membres",
   "community.resources.applications.wiki.new": "Nouveau wiki",
   "community.resources.applications.wiki.select": "Lier un cours existant",
   "community.resources.applications.wiki.unlink.confirm.modal.body.1": "Le cours ne sera plus visible dans la communauté, mais restera disponible à partir de l'application Cours et Wiki dans l'ENT.",

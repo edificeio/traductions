@@ -329,6 +329,7 @@
   "community.resources.applications.wiki.card.link.description": "Muestra un curso y una wiki existentes de los que seas administrador. Puedes cambiar el curso que se muestra en cualquier momento.",
   "community.resources.applications.wiki.card.link.title": "Vincular un curso existente",
   "community.resources.applications.wiki.edit": "Modificar el wiki",
+  "community.resources.applications.wiki.emptyscreen.alert": "Mientras esta pestaña esté vacía, no se mostrará a los miembros.",
   "community.resources.applications.wiki.new": "Nuevo wiki",
   "community.resources.applications.wiki.select": "Vincular un curso existente",
   "community.resources.applications.wiki.unlink.confirm.modal.body.1": "El curso dejará de ser visible en la comunidad, pero seguirá estando disponible desde la aplicación Cursos y Wiki en la plataforma.",

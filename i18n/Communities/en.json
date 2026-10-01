@@ -329,6 +329,7 @@
   "community.resources.applications.wiki.card.link.description": "Display an existing Course and Wiki that you manage. At any time, you can change the course to display.",
   "community.resources.applications.wiki.card.link.title": "Display an existing course",
   "community.resources.applications.wiki.edit": "Edit the wiki",
+  "community.resources.applications.wiki.emptyscreen.alert": "As long as this tab is empty, it will not be displayed to members",
   "community.resources.applications.wiki.new": "New wiki",
   "community.resources.applications.wiki.select": "Link an existing course",
   "community.resources.applications.wiki.unlink.confirm.modal.body.1": "The course will no longer be visible in the community, but will remain available from the Courses and Wiki application in the ENT.",

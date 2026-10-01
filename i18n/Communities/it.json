@@ -329,6 +329,7 @@
   "community.resources.applications.wiki.card.link.description": "Visualizza un corso e una wiki esistenti di cui sei amministratore. Puoi modificare il corso da visualizzare in qualsiasi momento.",
   "community.resources.applications.wiki.card.link.title": "Visualizza un corso esistente",
   "community.resources.applications.wiki.edit": "Modifica il wiki",
+  "community.resources.applications.wiki.emptyscreen.alert": "Finché questa scheda rimarrà vuota, non verrà visualizzata ai membri.",
   "community.resources.applications.wiki.new": "Nuovo wiki",
   "community.resources.applications.wiki.select": "Collegamento di un corso esistente",
   "community.resources.applications.wiki.unlink.confirm.modal.body.1": "Il corso non sarà più visibile nella comunità, ma resterà disponibile nell'applicazione Corsi e Wiki dell'ENT.",
