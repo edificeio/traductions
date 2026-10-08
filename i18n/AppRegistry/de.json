@@ -161,6 +161,7 @@
   "blog.view": "Blog: Modul aufrufen",
   "cancel": "Abbrechen",
   "confirm": "Bestätigen",
+  "conversation.absenceMessage": "Möglichkeit, eine Abwesenheitsnotiz einzurichten",
   "conversation.create.draft": "E-Mail: Entwurf erstellen",
   "conversation.send": "E-Mail: Nachricht senden",
   "conversation.stimulation.exercise": "Nachrichten: Vorschlag zur Übungserstellung",

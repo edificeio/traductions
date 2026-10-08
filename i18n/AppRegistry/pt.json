@@ -161,6 +161,7 @@
   "blog.view": "Blog: acessar módulo",
   "cancel": "Anular",
   "confirm": "Confirmar",
+  "conversation.absenceMessage": "Possibilidade de configurar uma mensagem de ausência do escritório.",
   "conversation.create.draft": "Mensagens: criar rascunho",
   "conversation.send": "Mensagens: enviar mensagem",
   "conversation.stimulation.exercise": "Mensagens: sugestão de criação de exercícios",

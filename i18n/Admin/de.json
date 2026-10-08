@@ -161,6 +161,7 @@
   "compare": "Vergleichen",
   "confirm": "Bestätigen",
   "connectors": "Connectors",
+  "conversation.absenceMessage": "Möglichkeit, eine Abwesenheitsnotiz einzurichten",
   "conversation.create.draft": "E-Mail: Entwurf erstellen",
   "conversation.print": "Nachrichten: Nachricht drucken",
   "conversation.recall": "Nachrichten: Nachricht zurückrufen",

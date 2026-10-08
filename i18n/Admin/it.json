@@ -161,6 +161,7 @@
   "compare": "Confronta",
   "confirm": "Conferma",
   "connectors": "Connettori",
+  "conversation.absenceMessage": "Possibilità di impostare un messaggio di risposta automatica.",
   "conversation.create.draft": "Inbox: crea una bozza",
   "conversation.print": "Messaggi: Stampa un messaggio",
   "conversation.recall": "Messaggi: Richiama un messaggio",

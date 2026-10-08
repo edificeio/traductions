@@ -161,6 +161,7 @@
   "blog.view": "Blog: acceder al módulo",
   "cancel": "Cancelar",
   "confirm": "Confirmar",
+  "conversation.absenceMessage": "Posibilidad de configurar un mensaje de fuera de la oficina",
   "conversation.create.draft": "Correo electrónico: crear un borrador",
   "conversation.send": "Correo electrónico: enviar un mensaje",
   "conversation.stimulation.exercise": "Mensajería: sugerencia de creación de ejercicios",

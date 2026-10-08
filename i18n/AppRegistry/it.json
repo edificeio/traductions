@@ -161,6 +161,7 @@
   "blog.view": "Blog: accedi al modulo",
   "cancel": "Annulla",
   "confirm": "Conferma",
+  "conversation.absenceMessage": "Possibilità di impostare un messaggio di risposta automatica.",
   "conversation.create.draft": "Mail: crea una bozza",
   "conversation.send": "Mail: invia un messaggio",
   "conversation.stimulation.exercise": "Messaggistica: suggerimento per la creazione di esercizi",

@@ -161,6 +161,7 @@
   "blog.view": "Blog: access the module",
   "cancel": "Cancel",
   "confirm": "Confirm",
+  "conversation.absenceMessage": "To set an out-of-office message",
   "conversation.create.draft": "Mailbox: create a draft",
   "conversation.send": "Mailbox: send a message",
   "conversation.stimulation.exercise": "Messaging: exercise creation suggestion",

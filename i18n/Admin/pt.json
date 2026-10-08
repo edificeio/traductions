@@ -161,6 +161,7 @@
   "compare": "Comparar",
   "confirm": "Confirmar",
   "connectors": "Conectores",
+  "conversation.absenceMessage": "Possibilidade de configurar uma mensagem de ausência do escritório.",
   "conversation.create.draft": "Caixa de mensagem: redija um rascunho",
   "conversation.print": "Mensagens: Imprimir uma mensagem",
   "conversation.recall": "Mensagens: Recuperar uma mensagem",

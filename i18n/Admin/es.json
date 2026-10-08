@@ -161,6 +161,7 @@
   "compare": "Comparar",
   "confirm": "Confirmar",
   "connectors": "Conectores",
+  "conversation.absenceMessage": "Posibilidad de configurar un mensaje de fuera de la oficina",
   "conversation.create.draft": "Correo electrónico: crear un borrador\n",
   "conversation.print": "Mensajería: Imprimir un mensaje",
   "conversation.recall": "Mensajería: Recuperar un mensaje",

@@ -161,6 +161,7 @@
   "compare": "Compare",
   "confirm": "Confirm",
   "connectors": "Connectors",
+  "conversation.absenceMessage": "To set an out-of-office message",
   "conversation.create.draft": "Inbox: Write a draft",
   "conversation.print": "Messaging: Print a message",
   "conversation.recall": "Messaging: Recall a message",
