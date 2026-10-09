@@ -556,7 +556,7 @@
   "messagerie": "Mailbox",
   "messagerie.return-message": "Message reply",
   "messagerie.send-message": "Message received",
-  "messagerie.send-message-external": "Message received",
+  "messagerie.send-message-external": "Receipt of an external message",
   "messagerie.storage": "Storage space almost full",
   "mindmap": "Mind map",
   "mindmap.notification.shared": "Mindmap: a mindmap has been shared with you",

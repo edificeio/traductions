@@ -556,7 +556,7 @@
   "messagerie": "E-Mail",
   "messagerie.return-message": "Rücksendung einer Nachricht",
   "messagerie.send-message": "Eingang einer Nachricht",
-  "messagerie.send-message-external": "Eingang einer Nachricht",
+  "messagerie.send-message-external": "Empfangen einer externen Nachricht",
   "messagerie.storage": "Speicherplatz bald erschöpft",
   "mindmap": "Mindmap",
   "mindmap.notification.shared": "Mindmap: Eine Mindmap wurde mit Ihnen geteilt",
