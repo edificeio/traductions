@@ -246,7 +246,7 @@
   "communities.join_request_pending": "Addition request pending",
   "communities.join_request_rejected": "Addition request refused",
   "communities.resource_new": "New resource added",
-  "community": "Communities",
+  "community": "Community (old version)",
   "community.notification.accepted.your.request": "have accepted your request. You can now access",
   "community.notification.added.course.page": "added a new course page in",
   "community.notification.added.document": "added a new document",
