@@ -1641,7 +1641,7 @@
   "user.block.disclaimer.alternative.button": "Aus dieser Einrichtung entfernen.",
   "user.block.disclaimer.info": "Möchten Sie wirklich, dass der Benutzer <strong>{{ username ? $username : null }}</strong> gesperrt wird? Er wird in <b>ALLEN</b> Einrichtungen gesperrt.",
   "user.blocked": "Benutzer gesperrt",
-  "user.change.login.disclaimer.confirm": "Wenn das Login eines Benutzers geändert wird, kann dies zu Fehlfunktionen bei seinen Konnektoren führen. Sind Sie sicher, dass Sie fortfahren möchten?",
+  "user.change.login.disclaimer.confirm": "Das Ändern der Benutzeranmeldung kann zu Fehlfunktionen der Verbindungen führen; möchten Sie fortfahren?\nWir empfehlen Ihnen, eine personalisierte Kennung (Alias) zu generieren.",
   "user.communication.action.confirm.title": "Bestätigung erforderlich",
   "user.communication.add-communication.confirm.content": "Der Kommunikationslink, den Sie für die Gruppe {{groupName}} hinzufügen wollen, wird auf <b>alle</b> Mitglieder dieser Gruppe angewandt.",
   "user.communication.add-communication.confirm.title": "Bestätigung erforderlich",

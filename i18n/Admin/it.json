@@ -1641,7 +1641,7 @@
   "user.block.disclaimer.alternative.button": "Rimuovi da questo istituto",
   "user.block.disclaimer.info": "Vuoi davvero bloccare l'utente <strong>{{ username ? $username : null }}</strong>? Verrà bloccato per <b>TUTTI</b> gli istituti.",
   "user.blocked": "Utente bloccato",
-  "user.change.login.disclaimer.confirm": "La modifica del nome utente può comportare malfunzionamenti a livello dei connettori, sei sicuro di voler proseguire?",
+  "user.change.login.disclaimer.confirm": "La modifica delle credenziali di accesso di un utente può causare malfunzionamenti nei relativi connettori; sei sicuro di voler continuare?\nSi consiglia di generare un identificativo personalizzato (Alias).",
   "user.communication.action.confirm.title": "Si richiede conferma",
   "user.communication.add-communication.confirm.content": "Il legame di comunicazione che stai per aggiungere al gruppo {{groupName}} verrà applicato a <b>tutti</b> i suoi membri.",
   "user.communication.add-communication.confirm.title": "Si richiede conferma",

@@ -81,7 +81,7 @@
   "wiki.assistant.ai.step3.structure.loading.subtitle": "La creazione può richiedere pochi secondi",
   "wiki.assistant.ai.step3.structure.loading.title": "Creazione della bozza",
   "wiki.assistant.ai.step4.structure.result.info.1": "Ecco un riepilogo dei contenuti generati in base alle tue scelte. Ogni riga rappresenta una pagina creata.",
-  "wiki.assistant.ai.step4.structure.result.info.2": "Bozze della sequenza: ogni pagina e sottopagina verrà arricchita e personalizzata in base ai parametri da te definiti.\nConversione in PDF: ogni pagina verrà ripristinata nel modo più fedele possibile alla versione originale.",
+  "wiki.assistant.ai.step4.structure.result.info.2": "Bozze della sequenza: ogni pagina e sottopagina verrà arricchita e personalizzata in base ai parametri da te definiti.",
   "wiki.assistant.ai.step4.structure.result.info.3": "Sta a voi arricchire e modificare i testi generati.",
   "wiki.assistant.ai.step4.structure.result.title": "Riepilogo del contenuto generato",
   "wiki.assistant.ai.step4.structure.result.wait.button": "Attendere qualche istante...",

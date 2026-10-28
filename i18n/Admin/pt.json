@@ -1641,7 +1641,7 @@
   "user.block.disclaimer.alternative.button": "Retirar do estabelecimento",
   "user.block.disclaimer.info": "Confirma o bloqueio do usuário <strong>{{ username ? $username : null }}</strong>?Ele será bloqueado em <b>TODOS</b> os estabelecimentos.",
   "user.blocked": "Usuário bloqueado",
-  "user.change.login.disclaimer.confirm": "Modificar o login de um usuário pode causar disfuncionamentos nos conectores. Confirma a modificação mesmo assim?",
+  "user.change.login.disclaimer.confirm": "Alterar o login de um usuário pode causar mau funcionamento em seus conectores; tem certeza de que deseja continuar?\nRecomendamos que você gere um identificador personalizado (Alias).",
   "user.communication.action.confirm.title": "Confirmação necessária",
   "user.communication.add-communication.confirm.content": "O link de comunicação que você está prestes a adicionar para o grupo {{groupName}} será aplicado a <b>todos</b> os membros do grupo.",
   "user.communication.add-communication.confirm.title": "Confirmação necessária",

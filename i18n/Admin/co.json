@@ -1641,7 +1641,7 @@
   "user.block.disclaimer.alternative.button": "Ritirà da 'ssu stabilimentu.",
   "user.block.disclaimer.info": "Vuleti da veru bluccà l'utilizatori <strong>{{ username ? $username : null }}</strong>? Sarà bluccatu annant'à <b>TOUS</b> i stabilimenti.",
   "user.blocked": "Utilizatori bluccatu",
-  "user.change.login.disclaimer.confirm": "Mudificà u login d'un utilizatori pò pruvucà i disfunziunamenti à u niveddu di i so cunnettori, seti sicuru di vulè cuntinivà ?",
+  "user.change.login.disclaimer.confirm": "Cambià l'accessu di un utilizatore pò causà malfunzionamenti in i so connettori; site sicuru di vulè cuntinuà ?\nVi cunsigliemu di generà un identificatore persunalizatu (Alias).",
   "user.communication.action.confirm.title": "Cunfirmazioni richiesta",
   "user.communication.add-communication.confirm.content": "U ligamu di cumunicazioni chì vo eti da aghjunghja pà u gruppu {{groupName}} sarà applicati à <b>tutti</b> i membri di stu gruppu.",
   "user.communication.add-communication.confirm.title": "Cunfirmazioni richiesta",

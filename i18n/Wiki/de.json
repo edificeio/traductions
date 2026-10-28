@@ -81,7 +81,7 @@
   "wiki.assistant.ai.step3.structure.loading.subtitle": "Die Erstellung kann einige Sekunden dauern",
   "wiki.assistant.ai.step3.structure.loading.title": "Erstellen des Entwurfs",
   "wiki.assistant.ai.step4.structure.result.info.1": "Hier finden Sie eine Zusammenfassung der Inhalte, die basierend auf Ihren Auswahlen generiert wurden. Jede Zeile entspricht einer erstellten Seite.",
-  "wiki.assistant.ai.step4.structure.result.info.2": "Sequenzentwürfe: Jede Seite und Unterseite wird entsprechend den von Ihnen definierten Parametern angereichert und personalisiert.\nPDF-Konvertierungen: Jede Seite wird so genau wie möglich der Originalversion wiederhergestellt.",
+  "wiki.assistant.ai.step4.structure.result.info.2": "Sequenzentwürfe: Jede Seite und Unterseite wird entsprechend den von Ihnen definierten Parametern angereichert und personalisiert.",
   "wiki.assistant.ai.step4.structure.result.info.3": "Es liegt an Ihnen, die erzeugten Texte frei zu bereichern und zu verändern.",
   "wiki.assistant.ai.step4.structure.result.title": "Zusammenfassung der generierten Inhalte",
   "wiki.assistant.ai.step4.structure.result.wait.button": "Bitte warten Sie einen Moment",

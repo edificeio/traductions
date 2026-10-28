@@ -1641,7 +1641,7 @@
   "user.block.disclaimer.alternative.button": "Eliminar de esta escuela.",
   "user.block.disclaimer.info": "¿Está seguro de que desea bloquear a este usuario <strong>{{ username ? $username : null }}</strong>? Quedará bloqueado en <b>TODAS</b> las escuelas.",
   "user.blocked": "Usuario bloqueado",
-  "user.change.login.disclaimer.confirm": "Modificar el nombre de usuario puede provocar el mal funcionamiento de los conectores, ¿está seguro de que desea continuar?",
+  "user.change.login.disclaimer.confirm": "Cambiar las credenciales de inicio de sesión de un usuario puede provocar fallos en sus conectores; ¿está seguro de que desea continuar?\nLe recomendamos que genere un identificador personalizado (Alias).",
   "user.communication.action.confirm.title": "Confirmación requerida",
   "user.communication.add-communication.confirm.content": "El vínculo de comunicación que va a agregar al grupo {{groupName}} se aplicará a <b>todos</b> los miembros de este grupo.",
   "user.communication.add-communication.confirm.title": "Confirmación requerida",

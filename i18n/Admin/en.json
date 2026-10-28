@@ -1641,7 +1641,7 @@
   "user.block.disclaimer.alternative.button": "Remove from this school.",
   "user.block.disclaimer.info": "Are you sure you want to block the user <strong>{{ username ? $username : null }}</strong>? He or she will be blocked from accessing <b>ALL</b> structures.",
   "user.blocked": "Blocked user",
-  "user.change.login.disclaimer.confirm": "Changing a user’s username can disrupt its connectors. Are you sure you want to continue?",
+  "user.change.login.disclaimer.confirm": "Changing a user's login may cause malfunctions in their connectors, are you sure you want to continue?\nWe advise you to generate a custom Identifier (Alias).",
   "user.communication.action.confirm.title": "Confirmation required",
   "user.communication.add-communication.confirm.content": "The communication link that you are about to add to the group {{groupName}} will be applied to <b>all</b> group members.",
   "user.communication.add-communication.confirm.title": "Confirmation required",

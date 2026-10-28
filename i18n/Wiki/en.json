@@ -81,7 +81,7 @@
   "wiki.assistant.ai.step3.structure.loading.subtitle": "Creation can take just a few seconds",
   "wiki.assistant.ai.step3.structure.loading.title": "Draft creation",
   "wiki.assistant.ai.step4.structure.result.info.1": "Here is the summary of the generated content according to your choices. One line represents a created page.",
-  "wiki.assistant.ai.step4.structure.result.info.2": "Sequence drafts: each page and sub-page will be enriched and personalized according to the parameters you have defined.\nConversions pdf: each page will be returned as close as possible to the original version.",
+  "wiki.assistant.ai.step4.structure.result.info.2": "Sequence drafts: each page and sub-page will be enriched and personalized according to the parameters you have defined.",
   "wiki.assistant.ai.step4.structure.result.info.3": "It's up to you to enrich and modify the texts generated.",
   "wiki.assistant.ai.step4.structure.result.title": "Summary of generated content",
   "wiki.assistant.ai.step4.structure.result.wait.button": "Please wait a few moments...",

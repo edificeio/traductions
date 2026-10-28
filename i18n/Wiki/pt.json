@@ -81,7 +81,7 @@
   "wiki.assistant.ai.step3.structure.loading.subtitle": "A criação pode demorar alguns segundos",
   "wiki.assistant.ai.step3.structure.loading.title": "Criar o projeto",
   "wiki.assistant.ai.step4.structure.result.info.1": "Segue um resumo do conteúdo gerado com base nas suas escolhas. Cada linha representa uma página criada.",
-  "wiki.assistant.ai.step4.structure.result.info.2": "Rascunhos sequenciais: cada página e subpágina será enriquecida e personalizada de acordo com os parâmetros que você definiu.\nConversões de PDF: cada página será restaurada o mais próximo possível da versão original.",
+  "wiki.assistant.ai.step4.structure.result.info.2": "Rascunhos sequenciais: cada página e subpágina será enriquecida e personalizada de acordo com os parâmetros que você definiu.",
   "wiki.assistant.ai.step4.structure.result.info.3": "Cabe-lhe a si enriquecer e modificar os textos gerados.",
   "wiki.assistant.ai.step4.structure.result.title": "Resumo do conteúdo gerado",
   "wiki.assistant.ai.step4.structure.result.wait.button": "Por favor, aguarde alguns instantes...",

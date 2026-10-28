@@ -81,7 +81,7 @@
   "wiki.assistant.ai.step3.structure.loading.subtitle": "La creación puede tardar unos segundos",
   "wiki.assistant.ai.step3.structure.loading.title": "Creación del borrador",
   "wiki.assistant.ai.step4.structure.result.info.1": "Aquí tienes un resumen del contenido generado según tus selecciones. Cada línea representa una página creada.",
-  "wiki.assistant.ai.step4.structure.result.info.2": "Borradores secuenciales: cada página y subpágina se enriquecerá y personalizará según los parámetros que haya definido.\nConversiones a PDF: cada página se restaurará lo más fielmente posible a la versión original.",
+  "wiki.assistant.ai.step4.structure.result.info.2": "Borradores secuenciales: cada página y subpágina se enriquecerá y personalizará según los parámetros que haya definido.",
   "wiki.assistant.ai.step4.structure.result.info.3": "Puede enriquecer y modificar los textos generados.",
   "wiki.assistant.ai.step4.structure.result.title": "Resumen del contenido generado",
   "wiki.assistant.ai.step4.structure.result.wait.button": "Por favor, espere unos momentos...",
