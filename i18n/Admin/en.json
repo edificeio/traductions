@@ -1710,7 +1710,7 @@
   "users.details.section.classes": "Class(es)",
   "users.details.section.connection.activationCode.unlock": "Unlock to see the activation code",
   "users.details.section.connection.federatedFields.toggle.locked": "Unlock",
-  "users.details.section.connection.federatedFields.toggle.unlocked": "Lock",
+  "users.details.section.connection.federatedFields.toggle.unlocked": "unlocked",
   "users.details.section.connection.federatedFields.unlock.confirm.content": "You are about to unblock access to the login information for this account.If you distribute these credentials, remember to tell the user to go through the ENT login window (usually for guest profiles).",
   "users.details.section.connection.federatedFields.unlock.confirm.title": "Unlock the activation code",
   "users.details.section.connection.federatedInfo.issue.content": "However, in case of persistent access problems with external authentication, you can unblock the login and ENT code.If you distribute these credentials, tell the user to select the \"guest\" or \"other profile\" profile from the login page.",

@@ -1710,7 +1710,7 @@
   "users.details.section.classes": "Classa(i)",
   "users.details.section.connection.activationCode.unlock": "Sblocca per vede u codice d'attivazione",
   "users.details.section.connection.federatedFields.toggle.locked": "Sblocca",
-  "users.details.section.connection.federatedFields.toggle.unlocked": "Per bluccà",
+  "users.details.section.connection.federatedFields.toggle.unlocked": "sbloccatu",
   "users.details.section.connection.federatedFields.unlock.confirm.content": "Site per sbloccare l'accessu à l'infurmazioni di cunnessione di stu contu. Sè distribuite queste credenziali, assicuratevi di dumandà à l'utilizatore di cunnettassi per mezu di a finestra di cunnessione ENT (di solitu per i profili d'ospiti).",
   "users.details.section.connection.federatedFields.unlock.confirm.title": "Sblocca u codice d'attivazione",
   "users.details.section.connection.federatedInfo.issue.content": "Tuttavia, sè avete prublemi d'accessu persistenti cù l'autentificazione esterna, pudete sbloccare u login è u codice ENT. Sè distribuite queste credenziali, dumandate à l'utilizatore di selezziunà l'opzione \"ospite\" o \"altru prufilu\" in a pagina di login.",
