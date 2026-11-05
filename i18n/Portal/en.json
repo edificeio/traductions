@@ -899,6 +899,8 @@
   "my.apps.empty.search.text": "Sorry, there's nothing under that name... No apps match your search. Please modify your search and try again!",
   "my.apps.empty.search.title": "No results for your search",
   "my.apps.examples": "See examples",
+  "my.apps.favorites.reorder": "Change the order",
+  "my.apps.favorites.reorder.leave": "Attention, if you leave now, the new order of your favorites will not be saved.",
   "my.apps.infos": "Application Info",
   "my.apps.onboarding.modal.actu.alt": "News",
   "my.apps.onboarding.modal.actu.text": "New design, a touch of AI, the display of the number of views, better management of feeds and notifications of deferred publications, all these new features await you on Actualités.<br />We explain it all in the <a href=\"https://edifice.io/releases/web-6-14/\" target=\"_blank\" style=\"text-decoration: underline; color:inherit;\">release note</a>.",

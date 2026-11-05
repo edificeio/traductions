@@ -899,6 +899,8 @@
   "my.apps.empty.search.text": "Scusate, ùn ci hè nunda sottu à quellu nome... Nisuna applicazione currisponde à a vostra ricerca. Mudificate a vostra ricerca è pruvate torna!",
   "my.apps.empty.search.title": "Nisun risultatu per a vostra ricerca",
   "my.apps.examples": "Vede esempi",
+  "my.apps.favorites.reorder": "Cambià l'ordine",
+  "my.apps.favorites.reorder.leave": "Attenzione: sè partite avà, u novu ordine di i vostri preferiti ùn serà micca salvatu.",
   "my.apps.infos": "Infurmazioni di l'applicazione",
   "my.apps.onboarding.modal.actu.alt": "Attualità",
   "my.apps.onboarding.modal.actu.text": "Novu cuncepimentu, un toccu d&#39;IA, visualizazione di u numeru di visualizzazioni, una megliu gestione di i feed è notifiche di publicazioni ritardate, tutte queste nuove funzionalità vi aspettanu nantu à News.<br /> Spieghemu tuttu in e <a href=\"https://edifice.io/releases/web-6-14/\" target=\"_blank\" style=\"text-decoration: underline; color:inherit;\">note di liberazione</a> .",

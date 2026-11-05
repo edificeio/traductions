@@ -899,6 +899,8 @@
   "my.apps.empty.search.text": "Desculpe, não há nada com esse nome... Nenhum aplicativo corresponde à sua busca. Modifique sua busca e tente novamente!",
   "my.apps.empty.search.title": "Não há resultados para a sua pesquisa",
   "my.apps.examples": "Veja exemplos",
+  "my.apps.favorites.reorder": "Alterar o pedido",
+  "my.apps.favorites.reorder.leave": "Aviso: se você sair agora, a nova ordem dos seus favoritos não será salva.",
   "my.apps.infos": "Informações do aplicativo",
   "my.apps.onboarding.modal.actu.alt": "Notícias",
   "my.apps.onboarding.modal.actu.text": "Um novo design, um toque de IA, a visualização do número de visualizações, uma melhor gestão dos feeds e notificações de publicações adiadas, todas estas novas funcionalidades estão à sua espera nas Notícias.<br />Explicamos tudo na <a href=\"https://edifice.io/releases/web-6-14/\" target=\"_blank\" style=\"text-decoration: underline; color:inherit;\">nota de lançamento</a>.",

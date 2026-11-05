@@ -899,6 +899,8 @@
   "my.apps.empty.search.text": "Leider gibt es unter diesem Namen nichts ... Keine Apps entsprechen Ihrer Suche. Bitte ändern Sie Ihre Suche und versuchen Sie es erneut!",
   "my.apps.empty.search.title": "Keine Ergebnisse für Ihre Suche",
   "my.apps.examples": "Beispiele ansehen",
+  "my.apps.favorites.reorder": "Ändern Sie die Reihenfolge",
+  "my.apps.favorites.reorder.leave": "Achtung: Wenn Sie jetzt gehen, wird die neue Reihenfolge Ihrer Favoriten nicht gespeichert.",
   "my.apps.infos": "Anwendungsinformationen",
   "my.apps.onboarding.modal.actu.alt": "News",
   "my.apps.onboarding.modal.actu.text": "Ein neues Design, ein wenig KI, die Anzeige der Anzahl der Aufrufe, eine bessere Verwaltung der Feeds und Benachrichtigungen über zeitversetzte Beiträge - all diese Neuerungen erwarten Sie auf News.<br />Wir erklären Ihnen alles in der <a href=\"https://edifice.io/releases/web-6-14/\" target=\"_blank\" style=\"text-decoration: underline; color:inherit;\">Versionsnote</a>.",
