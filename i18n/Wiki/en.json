@@ -60,6 +60,8 @@
   "tooltip.shared": "Shared Course",
   "wiki.all.pages": "All pages",
   "wiki.app.actions.dropdown.menugroup.label": "Course options",
+  "wiki.assistant.ai.importpdf.error": "An error occurred",
+  "wiki.assistant.ai.importpdf.error.pdf.tooManyPages": "the PDF contains too many pages (20 pages maximum)",
   "wiki.assistant.ai.importpdf.generate.description": "Generation of your Course and Wiki from the PDF",
   "wiki.assistant.ai.importpdf.generate.subtitle": "Creation may take a few seconds",
   "wiki.assistant.ai.importpdf.generate.title": "Course and Wiki Creation",

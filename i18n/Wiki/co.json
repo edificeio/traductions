@@ -60,6 +60,8 @@
   "tooltip.shared": "Corsu spartutu",
   "wiki.all.pages": "Tutti i pagini",
   "wiki.app.actions.dropdown.menugroup.label": "Opzioni di corsi",
+  "wiki.assistant.ai.importpdf.error": "Un errore hè accadutu",
+  "wiki.assistant.ai.importpdf.error.pdf.tooManyPages": "U PDF cuntene troppu pagine (20 pagine massimu).",
   "wiki.assistant.ai.importpdf.generate.description": "Generà u vostru Corsu è Wiki da u PDF",
   "wiki.assistant.ai.importpdf.generate.subtitle": "U prucessu di creazione pò piglià uni pochi di secondi.",
   "wiki.assistant.ai.importpdf.generate.title": "Creazione di Corsi è Wiki",
