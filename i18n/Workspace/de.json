@@ -92,7 +92,7 @@
   "name": "Titel",
   "nofile": "Keine Datei",
   "owner": "Eigentümer",
-  "quota.title": "Belegter Speicherplatz",
+  "quota.title": "Speicherplatz genutzt",
   "rack": "Mein Ablagefach",
   "rack.sent.message": "Ihr Dokument wurde gesendet",
   "resize": "Größe ändern",
