@@ -172,7 +172,7 @@
   "community.members.groups.empty.title": "Pas de groupe en vue",
   "community.members.groups.info.addOnly": "Les groupes ne font qu'ajouter des membres, ils ne retirent pas ceux déjà présents.",
   "community.members.groups.info.defaultMember": "Les utilisateurs venant de groupes sont par défaut Membres.",
-  "community.members.groups.info.followup": "Le suivi individuel des membres issus de groupes se fait à partir de leur premier accès à la communauté.",
+  "community.members.groups.info.followup": "Un utilisateur ajouté à un groupe a immédiatement accès à la communauté. Il apparait dans la liste des membres qu'après son premier accès à la communauté.",
   "community.members.groups.no.structure": "Aucune structure",
   "community.members.groups.remove": "Détacher le groupe",
   "community.members.groups.remove.action": "Détacher le groupe",

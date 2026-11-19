@@ -172,7 +172,7 @@
   "community.members.groups.empty.title": "Keine Gruppe in Sicht",
   "community.members.groups.info.addOnly": "Gruppen fügen lediglich Mitglieder hinzu, sie entfernen keine bereits vorhandenen.",
   "community.members.groups.info.defaultMember": "Benutzer, die aus Gruppen kommen, sind standardmäßig Mitglieder.",
-  "community.members.groups.info.followup": "Die individuelle Überwachung von Gruppenmitgliedern erfolgt ab ihrem ersten Zugang zur Gemeinschaft.",
+  "community.members.groups.info.followup": "Ein Benutzer, der einer Gruppe hinzugefügt wird, erhält sofort Zugriff auf die Community. Er erscheint erst nach seinem ersten Zugriff auf die Community in der Mitgliederliste.",
   "community.members.groups.no.structure": "Keine Struktur",
   "community.members.groups.remove": "Trenne die Gruppe",
   "community.members.groups.remove.action": "Trenne die Gruppe",
