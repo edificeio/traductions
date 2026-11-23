@@ -267,6 +267,7 @@
   "generate.password.renewal.code": "Générer un code de renouvellement de mot de passe",
   "generated.password.renewal.code": "Code généré",
   "generated.password.renewal.code.with.lifespan": "Code généré (durée de vie : {{numberOfDays}} jour(s))",
+  "googledrive.view": "Google Drive : accéder au service",
   "group.card.add-communication-button": "Ajouter un droit de communication",
   "group.card.class.Guest": "Invités de la classe {{name}}",
   "group.card.class.Personnel": "Personnels de la classe {{name}}",

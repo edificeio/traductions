@@ -267,6 +267,7 @@
   "generate.password.renewal.code": "Gerar um código de renovação de senha",
   "generated.password.renewal.code": "Código gerado",
   "generated.password.renewal.code.with.lifespan": "Código gerado (válido durante: {{numberOfDays}} dia(s))",
+  "googledrive.view": "Google Drive: Acesse o serviço",
   "group.card.add-communication-button": "Adicionar um direito de comunicação",
   "group.card.class.Guest": "Convidados da turma {{name}}",
   "group.card.class.Personnel": "Funcionários da turma {{name}}",

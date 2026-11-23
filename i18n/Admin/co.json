@@ -267,6 +267,7 @@
   "generate.password.renewal.code": "Ginarà un codici di rinnovu",
   "generated.password.renewal.code": "Codici ginaratu",
   "generated.password.renewal.code.with.lifespan": "Codici giniratu (validità : {{numberOfDays}} ghjornu(i))",
+  "googledrive.view": "Google Drive: Accede à u serviziu",
   "group.card.add-communication-button": "Aghjunghja dritti di cumunicazioni",
   "group.card.class.Guest": "Invitati di a classa {{name}}",
   "group.card.class.Personnel": "Parsunali di a classa {{name}}",
