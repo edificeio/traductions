@@ -658,7 +658,7 @@
   "management.message.flash.signature": "Signature",
   "management.message.flash.signature.color": "Signature color",
   "management.message.flash.startDate": "Start date",
-  "management.message.flash.title": "Title",
+  "management.message.flash.title": "Tooltip",
   "management.message.flash.upload": "Upload",
   "management.message.flash.userPositions": "Function(s)",
   "management.message.flash.viewCount": "Number of views",

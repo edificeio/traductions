@@ -658,7 +658,7 @@
   "management.message.flash.signature": "Unterschrift",
   "management.message.flash.signature.color": "Farbe Unterschrift",
   "management.message.flash.startDate": "Anfangsdatum",
-  "management.message.flash.title": "Titel",
+  "management.message.flash.title": "Tooltip",
   "management.message.flash.upload": "Online stellen",
   "management.message.flash.userPositions": "Funktion(en)",
   "management.message.flash.viewCount": "Anzahl der Aufrufe",

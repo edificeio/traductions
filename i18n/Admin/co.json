@@ -658,7 +658,7 @@
   "management.message.flash.signature": "Firma",
   "management.message.flash.signature.color": "Culori di a firma",
   "management.message.flash.startDate": "Data di principiu",
-  "management.message.flash.title": "Titulu",
+  "management.message.flash.title": "Tooltip",
   "management.message.flash.upload": "Publicà",
   "management.message.flash.userPositions": "Funzione(i)",
   "management.message.flash.viewCount": "Numaru di visti",
