@@ -252,7 +252,7 @@
   "community.notification.new.message.body": "{{userName}} a écrit un message dans la discussion {{discussionTitle}}",
   "community.notification.new.message.title": "Nouveau message dans la discussion {{discussionTitle}}",
   "community.notification.published.announcement": "a publié une annonce dans",
-  "community.notification.published.announcement.body": "{{userName}} a publié une nouvelle annonce dans la communauté {{communityName}}",
+  "community.notification.published.announcement.body": "{{userName}} a publié une nouvelle annonce dans {{communityName}}",
   "community.notification.published.announcement.title": "Une nouvelle annonce a été publiée dans {{communityName}}",
   "community.notification.rejected.your.request": "ont refusé votre demande d'ajout à la communauté",
   "community.notification.rejected.your.request.body": "{{userName}}, votre demande pour rejoindre la communauté {{communityName}} a été refusée",

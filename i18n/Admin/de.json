@@ -1614,6 +1614,7 @@
   "totp.verify.success": "Der TOTP-Code ist gültig, die Authentifizierung wird funktionieren",
   "transport": "Schülerbeförderung",
   "unblock": "Entsperren",
+  "universalis-widget": "Universalis",
   "unremoveFromStructure": "Zuordnung wiederherstellen",
   "user-position.add": "Neue Funktion hinzufügen",
   "user-position.cancel": "Abbrechen",
