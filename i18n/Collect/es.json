@@ -1,5 +1,5 @@
 {
-  "add.attachment": "Añadir archivo adjunto",
+  "add.attachment": "Adjuntar archivo (máximo 250 MB)",
   "collection.appHeaderAction.button.newCollection": "Nueva colección",
   "collection.appHeaderAction.button.toCollection": "Colocar en un casillero",
   "collection.appHeaderCollection.collection.button.instruction": "Ver instrucciones",
