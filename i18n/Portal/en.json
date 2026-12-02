@@ -91,7 +91,7 @@
   "bbm.audio.record.resume": "Resume",
   "bbm.audio.record.save": "Save",
   "bbm.audio.record.start": "Start",
-  "bbm.audio.recorder.defaultName": "Recording",
+  "bbm.audio.recorder.defaultName": "Audio recording",
   "bbm.audio.recorder.device.error.text": "Check that your device has a microphone and that you have allowed your browser to access it.",
   "bbm.audio.recorder.device.error.title": "A problem occurred with your microphone.",
   "bbm.audio.recorder.name": "Audio recording title",

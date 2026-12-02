@@ -91,7 +91,7 @@
   "bbm.audio.record.resume": "Riprendi",
   "bbm.audio.record.save": "Salva",
   "bbm.audio.record.start": "Avvia",
-  "bbm.audio.recorder.defaultName": "Cattura",
+  "bbm.audio.recorder.defaultName": "Registrazione audio",
   "bbm.audio.recorder.device.error.text": "Verifica che il tuo dispositivo sia dotato di microfono e che tu abbia consentito al browser di accedervi.",
   "bbm.audio.recorder.device.error.title": "Si è verificato un problema con il microfono.",
   "bbm.audio.recorder.name": "Nome della registrazione audio",
