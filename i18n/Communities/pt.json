@@ -59,6 +59,7 @@
   "community.discussion.delete.modal.toast.success": "A discussão foi apagada com sucesso.",
   "community.discussion.feature_coming_soon.description": "Em algum momento, você poderá criar discussões para compartilhar com membros da sua comunidade.",
   "community.discussion.feature_coming_soon.title": "Seja paciente, esse recurso estará disponível em breve!",
+  "community.discussion.last.read.message": "Última mensagem lida",
   "community.discussions.answers": "Respostas",
   "community.discussions.appHeader.button.createDiscussion": "Nova discussão",
   "community.discussions.appHeader.title": "Todas as discussões",

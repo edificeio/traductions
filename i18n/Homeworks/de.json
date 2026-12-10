@@ -91,6 +91,7 @@
   "homeworks.entry.content.placeholder": "Inhalt...",
   "homeworks.entry.delete.confirm": "Bestätigen Sie das Löschen dieser Aktivität?",
   "homeworks.entry.delete.title": "Aktivität löschen",
+  "homeworks.entry.status.updatedBy": "Aufgabe mit dem Status [[status]] von [[userName]] gekennzeichnet",
   "homeworks.entry.title.placeholder": "Fach",
   "homeworks.error": "Es ist ein Fehler aufgetreten",
   "homeworks.error.back": "Zurück zur Liste",

@@ -91,6 +91,7 @@
   "homeworks.entry.content.placeholder": "Contents...",
   "homeworks.entry.delete.confirm": "Would you like to delete this activity?",
   "homeworks.entry.delete.title": "Delete the activity",
+  "homeworks.entry.status.updatedBy": "Task marked [[status]] by [[userName]]",
   "homeworks.entry.title.placeholder": "Subject",
   "homeworks.error": "An error has occurred",
   "homeworks.error.back": "Back to list",

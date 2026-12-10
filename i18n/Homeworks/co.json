@@ -91,6 +91,7 @@
   "homeworks.entry.content.placeholder": "Cuntenutu...",
   "homeworks.entry.delete.confirm": "Cunfirmeti l'annullazioni di st'attività ?",
   "homeworks.entry.delete.title": "Sguassà l'attività",
+  "homeworks.entry.status.updatedBy": "Compitu marcatu [[status]] da [[userName]]",
   "homeworks.entry.title.placeholder": "Materia",
   "homeworks.error": "Ci hè statu un errori",
   "homeworks.error.back": "Ritornu à a lista",

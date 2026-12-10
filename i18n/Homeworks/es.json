@@ -91,6 +91,7 @@
   "homeworks.entry.content.placeholder": "Contenido...",
   "homeworks.entry.delete.confirm": "¿Desea confirmar la eliminación de esta actividad?",
   "homeworks.entry.delete.title": "Eliminar la actividad",
+  "homeworks.entry.status.updatedBy": "Asignación marcada como [[status]] por [[userName]]",
   "homeworks.entry.title.placeholder": "Materia",
   "homeworks.error": "Se ha producido un error",
   "homeworks.error.back": "Volver a la lista",

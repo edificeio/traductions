@@ -59,6 +59,7 @@
   "community.discussion.delete.modal.toast.success": "Discussion has been successfully deleted",
   "community.discussion.feature_coming_soon.description": "In some time, you will have the ability to create discussions to share with members of your community.",
   "community.discussion.feature_coming_soon.title": "Please be patient, this feature is coming soon!",
+  "community.discussion.last.read.message": "Last message read",
   "community.discussions.answers": "Responses",
   "community.discussions.appHeader.button.createDiscussion": "New thread",
   "community.discussions.appHeader.title": "All discussions",

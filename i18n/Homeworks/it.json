@@ -91,6 +91,7 @@
   "homeworks.entry.content.placeholder": "Contenuto...",
   "homeworks.entry.delete.confirm": "Vuoi davvero cancellare questa attività?",
   "homeworks.entry.delete.title": "Elimina l'attività",
+  "homeworks.entry.status.updatedBy": "Incarico contrassegnato come [[status]] da [[userName]]",
   "homeworks.entry.title.placeholder": "Materia",
   "homeworks.error": "Si è verificato un errore",
   "homeworks.error.back": "Torna all'elenco",

@@ -59,6 +59,7 @@
   "community.discussion.delete.modal.toast.success": "La discussione è stata eliminata con successo.",
   "community.discussion.feature_coming_soon.description": "Tra qualche tempo sarai in grado di creare discussioni da condividere con i membri della tua community.",
   "community.discussion.feature_coming_soon.title": "Siate pazienti, questa funzionalità sarà disponibile a breve!",
+  "community.discussion.last.read.message": "Ultimo messaggio letto",
   "community.discussions.answers": "Risposte",
   "community.discussions.appHeader.button.createDiscussion": "Nuova discussione",
   "community.discussions.appHeader.title": "Tutte le discussioni",
