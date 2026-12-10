@@ -904,6 +904,7 @@
   "mat.paginator.previousPageLabel": "Pagina pricidenti",
   "maxicours-widget": "Maxicours",
   "mediacentre-widget": "I me favuriti Médiacentre",
+  "mediacentre.universalis": "Mediateca: affissà a ricerca Universalis in u widget",
   "member.of.n.structures": "{{ count > 1 ? $count stabilimenti : $count stabilimentu }}",
   "members": "{{ count < 2 ? Membru : Membri }}",
   "members.of.group": "Membri di",

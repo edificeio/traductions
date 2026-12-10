@@ -904,6 +904,7 @@
   "mat.paginator.previousPageLabel": "Página anterior",
   "maxicours-widget": "Maxicours",
   "mediacentre-widget": "Mis favoritos de Centro de medios",
+  "mediacentre.universalis": "Centro de medios: mostrar la búsqueda Universalis en el widget",
   "member.of.n.structures": "{{ count > 1 ? $count escuelas : $count escuela }}",
   "members": "{{ count < 2 ? Miembro: Miembros }}",
   "members.of.group": "Miembros de",
