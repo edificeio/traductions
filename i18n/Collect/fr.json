@@ -19,7 +19,7 @@
   "collection.members.right.displayName.recipient": "Destinataire",
   "collection.modal.delete.description": "Attention, si vous êtes gestionnaire de la ressource, elle sera également retirée des communautés. Êtes-vous sûr de supprimer la collecte ?",
   "collection.modal.delete.title": "Suppression de la collecte",
-  "collection.modal.download.submissions.description": "Les fichiers seront rassemblés en un fichier de compression ZIP. Voulez-vous télécharger tous les rendus ?",
+  "collection.modal.download.submissions.description": "Les fichiers seront rassemblés en un fichier de compression ZIP. Ce fichier contient : le texte brut de \"Mon texte rendu\" et le contenu de \"Fichiers rendus\"",
   "collection.modal.download.submissions.title": "Télécharger tous les rendus",
   "collection.modal.update.submission.button.send": "Envoyer",
   "collection.modal.update.submission.description.first": "Êtes-vous sûr de vouloir envoyer le document ?",
